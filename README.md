@@ -1,31 +1,49 @@
-# Risk of Rain 2 Multi-Language Pack
+# 🎮 Risk of Rain 2 Multi-Language Pack 🌎
 
 Translation packs for **Risk of Rain 2** mods, plus **P.E.L.E.**, a plugin that adds extra languages to the game.
 Pacotes de tradução para mods de **Risk of Rain 2**, e o **P.E.L.E.**, plugin que adiciona idiomas ao jogo.
 
-[English](#english) · [Português](#português) · [P.E.L.E.](#pele) · [Published packages / Publicados](#published-on-thunderstore--publicados-no-thunderstore) · [Other languages](docs/idiomas/README.md)
+**[🇺🇸 English](#-english) · [🇧🇷 Português](#-português) · [🌍 P.E.L.E.](#-pele) · [📦 Published / Publicados](#published-on-thunderstore--publicados-no-thunderstore)**
 
-## English
+🗣 **Quick instructions / Instruções rápidas:**
+[🇧🇷 Português BR](docs/idiomas/README.md#-português-brasil-pt-br) ·
+[🇺🇸 English](docs/idiomas/README.md#-english-en) ·
+[🇺🇦 Українська](docs/idiomas/README.md#-українська-uk--ua) ·
+[🇫🇷 Français](docs/idiomas/README.md#-français-fr) ·
+[🇷🇺 Русский](docs/idiomas/README.md#-русский-ru) ·
+[🇪🇸 Español](docs/idiomas/README.md#-español-es-419--es-es) ·
+[🇩🇪 Deutsch](docs/idiomas/README.md#-deutsch-de) ·
+[🇮🇹 Italiano](docs/idiomas/README.md#-italiano-it) ·
+[🇵🇱 Polski](docs/idiomas/README.md#-polski-pl) ·
+[🇰🇷 한국어](docs/idiomas/README.md#-한국어-ko) ·
+[🇯🇵 日本語](docs/idiomas/README.md#-日本語-ja) ·
+[🇨🇳 简体中文](docs/idiomas/README.md#-简体中文-zh-cn) ·
+[🇹🇼 繁體中文](docs/idiomas/README.md#-繁體中文-zh-tw) ·
+[🇹🇷 Türkçe](docs/idiomas/README.md#-türkçe-tr) ·
+[🇻🇦 Latina](docs/idiomas/README.md#-latina-la) ·
+[🟩 Esperanto](docs/idiomas/README.md#-esperanto-eo)
 
-**Recommended: install with a mod manager** (r2modman or Thunderstore Mod Manager).
+## 🇺🇸 English
+
+✅ **Recommended: install with a mod manager** (r2modman or Thunderstore Mod Manager).
 
 1. Open the [catalog below](#published-on-thunderstore--publicados-no-thunderstore) and install the pack for your mod. The manager also installs its dependencies.
 2. Start the game and select your language.
-3. For Ukrainian, Esperanto, Latin, Thai, Hindi, Arabic, install [P.E.L.E.](#pele) too. Greek and Vietnamese previews need P.E.L.E. 1.0.10 (see below).
+3. For Ukrainian, Esperanto, Latin, Thai, Hindi, Arabic, install [P.E.L.E.](#-pele) too. Greek and Vietnamese previews need P.E.L.E. 1.0.10 (see below).
 
-Language coverage varies from pack to pack; check each package page. **Manual install:** download the package ZIP from its Thunderstore page and extract it into its own folder inside `BepInEx/plugins/`.
+Language coverage varies from pack to pack; check each package page. 🛠 **Manual install:** download the package ZIP from its Thunderstore page and extract it into its own folder inside `BepInEx/plugins/`.
 
-## Português
+## 🇧🇷 Português
 
-**Recomendado: instale por um gerenciador de mods** (r2modman ou Thunderstore Mod Manager).
+✅ **Recomendado: instale por um gerenciador de mods** (r2modman ou Thunderstore Mod Manager).
 
 1. Abra o [catálogo abaixo](#published-on-thunderstore--publicados-no-thunderstore) e instale o pacote do seu mod. O gerenciador também instala as dependências.
 2. Abra o jogo e selecione o idioma.
-3. Para ucraniano, esperanto, latim, tailandês, hindi, árabe, instale também o [P.E.L.E.](#pele). As prévias de grego e vietnamita exigem o P.E.L.E. 1.0.10 (veja abaixo).
+3. Para ucraniano, esperanto, latim, tailandês, hindi, árabe, instale também o [P.E.L.E.](#-pele). As prévias de grego e vietnamita exigem o P.E.L.E. 1.0.10 (veja abaixo).
 
-A cobertura de idiomas varia entre os pacotes; confira a página de cada um. **Instalação manual:** baixe o ZIP do pacote na página dele no Thunderstore e extraia em uma pasta própria dentro de `BepInEx/plugins/`.
+A cobertura de idiomas varia entre os pacotes; confira a página de cada um. 🛠 **Instalação manual:** baixe o ZIP do pacote na página dele no Thunderstore e extraia em uma pasta própria dentro de `BepInEx/plugins/`.
 
-## P.E.L.E.
+## 🌍 P.E.L.E.
 
 **Plugin for Enhanced Language Extension** adds languages the game does not offer: language selection in the main and pause menus, fonts, and base-game and DLC translations. Mod content still needs the matching LanguagePack.
 
@@ -33,39 +51,41 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. **I
 
 | Language / Idioma | Code / Código |
 |---|---|
-| Ukrainian / Ucraniano, Esperanto, Latin / Latim | `uk`, `eo`, `la` |
-| Thai / Tailandês, Hindi, Arabic / Árabe | `th`, `hi`, `ar` |
-| Greek / Grego, Vietnamese / Vietnamita (**preview / prévia**, 1.0.10) | `el`, `vi` |
+| 🇺🇦 Ukrainian / Ucraniano · 🟩 Esperanto · 🇻🇦 Latin / Latim | `uk`, `eo`, `la` |
+| 🇹🇭 Thai / Tailandês · 🇮🇳 Hindi · 🇸🇦 Arabic / Árabe | `th`, `hi`, `ar` |
+| 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita (**preview / prévia**, 1.0.10) | `el`, `vi` |
 
-Versions / Versões: Thunderstore has **1.0.9** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)). **1.0.10** is not published there yet; its [upload ZIP](mods/PELE/Jaosnake-PELE-1.0.10-THUNDERSTORE.zip) is in this repository. / A **1.0.10** ainda não está publicada lá; o ZIP preparado para envio está neste repositório.
+🔖 Versions / Versões: Thunderstore has **1.0.9** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)). **1.0.10** is not published there yet; its [upload ZIP](mods/PELE/Jaosnake-PELE-1.0.10-THUNDERSTORE.zip) is in this repository. / A **1.0.10** ainda não está publicada lá; o ZIP preparado para envio está neste repositório.
 
-**New in 1.0.10**
+✨ **New in 1.0.10**
 - Greek and Vietnamese previews, with flags, fonts and sample base-game translations. Untranslated text can fall back to English.
 - Pause-menu selector keeps its Apply and Cancel hints inside the footer.
 - A failed F5 reload keeps the last valid translation, and ShapeText can restart once if it stops responding.
 - `langsource TOKEN` console command shows the resolved text and its candidate sources.
 
-**Novidades da 1.0.10**
+✨ **Novidades da 1.0.10**
 - Prévias de grego e vietnamita, com bandeiras, fontes e amostras do jogo base. O que não foi traduzido pode aparecer em inglês.
 - O seletor do menu de pausa mantém as dicas de Aplicar e Cancelar dentro do rodapé.
 - Se a recarga com F5 falhar, a última tradução válida é mantida, e o ShapeText pode reiniciar uma vez se parar de responder.
 - O comando de console `langsource TOKEN` mostra o texto resolvido e as origens possíveis.
 
-**Good to know / Vale saber**
+💡 **Good to know / Vale saber**
 - Requires the official `RiskofThunder-R2API_Language`; the package does not include or modify its DLL. / Exige o R2API.Language oficial; o pacote não inclui nem altera a DLL dele.
 - Thai, Hindi and Arabic may briefly show question marks while a new screen loads. / Tailandês, hindi e árabe podem mostrar interrogações por um instante ao abrir uma tela.
 - Translations are a work in progress. / As traduções ainda estão em andamento.
 - The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs require P.E.L.E. / Os pacotes de Goku, Vegeta e Trunks exigem o P.E.L.E.
 
-More / Mais: [P.E.L.E. README](PELE/README.md) · [Changelog](PELE/CHANGELOG.md) · [Manual técnico (PT-BR)](docs/PELE.md) · [Source and build](PELE/Source/README.md)
+📚 More / Mais: [P.E.L.E. README](PELE/README.md) · [Changelog](PELE/CHANGELOG.md) · [Manual técnico (PT-BR)](docs/PELE.md) · [Source and build](PELE/Source/README.md)
 
-## Published on Thunderstore / Publicados no Thunderstore
+<a name="published-on-thunderstore--publicados-no-thunderstore"></a>
+
+## 📦 Published on Thunderstore / Publicados no Thunderstore
 
 Versions checked on 29 November 2026. The package page always has the latest one.
 Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary><b>65 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>65 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -142,26 +162,26 @@ Para a tradução completa do Sonic, o pacote do Sonic usa também o do Hedgehog
 
 | Other projects / Outros projetos | Version / Versão |
 |---|---|
-| [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.0.9` |
-| [CENI RELOAD](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) ([source and releases / código e versões](https://github.com/Jaosnake/CENI_Reload)) | `1.0.2` |
+| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.0.9` |
+| 💾 [CENI RELOAD](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) ([source and releases / código e versões](https://github.com/Jaosnake/CENI_Reload)) | `1.0.2` |
 
-## Repository layout / Organização do repositório
+## 📁 Repository layout / Organização do repositório
 
 | Path / Caminho | Content / Conteúdo |
 |---|---|
-| `thundermods-traduzidos/` | Source folder of each language pack / pasta fonte de cada pacote |
-| `mods/` | Package ZIPs by original mod, plus older loose files / ZIPs por mod original e arquivos soltos antigos |
-| `PELE/` | P.E.L.E. package, languages and source / pacote, idiomas e código |
-| `PELE.KingDBZFix/` | Compatibility plugin for the Dragon Ball characters / plugin de compatibilidade |
-| `docs/` | Manual, privacy rules, per-language notes / manual, privacidade, notas por idioma |
-| `R2API.Language-Source/` | **Historical** fork, kept because published pages link to it / **histórico**, mantido por causa de links publicados |
-| `ChaosAngeloidAutoImprint-Source/`, [SandGlass](thundermods-traduzidos/Jaosnake-SandGlass/) | Auxiliary plugins / plugins auxiliares |
-| `Starstorm2/`, `Sandswept/` | **Outdated 1.0.0 copies, do not install** / **cópias antigas 1.0.0, não instale** |
+| 📦 `thundermods-traduzidos/` | Source folder of each language pack / pasta fonte de cada pacote |
+| 🗜 `mods/` | Package ZIPs by original mod, plus older loose files / ZIPs por mod original e arquivos soltos antigos |
+| 🌍 `PELE/` | P.E.L.E. package, languages and source / pacote, idiomas e código |
+| 🐉 `PELE.KingDBZFix/` | Compatibility plugin for the Dragon Ball characters / plugin de compatibilidade |
+| 📚 `docs/` | Manual, privacy rules, per-language notes / manual, privacidade, notas por idioma |
+| 🕰 `R2API.Language-Source/` | **Historical** fork, kept because published pages link to it / **histórico**, mantido por causa de links publicados |
+| 🔧 `ChaosAngeloidAutoImprint-Source/`, [SandGlass](thundermods-traduzidos/Jaosnake-SandGlass/) | Auxiliary plugins / plugins auxiliares |
+| ⚠ `Starstorm2/`, `Sandswept/` | **Outdated 1.0.0 copies, do not install** / **cópias antigas 1.0.0, não instale** |
 
-Folders in `mods/` are **not** ready to copy into `BepInEx/plugins/`: use the mod manager or a package ZIP. Some packs published on Thunderstore are newer than the files here.
-As pastas de `mods/` **não** estão prontas para copiar para `BepInEx/plugins/`: use o gerenciador ou o ZIP do pacote. Alguns pacotes publicados no Thunderstore são mais novos que os arquivos daqui.
+⚠ Folders in `mods/` are **not** ready to copy into `BepInEx/plugins/`: use the mod manager or a package ZIP. Some packs published on Thunderstore are newer than the files here.
+⚠ As pastas de `mods/` **não** estão prontas para copiar para `BepInEx/plugins/`: use o gerenciador ou o ZIP do pacote. Alguns pacotes publicados no Thunderstore são mais novos que os arquivos daqui.
 
-## Contributing / Como contribuir
+## 🤝 Contributing / Como contribuir
 
 Pull requests are welcome. / Pull requests são bem-vindos.
 
@@ -172,14 +192,14 @@ Pull requests are welcome. / Pull requests são bem-vindos.
 - Never include paths or data from your computer: [privacy rules (PT-BR)](docs/PRIVACIDADE_PACOTES.md). / Nunca inclua caminhos ou dados do seu computador.
 - Report problems in [Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues). / Relate problemas em Issues.
 
-## AI disclosure / Uso de IA
+## 🤖 AI disclosure / Uso de IA
 
 Some translations were created with AI assistance and then reviewed/edited by Jaosnake. For **Starstorm 2** and **Sandswept**, the **PT-BR** translations were reviewed line by line and manually edited by Jaosnake. Original credits remain preserved.
 Algumas traduções foram feitas com ajuda de IA e depois revisadas por Jaosnake. Em **Starstorm 2** e **Sandswept**, o **PT-BR** foi revisado linha por linha e editado manualmente.
 
 Loading may take slightly longer with many language packs. / Com muitos pacotes, o carregamento pode demorar um pouco mais.
 
-## Credits / Créditos
+## 🙏 Credits / Créditos
 
 Translations and packaging: **Jaosnake**
 
@@ -189,6 +209,6 @@ Original mod authors include TeamMoonstorm, SandsweptTeam, Bog, EnforcerGang, Fr
 
 Community translation credits preserved from the original files include Kauzok, Donitodorito, StyleMyk, Meteorite1014, Lecarde/lecarde, punch, Bagre, WockyTheWolf/JunJun_w, FyreBW/Fyrebw, Damglador, CaffeinePain, Juhnter, Lonerdev, JunJun_W, Hexxedude, tymmey, Dice, Nikto0o, Rody/FallenTroop,锅巴, and PlNK.
 
-## License / Licença
+## 📜 License / Licença
 
 GPL-3.0. See [LICENSE.txt](LICENSE.txt).
