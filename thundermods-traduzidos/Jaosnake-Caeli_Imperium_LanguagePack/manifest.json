@@ -1,9 +1,10 @@
 {
-    "name": "Caeli_Imperium_LanguagePack",
-    "version_number": "1.0.0",
-    "website_url": "https://thunderstore.io/c/riskofrain2/p/Brynzananas/Caeli_Imperium/",
-    "description": "Multi-language translation pack for Caeli Imperium by Brynzananas.",
-    "dependencies": [
-        "Brynzananas-Caeli_Imperium-0.13.3"
-    ]
+  "name": "Caeli_Imperium_LanguagePack",
+  "version_number": "1.0.2",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Multi-language translation pack for Caeli Imperium by Brynzananas.",
+  "dependencies": [
+    "Brynzananas-Caeli_Imperium-0.13.5",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ]
 }

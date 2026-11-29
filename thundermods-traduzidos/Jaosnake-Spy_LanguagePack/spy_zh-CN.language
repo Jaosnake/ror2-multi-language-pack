@@ -1,7 +1,7 @@
 {
   "zh-CN": {
     "KENKO_SPY_NAME": "Spy",
-    "KENKO_SPY_DESCRIPTION": "Spy是一名脆弱的近战刺客，擅长轻松击杀高优先级的目标。<color=#CCD3E0>\n\n< ! > 使用Spy的小刀累积“谍报”层数，并使用钻石背刺客（The Diamondback）释放暴击。\n\n< ! > “刺击”是一项毁灭性技能，能瞬间击杀脆弱的敌人。\n\n< ! > “工兵破拆”是突入背刺范围并在击晕周围敌人的极佳手段。\n\n< ! > “隐形”既能用于进攻也能用于脱战，但需要合理规划资源。\n\n</color>",
+    "KENKO_SPY_DESCRIPTION": "Spy是一名脆弱的近战刺客，擅长轻松击杀高优先级的目标。<color=#CCD3E0>\n\n< ! > 使用Spy的小刀累积“谍报”层数，并使用Diamondback释放暴击。\n\n< ! > “刺击”是一项毁灭性技能，能瞬间击杀脆弱的敌人。\n\n< ! > “工兵破拆”能让你接近到背刺范围，同时击晕附近敌人。\n\n< ! > “隐形”既能用于进攻也能用于脱战，但需要合理规划资源。\n\n</color>",
     "KENKO_SPY_SUBTITLE": "谍报大师",
     "KENKO_SPY_LORE": "随着星际帝国的迅猛扩张席卷群星，彼此之间燃烧的无声战争亦愈演愈烈。外交辞令粉饰着紧绷的局势，但在平静的表象之下，激烈的政治倾轧、分崩离析的盟约以及在群星死寂中碰撞的意识形态暗流涌动。\n\n在这星际野心勃勃的时代，公开冲突意味着同归于尽。统治者们转而遁入阴影以贯彻意志。谍报活动成为了首选武器——一场在数据流、窃窃低语的密码和窃取的机密之间打响的无声之战。动摇整个文明格局的往往并非舰队或强盛的火力，而是一句恰逢其时的耳语、一段被篡改的协议、一名悄然人间蒸发的官员。\n\n间谍化身为帝国机器中的幽灵。作为欺诈、渗透与颠覆的宗师，他们悄无声息地穿梭于边境之间，以手术刀般的外科精度剖开帝国的咽喉。有人效忠于君主，有人奉献给理想，亦有少数人仅为自己而战。\n\n他们的胜利从不曾见诸游行，他们的姓名从不曾被人诵读。他们的任务注定被深埋尘封。然而，无数星际国度的崛起与衰亡，皆维系于少数隐秘特工的翻云覆雨之手。\n\n优秀的间谍绝不会被捕获。他们在历史上留下的印记无法被追溯；然而在权力的静默交替中，在帝国崛起与崩塌的每一瞬，他们的手腕始终存在，隐匿无形……却毋庸置疑。",
     "KENKO_SPY_OUTRO_FLAVOR": "..于是他离开了，又一项任务圆满完成。",
@@ -16,15 +16,24 @@
     "KENKO_SPY_SECONDARY_KNIFE_NAME": "刺击",
     "KENKO_SPY_SECONDARY_KNIFE_DESCRIPTION": "准备你的<color=#62746f>小刀</color>。松开即可挥击，造成<style=cIsDamage>500%伤害</style>。",
     "KENKO_SPY_SECONDARY_KNIFE2_NAME": "Big Earner",
-    "KENKO_SPY_SECONDARY_KNIFE2_DESCRIPTION": "<color=#62746f>机会主义者</color>。准备你的<color=#62746f>小刀</color>。松开即可挥击，造成<style=cIsDamage>500%伤害</style>。<style=cIsHealth>背刺</style>击杀可赋予<style=cIsUtility>移动速度</style>与<style=cIsHealing>屏障</style>，并<style=cIsUtility>重置该技能的冷却时间</style>。",
-    "KENKO_SPY_UTILITY_SAPPER_NAME": "工兵破拆",
-    "KENKO_SPY_UTILITY_SAPPER_DESCRIPTION": "向前掷出一个<color=#62746f>电子破拆器</color>，<style=cIsDamage>眩晕</style>所有附近的敌人并造成<style=cIsDamage>伤害</style>。使用<color=#62746f>电子破拆器</color>命中敌人会使Spy<style=cIsUtility>闪现</style>至目标身后。",
-    "KENKO_SPY_SPECIAL_CLOAK_NAME": "隐形",
-    "KENKO_SPY_SPECIAL_CLOAK_DESCRIPTION": "进入<color=#62746f>隐形</color>状态，获得<style=cIsUtility>隐形效果</style>与<style=cIsUtility>移动速度</style>。攻击或受到伤害会打破<color=#62746f>隐形</color>。",
-    "KENKO_SPY_masteryAchievement_NAME": "Spy：精通",
-    "KENKO_SPY_masteryAchievement_DESCRIPTION": "扮演Spy，在季风难度下通关或湮灭自身。",
-    "KEYWORD_BACKSTAB": "<style=cKeywordName>背刺</style><style=cSub>从背后袭击敌人将引发瞬发暴击。脆弱的敌人将被立即处决。</style>",
-    "KEYWORD_ESPIONAGE": "<style=cKeywordName>谍报</style><style=cSub>消耗一层谍报层数将确保你的下一发左轮手枪射击必定暴击。</style>",
-    "KEYWORD_OPPORTUNIST": "<style=cKeywordName>机会主义者</style><style=cSub>使用背刺击杀敌人可提供移动速度、临时屏障并重置冷却时间。</style>"
+    "KENKO_SPY_SECONDARY_KNIFE2_DESCRIPTION": "<color=#62746f>机会主义者</color>。准备你的<color=#62746f>小刀</color>。松开即可挥击，造成<style=cIsDamage>500%伤害</style>。<style=cIsHealth>背刺</style>击杀可赋予<style=cIsUtility>移动速度</style>与<style=cIsHealing>屏障</style>，并<style=cIsUtility>重置该技能的冷却时间</style>。该效果仅持续片刻。",
+    "KENKO_SPY_UTILITY_FLIP_NAME": "工兵破拆",
+    "KENKO_SPY_UTILITY_FLIP_DESCRIPTION": "朝一个方向<style=cIsUtility>冲刺</style>，或在空中<style=cIsUtility>翻转</style>。在附近一名敌人身上安装<color=#62746f>电子破拆器</color>，使其与周围的敌人受到<style=cIsUtility>电击</style>，持续<style=cIsUtility>5秒</style>。",
+    "KENKO_SPY_SPECIAL_WATCH_NAME": "隐形",
+    "KENKO_SPY_SPECIAL_WATCH_DESCRIPTION": "进入<style=cIsUtility>隐形</style>状态，最长持续<style=cIsUtility>8秒</style>。<style=cIsUtility>隐形</style>期间，<color=#62746f>Spy</color>不能射击。",
+    "ACHIEVEMENT_KENKO_SPY_MASTERYACHIEVEMENT_NAME": "Spy：精通",
+    "ACHIEVEMENT_KENKO_SPY_MASTERYACHIEVEMENT_DESCRIPTION": "扮演Spy，在Monsoon难度下通关或湮灭自身。",
+    "KENKO_SPY_SPECIAL_WATCH2_NAME": "Deadman's Watch",
+    "KENKO_SPY_SPECIAL_WATCH2_DESCRIPTION": "掏出<color=#62746f>Deadman's Watch</color>。受到<style=cIsDamage>伤害</style>时，消耗最多<style=cIsHealth>25%生命值</style>以进入<style=cIsUtility>隐形</style>状态，持续<style=cIsUtility>6秒</style>。手持<color=#62746f>Deadman's Watch</color>时，<color=#62746f>Spy</color>不能射击。",
+    "KENKO_SPY_SPECIAL_SCEPTER_WATCH_NAME": "隐形",
+    "KENKO_SPY_SPECIAL_SCEPTER_WATCH_DESCRIPTION": "进入<style=cIsUtility>隐形</style>状态，最长持续<style=cIsUtility>8秒</style>。<style=cIsUtility>隐形</style>期间，<color=#62746f>Spy</color>不能射击。\n<color=#d299ff>权杖: 立即解除隐形。</color>",
+    "KENKO_SPY_SPECIAL_SCEPTER_WATCH2_NAME": "Deadman's Watch（权杖）",
+    "KENKO_SPY_SPECIAL_SCEPTER_WATCH2_DESCRIPTION": "掏出<color=#62746f>Deadman's Watch</color>。受到<style=cIsDamage>伤害</style>时，消耗最多<style=cIsHealth>25%生命值</style>以进入<style=cIsUtility>隐形</style>状态，持续<style=cIsUtility>6秒</style>。手持<color=#62746f>Deadman's Watch</color>时，<color=#62746f>Spy</color>不能射击。\n<color=#d299ff>权杖: <style=cIsHealth>背刺</style>击杀会<style=cIsUtility>重置</style><color=#62746f>Deadman's Watch</color>的冷却，并免除其<style=cIsHealth>生命值</style>消耗。</color>",
+    "ACHIEVEMENT_KENKO_SPY_UNLOCK_ACHIEVEMENT_NAME": "杀手盛装",
+    "ACHIEVEMENT_KENKO_SPY_UNLOCK_ACHIEVEMENT_DESCRIPTION": "完成一次背刺。",
+    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>敏捷</style><style=cSub>冲刺时也可以使用此技能。</style>",
+    "<style=cKeywordName>Backstab</style><style=cSub>Deals <style=cIsDamage>2x damage</style> against champion enemies and <style=cIsHealth>30% HP</style> or more to elites.</style>": "<style=cKeywordName>背刺</style><style=cSub>对冠军敌人造成<style=cIsDamage>2x伤害</style>，对精英敌人造成的伤害至少相当于其<style=cIsHealth>30%生命值</style>。</style>",
+    "<style=cKeywordName>Espionage</style><style=cSub>Your next shot has <style=cIsDamage>100% Crit Chance</style>. Rolling a <style=cIsDamage>Critical Strike</style> with <color=#62746f>Espionage</color> stacks increases <style=cIsDamage>damage by 2x</style> instead. <style=cIsHealth>Backstabs</style> will always grant <color=#62746f>Espionage</color> stacks on champion enemies.</style>": "<style=cKeywordName>谍报</style><style=cSub>下一发射击的<style=cIsDamage>暴击率为100%</style>。拥有<color=#62746f>谍报</color>层数时，若该次射击本就会触发<style=cIsDamage>暴击</style>，则改为造成<style=cIsDamage>2x伤害</style>。对冠军敌人发动<style=cIsHealth>背刺</style>必定获得<color=#62746f>谍报</color>层数。</style>",
+    "<style=cKeywordName>Opportunist</style><style=cSub>Your <style=cIsHealth>HP</style> and <style=cIsHealing>health regneration</style> are <style=cDeath>permanently reduced by 25%</style>. <style=cIsHealth>Backstabs</style> that don't kill champion enemies grant <style=cIsUtility>movement speed</style> and <style=cIsHealing>barrier</style>. </style>": "<style=cKeywordName>机会主义者</style><style=cSub>你的<style=cIsHealth>生命值</style>和<style=cIsHealing>生命回复</style><style=cDeath>永久降低25%</style>。未能击杀冠军敌人的<style=cIsHealth>背刺</style>会提供<style=cIsUtility>移动速度</style>和<style=cIsHealing>屏障</style>。</style>"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "name": "SonicTheHedgehog_LanguagePack",
+  "version_number": "1.0.1",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Multi-language translation pack for SonicTheHedgehog by ds_gaming.",
+  "dependencies": [
+    "ds_gaming-SonicTheHedgehog-5.0.4",
+    "RiskofThunder-R2API_Language-1.1.0",
+    "Jaosnake-HedgehogUtils_LanguagePack-1.0.1"
+  ]
+}

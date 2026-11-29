@@ -11,12 +11,12 @@
     "CI_INFINITESECONDARYSKILLCHARGES_DESC": "Utilisez la <style=cIsUtility>compétence Secondaire</style> sans prérequis de charge minimale. Consomme toutes les charges de la <style=cIsUtility>compétence Secondaire</style> à l'exécution, augmentant les <style=cIsDamage>dégâts</style> de la <style=cIsUtility>compétence Secondaire</style> de <style=cIsDamage>100%</style> pour chaque charge consommée. Les <style=cIsDamage>dégâts</style> supplémentaires de la <style=cIsUtility>compétence Secondaire</style> <style=cDeath>disparaissent</style> dès que la <style=cIsUtility>compétence Secondaire</style> inflige des <style=cIsDamage>dégâts</style>. Augmente les <style=cIsDamage>dégâts</style> de la <style=cIsUtility>compétence Secondaire</style> de <style=cIsDamage>100%</style> <style=cStack>(+100% par cumul)</style>.",
     "CI_INFINITESECONDARYSKILLCHARGES_LORE": "",
     "CI_DRAWSPEEDPATH_NAME": "Craie",
-    "CI_DRAWSPEEDPATH_PICKUP": "Tracez un chemin en vous déplaçant qui augmente la vitesse de déplacement et octroie le vol.",
-    "CI_DRAWSPEEDPATH_DESC": "Trace un chemin en vous déplaçant. Tant que vous êtes sur ce chemin, augmente la <style=cIsUtility>vitesse de déplacement</style> de <style=cIsUtility>50%</style> <style=cStack>(+50% par cumul)</style> et <style=cIsUtility>octroie le vol</style>. Longueur max. du chemin : 512  <style=cStack>(+128 par cumul)</style>.",
+    "CI_DRAWSPEEDPATH_PICKUP": "En vous déplaçant, tracez un chemin qui augmente la vitesse de déplacement et octroie le vol.",
+    "CI_DRAWSPEEDPATH_DESC": "Trace un chemin en vous déplaçant. Tant que vous êtes sur ce chemin, augmente la <style=cIsUtility>vitesse de déplacement</style> de <style=cIsUtility>50%</style> <style=cStack>(+50% par cumul)</style> et <style=cIsUtility>octroie le vol</style>. Longueur max. du chemin : 512 <style=cStack>(+128 par cumul)</style>.",
     "CI_DRAWSPEEDPATH_LORE": "",
     "CI_BRIBEENEMIESANDBUFFMINIONS_NAME": "Main majestueuse",
-    "CI_BRIBEENEMIESANDBUFFMINIONS_PICKUP": "Corrompez les ennemis proches. Renforce tous les serviteurs.",
-    "CI_BRIBEENEMIESANDBUFFMINIONS_DESC": "Les ennemis à portée d'interaction peuvent être soudoyés. .",
+    "CI_BRIBEENEMIESANDBUFFMINIONS_PICKUP": "Corrompez les ennemis proches. Renforcez tous les serviteurs.",
+    "CI_BRIBEENEMIESANDBUFFMINIONS_DESC": "Les ennemis à portée d'interaction peuvent être soudoyés.",
     "CI_BRIBEENEMIESANDBUFFMINIONS_LORE": "",
     "CI_BOMBERWISP_BODY_NAME": "Feu follet bombardier",
     "CI_MONSTERCHEST_POPUP_TEXT": "<b>Coffre monstre</b>\n<i>Nourris-moi</i>",
@@ -68,6 +68,6 @@
     "CI_DOOMGUY_SPEARSPECIAL_NAME": "Renforcement de lance",
     "CI_DOOMGUY_SPEARSPECIAL_DESC": "Prépare la lance pour le <style=cDeath>renforcement</style>. Consomme 5 cumuls de <style=cDeath>renforcement</style> à l'utilisation.\n\nPrimaire : Lance la lance pour infliger <style=cIsDamage>2000% de dégâts</style>. Inflige un <style=cIsDamage>coup critique</style> et un <style=cIsDamage>super-étourdissement</style> en cas de tir dans la tête.\n\nSecondaire : WIP\n\nUtilitaire : Bondit vers le bas en infligeant <style=cIsDamage>700% de dégâts</style> dans un <style=cIsUtility>rayon de 24 mètres</style>",
     "CI_DOOMGUY_PUNCH_NAME": "Coup de poing",
-    "CI_DOOMGUY_PUNCH_DESC": "Frappe la cible pour infliger <style=cIsDamage>800% de dégâts</style>. Si la cible <style=cDeath>chancelle</style>, la charge n'est pas consommée, vous soigne de <style=cIsHealing>3.125%/12.5%/25%</style> de la santé maximale et de <style=cIsHealing>10%/25%/50%</style> de soin de réserve selon la classe de la cible, et confère du <style=cDeath>renforcement</style>"
+    "CI_DOOMGUY_PUNCH_DESC": "Frappe la cible pour infliger <style=cIsDamage>800% de dégâts</style>. Si la cible <style=cDeath>chancelle</style>, la charge n'est pas consommée, vous vous soignez de <style=cIsHealing>3.125%/12.5%/25%</style> de la santé maximale et recevez <style=cIsHealing>10%/25%/50%</style> de soin de réserve selon la classe de la cible, et gagnez du <style=cDeath>renforcement</style>"
   }
 }

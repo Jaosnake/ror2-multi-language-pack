@@ -1,60 +1,44 @@
 # 🌍 Jaosnake-Caeli_Imperium_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.0-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.2-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
-[![PELE](https://img.shields.io/badge/%E2%9A%A1%20P.E.L.E.-Required%20for%20UA%20%2F%20eo%20%2F%20la-orange)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)
 
-Complete multi-language translation pack for **Caeli Imperium** by **Brynzananas** (`Brynzananas-Caeli_Imperium-0.13.3`), adding full localization across **15 languages** (**69 localized strings per language**).
+Multi-language translation pack for **Caeli Imperium** (`Brynzananas-Caeli_Imperium`) by **Brynzananas** (v0.13.5).
 
-> ⚠️ **IMPORTANT NOTICE / AVISO IMPORTANTE (P.E.L.E. REQUIRED):**
-> **Ukrainian (`UA`)**, **Esperanto (`eo`)**, and **Latin (`la`)** translations are fully included in this pack, but **Risk of Rain 2 does not natively support or display these languages in the game menu**.
-> 
-> To play with any of these 3 languages, you **MUST download and install [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** (Language Expander & Loader), which unlocks and enables them in-game!
-> 
-> *Para jogar em Ucraniano, Esperanto ou Latim, é **obrigatório** instalar o mod **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)**, pois o Risk of Rain 2 padrão não oferece suporte nativo a esses idiomas no seletor do jogo.*
+---
+
+### 🇧🇷 Recomendação do P.E.L.E
+Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (`UA`/`uk`), Esperanto (`eo`) e Latim (`la`), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) (opcional para este mod).
+
+### 🇺🇸 P.E.L.E Recommendation
+For complete compatibility with all language features and support for Ukrainian (`UA`/`uk`), Esperanto (`eo`), and Latin (`la`), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) (optional for this mod).
 
 ---
 
 ## 📦 Dependencies
-| Package | Version | Requirement |
-|---------|---------|-------------|
-| `Brynzananas-Caeli_Imperium-0.13.3` | `0.13.3` | Required |
-| `RiskofThunder-R2API_Language` | `1.1.0` | Required |
-| **[Jaosnake-PELE](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** | Latest | **Required for Ukrainian (`UA`), Esperanto (`eo`), and Latin (`la`)** |
+| Package | Version |
+|---------|---------|
+| Brynzananas-Caeli_Imperium | `0.13.5` |
+| RiskofThunder-R2API_Language | `1.1.0` |
 
----
-
-## 🌐 Languages (15)
-| Flag | Code | Language | Support & Requirements |
-|------|------|----------|------------------------|
-| 🇺🇸 | `en` | English | Native Base |
-| 🇧🇷 | `pt-BR` | Português (Brasil) | Native |
-| 🇪🇸 | `es-ES` | Español (España) | Native |
-| 🇲🇽 | `es-419` | Español (Latinoamérica) | Native |
-| 🇫🇷 | `FR` | Français | Native |
-| 🇮🇹 | `IT` | Italiano | Native |
-| 🇩🇪 | `de` | Deutsch | Native |
-| 🇷🇺 | `RU` | Русский | Native |
-| 🇺🇦 | `UA` | Українська | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
-| 🇹🇷 | `tr` | Türkçe | Native |
-| 🇨🇳 | `zh-CN` | 简体中文 | Native |
-| 🇯🇵 | `ja` | 日本語 | Native |
-| 🇰🇷 | `ko` | 한국어 | Native |
-| 🌐 | `eo` | Esperanto (x-system) | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
-| 🏛️ | `la` | Lingua Latina | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
-
----
-
-## 🎮 Gameplay & Configuration
-Displays dynamic stack scaling using `{0}`, `{1}`, `{2}`, etc. formatted at runtime by the game engine.
-
-## 📦 Installation / Instalação
-
-1. Install **Caeli Imperium** (`Brynzananas-Caeli_Imperium-0.13.3`) via **r2modman** or **Thunderstore Mod Manager**.
-2. Install this language pack (`Jaosnake-Caeli_Imperium_LanguagePack-1.0.0`).
-3. **If playing in Ukrainian, Esperanto, or Latin:**
-   - Download and install **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** (required to enable these languages in-game).
-4. Launch Risk of Rain 2 — translations will load automatically according to your selected language!
+## 🌐 Supported Languages (15)
+| Flag | Language | Code | Tokens |
+|:---:|---|:---:|:---:|
+| 🇺🇸 | English | `en` | 69/69 |
+| 🇩🇪 | German | `de` | 69/69 |
+| 🇪🇸 | Spanish (LATAM) | `es-419` | 69/69 |
+| 🇪🇸 | Spanish (Spain) | `es-ES` | 69/69 |
+| 🇫🇷 | French | `FR` | 69/69 |
+| 🇮🇹 | Italian | `IT` | 69/69 |
+| 🇯🇵 | Japanese | `ja` | 69/69 |
+| 🇰🇷 | Korean | `ko` | 69/69 |
+| 🇧🇷 | Portuguese (BR) | `pt-BR` | 69/69 |
+| 🇷🇺 | Russian | `RU` | 69/69 |
+| 🇹🇷 | Turkish | `tr` | 69/69 |
+| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 69/69 |
+| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 69/69 |
+| 🟢 | Esperanto ⚡ | `eo` | 69/69 |
+| 🏛️ | Latin ⚡ | `la` | 69/69 |
 
 ---
 

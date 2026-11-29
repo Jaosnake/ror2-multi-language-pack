@@ -16,7 +16,7 @@
     "CI_DRAWSPEEDPATH_LORE": "",
     "CI_BRIBEENEMIESANDBUFFMINIONS_NAME": "Majestätische Hand",
     "CI_BRIBEENEMIESANDBUFFMINIONS_PICKUP": "Besteche Gegner in der Nähe. Verstärke alle Schergen.",
-    "CI_BRIBEENEMIESANDBUFFMINIONS_DESC": "Gegner in Interaktionsreichweite können bestochen werden. .",
+    "CI_BRIBEENEMIESANDBUFFMINIONS_DESC": "Gegner in Interaktionsreichweite können bestochen werden.",
     "CI_BRIBEENEMIESANDBUFFMINIONS_LORE": "",
     "CI_BOMBERWISP_BODY_NAME": "Bomber-Irrlicht",
     "CI_MONSTERCHEST_POPUP_TEXT": "<b>Monstertruhe</b>\n<i>Füttere mich</i>",
@@ -52,7 +52,7 @@
     "CI_BISHOP_SPEAR_SLAM": "Schmettern",
     "CI_BISHOP_SPEAR_CHAIN": "In Arbeit",
     "CI_DIFFICULTY_HURTMEPLENTY_NAME": "Hurt Me Plenty",
-    "CI_DIFFICULTY_HURTMEPLENTY_DESC": "So ist das Spiel gedacht, wenn man als Doomguy spielt! Besiege den Hauptendboss als Doomguy, um diesen Schwierigkeitsgrad für alle Überlebenden und die restlichen Schwierigkeitsgrade für Doomguy freizuschalten (derzeit ist diese Funktion noch nicht implementiert).<style=cStack>\n\nProjektilgeschwindigkeit von Monstern: <style=cIsHealing>-35 %</style>\nFlughöhe von Monstern: <style=cIsHealing>8 m</style>\nEliten: <style=cIsHealing>Weg</style>\nRückstoß: <style=cIsDamage>Weg</style>\nDrohnen, Gegenstände und Ausrüstungen: <style=cIsDamage>Neu verteilt</style>. <style=cIsHealth>-75 % Schaden. Können nicht betäuben, schocken, festhalten und einfrieren</style>\nMonster: <style=cIsHealth>Visieren keine Schergen an</style>\nGesundheit schwerer Monster: <style=cIsHealth>+60 %</style>\nGesundheit von Boss-Monstern: <style=cIsHealth>+120 %</style>\nDrucker und Schredder: <style=cIsHealth>Weg</style>\nLeeren- und Mond-Gegenstände: <style=cIsHealth>Weg</style>\nSchwache Monster: <style=cIsHealth>Weg</style>\nTrefferbetäubungen: <style=cIsHealth>Weg</style></style>",
+    "CI_DIFFICULTY_HURTMEPLENTY_DESC": "So ist das Spiel gedacht, wenn man als Doomguy spielt! Besiege den Hauptendboss als Doomguy, um diesen Schwierigkeitsgrad für alle Überlebenden und die restlichen Schwierigkeitsgrade für Doomguy freizuschalten (derzeit ist diese Funktion noch nicht implementiert).<style=cStack>\n\nProjektilgeschwindigkeit von Monstern: <style=cIsHealing>-35 %</style>\nFlughöhe von Monstern: <style=cIsHealing>8 m</style>\nEliten: <style=cIsHealing>Weg</style>\nRückstoß: <style=cIsDamage>Weg</style>\nDrohnen, Gegenstände und Ausrüstungen: <style=cIsDamage>Neu verteilt</style>. <style=cIsHealth>-75 % Schaden. Können nicht betäuben, schocken, festhalten oder einfrieren</style>\nMonster: <style=cIsHealth>Visieren keine Schergen an</style>\nGesundheit schwerer Monster: <style=cIsHealth>+60 %</style>\nGesundheit von Boss-Monstern: <style=cIsHealth>+120 %</style>\nDrucker und Schredder: <style=cIsHealth>Weg</style>\nLeeren- und Mond-Gegenstände: <style=cIsHealth>Weg</style>\nSchwache Monster: <style=cIsHealth>Weg</style>\nTrefferbetäubungen: <style=cIsHealth>Weg</style></style>",
     "CI_DOOMGUY_BODY_NAME": "Doomguy",
     "CI_DOOMGUY_BODY_SUBTITLE": "Verdammter Typ oder verdammender Typ oder so, keine Ahnung",
     "CI_DOOMGUY_NAME": "Doomguy",
@@ -68,6 +68,6 @@
     "CI_DOOMGUY_SPEARSPECIAL_NAME": "Speer-Ermächtigung",
     "CI_DOOMGUY_SPEARSPECIAL_DESC": "Bereite den Speer auf <style=cDeath>Ermächtigung</style> vor. Verbraucht 5 <style=cDeath>Ermächtigung</style> bei Verwendung.\n\nPrimär: Wirf den Speer für <style=cIsDamage>2000 % Schaden</style>. Verursacht <style=cIsDamage>kritische Treffer</style> und <style=cIsDamage>Super-Betäubung</style> bei Kopftreffern.\n\nSekundär: In Arbeit\n\nUnterstützung: Springe nach unten und verursache <style=cIsDamage>700 % Schaden</style> in einem <style=cIsUtility>Radius von 24 Metern</style>",
     "CI_DOOMGUY_PUNCH_NAME": "Schlag",
-    "CI_DOOMGUY_PUNCH_DESC": "Schlage das Ziel für <style=cIsDamage>800 % Schaden</style>. Wenn das Ziel <style=cDeath>ins Taumeln gebracht</style> ist, wird die Ladung nicht verbraucht, du heilst dich um <style=cIsHealing>3,125 %/12,5 %/25 %</style> der maximalen Gesundheit sowie <style=cIsHealing>10 %/25 %/50 %</style> Reserveheilung basierend auf der Zielklasse und erhältst <style=cDeath>Ermächtigung</style>"
+    "CI_DOOMGUY_PUNCH_DESC": "Schlage das Ziel für <style=cIsDamage>800 % Schaden</style>. Wenn das Ziel <style=cDeath>taumelt</style>, wird die Ladung nicht verbraucht, du heilst dich um <style=cIsHealing>3,125 %/12,5 %/25 %</style> der maximalen Gesundheit sowie um <style=cIsHealing>10 %/25 %/50 %</style> Reserveheilung basierend auf der Zielklasse und erhältst <style=cDeath>Ermächtigung</style>"
   }
 }
