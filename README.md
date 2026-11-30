@@ -103,10 +103,10 @@ Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a 
 | [ChefMod](https://thunderstore.io/c/riskofrain2/p/Jaosnake/ChefMod_LanguagePack/) | `1.0.0` | [Gnome-ChefMod 2.3.11](https://thunderstore.io/c/riskofrain2/p/Gnome/ChefMod/v/2.3.11/) |
 | [Cloudburst](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Cloudburst_LanguagePack/) | `1.0.3` | [TeamCloudburst-Cloudburst 0.5.0](https://thunderstore.io/c/riskofrain2/p/TeamCloudburst/Cloudburst/v/0.5.0/) |
 | [Dancer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Dancer_LanguagePack/) | `1.0.3` | [nayDPz-Dancer 0.10.1](https://thunderstore.io/c/riskofrain2/p/nayDPz/Dancer/v/0.10.1/) |
-| [Dante](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Dante_LanguagePack/) | `1.0.3` | [rob-Dante 1.0.1](https://thunderstore.io/c/riskofrain2/p/rob/Dante/v/1.0.1/) |
+| [Dante](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Dante_LanguagePack/) | `1.0.4` | [rob-Dante 1.1.3](https://thunderstore.io/c/riskofrain2/p/rob/Dante/v/1.1.3/) |
 | [DarthVader](https://thunderstore.io/c/riskofrain2/p/Jaosnake/DarthVader_LanguagePack/) | `1.0.0` | [PopcornFactory-DarthVaderMod 2.2.4](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/DarthVaderMod/v/2.2.4/) |
 | [Deputy](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Deputy_LanguagePack/) | `1.0.3` | [Bog-Deputy 0.3.5](https://thunderstore.io/c/riskofrain2/p/Bog/Deputy/v/0.3.5/) |
-| [Driver](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Driver_LanguagePack/) | `1.0.3` | [public_ParticleSystem-Driver 2.4.4](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/v/2.4.4/) |
+| [Driver](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Driver_LanguagePack/) | `1.0.4` | [public_ParticleSystem-Driver 2.4.4](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/v/2.4.4/) |
 | [DrowRanger](https://thunderstore.io/c/riskofrain2/p/Jaosnake/DrowRanger_LanguagePack/) | `1.0.2` | [DDL-DrowRanger 0.4.0](https://thunderstore.io/c/riskofrain2/p/DDL/DrowRanger/v/0.4.0/) |
 | [Enforcer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Enforcer_LanguagePack/) | `1.0.3` | [EnforcerGang-Enforcer 3.11.10](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Enforcer/v/3.11.10/) |
 | [Fisherman](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Fisherman_LanguagePack/) | `1.0.2` | [Wunt-Fisherman 0.4.0](https://thunderstore.io/c/riskofrain2/p/Wunt/Fisherman/v/0.4.0/) |
@@ -135,7 +135,7 @@ Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a 
 | [RiskyTweaks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RiskyTweaks_LanguagePack/) | `1.0.4` | [Risky_Lives-RiskyTweaks 1.11.2](https://thunderstore.io/c/riskofrain2/p/Risky_Lives/RiskyTweaks/v/1.11.2/) |
 | [Robomando](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Robomando_LanguagePack/) | `1.0.4` | [The_Bozos-RobomandoMod 1.0.22](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/v/1.0.22/) |
 | [Rocket](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Rocket_LanguagePack/) | `1.0.4` | [EnforcerGang-Rocket 1.1.3](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/v/1.1.3/) |
-| [Sandswept](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/) | `1.0.5` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
+| [Sandswept](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/) | `1.0.6` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
 | [Sandswept_ptBR](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_ptBR_LanguagePack/) | `1.0.3` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
 | [Scout](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Scout_LanguagePack/) | `1.0.2` | [tsuyoikenko-Scout 0.9.11](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Scout/v/0.9.11/) |
 | [Seamstress](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Seamstress_LanguagePack/) | `1.0.3` | [tsuyoikenko-Seamstress 1.7.4](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Seamstress/v/1.7.4/) |

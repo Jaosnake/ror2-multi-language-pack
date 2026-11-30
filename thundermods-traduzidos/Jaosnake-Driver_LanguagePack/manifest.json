@@ -1,10 +1,10 @@
 {
-    "name": "Driver_LanguagePack",
-    "version_number": "1.0.3",
-    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
-    "description": "Multi-language translation pack for Driver by public_ParticleSystem.",
-    "dependencies": [
-        "public_ParticleSystem-Driver-2.4.4",
-        "RiskofThunder-R2API_Language-1.1.0"
-    ]
+  "name": "Driver_LanguagePack",
+  "version_number": "1.0.4",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Multi-language translation pack for Driver by public_ParticleSystem.",
+  "dependencies": [
+    "public_ParticleSystem-Driver-2.4.4",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ]
 }

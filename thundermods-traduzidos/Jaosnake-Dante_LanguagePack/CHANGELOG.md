@@ -1,3 +1,11 @@
+## 1.0.4
+
+- Russian, German, Turkish and Ukrainian were translated again from the original English.
+- Fixed the damage values of Dante's and Nero's primary attacks in all languages.
+- Japanese, Korean and Chinese: the key now glows near a treasure chest, not near the chest of a body.
+- Updated for Dante 1.1.3.
+- Added a link to my other mods in the README.
+
 ## 1.0.3
 - Updated compatibility for rob-Dante-1.0.1.
 - Full catalog of 172 canonical tokens across all 15 languages.

@@ -1,3 +1,9 @@
+## 1.0.4
+
+- Italian, German and Turkish were translated again from the original English.
+- Brazilian Portuguese: rewrote the damage sentences that read as a literal copy of the English.
+- Added a link to my other mods in the README.
+
 ## 1.0.3
 - Official compatibility with public_ParticleSystem-Driver 2.4.4.
 - Complete catalog of 302 tokens (weapons, special ammo, armory upgrades, syringes, and skins).
