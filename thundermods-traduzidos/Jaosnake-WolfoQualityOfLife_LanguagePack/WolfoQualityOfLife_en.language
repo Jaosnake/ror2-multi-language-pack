@@ -1,0 +1,10 @@
+{
+  "en": {
+    "SHRINE_REVIVE_MESSAGE_DEAD_YOUAND": "<style=cShrine>You{0} had your bodies reshapen.</color>",
+    "STAT_MINION_HEALTHHEALED": "Minion Healing Received",
+    "STAT_BUFFS_RECIEVED": "Buffs Received",
+    "SKILL_VOIDFIEND_CORRUPT_M2": "Fire an arcing plasma bomb for <style=cisDamage>1100% damage.</style>",
+    "ITEM_SCRAPYELLOW_PICKUP": "Does nothing. Prioritized when used with <style=cIsTierBoss>Overgrown 3D Printers</style>.",
+    "BEETLEGUARDALLY_SKILL_DESCRIPTION": "Slams nearby enemies for <style=cIsDamage>440%</style> damage.\nFires earth sunders dealing <style=cIsDamage>300%</style> damage."
+  }
+}

@@ -85,7 +85,7 @@ Versions checked on 29 November 2026. The package page always has the latest one
 Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>65 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>66 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -154,6 +154,7 @@ Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a 
 | [UltronSurvivor](https://thunderstore.io/c/riskofrain2/p/Jaosnake/UltronSurvivor_LanguagePack/) | `1.0.1` | [Kimchi-UltronSurvivor 1.3.1](https://thunderstore.io/c/riskofrain2/p/Kimchi/UltronSurvivor/v/1.3.1/) |
 | [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) | `1.0.0` | [kinggrinyov-Vegeta 1.5.2](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/v/1.5.2/) · [Jaosnake-PELE 1.0.3](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/v/1.0.3/) |
 | [Wanderer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Wanderer_LanguagePack/) | `1.0.3` | [tsuyoikenko-Wanderer 1.0.1](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Wanderer/v/1.0.1/) |
+| [WolfoQualityOfLife](https://thunderstore.io/c/riskofrain2/p/Jaosnake/WolfoQualityOfLife_LanguagePack/) | `1.0.0` | [Wolfo-WolfoQualityOfLife 5.2.6](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/v/5.2.6/) |
 
 </details>
 

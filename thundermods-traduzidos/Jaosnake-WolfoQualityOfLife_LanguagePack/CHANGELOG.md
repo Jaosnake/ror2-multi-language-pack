@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.0
+
+- All the languages shipped with the original mod were reviewed and fixed because of numerous errors: Portuguese (Brazil), Simplified Chinese, Russian, German and English.
+- Adds the missing lines to those languages: Portuguese (Brazil) 30, Simplified Chinese 31, Russian 195.
+- Fixes untranslated English words, broken colour tags, outdated item descriptions, typos and names that differed from the base game.
+- Adds 14 languages: the death and results screen, chat messages, objective reminders and drone info.
+- Ukrainian, Esperanto, Latin, Arabic, Hindi and Thai need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
