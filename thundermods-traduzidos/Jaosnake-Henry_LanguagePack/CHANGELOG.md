@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- The Ancient Scepter label and the stage and boss names in Henry's challenges now use the official wording in each language.
+- Added a link to my other mods in the README.
+
 ## 1.0.3
 - Updated for HenryMod 2.2.1 with accurate Nemesis Henry skill numbers (such as Gun Mode 350%, Null Blast 450%, Swordmaster 600%, and Hyper Beam 10x420%) across all 15 languages.
 - Fixed mixed-language text in Spanish, truncated skill descriptions in German, French, and Italian, and translated remaining English achievements and ending quotes in all languages.

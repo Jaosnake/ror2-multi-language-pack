@@ -145,6 +145,13 @@ More technical details are available here:
 - [Technical hook notes](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/R2API.Language-Source/docs/HOOKS.md)
 - [Manual test checklist](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/R2API.Language-Source/docs/MANUAL_TESTS.md)
 
+## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
+🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+---
+
 ## Questions and Support
 
 For questions, suggestions, bug reports, or translation feedback, please open an

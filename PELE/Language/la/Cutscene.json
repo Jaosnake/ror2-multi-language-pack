@@ -4,11 +4,11 @@
         "CUTSCENE_INTRO_FLAVOR_2": "Ultimae notae coordinatae UES 'Contactus Lux'",
         "CUTSCENE_INTRO_SUBTITLE_1": "Hic sumus, capitaneus. Angustae editi sunt ab hac accurata coordinatione.",
         "CUTSCENE_INTRO_SUBTITLE_2": "Planeta haec ... non est in omnibus mappis stellarum scimus. Haec regio ne in itinere quidem est...",
-        "CUTSCENE_INTRO_SUBTITLE_3": "Any visuals on the Contact Light?",
+        "CUTSCENE_INTRO_SUBTITLE_3": "Videtisne Contact Light?",
         "CUTSCENE_INTRO_SUBTITLE_4": "Non domine... modo strages.",
         "CUTSCENE_INTRO_SUBTITLE_5": "Signa aliqua reliquiarum?",
         "CUTSCENE_INTRO_SUBTITLE_6": "....Minime domine. Bioscanner fusce est.",
-        "CUTSCENE_INTRO_SUBTITLE_7": "Domine... angustia editi. Is multus memoravi... it mentioned.",
+        "CUTSCENE_INTRO_SUBTITLE_7": "Domine... angustia editi. Is multus memoravi... id mentionem fecit.",
         "CUTSCENE_INTRO_SUBTITLE_8": "Monstra, pugna, et...",
         "CUTSCENE_INTRO_SUBTITLE_9": "...Domine... paratos esse putatis?",
         "CUTSCENE_INTRO_SUBTITLE_10": "Domine?",
@@ -40,7 +40,7 @@
         "HERETIC_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": ".. et sic evanuerunt, binae tabulae in unum desinentes.",
         "RAILGUNNER_OUTRO_FLAVOR": ".. et sic discessit, paratus ad emissam capiendam.",
         "RAILGUNNER_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..et sic ex oculis evanuit.",
-        "VOIDSURVIVOR_OUTRO_FLAVOR": "..and s?o it c??omes】... fo?r al?l of us.",
-        "VOIDSURVIVOR_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..a?nd ita v?ani??shed』, a wh?isper in d??arkness"
+        "VOIDSURVIVOR_OUTRO_FLAVOR": "『..et s?ic v??enit】... 「pro om?nib?us nobis.』",
+        "VOIDSURVIVOR_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "『..e?t sic evan??uit』, 「su?surrus in te??nebris』"
     }
 }

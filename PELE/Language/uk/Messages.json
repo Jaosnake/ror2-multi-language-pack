@@ -8,7 +8,7 @@
         "PLAYER_DISCONNECTED": "<style=cEvent>{0} відключено.</style>",
         "PLAYER_PAUSED": "<style=cEvent>{0} призупинив гру.</style>",
         "PLAYER_RESUMED": "<style=cEvent>{0} відновив гру.</style>",
-        "PLAYER_ACTIVATED_TELEPORTER_2P": "<style=cEvent>Ви активували <style=cDeath>Teleporter <sprite name=\"TP\" tint=1></style>.</style>",
+        "PLAYER_ACTIVATED_TELEPORTER_2P": "<style=cEvent>Ви активували <style=cDeath>телепортер <sprite name=\"TP\" tint=1></style>.</style>",
         "PLAYER_ACTIVATED_TELEPORTER": "<style=cEvent>{0} активував <style=cDeath>Телепорт <sprite name=\"TP\" tint=1></style>.</style>",
         "PLAYER_PING_DEFAULT": "<style=cIsHealing>{0} хоче переїхати сюди.</style>",
         "PLAYER_PING_ENEMY": "<style=cIsHealth>{0} хоче атакувати: {1}.</style>",
@@ -142,12 +142,12 @@
         "PLAYER_DEATH_QUOTE_31": "Стилізовано {0}.",
         "PLAYER_DEATH_QUOTE_32_2P": "Помер від тупого поранення обличчя.",
         "PLAYER_DEATH_QUOTE_32": "{0} загинув від тупого поранення обличчя.",
-        "PLAYER_DEATH_QUOTE_33_2P": "ded",
+        "PLAYER_DEATH_QUOTE_33_2P": "здох",
         "PLAYER_DEATH_QUOTE_33": "{0} помер",
         "PLAYER_DEATH_QUOTE_34_2P": "рект",
         "PLAYER_DEATH_QUOTE_34": "{0} був прав",
         "PLAYER_DEATH_QUOTE_35_2P": "ти мертвий LOL отримати прав",
-        "PLAYER_DEATH_QUOTE_35": "{0} мертвий LOL get rekt",
+        "PLAYER_DEATH_QUOTE_35": "{0} помер LOL тебе розмазали",
         "PLAYER_DEATH_QUOTE_36_2P": "Смокче смоктати.",
         "PLAYER_DEATH_QUOTE_36": "смоктати, щоб смоктати, {0}",
         "PLAYER_DEATH_QUOTE_37_2P": "Ти йдеш до світла.",
@@ -176,6 +176,6 @@
         "PORTAL_DEEPVOID_OPEN": "<style=cWorldEvent>З'являється темно-фіолетовий портал..</style>",
         "PET_FROG": "{0} погладити жабу.",
         "PET_FROG_2P": "Ви гладите жабу.",
-        "VOIDCAMP_COMPLETE": "<style=cWorldEvent>The Void Seed руйнується.</style>"
+        "VOIDCAMP_COMPLETE": "<style=cWorldEvent>Зерно порожнечі руйнується.</style>"
     }
 }

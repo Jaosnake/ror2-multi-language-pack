@@ -71,7 +71,12 @@ public sealed partial class LanguagePreview
         if (!rendered.TryGetValue(label, out image)) return;
         rendered.Remove(label);
         if (image != null) Destroy(image.gameObject);
-        if (label != null) label.canvasRenderer.SetAlpha(originalAlpha[label]);
+        if (label != null)
+        {
+            label.canvasRenderer.SetAlpha(originalAlpha[label]);
+            foreach (var part in label.GetComponentsInChildren<TMPro.TMP_SubMeshUI>(true))
+                part.canvasRenderer.SetAlpha(originalAlpha[label]);
+        }
         originalAlpha.Remove(label);
     }
 

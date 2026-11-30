@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- The Ancient Scepter label on Swap is now translated in Esperanto, Korean and Turkish.
+- Added a link to my other mods in the README.
+
 ## 1.0.1
 - Fixed raw `{0}` and `{1}` placeholders showing up in Scout's skill descriptions across all 15 languages, replacing them with the real default values (for example: Splattergun `12x65%`, Dastardly Dwarf `240%`, Toxic Cleaver `400%`, and Atomic Blast `100% - 1000%`).
 - Fixed Scout's Mastery achievement title and description so they appear translated properly in-game, and restored the purple Ancient Scepter upgrade highlight on Swap.

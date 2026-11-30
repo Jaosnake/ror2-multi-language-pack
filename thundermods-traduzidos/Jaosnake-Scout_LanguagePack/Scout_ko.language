@@ -24,7 +24,7 @@
     "KENKO_SCOUT_SPECIAL_SWAP_NAME": "교체",
     "KENKO_SCOUT_SPECIAL_SWAP_DESCRIPTION": "방망이로 교체합니다.",
     "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_NAME": "교체",
-    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "방망이로 교체합니다.\n<color=#d299ff>SCEPTER: <style=cHumanObjective>Atomic Core</style>가 소모되는 동안에도 <style=cHumanObjective>Atomic Charge</style>를 획득할 수 있습니다.</color>",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "방망이로 교체합니다.\n<color=#d299ff>홀: <style=cHumanObjective>Atomic Core</style>가 소모되는 동안에도 <style=cHumanObjective>Atomic Charge</style>를 획득할 수 있습니다.</color>",
     "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_NAME": "Scout: 숙련",
     "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_DESCRIPTION": "Scout로 Monsoon에서 게임을 클리어하거나 자신을 소멸시키세요."
   }

@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Scout_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.1-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.2-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Scout** (`tsuyoikenko-Scout`) by **tsuyoikenko**.
@@ -20,6 +20,13 @@ Multi-language translation pack for **Scout** (`tsuyoikenko-Scout`) by **tsuyoik
 |---------|---------|
 | tsuyoikenko-Scout | `0.9.11` |
 | RiskofThunder-R2API_Language | `1.1.0` |
+
+## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
+🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+---
 
 ## 🌐 Supported Languages (15)
 | Flag | Language | Code | Tokens |

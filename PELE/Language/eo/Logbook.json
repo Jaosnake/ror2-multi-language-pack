@@ -20,7 +20,7 @@
     "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
     "LOGBOOK_ZOOMINOUT": "Zomi en/Malproksimigi",
     "LOGBOOK_ROTATE": "Rotacii",
-    "LOGBOOK_PAN": "Pan",
+    "LOGBOOK_PAN": "Sxovi",
     "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
     "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Klaso: {0}</nobr>\n<nobr>Regximo: {1}</nobr>\n<nobr>Fino: {2}</nobr>"
   }

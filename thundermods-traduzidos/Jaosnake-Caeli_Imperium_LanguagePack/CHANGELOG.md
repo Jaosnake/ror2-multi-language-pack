@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Updated for Caeli Imperium 0.13.6.
+- Added a link to my other mods in the README.
+
 ## 1.0.2
 
 - Updated Esperanto spelling for clearer text in-game.

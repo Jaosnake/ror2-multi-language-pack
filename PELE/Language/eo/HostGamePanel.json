@@ -8,7 +8,7 @@
     "HOSTGAMEPANEL_OPTION_GAME_MODE": "Luda Regximo",
     "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "La ludregximo, kiun vi volas ludi.",
     "HOSTGAMEPANEL_OPTION_PASSWORD": "Pasvorto",
-    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Nedeviga pasvorto por via ludo. Ludantoj sen pasvorto ne povos aligxi al via ludo.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Nedeviga pasvorto por via ludo. Ludantoj sen la pasvorto ne povos aligxi al via ludo.",
     "HOSTGAMEPANEL_MAX_PLAYERS": "Maksimumaj Ludantoj",
     "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "La maksimuma nombro de ludantoj permesitaj en via ludo.",
     "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risko de Pluvo 2 estas desegnita por maksimume 4 ludantoj. Efikeco, bendolargxo, stabileco kaj ludekvilibro povas esti negative tusxitaj.",

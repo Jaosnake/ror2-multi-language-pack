@@ -16,8 +16,28 @@ using UnityEngine.UI;
 
 public sealed partial class LanguagePreview
 {
+    private void RefreshPauseTitle()
+    {
+        // SevenUI writes its pause title once, when the pause menu opens.
+        // Only when SevenUI is loaded; the game's own pause menu is left alone.
+        if (!BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey("sevenstack.SevenUI"))
+            return;
+        try
+        {
+            foreach (var label in FindObjectsOfType<TextMeshProUGUI>())
+                if (label.name == "SevenUIPauseTitle")
+                    label.text = Language.GetString("PAUSE_PAUSED");
+        }
+        catch (Exception error)
+        {
+            Logger.LogWarning("Falha ao atualizar o titulo da pausa: " + error.Message);
+        }
+    }
+
     private void RefreshHudLanguage()
     {
+        RefreshPauseTitle();
+
         // The game caches these strings until the stage, level, or objective changes.
         try
         {

@@ -11,7 +11,7 @@
     "GAME_BROWSER_FILTER_SHOW_DIFFICULTY_NORMAL_GAMES": "Malfacileco: Pluvego",
     "GAME_BROWSER_FILTER_SHOW_DIFFICULTY_HARD_GAMES": "Malfacileco: Musono",
     "GAME_BROWSER_FILTER_SHOW_GAMES_WITH_RULE_VOTING": "Regulo pri Vocxdonado",
-    "GAME_BROWSER_FILTER_SHOW_GAMES_WITHOUT_RULE_VOTING": "Regulo de Vocxdonado For",
+    "GAME_BROWSER_FILTER_SHOW_GAMES_WITHOUT_RULE_VOTING": "Sen vocxdonado pri reguloj",
     "GAME_BROWSER_FILTER_SHOW_PASSWORDED_GAMES": "Pasvorte Protektita",
     "GAME_BROWSER_FILTER_MAX_PING": "Maksimumo Ping",
     "GAME_BROWSER_FILTER_MUST_HAVE_PLAYERS": "Necesas Havi Ludantojn",
@@ -52,9 +52,9 @@
     "REMOTE_GAME_DETAILS_FAVORITE": "Plej sxatata:",
     "REMOTE_GAME_DETAILS_BLACKLISTED": "Nigralisto:",
     "REMOTE_GAME_DETAILS_REFRESH": "Refresxigi",
-    "REMOTE_GAME_DETAILS_JOIN_LOBBY": "Aligxu al Lobby",
+    "REMOTE_GAME_DETAILS_JOIN_LOBBY": "Aligxi al vestiblo",
     "REMOTE_GAME_DETAILS_JOIN_SERVER": "Aligxu al Servilo",
-    "REMOTE_GAME_DETAILS_WARNING_VERSION_MISMATCH": "Versio malsamas inter via loka ludo kaj la fora ludo.",
-    "REMOTE_GAME_DETAILS_WARNING_MOD_MISMATCH": "La aktivaj modoj inter via loka ludo kaj la fora ludo ne kongruas."
+    "REMOTE_GAME_DETAILS_WARNING_VERSION_MISMATCH": "La versio diferencas inter via loka ludo kaj la fora ludo.",
+    "REMOTE_GAME_DETAILS_WARNING_MOD_MISMATCH": "La aktivaj modifoj de via loka ludo kaj de la fora ludo ne kongruas."
   }
 }

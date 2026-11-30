@@ -4,8 +4,8 @@
     "STEAM_COPY_LOBBY": "Kopiu Vestiblo al Tondujo",
     "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Kopiu vian nunan Lobian ID al via Tondujo.",
     "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "Kopiita vestiblo ID al tondujo.",
-    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Aligxu al Clipboard Lobby",
-    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Aligxis al Lobby ID.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Aligxi al vestiblo el la tondujo",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Aligxis per vestibla ID.",
     "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "Nevalida Lobia ID.",
     "STEAM_LOBBY_PUBLIC": "Publiko",
     "STEAM_LOBBY_PRIVATE": "Privata",
@@ -21,6 +21,6 @@
     "STEAM_LOBBY_STATUS_STARTING_SERVER": "Komencante servilon...",
     "STEAM_LOBBY_STATUS_GAME_STARTING": "Ludo komencigxas...",
     "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Miskongruo de versio",
-    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Ne eblis aligxi al la vestiblo. La gastiganto de la ludo funkcias en versio, kiu estas aux pli malnova aux pli nova ol via.\nVia={0}\nIlia={1}"
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Ne eblis aligxi al la vestiblo. La gastiganto de la ludo uzas version pli malnovan aux pli novan ol la via.\nVia={0}\nIlia={1}"
   }
 }

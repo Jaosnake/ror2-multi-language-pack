@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Standard translation pack icon and short description; removed a duplicated legacy language file.
+- Added a link to my other mods in the README.
+
 ## 1.0.1
 - Updated package documentation and README formatting to official Jaosnake template.
 - Verified 15-language in-game presentation (Latin, Romance, Germanic, Slavic, CJK).

@@ -10,7 +10,7 @@
         "DIFFICULTY_BAR_7": "MI VIDAS VIN",
         "DIFFICULTY_BAR_8": "MI VENAS POR VI",
         "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
-        "STAGE_COUNT_FORMAT": "<style=cSub>Stage</style> {0}",
+        "STAGE_COUNT_FORMAT": "<style=cSub>Stadio</style> {0}",
         "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Lv.</style> {0}"
     }
 }

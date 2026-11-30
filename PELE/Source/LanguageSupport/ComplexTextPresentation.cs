@@ -22,8 +22,8 @@ public sealed partial class LanguagePreview
             if (label == null || !label.isActiveAndEnabled) RemoveOverlay(label);
         foreach (var label in FindObjectsOfType<TextMeshProUGUI>())
         {
-            if (!label.isActiveAndEnabled || string.IsNullOrWhiteSpace(label.text) ||
-                label.rectTransform.rect.width <= 0 || label.rectTransform.rect.height <= 0)
+            var area = label.isActiveAndEnabled && !string.IsNullOrWhiteSpace(label.text) ? RenderArea(label) : Vector2.zero;
+            if (area.x <= 0 || area.y <= 0)
             {
                 RemoveOverlay(label);
                 continue;
@@ -66,11 +66,30 @@ public sealed partial class LanguagePreview
             image.rectTransform.pivot = new Vector2(anchor, vertical);
             image.color = Color.white;
             var fontHeight = texture.height * 0.5f;
-            var height = Mathf.Min(label.rectTransform.rect.height,
-                Mathf.Min(fontHeight, label.rectTransform.rect.width * texture.height / texture.width));
+            var height = Mathf.Min(area.y, Mathf.Min(fontHeight, area.x * texture.height / texture.width));
             image.rectTransform.sizeDelta = new Vector2(height * texture.width / texture.height, height);
             label.canvasRenderer.SetAlpha(0);
+            // Bold or fallback-font runs are drawn by separate sub-meshes; hide
+            // them too, or the original text shows through the rendered glyphs.
+            foreach (var part in label.GetComponentsInChildren<TMP_SubMeshUI>())
+                part.canvasRenderer.SetAlpha(0);
         }
+    }
+
+    // Space available to the rendered glyphs. A label with no size of its own, or a
+    // short wrapping label that lets TextMeshPro spill over, gets the room the game
+    // already gives it: Thai, Devanagari and Arabic lines are taller than the
+    // game's font, so a strict box would shrink them to an unreadable size.
+    internal static Vector2 RenderArea(TextMeshProUGUI label)
+    {
+        var rect = label.rectTransform.rect;
+        var width = rect.width > 0 ? rect.width : label.preferredWidth;
+        var height = rect.height > 0 ? rect.height : label.preferredHeight;
+        // Large titles already have room; only body-sized text needs the extra space.
+        if (!label.enableAutoSizing && label.fontSize <= 24 &&
+            label.overflowMode == TextOverflowModes.Overflow && height < label.fontSize * 2.5f)
+            height *= 1.4f;
+        return new Vector2(width, height);
     }
 
     private static bool UsesShapeText(string language) => language == "ar" || language == "hi" || language == "th";

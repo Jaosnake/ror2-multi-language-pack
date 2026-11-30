@@ -19,7 +19,7 @@
         "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Дозволити паузу для кількох гравців",
         "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Чи дозволено гравцям призупиняти гру для себе, а також для інших гравців у лобі.",
         "HOSTGAMEPANEL_LOBBY_TYPE": "Видимість лобі",
-        "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Чи є гра загальнодоступною, приватною чи лише для друзів.\n\nДля відображення для інших користувачів має бути встановлено значення Public.",
+        "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Чи буде гра публічною, приватною або лише для друзів.\n\nЩоб інші користувачі її бачили, має бути «Публічна».",
         "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Видимий для головного сервера",
         "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Чи бачать гру інші гравці в браузері сервера.",
         "HOSTGAMEPANEL_HOST": "Почати гру"

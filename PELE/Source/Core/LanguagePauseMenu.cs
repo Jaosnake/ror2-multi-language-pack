@@ -93,36 +93,54 @@ internal static class LanguagePauseMenu
         LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "Язык", "ru");
         LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "Dil", "tr");
         LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "语言", "zh-CN");
+        LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "اللغة", "ar");
+        LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "भाषा", "hi");
+        LanguageAPI.AddOrUpdateToken("PELE_LANGUAGE_BUTTON", "ภาษา", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "Select Language");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "Selecionar idioma", "pt-BR");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "Elige linguam", "la");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "Elekti lingvon", "eo");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "Вибрати мову", "uk");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "اختيار اللغة", "ar");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "भाषा चुनें", "hi");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_TITLE", "เลือกภาษา", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Choose a language below. The change applies immediately.");
-        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Escolha um idioma abaixo. A troca e aplicada imediatamente.", "pt-BR");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Escolha um idioma abaixo. A troca é aplicada imediatamente.", "pt-BR");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Elige linguam infra. Mutatio statim fit.", "la");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Elektu lingvon sube. La sxangxo validas tuj.", "eo");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "Оберіть мову нижче. Зміна застосовується одразу.", "uk");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "اختر لغة من الأسفل. يُطبَّق التغيير فورًا.", "ar");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "नीचे से कोई भाषा चुनें। बदलाव तुरंत लागू होता है।", "hi");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_DESC", "เลือกภาษาด้านล่าง การเปลี่ยนแปลงจะมีผลทันที", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "Cancel");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "Cancelar", "pt-BR");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "Abrogare", "la");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "Nuligi", "eo");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "Скасувати", "uk");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "إلغاء", "ar");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "रद्द करें", "hi");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL", "ยกเลิก", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "Apply");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "Aplicar", "pt-BR");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "Applicare", "la");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "Apliki", "eo");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "Застосувати", "uk");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "تطبيق", "ar");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "लागू करें", "hi");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_APPLY_HINT", "ใช้", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "Cancel");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "Cancelar", "pt-BR");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "Abrogare", "la");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "Nuligi", "eo");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "Скасувати", "uk");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "إلغاء", "ar");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "रद्द करें", "hi");
+        LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_CANCEL_HINT", "ยกเลิก", "th");
 
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_MOUSE_APPLY_HINT", "Left click");
         LanguageAPI.AddOrUpdateToken("SWITCH_LANGUAGE_MOUSE_APPLY_HINT", "Clique esquerdo", "pt-BR");
@@ -184,8 +202,7 @@ internal static class LanguagePauseMenu
             {
                 SetLanguage(captured);
             }, $"{LanguageTokenPrefix}{lang}", destroyDialog: true);
-            if (lang == "vi" || lang == "el")
-                AddLanguageFlag(button, Language.FindLanguageByName(lang)?.iconSprite);
+            AddLanguageFlag(button, Language.FindLanguageByName(lang)?.iconSprite);
         }
 
         var watcherHost = dialog.rootObject != null ? dialog.rootObject : dialog.gameObject;

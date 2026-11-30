@@ -24,7 +24,7 @@
     "KENKO_SCOUT_SPECIAL_SWAP_NAME": "Değiştir",
     "KENKO_SCOUT_SPECIAL_SWAP_DESCRIPTION": "Sopanıza geçin.",
     "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_NAME": "Değiştir",
-    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "Sopanıza geçin.\n<color=#d299ff>SCEPTER: <style=cHumanObjective>Atomic Charge</style>, <style=cHumanObjective>Atomic Core</style> boşalırken de kazanılmaya devam edebilir.</color>",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "Sopanıza geçin.\n<color=#d299ff>ASA: <style=cHumanObjective>Atomic Charge</style>, <style=cHumanObjective>Atomic Core</style> boşalırken de kazanılmaya devam edebilir.</color>",
     "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_NAME": "Scout: Ustalık",
     "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_DESCRIPTION": "Scout olarak, oyunu bitir veya Monsoon zorluğunda kendini yok et."
   }

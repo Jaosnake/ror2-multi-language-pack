@@ -189,10 +189,14 @@ internal sealed class LanguageRenderWorker : IDisposable
     {
         texture = null;
         if (closed) return false;
-        var width = Mathf.Clamp(Mathf.RoundToInt(label.rectTransform.rect.width / 2) * 4, 16, 2048);
-        var height = Mathf.Clamp(Mathf.RoundToInt(label.rectTransform.rect.height / 2) * 4, 8, Mathf.Min(8192, SystemInfo.maxTextureSize));
+        var area = LanguagePreview.RenderArea(label);
+        var width = Mathf.Clamp(Mathf.RoundToInt(area.x / 2) * 4, 16, 2048);
+        var height = Mathf.Clamp(Mathf.RoundToInt(area.y / 2) * 4, 8, Mathf.Min(8192, SystemInfo.maxTextureSize));
         var size = Mathf.Clamp(Mathf.RoundToInt(label.fontSize * 2), 8, 220);
         var markup = label.richText ? ExpandStyles(label) : label.text;
+        // Some game and mod texts close a style they never opened. TextMeshPro
+        // ignores it; the renderer would reject the whole label.
+        if (label.richText) markup = Regex.Replace(markup, "</style>", "", RegexOptions.IgnoreCase);
         if (lang == "ar" && (label.text.Contains("الصاعقة الغلفانية") || label.text.Contains("Commando مقاتل")) && measured.Add(label.text))
             log("PELE SIZE DIAGNOSTIC: text=" + label.text.Substring(0, Math.Min(60, label.text.Length)) + " rect=" + label.rectTransform.rect + " font=" + label.fontSize + " min=" + label.fontSizeMin + " max=" + label.fontSizeMax + " auto=" + label.enableAutoSizing + " wrap=" + label.enableWordWrapping + " request=" + width + "x" + height + "/" + size + " alignment=" + alignment + " markup=" + markup.Replace("\r", "[CR]").Replace("\n", "[LF]"));
         if (markup.Length > 32768) return false;
