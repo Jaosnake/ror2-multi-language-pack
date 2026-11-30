@@ -189,7 +189,6 @@ Pull requests are welcome. / Pull requests são bem-vindos.
 - Achievement names stay in English. / Nomes de conquistas ficam em inglês.
 - Do not rename vanilla item or equipment tokens. / Não renomeie tokens de itens do jogo base.
 - Use the language folder and key style that mod already uses, and preserve original authors and credits. / Use o padrão de idioma que o mod já usa e preserve os créditos.
-- Never include paths or data from your computer: [privacy rules (PT-BR)](docs/PRIVACIDADE_PACOTES.md). / Nunca inclua caminhos ou dados do seu computador.
 - Report problems in [Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues). / Relate problemas em Issues.
 
 ## 🤖 AI disclosure / Uso de IA
