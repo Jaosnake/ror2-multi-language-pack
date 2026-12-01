@@ -1,3 +1,7 @@
+## 1.0.4
+
+- Updated to match the current mod values in all 15 languages: grab damage, Plane Bound healing, Heart Dash, Parry, Symbiotic scissors and survivor tips.
+
 ## 1.0.3
 - Updated compatibility to tsuyoikenko-Seamstress 1.7.4.
 - Added 35th language token: `KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND` (Plane Bound) across all 15 languages.

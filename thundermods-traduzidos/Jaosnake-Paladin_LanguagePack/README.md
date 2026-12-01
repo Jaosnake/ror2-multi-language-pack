@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Paladin_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.3-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Paladin** by **Paladin_Alliance**.
@@ -8,10 +8,10 @@ Multi-language translation pack for **Paladin** by **Paladin_Alliance**.
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo) e Latim (la), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+O P.E.L.E é opcional. Instale [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) para jogar em ucraniano (UA), esperanto (eo) ou latim (la).
 
 ### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+P.E.L.E is optional. Install [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) to play in Ukrainian (UA), Esperanto (eo), or Latin (la).
 
 ---
 
@@ -20,6 +20,13 @@ For complete compatibility with all language features and support for Ukrainian 
 |---------|---------|
 | Paladin_Alliance-PaladinMod | `2.3.2` |
 | RiskofThunder-R2API_Language | `1.1.0` |
+
+## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
+🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+---
 
 ## 🌐 Supported Languages (15)
 | Flag | Language | Code | Tokens |

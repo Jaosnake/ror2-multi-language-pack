@@ -1,3 +1,7 @@
+## 1.0.4
+
+- Updated to match the current mod values in all 15 languages: dash bonus damage per stack and its cap.
+
 ## 1.0.3
 - Updated compatibility to tsuyoikenko-Wanderer 1.0.1.
 - Included and verified all 21 official tokens across all 15 languages (including the 4 Airblade tactical buffer tips).

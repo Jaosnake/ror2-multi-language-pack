@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Updated to match the current mod values in all 15 languages: boosted primary, boosted secondary and Blaze damage.
+
 ## 1.0.0
 - Corrected the Ukrainian achievement to require a dozen ingredients.
 - Corrected Blaze fireballs to 5 x 200% in all languages, matching ChefMod 2.3.11.

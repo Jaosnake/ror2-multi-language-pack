@@ -13,3 +13,11 @@ Install this pack through your mod manager. It includes translations for 15 lang
 **Languages:** English, Brazilian Portuguese, German, Latin American Spanish, European Spanish, French, Italian, Japanese, Korean, Russian, Turkish, Ukrainian, Simplified Chinese, Esperanto and Latin.
 
 Original mod by **tsuyoikenko**. Translations by **Jaosnake**.
+
+## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
+🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+---
+

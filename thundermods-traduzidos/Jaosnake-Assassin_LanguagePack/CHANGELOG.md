@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Updated to match the current mod values in all 15 languages: War Cry daggers and minimum damage, primary skills and Poison alternate damage.
+
 ## 1.0.4
 - Added full Esperanto and Latin translations (15 languages total), with optional [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) support for Ukrainian, Esperanto, and Latin.
 - Updated Ghostly Dagger (50% to 200%, 125% minimum with War Cry) and Virulent Venom (1250%) descriptions across all languages to match AssassinMod 2.2.4, and fixed untranslated keywords, achievement names, and tag formatting.
