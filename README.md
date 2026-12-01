@@ -176,7 +176,7 @@ Para a tradução completa do Sonic, o pacote do Sonic usa também o do Hedgehog
 | 🐉 `PELE.KingDBZFix/` | Compatibility plugin for the Dragon Ball characters / plugin de compatibilidade |
 | 📚 `docs/` | Manual, privacy rules, per-language notes / manual, privacidade, notas por idioma |
 | 🕰 `R2API.Language-Source/` | **Historical** fork, kept because published pages link to it / **histórico**, mantido por causa de links publicados |
-| 🔧 `ChaosAngeloidAutoImprint-Source/`, [SandGlass](thundermods-traduzidos/Jaosnake-SandGlass/) | Auxiliary plugins / plugins auxiliares |
+| 🔧 [SandGlass](thundermods-traduzidos/Jaosnake-SandGlass/) | Auxiliary plugin / plugin auxiliar |
 | ⚠ `Starstorm2/`, `Sandswept/` | **Outdated 1.0.0 copies, do not install** / **cópias antigas 1.0.0, não instale** |
 
 ⚠ Folders in `mods/` are **not** ready to copy into `BepInEx/plugins/`: use the mod manager or a package ZIP. Some packs published on Thunderstore are newer than the files here.
