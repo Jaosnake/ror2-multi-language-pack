@@ -1,20 +1,26 @@
+# Changelog
+
+## 1.0.5
+
+- Skill and weapon names and descriptions were translated again in 14 languages from the text Driver 2.4.4 really shows, with the current damage numbers.
+- Latin American Spanish: removed stray text from the bazooka description.
+
 ## 1.0.4
 
 - Italian, German and Turkish were translated again from the original English.
-- Brazilian Portuguese: rewrote the damage sentences that read as a literal copy of the English.
-- Added a link to my other mods in the README.
+- Brazilian Portuguese: damage descriptions now read naturally.
+- Added a link to my other mods on the page.
 
 ## 1.0.3
-- Official compatibility with public_ParticleSystem-Driver 2.4.4.
-- Complete catalog of 302 tokens (weapons, special ammo, armory upgrades, syringes, and skins).
-- Eliminated 30 fragmented files, unified into clean `Driver_<lang>.language` format.
-- Fixed unclosed style/color tags (`<color=#CCD3E0>`, `<style=cSub>`) and erroneous regex patterns.
-- Standardized survivor naming for 'Driver' and full support across all 15 languages.
-- 100% tag balance, placeholder parity, and UTF-8 zero BOM.
+
+- Works with Driver 2.4.4: weapons, special ammo, upgrades, syringes and skins are translated in 15 languages.
+- Fixed broken text colors in some descriptions.
+- The name Driver now stays the same in every language.
 
 ## 1.0.2
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.

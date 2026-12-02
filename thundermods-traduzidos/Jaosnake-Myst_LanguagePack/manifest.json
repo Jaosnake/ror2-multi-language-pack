@@ -2,7 +2,7 @@
     "author": "Jaosnake",
     "name": "Myst_LanguagePack",
     "description": "Multi-language translation pack for Myst by JavAngle.",
-    "version_number": "1.0.3",
+    "version_number": "1.0.4",
     "dependencies": [
         "JavAngle-Myst-1.2.18",
         "RiskofThunder-R2API_Language-1.1.0"

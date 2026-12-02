@@ -1,10 +1,10 @@
 {
   "name": "Paladin_LanguagePack",
-  "version_number": "1.0.5",
+  "version_number": "1.0.6",
   "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
   "description": "Multi-language translation pack for Paladin by Paladin_Alliance.",
   "dependencies": [
-    "Paladin_Alliance-PaladinMod-2.3.2",
+    "Paladin_Alliance-PaladinMod-2.3.3",
     "RiskofThunder-R2API_Language-1.1.0"
   ]
 }

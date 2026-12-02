@@ -1,12 +1,19 @@
+# Changelog
+
+## 1.0.4
+
+- Ukrainian: fixed the Break damage (2x240%).
+- Portuguese: fixed a broken sentence in the same skill.
+
 ## 1.0.3
-- Updated compatibility for EnforcerGang-MinerUnearthed 1.10.1.
-- Consolidated 39 fragmented legacy files into 15 clean `MinerUnearthed_<lang>.language` files (76 canonical tokens each).
-- Fixed escaped quotes in lore strings for Japanese (`ja`) and Turkish (`tr`).
-- Complete support for all 15 languages with 100% tag balance and placeholder parity.
+
+- Works with Miner Unearthed 1.10.1, translated in 15 languages.
+- Japanese and Turkish: fixed quotation marks in the lore.
 
 ## 1.0.2
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.

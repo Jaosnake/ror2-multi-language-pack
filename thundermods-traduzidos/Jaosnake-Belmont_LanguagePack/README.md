@@ -1,52 +1,31 @@
-# 🌍 Jaosnake-Belmont_LanguagePack
+# Belmont — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.2-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Belmont** by **rob**.
+Translates [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/), by rob: skills, sub-weapons, skins, achievements and lore. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo) e Latim (la), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| rob-Belmont | `1.0.10` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 112/112 |
-| 🇩🇪 | German | `de` | 112/112 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 112/112 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 112/112 |
-| 🇫🇷 | French | `FR` | 112/112 |
-| 🇮🇹 | Italian | `IT` | 112/112 |
-| 🇯🇵 | Japanese | `ja` | 112/112 |
-| 🇰🇷 | Korean | `ko` | 112/112 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 112/112 |
-| 🇷🇺 | Russian | `RU` | 112/112 |
-| 🇹🇷 | Turkish | `tr` | 112/112 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 112/112 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 112/112 |
-| 🟩 | Esperanto | `eo` | 112/112 |
-| 🏛️ | Latin | `la` | 112/112 |
+## Requirements
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [rob](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/) |
-| Translations | Jaosnake |
+- [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/) `1.0.10`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
----
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

@@ -1,66 +1,31 @@
-# 🌍 Jaosnake-Sandswept_LanguagePack
+# Sandswept — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.6-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.7-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Sandswept** by **SandsweptTeam**.
+Translates [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), by SandsweptTeam: items, equipment, skills, shrines, drones, achievements and logbook stories. Install it and play in your language.
 
----
+## Game languages
 
-Para jogar em tailandês, hindi ou árabe, instale também o [P.E.L.E 1.0.8 ou superior](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-For Thai, Hindi or Arabic, also install [P.E.L.E 1.0.8 or newer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+## Extra languages with P.E.L.E
 
-### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo) e Latim (la), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย
 
-### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+These eight need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above. For Greek and Vietnamese, P.E.L.E has only a sample of the base game texts.
 
----
+## Requirements
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| SandsweptTeam-Sandswept | `1.4.6` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+- [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) `1.4.6`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
-🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+## Found a mistake?
 
-🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
 
----
-
-## 🌐 Supported Languages (18)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 288/288 |
-| 🇩🇪 | German | `de` | 288/288 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 288/288 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 288/288 |
-| 🇫🇷 | French | `FR` | 288/288 |
-| 🇮🇹 | Italian | `IT` | 288/288 |
-| 🇯🇵 | Japanese | `ja` | 288/288 |
-| 🇰🇷 | Korean | `ko` | 288/288 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 288/288 |
-| 🇷🇺 | Russian | `RU` | 288/288 |
-| 🇹🇷 | Turkish | `tr` | 288/288 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 288/288 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 288/288 |
-| 🟩 | Esperanto | `eo` | 288/288 |
-| 🏛️ | Latin | `la` | 288/288 |
-| 🇹🇭 | Thai | `th` | — |
-| 🇮🇳 | Hindi | `hi` | — |
-| 🌐 | Arabic | `ar` | — |
-
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [SandsweptTeam](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) |
-| Translations | Jaosnake |
-
----
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

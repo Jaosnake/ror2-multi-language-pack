@@ -1,54 +1,31 @@
-# 🌍 Jaosnake-HUNK_LanguagePack
+# HUNK — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.3-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **HUNK** (`rob-HUNK`) by **rob**.
+Translates [HUNK](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/), by rob: weapons, skills, weapon cases, achievements and lore. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| rob-HUNK | `1.5.3` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 447/447 |
-| 🇩🇪 | German | `de` | 447/447 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 447/447 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 447/447 |
-| 🇫🇷 | French | `FR` | 447/447 |
-| 🇮🇹 | Italian | `IT` | 447/447 |
-| 🇯🇵 | Japanese | `ja` | 447/447 |
-| 🇰🇷 | Korean | `ko` | 447/447 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 447/447 |
-| 🇷🇺 | Russian | `RU` | 447/447 |
-| 🇹🇷 | Turkish | `tr` | 447/447 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 447/447 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 447/447 |
-| 🟢 | Esperanto ⚡ | `eo` | 447/447 |
-| 🏛️ | Latin ⚡ | `la` | 447/447 |
+## Requirements
 
----
+- [HUNK](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/) `1.6.1`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [rob](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/) |
-| Translations | Jaosnake |
+## Found a mistake?
 
----
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

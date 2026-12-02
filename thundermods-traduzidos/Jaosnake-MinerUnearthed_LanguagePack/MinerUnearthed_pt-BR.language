@@ -15,7 +15,7 @@
         "MINER_SECONDARY_CHARGE_NAME": "Broca Carregada",
         "MINER_SECONDARY_CHARGE_DESCRIPTION": "Corra através dos inimigos, causando <style=cIsDamage>6x180% de dano</style>. <style=cIsUtility>Ataques não acertarão você pela durante a habilidade.</style>",
         "MINER_SECONDARY_BREAK_NAME": "Martelo Quebrador",
-        "MINER_SECONDARY_BREAK_DESCRIPTION": "Realize uma investida, explodindo ao entrar em contato com um inimigo e causando <style=cIsDamage>2x240% de dano</style>. <style=cIsUtility>Ataques não acertarão você pela durante a habilidade.</style>",
+        "MINER_SECONDARY_BREAK_DESCRIPTION": "Realize uma investida, explodindo ao entrar em contato com um inimigo e causando <style=cIsDamage>2x240% de dano</style>. <style=cIsUtility>Você não pode ser atingido durante a habilidade.</style>",
         "MINER_UTILITY_BACKBLAST_NAME": "Tiro Traseiro",
         "MINER_UTILITY_BACKBLAST_DESCRIPTION": "<style=cIsDamage>Atordoante.</style> Atire-se para trás, causando <style=cIsDamage>600% de dano</style> a inimigos próximos. Segure para ir mais longe. <style=cIsUtility>Ataques não acertarão você pela durante a habilidade.</style>",
         "MINER_UTILITY_CAVEIN_NAME": "Desabamento",

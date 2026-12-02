@@ -1,12 +1,21 @@
+# Changelog
+
+## 1.0.4
+
+- Translated again from the current Myst text in all 15 languages: skills, job classes, Magicites, menus, lines and achievements.
+- Cost and damage numbers match the mod's default balance; the name Myst stays and enemy names match the game.
+- Removed duplicate translations, some with broken Japanese characters.
+
 ## 1.0.3
-- Updated compatibility for official Myst 1.2.18 (Seekers of the Storm update).
-- Validated 94 canonical tokens across both file families (`myst_<lang>` and `<lang>-Myst`) for all 15 languages.
-- Restored damage tags, formchange strings, and UI magicite strings.
-- Synchronized Ukrainian, Esperanto, and Latin with P.E.L.E.
+
+- Works with Myst 1.2.18 (Seekers of the Storm update) in 15 languages.
+- Restored damage colors, form change texts and Magicite menu texts.
+- Ukrainian, Esperanto and Latin now match the ones in P.E.L.E.
 
 ## 1.0.2
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.

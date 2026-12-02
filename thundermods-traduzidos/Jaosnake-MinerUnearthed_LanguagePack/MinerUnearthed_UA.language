@@ -15,7 +15,7 @@
         "MINER_SECONDARY_CHARGE_NAME": "Буровий заряд",
         "MINER_SECONDARY_CHARGE_DESCRIPTION": "Заряджає ривок в ворогів, що завдає <style=cIsDamage>6x180% шкоди</style>. <style=cIsUtility>Під час виконання ви недоторкані.</style>",
         "MINER_SECONDARY_BREAK_NAME": "Відбійний молоток",
-        "MINER_SECONDARY_BREAK_DESCRIPTION": "Ривок вперед, що створює вибух та завдає <style=cIsDamage>2x200% шкоди</style> при контакті з ворогом. <style=cIsUtility>Під час виконання ви недоторкані.</style>",
+        "MINER_SECONDARY_BREAK_DESCRIPTION": "Ривок вперед, що створює вибух та завдає <style=cIsDamage>2x240% шкоди</style> при контакті з ворогом. <style=cIsUtility>Під час виконання ви недоторкані.</style>",
         "MINER_UTILITY_BACKBLAST_NAME": "Відступ",
         "MINER_UTILITY_BACKBLAST_DESCRIPTION": "<style=cIsDamage>Приголомшує.</style> Створює вибух, що відкидає вас назад та завдає <style=cIsDamage>600% шкоди</style> ворогам поблизу. Утримуйте, щоб відкинутися далі. <style=cIsUtility>Під час виконання ви недоторкані.</style>",
         "MINER_UTILITY_CAVEIN_NAME": "Обвал",

@@ -1,19 +1,25 @@
 # Changelog
 
+## 1.0.5
+
+- The four skill descriptions with damage values now show the translation in every language.
+- The mod rewrites them from code, so the pack now includes a small plugin.
+
 ## 1.0.4
-- Fixed character select crash (`ArgumentException` duplicate key in `GetDynamicTextDict()`) by removing redundant dictionary section.
-- Full compatibility confirmed for all 15 languages including Italian, Portuguese (BR), and P.E.L.E locales.
+
+- Fixed a crash on the character select screen.
 
 ## 1.0.3
-- Added complete Esperanto ('eo') and Latin ('la') translations (34 tokens each).
-- Added PELE JSON files for Esperanto, Latin, and Ukrainian.
-- Audited and corrected all 15 supported languages, eliminating machine translation flaws ('Over-Wire', 'Roll', 'Monsoon obliteration', etc.).
-- Robust language key aliases added ('strings', 'default', 'uk', 'ua', 'fr', 'it', 'ru', 'es', etc.) preventing fallback to English.
+
+- Added Esperanto and Latin.
+- Reviewed all 15 languages and fixed machine translation mistakes.
+- Fixed languages that were falling back to English.
 
 ## 1.0.2
-- Refresh Robomando dynamic skill description coverage and local install layout.
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- Skill descriptions that change during play are now covered.
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.

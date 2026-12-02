@@ -1,31 +1,37 @@
 # Changelog
 
+## 1.0.7
+
+- Added Greek, Vietnamese, Arabic, Hindi and Thai (selected through P.E.L.E).
+- The logbook stories were translated again from the real Sandswept text in every language; Torn Feather now shows the translation (the pack includes a small plugin for it).
+- Translated the Pocket Radar description in 10 languages and fixed the Shrine of Sacrifice messages in German and Latin.
+
 ## 1.0.6
 
 - Item, equipment, skill and survivor descriptions updated to match the current Sandswept.
 - Translated the achievement descriptions that were still in English.
-- Added a link to my other mods in the README.
+- Added a link to my other mods on the page.
 
 ## 1.0.5
 
-- Fixed raw placeholder text on Torn Feather and the Shrines of Sacrifice and of the Future across all 15 languages, displaying the actual key (`F`) and default values in-game.
-- Updated Brazilian Portuguese translations to better match Sandswept 1.4.6 item descriptions, achievements, and stories.
-- Fixed text highlight formatting errors in Korean, Turkish, Simplified Chinese, and Esperanto, and removed unsupported Esperanto diacritics.
+- Torn Feather and the Shrines of Sacrifice and of the Future now show the key (F) and default values instead of raw codes, in all 15 languages.
+- Brazilian Portuguese items, achievements and stories now match Sandswept 1.4.6 better.
+- Fixed text highlights in Korean, Turkish, Chinese and Esperanto, and Esperanto letters that did not display.
 
 ## 1.0.4
 
-- Added Thai, Hindi and Arabic translations. Install P.E.L.E 1.0.8 or newer to use them.
-- Improved support for item descriptions that change with your settings.
+- Added Thai, Hindi and Arabic (they need P.E.L.E 1.0.8 or newer).
+- Improved item descriptions that change with your settings.
 
 ## 1.0.3
 
-- Updated for Sandswept 1.4.6 and improved how item stories and highlights display.
+- Updated for Sandswept 1.4.6, with better display of item stories and highlights.
 - Added Latin, Esperanto and Latin American Spanish.
 
 ## 1.0.2
 
-- Fixed accented characters and text that was still appearing in English.
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
 
-- Fixed credits appearing inside the game interface.
+- Fixed credits that appeared in the game interface.

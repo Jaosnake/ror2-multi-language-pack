@@ -54,7 +54,7 @@
         "ROB_BELMONT_BODY_MONSOON_UNLOCKABLE_ACHIEVEMENT_DESC": "Пройдите игру или сотрите себя из бытия за <color=#3060FF>Belmont</color> на сложности Monsoon.",
         "ROB_BELMONT_BODY_TYPHOON_UNLOCKABLE_UNLOCKABLE_NAME": "<color=#3060FF>Belmont</color>: Grand Mastery",
         "ROB_BELMONT_BODY_TYPHOON_UNLOCKABLE_ACHIEVEMENT_NAME": "<color=#3060FF>Belmont</color>: Grand Mastery",
-        "ROB_BELMONT_BODY_TYPHOON_UNLOCKABLE_ACHIEVEMENT_DESC": "Пройдите игру или сотрите себя из бытия за <color=#3060FF>Belmont</color> на сложности Typhoon или Eclipse.",
+        "ROB_BELMONT_BODY_TYPHOON_UNLOCKABLE_ACHIEVEMENT_DESC": "Пройдите игру или сотрите себя из бытия за <color=#3060FF>Belmont</color> на сложности Typhoon или Eclipse.\n<color=#8888>Учитывается любая сложность Typhoon и выше</color>",
         "ROB_BELMONT_BODY_SOMA_UNLOCKABLE_UNLOCKABLE_NAME": "<color=#3060FF>Belmont</color>: Aria of Sorrow",
         "ROB_BELMONT_BODY_SOMA_UNLOCKABLE_ACHIEVEMENT_NAME": "<color=#3060FF>Belmont</color>: Aria of Sorrow",
         "ROB_BELMONT_BODY_SOMA_UNLOCKABLE_ACHIEVEMENT_DESC": "Играя за <color=#3060FF>Belmont</color>, войдите в локацию A Moment, Whole.",

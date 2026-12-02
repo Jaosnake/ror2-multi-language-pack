@@ -1,59 +1,31 @@
-# 🌍 Jaosnake-Paladin_LanguagePack
+# Paladin — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Paladin** by **Paladin_Alliance**.
+Translates [Paladin](https://thunderstore.io/c/riskofrain2/p/Paladin_Alliance/PaladinMod/), by Paladin_Alliance: skills, skins, achievements and lore. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-O P.E.L.E é opcional. Instale [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) para jogar em ucraniano (UA), esperanto (eo) ou latim (la).
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-P.E.L.E is optional. Install [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) to play in Ukrainian (UA), Esperanto (eo), or Latin (la).
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Paladin_Alliance-PaladinMod | `2.3.2` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
-🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+## Requirements
 
-🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+- [PaladinMod](https://thunderstore.io/c/riskofrain2/p/Paladin_Alliance/PaladinMod/) `2.3.3`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
----
+## Found a mistake?
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 85/85 |
-| 🇩🇪 | German | `de` | 85/85 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 85/85 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 85/85 |
-| 🇫🇷 | French | `FR` | 85/85 |
-| 🇮🇹 | Italian | `IT` | 85/85 |
-| 🇯🇵 | Japanese | `ja` | 85/85 |
-| 🇰🇷 | Korean | `ko` | 85/85 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 85/85 |
-| 🇷🇺 | Russian | `RU` | 85/85 |
-| 🇹🇷 | Turkish | `tr` | 85/85 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 85/85 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 85/85 |
-| 🟩 | Esperanto | `eo` | 85/85 |
-| 🏛️ | Latin | `la` | 85/85 |
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [Paladin_Alliance](https://thunderstore.io/c/riskofrain2/p/Paladin_Alliance/PaladinMod/) |
-| Translations | Jaosnake |
-
----
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

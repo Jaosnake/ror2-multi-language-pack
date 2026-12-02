@@ -13,7 +13,7 @@
         "ENFORCER_PRIMARY_RIFLE_NAME": "重机枪",
         "ENFORCER_PRIMARY_RIFLE_DESCRIPTION": "倾泻弹雨,每发造成<style=cIsDamage>130%伤害</style>。\n在使用技能<style=cIsUtility>保护与服务</style>时,<style=cIsDamage>提升射速</style>,但<style=cIsHealth>降低移速</style>。",
         "ENFORCER_PRIMARY_HAMMER_NAME": "破门锤<color=#8888>(八十!)</color>",
-        "ENFORCER_PRIMARY_HAMMER_DESCRIPTION": "挥击你的锤子,造成<style=cIsDamage>500%伤害</style>。\n在使用技能<style=cIsUtility>保护与服务</style>时,挥击范围<style=cIsUtility>扩大</style>, 并改为造成<style=cIsDamage>1000%伤害</style>。",
+        "ENFORCER_PRIMARY_HAMMER_DESCRIPTION": "挥击你的锤子，造成<style=cIsDamage>500%伤害</style>。\n在使用保护与服务时，挥击范围<style=cIsUtility>扩大</style>，并改为造成<style=cIsDamage>1000%伤害</style>。",
         "KEYWORD_BASH": "<style=cKeywordName>冲撞</style><style=cSub>造成<style=cIsDamage>眩晕</style>与<style=cIsUtility>强力击退</style>。</style>",
         "KEYWORD_SPRINTBASH": "<style=cKeywordName>肩撞</style><style=cSub><style=cIsDamage>眩晕。</style> 向前短距离冲撞，造成 <style=cIsDamage>450% 伤害</style>。\n撞击<style=cIsDamage>重型敌人</style>时改为造成 <style=cIsDamage>700% 伤害</style>。</style>",
         "ENFORCER_SECONDARY_BASH_NAME": "盾击",

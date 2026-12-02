@@ -1,12 +1,20 @@
+# Changelog
+
+## 1.0.4
+
+- Esperanto and Latin: fixed a text color in the HAN-D lore.
+
 ## 1.0.3
-- Reviewed all included languages against HAN-D OVERCLOCKED 1.5.9.
-- Corrected skill references, lore formatting and achievement names.
-- Added Esperanto and Latin, and updated the language list.
+
+- All languages were reviewed against HAN-D OVERCLOCKED 1.5.9.
+- Fixed skill references, lore formatting and achievement names.
+- Added Esperanto and Latin.
 
 ## 1.0.2
-- Kept HAN-D character name untranslated in every supported language.
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- The name HAN-D now stays the same in every language.
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.
