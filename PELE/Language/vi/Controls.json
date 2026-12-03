@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Di chuyển ngang",
+    "ACTION_MOVE_VERTICAL": "Di chuyển dọc",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Ngắm ngang",
+    "ACTION_AIM_VERTICAL_MOUSE": "Ngắm dọc",
+    "ACTION_AIM_HORIZONTAL_STICK": "Ngắm ngang",
+    "ACTION_AIM_VERTICAL_STICK": "Ngắm dọc",
+    "ACTION_JUMP": "Nhảy",
+    "ACTION_SPRINT": "Bật/Tắt chạy nhanh",
+    "ACTION_INTERACT": "Tương tác",
+    "ACTION_EQUIPMENT": "Kích hoạt trang bị",
+    "ACTION_PRIMARY_SKILL": "Kỹ năng chính",
+    "ACTION_SECONDARY_SKILL": "Kỹ năng phụ",
+    "ACTION_UTILITY_SKILL": "Kỹ năng tiện ích",
+    "ACTION_SPECIAL_SKILL": "Kỹ năng đặc biệt",
+    "ACTION_INFO": "Màn hình thông tin",
+    "ACTION_PING": "Đánh dấu",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Tiến lên",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Lùi lại",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Sang phải",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Sang trái",
+    "INPUT_KEYBOARD_UNBOUND": "[CHƯA GÁN PHÍM/CHUỘT]",
+    "INPUT_GAMEPAD_UNBOUND": "[CHƯA GÁN]"
+  }
+}

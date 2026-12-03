@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Velmi snadná",
+    "DIFFICULTY_BAR_1": "Snadná",
+    "DIFFICULTY_BAR_2": "Střední",
+    "DIFFICULTY_BAR_3": "Těžká",
+    "DIFFICULTY_BAR_4": "Velmi těžká",
+    "DIFFICULTY_BAR_5": "Šílená",
+    "DIFFICULTY_BAR_6": "Nemožná",
+    "DIFFICULTY_BAR_7": "VIDÍM TĚ",
+    "DIFFICULTY_BAR_8": "JDU NA TEBE",
+    "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Úroveň</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Úr.</style> {0}"
+  }
+}

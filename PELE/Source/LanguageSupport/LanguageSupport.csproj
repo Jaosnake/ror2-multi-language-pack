@@ -1,5 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
-<PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><AssemblyName>LanguageSupport</AssemblyName><LangVersion>latest</LangVersion><EnableDefaultCompileItems>false</EnableDefaultCompileItems><ProfileBepInEx>$(AppData)/Thunderstore Mod Manager/DataFolder/RiskOfRain2/profiles/Default/BepInEx</ProfileBepInEx></PropertyGroup>
+<PropertyGroup>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/_/PELE</PathMap><TargetFramework>netstandard2.1</TargetFramework><AssemblyName>LanguageSupport</AssemblyName><LangVersion>latest</LangVersion><EnableDefaultCompileItems>false</EnableDefaultCompileItems><ProfileBepInEx>$(AppData)/Thunderstore Mod Manager/DataFolder/RiskOfRain2/profiles/Default/BepInEx</ProfileBepInEx></PropertyGroup>
 <ItemGroup><Compile Include="*.cs"/>
 <Reference Include="BepInEx"><HintPath>$(ProfileBepInEx)/core/BepInEx.dll</HintPath><Private>false</Private></Reference>
 <Reference Include="0Harmony"><HintPath>$(ProfileBepInEx)/core/0Harmony.dll</HintPath><Private>false</Private></Reference>

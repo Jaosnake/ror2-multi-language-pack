@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Buat Game Multipemain",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Pengaturan Game",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Nama Game",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "Nama game-mu.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Listen Server milik {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Mode Game",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Mode game yang ingin kamu mainkan.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Kata Sandi",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Kata sandi opsional untuk game-mu. Pemain tanpa kata sandi tidak akan bisa bergabung ke game-mu.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Pemain Maks",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "Jumlah maksimum pemain yang diizinkan di game-mu.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 dirancang untuk maksimal 4 pemain. Performa, bandwidth, stabilitas, dan keseimbangan game bisa terpengaruh secara negatif.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Tag Kustom",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Tag opsional untuk game-mu. Pemain bisa memfilter lobi-mu dengan tag.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Izinkan Voting Aturan",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Apakah pemain boleh memberi suara untuk Kesulitan, Artefak, dan lainnya saat di pemilihan karakter.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Izinkan Jeda Multipemain",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Apakah pemain boleh menjeda game untuk dirinya sendiri maupun pemain lain di lobi.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Visibilitas Lobi",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Apakah game bersifat Publik, Privat, atau Hanya Teman.\n\nHarus diatur ke Publik agar tampil bagi pengguna lain.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Terlihat di Master Server",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Apakah game terlihat oleh pemain lain di Penjelajah Server mereka.",
+    "HOSTGAMEPANEL_HOST": "Mulai Game"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Δημιουργία Παιχνιδιού Πολλών Παικτών",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Ρυθμίσεις Παιχνιδιού",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Όνομα Παιχνιδιού",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "Το όνομα του παιχνιδιού σας.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Τοπικός Διακομιστής του/της {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Λειτουργία Παιχνιδιού",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Η λειτουργία παιχνιδιού που θέλετε να παίξετε.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Κωδικός Πρόσβασης",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Ένας προαιρετικός κωδικός πρόσβασης για το παιχνίδι σας. Οι παίκτες χωρίς κωδικό δεν θα μπορούν να συνδεθούν στο παιχνίδι σας.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Μέγιστοι Παίκτες",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "Ο μέγιστος αριθμός παικτών που επιτρέπονται στο παιχνίδι σας.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Το Risk of Rain 2 έχει σχεδιαστεί για έως 4 παίκτες. Η απόδοση, το εύρος ζώνης, η σταθερότητα και η ισορροπία του παιχνιδιού ενδέχεται να επηρεαστούν αρνητικά.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Προσαρμοσμένες Ετικέτες",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Προαιρετικές ετικέτες για το παιχνίδι σας. Οι παίκτες μπορούν να φιλτράρουν το λόμπι σας με βάση τις ετικέτες.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Να Επιτρέπεται Ψηφοφορία Κανόνων",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Εάν επιτρέπεται ή όχι στους παίκτες να ψηφίζουν για τη Δυσκολία, τα Τεχνουργήματα και άλλα κατά την επιλογή χαρακτήρα.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Να Επιτρέπεται Παύση σε Πολλαπλούς Παίκτες",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Εάν επιτρέπεται ή όχι στους παίκτες να κάνουν παύση του παιχνιδιού τόσο για τους ίδιους όσο και για τους υπόλοιπους παίκτες στο λόμπι.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Ορατότητα Λόμπι",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Εάν το παιχνίδι είναι Δημόσιο, Ιδιωτικό ή Μόνο για Φίλους.\n\nΠρέπει να οριστεί ως Δημόσιο για να εμφανίζεται σε άλλους χρήστες.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Ορατό στον Κύριο Διακομιστή",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Εάν το παιχνίδι είναι ορατό ή όχι σε άλλους παίκτες στον Περιηγητή Διακομιστών τους.",
+    "HOSTGAMEPANEL_HOST": "Έναρξη Παιχνιδιού"
+  }
+}

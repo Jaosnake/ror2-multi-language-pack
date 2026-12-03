@@ -29,7 +29,7 @@ Pacotes de tradução para mods de **Risk of Rain 2**, e o **P.E.L.E.**, plugin 
 
 1. Open the [catalog below](#published-on-thunderstore--publicados-no-thunderstore) and install the pack for your mod. The manager also installs its dependencies.
 2. Start the game and select your language.
-3. For Ukrainian, Esperanto, Latin, Thai, Hindi, Arabic, install [P.E.L.E.](#-pele) too. Greek and Vietnamese previews need P.E.L.E. 1.0.10 (see below).
+3. For Ukrainian, Esperanto, Latin, Thai, Hindi, Arabic, install [P.E.L.E.](#-pele) too. It also adds Greek, Vietnamese, Portuguese (Portugal), Polish, Czech and Indonesian (see below).
 
 Language coverage varies from pack to pack; check each package page. 🛠 **Manual install:** download the package ZIP from its Thunderstore page and extract it into its own folder inside `BepInEx/plugins/`.
 
@@ -39,7 +39,7 @@ Language coverage varies from pack to pack; check each package page. 🛠 **Manu
 
 1. Abra o [catálogo abaixo](#published-on-thunderstore--publicados-no-thunderstore) e instale o pacote do seu mod. O gerenciador também instala as dependências.
 2. Abra o jogo e selecione o idioma.
-3. Para ucraniano, esperanto, latim, tailandês, hindi, árabe, instale também o [P.E.L.E.](#-pele). As prévias de grego e vietnamita exigem o P.E.L.E. 1.0.10 (veja abaixo).
+3. Para ucraniano, esperanto, latim, tailandês, hindi, árabe, instale também o [P.E.L.E.](#-pele). Ele também traz grego, vietnamita, português de Portugal, polonês, tcheco e indonésio (veja abaixo).
 
 A cobertura de idiomas varia entre os pacotes; confira a página de cada um. 🛠 **Instalação manual:** baixe o ZIP do pacote na página dele no Thunderstore e extraia em uma pasta própria dentro de `BepInEx/plugins/`.
 
@@ -53,21 +53,20 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 |---|---|
 | 🇺🇦 Ukrainian / Ucraniano · 🟩 Esperanto · 🇻🇦 Latin / Latim | `uk`, `eo`, `la` |
 | 🇹🇭 Thai / Tailandês · 🇮🇳 Hindi · 🇸🇦 Arabic / Árabe | `th`, `hi`, `ar` |
-| 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita (**preview / prévia**, 1.0.10) | `el`, `vi` |
+| 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita | `el`, `vi` |
+| 🇵🇹 Portuguese (Portugal) / Português (Portugal) · 🇵🇱 Polish / Polonês · 🇨🇿 Czech / Tcheco · 🇮🇩 Indonesian / Indonésio | `pt-PT`, `pl`, `cs`, `id` |
 
-🔖 Version / Versão: **1.0.10** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.0.10-THUNDERSTORE.zip)).
+🔖 Version / Versão: **1.1.0** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.0-THUNDERSTORE.zip)).
 
-✨ **New in 1.0.10**
-- Greek and Vietnamese previews, with flags, fonts and sample base-game translations. Untranslated text can fall back to English.
-- Pause-menu selector keeps its Apply and Cancel hints inside the footer.
-- A failed F5 reload keeps the last valid translation, and ShapeText can restart once if it stops responding.
-- `langsource TOKEN` console command shows the resolved text and its candidate sources.
+✨ **New in 1.1.0**
+- Four new languages: Portuguese (Portugal), Polish, Czech and Indonesian. Greek and Vietnamese now cover the whole base game. The menu lists all 24 languages alphabetically, each with its flag.
+- Jaosnake LanguagePacks win over P.E.L.E texts for the same line, and a text that no language provides shows the English version instead of an internal code. Both can be turned off in the config.
+- Faster loading and a clear log message if the installed R2API Language is not the expected version. The new translations were not reviewed by native speakers.
 
-✨ **Novidades da 1.0.10**
-- Prévias de grego e vietnamita, com bandeiras, fontes e amostras do jogo base. O que não foi traduzido pode aparecer em inglês.
-- O seletor do menu de pausa mantém as dicas de Aplicar e Cancelar dentro do rodapé.
-- Se a recarga com F5 falhar, a última tradução válida é mantida, e o ShapeText pode reiniciar uma vez se parar de responder.
-- O comando de console `langsource TOKEN` mostra o texto resolvido e as origens possíveis.
+✨ **Novidades da 1.1.0**
+- Quatro idiomas novos: português de Portugal, polonês, tcheco e indonésio. Grego e vietnamita agora cobrem todo o jogo base. O menu mostra os 24 idiomas em ordem alfabética, cada um com a bandeira.
+- Os LanguagePacks do Jaosnake vencem os textos do P.E.L.E na mesma linha, e um texto que nenhum idioma fornece aparece em inglês em vez de um código interno. As duas opções podem ser desligadas na configuração.
+- Carregamento mais rápido e aviso claro no log se o R2API Language instalado não for a versão esperada. As traduções novas não foram revisadas por falantes nativos.
 
 💡 **Good to know / Vale saber**
 - Requires the official `RiskofThunder-R2API_Language`; the package does not include or modify its DLL. / Exige o R2API.Language oficial; o pacote não inclui nem altera a DLL dele.

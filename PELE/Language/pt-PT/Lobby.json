@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "LOBBY_DEFAULT_NAME_FORMAT": "Sala de {0}",
+    "LOBBY_CONTROL_PANEL_NAME": "Sala",
+    "LOBBY_CONTROL_PANEL_LEAVE": "Sair da sala",
+    "LOBBY_CONTROL_PANEL_CREATE": "Criar sala"
+  }
+}

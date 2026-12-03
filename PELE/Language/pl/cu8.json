@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ARTIFACT_DEVOTION_NAME": "Artefakt Oddania",
+    "ARTIFACT_DEVOTION_DESCRIPTION": "Zastępuje zepsute drony jajami Lemurianinaina. Złóż w ofierze przedmiot, aby zyskać towarzyszy.",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_NAME": "Próba Oddania",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_DESCRIPTION": "Ukończ Próbę Oddania.",
+    "ARTIFACT_DELUSION_NAME": "Artefakt Złudzenia",
+    "ARTIFACT_DELUSION_DESCRIPTION": "Po ukończeniu wydarzenia z teleporterem zaryzykuj swoje przedmioty w teście pamięci, aby zdobyć ich więcej.",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_NAME": "Próba Złudzenia",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_DESCRIPTION": "Ukończ Próbę Złudzenia.",
+    "MAP_LAKES_TITLE": "Zielone Wodospady",
+    "MAP_LAKES_SUBTITLE": "Punkt zero",
+    "MAP_LAKES_LORE": "<style=cMono>\nWitaj w DataScraper (v3.5.16 – gałąź beta)\n$ Przeszukiwanie pamięci... gotowe.\n$ Rozwiązywanie... gotowe.\n$ Wyszukiwanie istotnych danych... gotowe.\nZakończono!\nWyświetlanie lokalnych transkrypcji audio...\n</style>\n\nDzień 02\nGarret przez cały dzień przeklina utratę naszego statku, drogi i ładunku. Z tego, co słyszałem o tej planecie, mogło być gorzej. Przeżywamy na roślinach, które nasz ksenobiolog z chęcią by badał. Jakiś sygnał Wysokiego Dworu przeczesuje to piekielne miejsce. Wydaje się to naciągane, ale mam nadzieję, że spojrzą w tę stronę i będą hojni.\nMetodą prób i błędów odkryliśmy najbardziej jadalną roślinę - na surowo są obrzydliwe, ale po przypieczeniu do zniesienia, a ich zapach - tak słodki i silny, że nasyca nasze filtry. Przypomina truskawki. Ogrzane na słońcu.\nPrzynajmniej żyjemy.\n\nDzień 03\nW ustach czuję gorycz, chyba że jem. Garret mówi to samo, jego paranoja rośnie z dnia na dzień. Przysięga, że widzi, jak sok drży i podskakuje za każdym razem, gdy rąbiemy te rośliny.\n\nDzień 07\nSzczerze mówiąc, zaczynam się martwić.\nCoraz bardziej wyczerpany z każdym dniem.\nStraszne bóle brzucha w nocy.\nOczywiście podejrzewamy jedzenie, ale jaki mamy wybór?\nMoja skóra ma pomarańczowy odcień... może to moje oczy.\nOstatnio czuję tylko słodycz soku.\nModlę się, żebym nie chorował.\nNie chciałbym, żeby Garret miał w czymś rację.\n\nDzień 08\nŻyjemy.\nJestem pełen nadziei.\nZwiadowczyni Wysokiego Dworu... a może powiedziała poszukiwaczka? Kimkolwiek jest, znalazła nasz obóz. Trochę szorstka w obejściu, ale dała nam jedzenie. Delektowałem się każdym kęsem. Powiedziała, że nocą podróżowanie jest niebezpieczne i że rano wyprowadzi nas z tego bałaganu.\nPod ziemię.\nZ prawdziwym jedzeniem.\n\nKelvin kończy.",
+    "LEMURIAN_EGG_NAME": "Jajo Lemuriana",
+    "LEMURIAN_EGG_CONTEXT": "Złóż przedmiot w ofierze",
+    "LEMURIAN_EGG_POPUP_TEXT": "<b>Jajo Lemuriana</b>\n<i><style=cSub><size=75%>Zdobądź towarzysza, składając przedmiot w ofierze!</size></style></i>",
+    "DELUSION_MEMORYGAME_PROMPT": "Pamiętaj mądrze",
+    "DELUSION_MEMORYGAME_HEADER": "Pamiętaj mądrze",
+    "UNLOCKABLE_LOG_STAGES_LAKES": "Dziennik środowisk: Zielone Wodospady",
+    "BAZAAR_SEER_LAKES": "<style=cWorldEvent>Śnisz o słodkich owocach i gorzkich obietnicach.</style>",
+    "MERC_SKIN_ALT3_NAME": "Więzień"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ECLIPSE_GAMEMODE_NAME": "Eclipse",
+    "ECLIPSE_GAMEMODE_DESCRIPTION": "<style=cIsUtility>Eclipse</style> là chế độ chơi thêm các tùy biến thử thách cộng dồn vào lượt chơi của bạn.\n\nMỗi lần bạn <style=cIsUtility>phá đảo trò chơi</style>, cấp Eclipse của bạn sẽ <style=cIsUtility>tăng vĩnh viễn</style> cho Người sống sót đó, tối đa <style=cIsUtility>8</style> lần.",
+    "ECLIPSE_GAMEMODE_START": "Bắt đầu Eclipse",
+    "ECLIPSE_1_NAME": "Eclipse (1)",
+    "ECLIPSE_2_NAME": "Eclipse (2)",
+    "ECLIPSE_3_NAME": "Eclipse (3)",
+    "ECLIPSE_4_NAME": "Eclipse (4)",
+    "ECLIPSE_5_NAME": "Eclipse (5)",
+    "ECLIPSE_6_NAME": "Eclipse (6)",
+    "ECLIPSE_7_NAME": "Eclipse (7)",
+    "ECLIPSE_8_NAME": "Eclipse (8)",
+    "ECLIPSE_1_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_2_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_3_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style></style>",
+    "ECLIPSE_4_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style>\n<mspace=0.5em>(4)</mspace> Tốc độ của kẻ địch: <style=cIsHealth>+40%</style></style>",
+    "ECLIPSE_5_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style>\n<mspace=0.5em>(4)</mspace> Tốc độ của kẻ địch: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Hồi máu của đồng minh: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_6_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style>\n<mspace=0.5em>(4)</mspace> Tốc độ của kẻ địch: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Hồi máu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(6)</mspace> Vàng rơi từ kẻ địch: <style=cIsHealth>-20%</style></style>",
+    "ECLIPSE_7_DESCRIPTION": "Bắt đầu ở độ khó nền Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style>\n<mspace=0.5em>(4)</mspace> Tốc độ của kẻ địch: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Hồi máu của đồng minh: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(6)</mspace> Vàng rơi từ kẻ địch: <style=cIsHealth>-20%</style>\n<mspace=0.5em>(7)</mspace> Hồi chiêu của kẻ địch: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_8_DESCRIPTION": "\"Ngươi chỉ được ăn mừng dưới ánh sáng... bởi vì ta cho phép.\" \n\nBắt đầu ở độ khó nền Monsoon. <style=cSub>\n\n<mspace=0.5em>(1)</mspace> Máu khởi đầu của đồng minh: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(2)</mspace> Bán kính Thiết bị dịch chuyển: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(3)</mspace> Sát thương rơi của đồng minh: <style=cIsHealth>+100% và có thể gây tử vong</style> \n<mspace=0.5em>(4)</mspace> Tốc độ của kẻ địch: <style=cIsHealth>+40%</style> \n<mspace=0.5em>(5)</mspace> Hồi máu của đồng minh: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(6)</mspace> Vàng rơi từ kẻ địch: <style=cIsHealth>-20%</style> \n<mspace=0.5em>(7)</mspace> Hồi chiêu của kẻ địch: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(8)</mspace> Đồng minh nhận <style=cIsHealth>sát thương vĩnh viễn</style></style>"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Pohyb vodorovně",
+    "ACTION_MOVE_VERTICAL": "Pohyb svisle",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Míření vodorovně",
+    "ACTION_AIM_VERTICAL_MOUSE": "Míření svisle",
+    "ACTION_AIM_HORIZONTAL_STICK": "Míření vodorovně",
+    "ACTION_AIM_VERTICAL_STICK": "Míření svisle",
+    "ACTION_JUMP": "Skok",
+    "ACTION_SPRINT": "Přepnout sprint",
+    "ACTION_INTERACT": "Interakce",
+    "ACTION_EQUIPMENT": "Aktivovat vybavení",
+    "ACTION_PRIMARY_SKILL": "Primární schopnost",
+    "ACTION_SECONDARY_SKILL": "Sekundární schopnost",
+    "ACTION_UTILITY_SKILL": "Pomocná schopnost",
+    "ACTION_SPECIAL_SKILL": "Speciální schopnost",
+    "ACTION_INFO": "Obrazovka informací",
+    "ACTION_PING": "Označit",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Pohyb vpřed",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Pohyb vzad",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Pohyb doprava",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Pohyb doleva",
+    "INPUT_KEYBOARD_UNBOUND": "[BEZ PŘIŘAZENÍ KLÁVESNICE/MYŠI]",
+    "INPUT_GAMEPAD_UNBOUND": "[NEPŘIŘAZENO]"
+  }
+}

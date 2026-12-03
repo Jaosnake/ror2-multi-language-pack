@@ -13,7 +13,7 @@ namespace R2API;
 internal static class CustomLanguageRegistration
 {
     private static readonly string[] LegacyLanguages = { "la", "eo", "uk" };
-    private static readonly string[] AdditionalLanguages = { "th", "hi", "ar", "vi", "el" };
+    private static readonly string[] AdditionalLanguages = { "th", "hi", "ar", "vi", "el", "pt-PT", "pl", "cs", "id" };
     private static readonly Dictionary<string, Sprite> SelectorFlags = new(StringComparer.OrdinalIgnoreCase);
     private static readonly FieldInfo SelfNameField = AccessTools.Field(typeof(Language), "<selfName>k__BackingField");
     private static readonly FieldInfo IconField = AccessTools.Field(typeof(Language), "<iconSprite>k__BackingField");

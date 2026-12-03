@@ -12,7 +12,7 @@
     "PAUSE_QUIT_TO_DESKTOP": "Thoát trò chơi",
     "PELE_LANGUAGE_BUTTON": "Ngôn ngữ",
     "SWITCH_LANGUAGE_TITLE": "Chọn ngôn ngữ",
-    "SWITCH_LANGUAGE_DESC": "Hãy chọn ngôn ngữ bên dưới.",
+    "SWITCH_LANGUAGE_DESC": "Chọn một ngôn ngữ bên dưới. Thay đổi được áp dụng ngay lập tức.",
     "STAGE_COUNT_FORMAT": "<style=cSub>Màn</style> {0}",
     "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Cấp</style> {0}",
     "OBJECTIVE_FIND_TELEPORTER": "Tìm và kích hoạt <style=cDeath>Thiết bị dịch chuyển <sprite name=\"TP\" tint=1></style>",

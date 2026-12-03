@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "A dificuldade está <i>SEMPRE</i> a aumentar com o tempo - joga depressa!",
+    "TOOLTIP_EQUIPMENT": "Os <color=orange>Equipamentos</color> são itens poderosos e ativáveis.",
+    "TOOLTIP_SPRINT": "Corre para te deslocares pelo mapa!",
+    "TOOLTIP_WIP_CONTENT_NAME": "Em construção",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Este conteúdo ainda está em desenvolvimento. Volta em breve!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Entrada do Diário de Bordo desbloqueada",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Esta entrada passará a aparecer no Diário de Bordo.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Item desbloqueado",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Este item passará a aparecer aleatoriamente nas partidas.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Equipamento desbloqueado",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Este equipamento passará a aparecer aleatoriamente nas partidas.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Sobrevivente desbloqueado",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Este Sobrevivente já está disponível.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Artefacto desbloqueado",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Este Artefacto já está disponível.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Desbloqueado",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Este conteúdo já está disponível."
+  }
+}

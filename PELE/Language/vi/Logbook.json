@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Nhật ký",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Vật phẩm & Trang bị",
+    "LOGBOOK_CATEGORY_ITEM": "Vật phẩm",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Trang bị",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Thử thách",
+    "LOGBOOK_CATEGORY_MONSTER": "Quái vật",
+    "LOGBOOK_CATEGORY_STAGE": "Môi trường",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Người sống sót",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Mảnh vỡ",
+    "LOGBOOK_CATEGORY_STATS": "Thống kê hồ sơ",
+    "LOGBOOK_CATEGORY_MORGUE": "Lịch sử lượt chơi",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Tìm vật phẩm này trong thế giới để mở khóa mục nhật ký này.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Đánh bại quái vật này để có cơ hội mở khóa mục nhật ký này.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Tìm và sửa chữa một Tháp Radar trong màn chơi để mở khóa mục nhật ký này.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Phá đảo trò chơi với người sống sót này để mở khóa mục nhật ký này.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Chiêu mộ drone này trong thế giới để mở khóa mục nhật ký này.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Mục nhật ký này có điều kiện mở khóa chưa rõ.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Phóng to/Thu nhỏ",
+    "LOGBOOK_ROTATE": "Xoay",
+    "LOGBOOK_PAN": "Di chuyển góc nhìn",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Lớp nhân vật: {0}</nobr>\n<nobr>Chế độ: {1}</nobr>\n<nobr>Kết thúc: {2}</nobr>"
+  }
+}

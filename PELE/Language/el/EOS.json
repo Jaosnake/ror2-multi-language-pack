@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Σύνδεση Λογαριασμού Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Ο Λογαριασμός Epic Games δεν έχει συνδεθεί",
+    "EOS_NOT_LINKED_MESSAGE": "Το cross-play έχει ενεργοποιηθεί, αλλά δεν έχετε συνδεδεμένο λογαριασμό Epic Games με τον λογαριασμό σας Steam. Πατήστε «Επανάληψη» για να συνδέσετε ξανά τους λογαριασμούς ή «Ακύρωση» για να απενεργοποιήσετε το cross-play και να κλείσετε το παιχνίδι.",
+    "EOS_RETRY_LOGIN": "Επανάληψη",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Ακύρωση",
+    "EOS_SERVER_BROWSER_INFO": "Εμφανίζονται μόνο λόμπι με cross-play.",
+    "EOS_TOGGLE_POPUP_TITLE": "Απαιτείται επανεκκίνηση",
+    "EOS_TOGGLE_POPUP_MESSAGE": "Απαιτείται επανεκκίνηση του παιχνιδιού για να εφαρμοστούν οι αλλαγές στο cross-play. Πατήστε «Τώρα» για να κλείσετε το παιχνίδι ή «Αργότερα» για να συνεχίσετε να παίζετε.",
+    "EOS_TOGGLE_CLOSE_NOW": "Τώρα",
+    "EOS_TOGGLE_CLOSE_LATER": "Αργότερα",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "ΠΡΟΕΙΔΟΠΟΙΗΣΗ: Η αλλαγή αυτής της ρύθμισης θα απαιτήσει επανεκκίνηση του παιχνιδιού.\n\nΤο cross-play επιτρέπει στους χρήστες Steam να παίζουν με χρήστες Epic Games. Το cross-play απαιτεί να συνδέσετε τον λογαριασμό σας Steam με έναν λογαριασμό Epic Games.\n\nΜε το cross-play ενεργοποιημένο, θα βλέπετε μόνο λόμπι από χρήστες Epic Games ή Steam που έχουν ενεργοποιημένο το cross-play.\n\nΜε το cross-play απενεργοποιημένο, θα βλέπετε μόνο λόμπι από άλλους χρήστες Steam που δεν έχουν ενεργοποιήσει το cross-play.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Αδυναμία σύνδεσης στο λόμπι",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Δεν είναι δυνατή η σύνδεση σε λόμπι Steam χωρίς cross-play επειδή το cross-play είναι ενεργοποιημένο. Αυτή η επιλογή μπορεί να αλλάξει από το μενού ρυθμίσεων.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "Το λόμπι στο οποίο προσπαθείτε να συνδεθείτε απαιτεί cross-play. Ενεργοποιήστε το cross-play στο μενού ρυθμίσεων για να συνδεθείτε στο λόμπι (απαιτείται επανεκκίνηση)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Το λόμπι στο οποίο προσπαθείτε να συνδεθείτε έχει απενεργοποιημένο το cross-play. Απενεργοποιήστε το cross-play στο μενού ρυθμίσεων για να συνδεθείτε στο λόμπι (απαιτείται επανεκκίνηση)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Μετάβαση στις Ρυθμίσεις",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Η σύνδεση ή η δημιουργία ενός λογαριασμού Epic Games σάς επιτρέπει να προσκαλείτε τους φίλους σας από το Epic Games Store και να λαμβάνετε προσκλήσεις από αυτούς.",
+    "OPTION_EOS_LINK_ACCOUNT": "Σύνδεση του λογαριασμού σας Epic Games"
+  }
+}

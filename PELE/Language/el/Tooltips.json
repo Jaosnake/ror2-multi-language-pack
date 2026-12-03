@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "Η δυσκολία αυξάνεται <i>ΠΑΝΤΑ</i> με τον χρόνο - παίξτε γρήγορα!",
+    "TOOLTIP_EQUIPMENT": "Ο <color=orange>Εξοπλισμός</color> αποτελείται από ισχυρά, ενεργοποιήσιμα αντικείμενα.",
+    "TOOLTIP_SPRINT": "Τρέξτε για να μετακινηθείτε γρήγορα στον χάρτη!",
+    "TOOLTIP_WIP_CONTENT_NAME": "Υπό κατασκευή",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Αυτό το περιεχόμενο βρίσκεται ακόμη υπό ανάπτυξη. Επιστρέψτε σύντομα!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Ξεκλειδώθηκε καταχώριση Ημερολογίου",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Αυτή η καταχώριση θα εμφανίζεται πλέον στο Ημερολόγιο.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Ξεκλειδώθηκε αντικείμενο",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Αυτό το αντικείμενο θα εμφανίζεται πλέον τυχαία στις διαδρομές.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Ξεκλειδώθηκε εξοπλισμός",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Αυτός ο εξοπλισμός θα εμφανίζεται πλέον τυχαία στις διαδρομές.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Ξεκλειδώθηκε Επιζών",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Αυτός ο Επιζών είναι πλέον διαθέσιμος.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Ξεκλειδώθηκε Τεχνούργημα",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Αυτό το Τεχνούργημα είναι πλέον διαθέσιμο.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Ξεκλειδώθηκε",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Αυτό το περιεχόμενο είναι πλέον διαθέσιμο."
+  }
+}

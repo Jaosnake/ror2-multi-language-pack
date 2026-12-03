@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Pilih Karakter",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Pilih Survivor",
+    "SURVIVOR_OVERVIEW": "Ikhtisar",
+    "SURVIVOR_SKILLS": "Skill",
+    "SURVIVOR_LOADOUT": "Loadout",
+    "CHARACTER_SELECT_READY": "Siap",
+    "CHARACTER_SELECT_LOCKED_IN": "Terkunci",
+    "LOADOUT_SKILL_PRIMARY": "Utama",
+    "LOADOUT_SKILL_SECONDARY": "Sekunder",
+    "LOADOUT_SKILL_UTILITY": "Utilitas",
+    "LOADOUT_SKILL_SPECIAL": "Spesial",
+    "LOADOUT_SKILL_MISC": "Lainnya",
+    "LOADOUT_SKIN": "Skin",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Acak",
+    "RANDOM_VOTE_DESCRIPTION": "Pilih suara secara acak."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Diário de Bordo",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Item e Equipamento",
+    "LOGBOOK_CATEGORY_ITEM": "Item",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Equipamento",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Desafio",
+    "LOGBOOK_CATEGORY_MONSTER": "Monstro",
+    "LOGBOOK_CATEGORY_STAGE": "Ambiente",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Sobrevivente",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Fragmento",
+    "LOGBOOK_CATEGORY_STATS": "Estatísticas do Perfil",
+    "LOGBOOK_CATEGORY_MORGUE": "Histórico de Partidas",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Encontra este item no mundo para desbloquear esta entrada do diário.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Derrota este monstro para teres probabilidade de desbloquear esta entrada do diário.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Encontra e repara uma Torre de Radar na fase para desbloquear esta entrada do diário.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Termina o jogo com este sobrevivente para desbloquear esta entrada do diário.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Recruta este drone no mundo para desbloquear esta entrada do diário.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Esta entrada do diário tem uma condição de desbloqueio desconhecida.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Aumentar/Diminuir Zoom",
+    "LOGBOOK_ROTATE": "Rodar",
+    "LOGBOOK_PAN": "Deslocar",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Classe: {0}</nobr>\n<nobr>Modo: {1}</nobr>\n<nobr>Final: {2}</nobr>"
+  }
+}

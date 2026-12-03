@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "Độ khó <i>LUÔN</i> tăng dần theo thời gian - hãy chơi thật nhanh!",
+    "TOOLTIP_EQUIPMENT": "<color=orange>Trang bị</color> là những vật phẩm kích hoạt mạnh mẽ.",
+    "TOOLTIP_SPRINT": "Chạy nước rút để di chuyển quanh bản đồ!",
+    "TOOLTIP_WIP_CONTENT_NAME": "Đang phát triển",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Nội dung này vẫn đang trong quá trình phát triển. Hãy quay lại sau!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Đã mở khóa mục Nhật ký",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Mục này giờ sẽ xuất hiện trong Nhật ký.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Đã mở khóa Vật phẩm",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Vật phẩm này giờ sẽ xuất hiện ngẫu nhiên trong các lượt chơi.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Đã mở khóa Trang bị",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Trang bị này giờ sẽ xuất hiện ngẫu nhiên trong các lượt chơi.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Đã mở khóa Người sống sót",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Người sống sót này giờ đã có thể sử dụng.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Đã mở khóa Cổ vật",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Cổ vật này giờ đã có thể sử dụng.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Đã mở khóa",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Nội dung này giờ đã có thể sử dụng."
+  }
+}

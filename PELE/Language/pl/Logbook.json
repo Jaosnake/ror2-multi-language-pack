@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Dziennik",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Przedmioty i ekwipunek",
+    "LOGBOOK_CATEGORY_ITEM": "Przedmiot",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Ekwipunek",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Wyzwanie",
+    "LOGBOOK_CATEGORY_MONSTER": "Potwór",
+    "LOGBOOK_CATEGORY_STAGE": "Środowisko",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Ocalały",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Fragment",
+    "LOGBOOK_CATEGORY_STATS": "Statystyki profilu",
+    "LOGBOOK_CATEGORY_MORGUE": "Historia rozgrywek",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Znajdź ten przedmiot w świecie gry, aby odblokować ten wpis w dzienniku.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Pokonaj tego potwora, aby mieć szansę odblokować ten wpis w dzienniku.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Znajdź i napraw Wieżę Radarową na etapie, aby odblokować ten wpis w dzienniku.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Ukończ grę tym ocalałym, aby odblokować ten wpis w dzienniku.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Zwerbuj tego drona w świecie gry, aby odblokować ten wpis w dzienniku.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Warunek odblokowania tego wpisu w dzienniku jest nieznany.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Przybliż/oddal",
+    "LOGBOOK_ROTATE": "Obróć",
+    "LOGBOOK_PAN": "Przesuń",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Klasa: {0}</nobr>\n<nobr>Tryb: {1}</nobr>\n<nobr>Zakończenie: {2}</nobr>"
+  }
+}

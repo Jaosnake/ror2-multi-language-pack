@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Ruch w poziomie",
+    "ACTION_MOVE_VERTICAL": "Ruch w pionie",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Celowanie w poziomie",
+    "ACTION_AIM_VERTICAL_MOUSE": "Celowanie w pionie",
+    "ACTION_AIM_HORIZONTAL_STICK": "Celowanie w poziomie",
+    "ACTION_AIM_VERTICAL_STICK": "Celowanie w pionie",
+    "ACTION_JUMP": "Skok",
+    "ACTION_SPRINT": "Przełącz sprint",
+    "ACTION_INTERACT": "Interakcja",
+    "ACTION_EQUIPMENT": "Aktywuj ekwipunek",
+    "ACTION_PRIMARY_SKILL": "Umiejętność główna",
+    "ACTION_SECONDARY_SKILL": "Umiejętność poboczna",
+    "ACTION_UTILITY_SKILL": "Umiejętność pomocnicza",
+    "ACTION_SPECIAL_SKILL": "Umiejętność specjalna",
+    "ACTION_INFO": "Ekran informacji",
+    "ACTION_PING": "Oznacz",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Ruch do przodu",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Ruch do tyłu",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Ruch w prawo",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Ruch w lewo",
+    "INPUT_KEYBOARD_UNBOUND": "[BRAK PRZYPISANIA KLAW./MYSZY]",
+    "INPUT_GAMEPAD_UNBOUND": "[NIEPRZYPISANE]"
+  }
+}

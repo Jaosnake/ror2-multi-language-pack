@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Jedovatý</style><style=cSub>Způsobí poškození rovné <style=cIsDamage>10%</style> jejich maximálního zdraví během 10 s. <i>Jed nemůže zabíjet nepřátele.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regenerační</style><style=cSub>Vyléčí <style=cIsHealing>5%</style> tvého maximálního zdraví během 0,5 s.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Hbitý</style><style=cSub>Schopnost lze použít i při sprintu.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% ZDR</style><style=cSub>Schopnost stojí <style=cIsHealth>X% tvého aktuálního zdraví</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Zvukový třesk</style><style=cSub><style=cIsUtility>Odmrští</style> všechny zasažené nepřátele. <style=cIsUtility>Odmrští tebe dozadu</style>, pokud jsi ve vzduchu.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Oslabení</style><style=cSub>Sníží rychlost pohybu a poškození o <style=cIsDamage>40%</style>. Sníží brnění o <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Těžký</style><style=cSub>Schopnost způsobuje větší poškození, čím rychleji se pohybuješ.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Mrazivý</style><style=cSub>Zmrazí nepřátele na místě. Zmrazení nepřátelé jsou <style=cIsHealth>okamžitě zabiti</style>, pokud mají méně než <style=cIsHealth>30%</style> zdraví.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Omračující</style><style=cSub>Přeruší nepřátele a krátce je omráčí.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Odhalení</style><style=cSub>Zásah Odhalených nepřátel zkrátí dobu obnovení všech schopností o <style=cIsUtility>1,0 s</style> a způsobí dodatečné <style=cIsDamage>+350% poškození</style>.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Šokující</style><style=cSub>Přeruší nepřátele a omráčí je. Omráčení skončí, pokud cíl utrpí poškození přesahující <style=cIsHealth>10%</style> svého maximálního zdraví.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Zabiják</style><style=cSub>Způsobuje až <style=cIsDamage>3x</style> větší poškození nepřátelům s nízkým zdravím.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Krvotok</style><style=cSub>Způsobí <style=cIsDamage>2000%</style> základního poškození během 15 s. <i>Krvotok se může navyšovat.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Zapálení</style><style=cSub>Způsobí dodatečných <style=cIsDamage>+50%</style> celkového poškození v čase.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Slabé místo</style><style=cSub>Části nepřátel jsou označeny jako <style=cIsDamage>Slabá místa</style>. Zásah <style=cIsDamage>Slabého místa</style> zaručeně způsobí <style=cIsDamage>Kritický zásah</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Aktivní přebíjení</style><style=cSub>Po výstřelu přebij svůj railgun. <style=cIsDamage>Perfektní přebití</style> způsobí při dalším výstřelu dodatečných <style=cIsDamage>+500% základního poškození</style>.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Zkáza</style><style=cSub>Zkázu získáš příjmem poškození, kritickými zásahy nebo držením předmětů Prázdnoty. Léčením se Zkáza snižuje.</style>"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Seleção de personagem",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Seleciona um Sobrevivente",
+    "SURVIVOR_OVERVIEW": "Resumo",
+    "SURVIVOR_SKILLS": "Habilidades",
+    "SURVIVOR_LOADOUT": "Equipamento",
+    "CHARACTER_SELECT_READY": "Pronto",
+    "CHARACTER_SELECT_LOCKED_IN": "Confirmado",
+    "LOADOUT_SKILL_PRIMARY": "Primária",
+    "LOADOUT_SKILL_SECONDARY": "Secundária",
+    "LOADOUT_SKILL_UTILITY": "Utilitária",
+    "LOADOUT_SKILL_SPECIAL": "Especial",
+    "LOADOUT_SKILL_MISC": "Diversos",
+    "LOADOUT_SKIN": "Visual",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Aleatório",
+    "RANDOM_VOTE_DESCRIPTION": "Votar em escolhas aleatórias."
+  }
+}

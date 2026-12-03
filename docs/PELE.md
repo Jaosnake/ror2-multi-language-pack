@@ -7,11 +7,12 @@ O **P.E.L.E. (Plugin for Enhanced Language Extension)** amplia a localização d
 | Versão | Recursos cobertos por este manual |
 | --- | --- |
 | **1.0.9 pública** | Ucraniano, esperanto, latim, árabe padrão moderno, hindi e tailandês. Usa o pacote oficial `RiskofThunder-R2API_Language`. |
-| **1.0.10 preparada para envio** | Mantém os seis idiomas e acrescenta suporte piloto a grego e vietnamita, com fontes, bandeiras, alguns textos do jogo base e uma amostra de três itens em um pack separado de Starstorm 2. Inclui as quatro melhorias da seção 6. |
+| **1.0.10** | Mantém os seis idiomas e acrescenta suporte piloto a grego e vietnamita, com fontes, bandeiras, alguns textos do jogo base e uma amostra de três itens em um pack separado de Starstorm 2. Inclui as quatro melhorias da seção 6. |
+| **1.1.0 enviada em 03/12/2026** | 24 idiomas: acrescenta português de Portugal, polonês, tcheco e indonésio; grego e vietnamita passam a cobrir todo o jogo base. Os LanguagePacks do Jaosnake vencem os JSONs do P.E.L.E no mesmo token, e um token sem texto em nenhum idioma mostra o inglês (as duas opções podem ser desligadas na configuração). |
 
 O número do manifesto de uma compilação local pode coincidir com o da versão pública. Para identificar o que realmente roda, confira o ZIP de origem, o hash da DLL e o perfil no `BepInEx/LogOutput.log`. A lista do gerenciador, sozinha, não distingue os dois binários.
 
-O [ZIP 1.0.10 preparado para envio](../mods/PELE/Jaosnake-PELE-1.0.10-THUNDERSTORE.zip) e as [instruções de compilação](../PELE/Source/README.md) estão neste repositório.
+O [ZIP 1.1.0](../mods/PELE/Jaosnake-PELE-1.1.0-THUNDERSTORE.zip) e as [instruções de compilação](../PELE/Source/README.md) estão neste repositório.
 
 Este manual fica em `docs/PELE.md`, fora da árvore de arquivos do pacote. Mantenha-o no repositório e confira que ele está ausente do ZIP de distribuição.
 
@@ -32,7 +33,7 @@ Para idiomas nativos como PT-BR, um pack que use apenas o formato compatível co
 4. O P.E.L.E. registra os idiomas extras e resolve o alias ucraniano `uk`/ `UA` nas consultas integradas. Alguns idiomas usam uma cultura alternativa para formatação de números ou datas. A cultura de formatação é independente do idioma exibido.
 5. A interface usa as fontes do jogo e fontes alternativas conforme a escrita. Quando um texto de árabe, hindi ou tailandês requer composição adicional, o módulo de apresentação chama o ShapeText.
 
-Chaves repetidas em JSONs do mesmo idioma seguem a ordem alfabética dos caminhos, com a última definição válida vencendo dentro dessa origem. A resolução final ainda depende das camadas do R2API, do jogo e do mod. Se um pack separado já mantém a tradução de um mod, evite duplicá-la no JSON interno do P.E.L.E. Use `langsource` na 1.0.10 para investigar.
+Chaves repetidas em JSONs do mesmo idioma seguem a ordem alfabética dos caminhos, com a última definição válida vencendo dentro dessa origem. A resolução final ainda depende das camadas do R2API, do jogo e do mod. Se um pack separado já mantém a tradução de um mod, evite duplicá-la no JSON interno do P.E.L.E. Use `langsource` (desde a 1.0.10) para investigar.
 
 ## 4. Como criar arquivos de tradução
 

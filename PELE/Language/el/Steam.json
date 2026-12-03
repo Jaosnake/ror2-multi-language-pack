@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "STEAM_PROMOTE_OWNER_TOOLTIP_BODY": "Προαγωγή σε Αρχηγό Λόμπι",
+    "STEAM_COPY_LOBBY": "Αντιγραφή Λόμπι στο Πρόχειρο",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Αντιγράψτε το τρέχον αναγνωριστικό λόμπι στο πρόχειρό σας.",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "Το αναγνωριστικό λόμπι αντιγράφηκε στο πρόχειρο.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Σύνδεση στο Λόμπι του Προχείρου",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Επιτυχής σύνδεση στο λόμπι.",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "Μη έγκυρο αναγνωριστικό λόμπι.",
+    "STEAM_LOBBY_PUBLIC": "Δημόσιο",
+    "STEAM_LOBBY_PRIVATE": "Ιδιωτικό",
+    "STEAM_LOBBY_FRIENDSONLY": "Μόνο για Φίλους",
+    "STEAM_LOBBY_INVISIBLE": "Αόρατο",
+    "STEAM_LOBBY_STATUS_NOT_IN_LOBBY": "Εκτός λόμπι",
+    "STEAM_LOBBY_STATUS_LAUNCHING_QUICKPLAY": "Είσοδος στο Γρήγορο Παιχνίδι...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_SEARCHING_FOR_EXISTING_LOBBY": "Αναζήτηση υπάρχοντος λόμπι...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_BELOW_MINIMUM_PLAYERS": "{0}/{1} στο λόμπι. Αναμονή για περισσότερους παίκτες...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_ABOVE_MINIMUM_PLAYERS": "{0}/{1} στο λόμπι. Έναρξη σε: {2}",
+    "STEAM_LOBBY_STATUS_OUT_OF_QUICKPLAY": "Εκτός ουράς Γρήγορου Παιχνιδιού.",
+    "STEAM_LOBBY_STATUS_CONNECTING_TO_HOST": "Σύνδεση στον οικοδεσπότη...",
+    "STEAM_LOBBY_STATUS_STARTING_SERVER": "Εκκίνηση διακομιστή...",
+    "STEAM_LOBBY_STATUS_GAME_STARTING": "Το παιχνίδι ξεκινάει...",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Ασυμφωνία Έκδοσης",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Αδυναμία σύνδεσης στο λόμπι. Ο οικοδεσπότης του παιχνιδιού χρησιμοποιεί έκδοση παλαιότερη ή νεότερη από τη δική σας.\nΔική σας={0}\nΔική τους={1}"
+  }
+}

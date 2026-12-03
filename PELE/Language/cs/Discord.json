@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "DISCORD_RICHPRESENCE_STATE_IN_SINGLEPLAYER_GAME": "Jeden hráč",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_GAME": "Hraje ve skupině",
+    "DISCORD_RICHPRESENCE_STATE_IN_SERVER_GAME": "Hraje na serveru",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_MENU": "Vytváří skupinu"
+  }
+}

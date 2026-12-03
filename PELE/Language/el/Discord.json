@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "DISCORD_RICHPRESENCE_STATE_IN_SINGLEPLAYER_GAME": "Ένας παίκτης",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_GAME": "Παίζει σε ομάδα",
+    "DISCORD_RICHPRESENCE_STATE_IN_SERVER_GAME": "Παίζει σε διακομιστή",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_MENU": "Δημιουργεί ομάδα"
+  }
+}

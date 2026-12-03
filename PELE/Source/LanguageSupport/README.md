@@ -1,6 +1,6 @@
 # P.E.L.E. language presentation
 
-The game plugin for P.E.L.E. 1.0.10 handles complex text presentation, fallback fonts, the language selector and HUD updates. It exchanges requests with the local ShapeText executable through standard input and output. See the [build instructions](../README.md) for the plugin.
+The game plugin for P.E.L.E. 1.1.0 handles complex text presentation, fallback fonts, the language selector and HUD updates. It exchanges requests with the local ShapeText executable through standard input and output. See the [build instructions](../README.md) for the plugin.
 
 ## Build the text renderer on Windows
 
@@ -15,5 +15,5 @@ $wpf = Join-Path $framework 'WPF'
   ShapeText.cs RuntimeShape.cs
 ```
 
-The runtime expects the packaged `fonts` directory beside `ShapeText.exe`. The compiler produces assembly-specific metadata, so a rebuilt executable is not necessarily byte-identical to the release. The compiled managed instructions for the two source classes were compared against the 1.0.8 executable, ignoring generated private-implementation identifiers; the 1.0.10 ZIP ships that same executable.
+The runtime expects the packaged `fonts` directory beside `ShapeText.exe`. The compiler produces assembly-specific metadata, so a rebuilt executable is not necessarily byte-identical to the release. The compiled managed instructions for the two source classes were compared against the 1.0.8 executable, ignoring generated private-implementation identifiers; the 1.1.0 ZIP ships that same executable.
 

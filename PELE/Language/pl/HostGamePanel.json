@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Utwórz grę wieloosobową",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Ustawienia gry",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Nazwa gry",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "Nazwa Twojej gry.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Serwer nasłuchujący gracza {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Tryb gry",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Tryb gry, w który chcesz grać.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Hasło",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Opcjonalne hasło do Twojej gry. Gracze bez hasła nie będą mogli dołączyć.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Maks. liczba graczy",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "Maksymalna liczba graczy dozwolona w Twojej grze.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 jest zaprojektowany dla maksymalnie 4 graczy. Może to negatywnie wpłynąć na wydajność, przepustowość, stabilność i balans gry.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Własne tagi",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Opcjonalne tagi dla Twojej gry. Gracze mogą filtrować poczekalnie według tagów.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Zezwól na głosowanie nad zasadami",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Czy gracze mogą głosować nad poziomem trudności, artefaktami i innymi ustawieniami podczas wyboru postaci.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Zezwól na pauzę w grze wieloosobowej",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Czy gracze mogą wstrzymać grę dla siebie oraz dla pozostałych graczy w poczekalni.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Widoczność poczekalni",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Czy gra jest publiczna, prywatna, czy tylko dla znajomych.\n\nAby była widoczna dla innych użytkowników, musi być publiczna.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Widoczna dla serwera głównego",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Czy gra jest widoczna dla innych graczy w ich przeglądarce serwerów.",
+    "HOSTGAMEPANEL_HOST": "Rozpocznij grę"
+  }
+}

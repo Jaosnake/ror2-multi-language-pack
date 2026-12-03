@@ -103,12 +103,4 @@ internal static class LanguageFileHelper
 
         return "generic";
     }
-
-    public static string[] GetCodeFiles(string directory)
-    {
-        if (!Directory.Exists(directory))
-            return Array.Empty<string>();
-
-        return Directory.GetFiles(directory, "*.cs", SearchOption.AllDirectories);
-    }
 }

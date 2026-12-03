@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Tạo trận nhiều người chơi",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Cài đặt trận đấu",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Tên trận đấu",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "Tên cho trận đấu của bạn.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Máy chủ cục bộ của {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Chế độ chơi",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Chế độ chơi mà bạn muốn tham gia.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Mật khẩu",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Mật khẩu tùy chọn cho trận đấu của bạn. Người chơi không có mật khẩu sẽ không thể tham gia.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Số người chơi tối đa",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "Số lượng người chơi tối đa được phép tham gia trận đấu của bạn.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 được thiết kế cho tối đa 4 người chơi. Hiệu năng, băng thông, độ ổn định và độ cân bằng trò chơi có thể bị ảnh hưởng xấu.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Thẻ tùy chỉnh",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Các thẻ tùy chọn cho trận đấu của bạn. Người chơi có thể lọc phòng chờ của bạn bằng các thẻ này.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Cho phép bình chọn quy tắc",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Cho phép hoặc không cho phép người chơi bình chọn Độ khó, Cổ vật và các mục khác trong màn hình chọn nhân vật.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Cho phép tạm dừng nhiều người chơi",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Cho phép hoặc không cho phép người chơi tạm dừng trò chơi cho bản thân cũng như những người chơi khác trong phòng chờ.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Hiển thị phòng chờ",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Thiết lập trận đấu là Công khai, Riêng tư hay Chỉ bạn bè.\n\nPhải đặt ở chế độ Công khai để hiển thị với những người chơi khác.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Hiển thị trên Máy chủ Chính",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Cho phép hoặc không cho phép trận đấu hiển thị với những người chơi khác trong Trình duyệt máy chủ của họ.",
+    "HOSTGAMEPANEL_HOST": "Bắt đầu trận đấu"
+  }
+}

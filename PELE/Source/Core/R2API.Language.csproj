@@ -1,5 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/_/PELE</PathMap>
     <AssemblyName>PELE.Language.Core</AssemblyName>
     <AssemblyVersion>1.1.0.0</AssemblyVersion>
     <RootNamespace>R2API</RootNamespace>

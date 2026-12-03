@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Propojit účet Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Účet Epic Games není propojen",
+    "EOS_NOT_LINKED_MESSAGE": "Crossplay byl povolen, ale k účtu Steam nemáš propojený účet Epic Games. Stisknutím tlačítka Zkusit znovu propojíš účty znovu, nebo stisknutím tlačítka Zrušit crossplay vypneš a ukončíš hru.",
+    "EOS_RETRY_LOGIN": "Zkusit znovu",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Zrušit",
+    "EOS_SERVER_BROWSER_INFO": "Zobrazují se pouze crossplay lobby.",
+    "EOS_TOGGLE_POPUP_TITLE": "Nutný restart",
+    "EOS_TOGGLE_POPUP_MESSAGE": "Aby se změny crossplaye projevily, je nutný restart hry. Stisknutím tlačítka Teď hru zavřeš, tlačítkem Později budeš pokračovat ve hře.",
+    "EOS_TOGGLE_CLOSE_NOW": "Teď",
+    "EOS_TOGGLE_CLOSE_LATER": "Později",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "VAROVÁNÍ: Změna tohoto nastavení vyžaduje restart hry.\n\nCrossplay umožňuje uživatelům Steamu hrát s uživateli Epic Games. Crossplay vyžaduje propojení účtu Steam s účtem Epic Games.\n\nPři zapnutém crossplayi uvidíš pouze lobby uživatelů Epic Games nebo Steamu se zapnutým crossplayem.\n\nPři vypnutém crossplayi uvidíš pouze lobby ostatních uživatelů Steamu, kteří crossplay nezapnuli.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Nelze se připojit k lobby",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "K lobby Steamu bez crossplaye se nelze připojit, protože je zapnutý crossplay.  Tuto možnost lze přepnout v nabídce nastavení.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "Lobby, ke kterému se chceš připojit, vyžaduje crossplay. Pro připojení zapni crossplay v nabídce nastavení (vyžaduje restart)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Lobby, ke kterému se chceš připojit, má crossplay vypnutý. Pro připojení vypni crossplay v nabídce nastavení (vyžaduje restart)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Přejít do nastavení",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Propojením nebo vytvořením účtu Epic Games můžeš zvát přátele z Epic Games Store a přijímat od nich pozvánky.",
+    "OPTION_EOS_LINK_ACCOUNT": "Propojit tvůj účet Epic Games"
+  }
+}

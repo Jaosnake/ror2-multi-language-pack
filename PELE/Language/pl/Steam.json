@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "STEAM_PROMOTE_OWNER_TOOLTIP_BODY": "Mianuj liderem poczekalni",
+    "STEAM_COPY_LOBBY": "Skopiuj poczekalnię do schowka",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Kopiuje do schowka ID Twojej obecnej poczekalni.",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "Skopiowano ID poczekalni do schowka.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Dołącz do poczekalni ze schowka",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Dołączono do poczekalni o podanym ID.",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "Nieprawidłowe ID poczekalni.",
+    "STEAM_LOBBY_PUBLIC": "Publiczna",
+    "STEAM_LOBBY_PRIVATE": "Prywatna",
+    "STEAM_LOBBY_FRIENDSONLY": "Tylko dla znajomych",
+    "STEAM_LOBBY_INVISIBLE": "Niewidoczna",
+    "STEAM_LOBBY_STATUS_NOT_IN_LOBBY": "Poza poczekalnią",
+    "STEAM_LOBBY_STATUS_LAUNCHING_QUICKPLAY": "Wchodzenie do QuickPlay...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_SEARCHING_FOR_EXISTING_LOBBY": "Szukanie istniejącej poczekalni...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_BELOW_MINIMUM_PLAYERS": "{0}/{1} w poczekalni. Oczekiwanie na więcej graczy...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_ABOVE_MINIMUM_PLAYERS": "{0}/{1} w poczekalni. Start za: {2}",
+    "STEAM_LOBBY_STATUS_OUT_OF_QUICKPLAY": "Poza kolejką QuickPlay.",
+    "STEAM_LOBBY_STATUS_CONNECTING_TO_HOST": "Łączenie z hostem...",
+    "STEAM_LOBBY_STATUS_STARTING_SERVER": "Uruchamianie serwera...",
+    "STEAM_LOBBY_STATUS_GAME_STARTING": "Gra się rozpoczyna...",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Niezgodność wersji",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Nie udało się dołączyć do poczekalni. Host gry działa na wersji starszej lub nowszej niż Twoja.\nTwoja={0}\nHosta={1}"
+  }
+}

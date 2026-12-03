@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "STEAM_PROMOTE_OWNER_TOOLTIP_BODY": "Promover a Líder da Sala",
+    "STEAM_COPY_LOBBY": "Copiar Sala para a Área de Transferência",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Copia o ID da tua sala atual para a Área de Transferência.",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "ID da sala copiado para a área de transferência.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Entrar na Sala da Área de Transferência",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Entraste na sala com o ID.",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "ID de sala inválido.",
+    "STEAM_LOBBY_PUBLIC": "Pública",
+    "STEAM_LOBBY_PRIVATE": "Privada",
+    "STEAM_LOBBY_FRIENDSONLY": "Só Amigos",
+    "STEAM_LOBBY_INVISIBLE": "Invisível",
+    "STEAM_LOBBY_STATUS_NOT_IN_LOBBY": "Fora de uma sala",
+    "STEAM_LOBBY_STATUS_LAUNCHING_QUICKPLAY": "A entrar no Jogo Rápido...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_SEARCHING_FOR_EXISTING_LOBBY": "A procurar uma sala existente...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_BELOW_MINIMUM_PLAYERS": "{0}/{1} na sala. A aguardar mais jogadores...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_ABOVE_MINIMUM_PLAYERS": "{0}/{1} na sala. Início em: {2}",
+    "STEAM_LOBBY_STATUS_OUT_OF_QUICKPLAY": "Fora da fila do Jogo Rápido.",
+    "STEAM_LOBBY_STATUS_CONNECTING_TO_HOST": "A ligar ao anfitrião...",
+    "STEAM_LOBBY_STATUS_STARTING_SERVER": "A iniciar o servidor...",
+    "STEAM_LOBBY_STATUS_GAME_STARTING": "O jogo está a iniciar...",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Versões Incompatíveis",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Não foi possível entrar na sala. O anfitrião do jogo está a usar uma versão mais antiga ou mais recente do que a tua.\nTua={0}\nDeles={1}"
+  }
+}

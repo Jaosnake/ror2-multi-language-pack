@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Tautkan Akun Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Akun Epic Games Belum Tertaut",
+    "EOS_NOT_LINKED_MESSAGE": "Cross-play telah diaktifkan, tetapi kamu belum menautkan akun Epic Games ke akun Steam-mu. Tekan Coba Lagi untuk menautkan akun kembali, atau Batal untuk menonaktifkan cross-play dan keluar dari game.",
+    "EOS_RETRY_LOGIN": "Coba Lagi",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Batal",
+    "EOS_SERVER_BROWSER_INFO": "Hanya menampilkan lobi cross-play.",
+    "EOS_TOGGLE_POPUP_TITLE": "Perlu Mulai Ulang",
+    "EOS_TOGGLE_POPUP_MESSAGE": "Game perlu dimulai ulang agar perubahan cross-play berlaku. Tekan Sekarang untuk menutup game atau Nanti untuk lanjut bermain.",
+    "EOS_TOGGLE_CLOSE_NOW": "Sekarang",
+    "EOS_TOGGLE_CLOSE_LATER": "Nanti",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "PERINGATAN: Mengubah pengaturan ini mengharuskan game dimulai ulang.\n\nCross-play memungkinkan pengguna Steam bermain bersama pengguna Epic Games. Cross-play mengharuskan kamu menautkan akun Steam dengan akun Epic Games.\n\nSaat cross-play diaktifkan, kamu hanya akan melihat lobi dari pengguna Epic Games atau Steam yang mengaktifkan cross-play.\n\nSaat cross-play dinonaktifkan, kamu hanya akan melihat lobi dari pengguna Steam lain yang tidak mengaktifkan cross-play.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Tidak Bisa Bergabung ke Lobi",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Tidak dapat bergabung ke lobi Steam non-cross-play karena cross-play sedang aktif.  Opsi ini bisa diubah di menu pengaturan.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "Lobi yang ingin kamu masuki membutuhkan cross-play. Aktifkan cross-play di menu pengaturan untuk bergabung ke lobi (perlu mulai ulang)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Lobi yang ingin kamu masuki menonaktifkan cross-play. Nonaktifkan cross-play di menu pengaturan untuk bergabung ke lobi (perlu mulai ulang)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Buka Pengaturan",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Menautkan atau membuat Akun Epic Games memungkinkan kamu mengundang teman Epic Games Store-mu dan menerima undangan dari mereka.",
+    "OPTION_EOS_LINK_ACCOUNT": "Tautkan Akun Epic Games-mu"
+  }
+}

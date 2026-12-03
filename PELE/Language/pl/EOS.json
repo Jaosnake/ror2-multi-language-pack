@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Połącz konto Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Konto Epic Games nie jest połączone",
+    "EOS_NOT_LINKED_MESSAGE": "Gra międzyplatformowa została włączona, ale Twoje konto Steam nie jest połączone z kontem Epic Games. Naciśnij Ponów, aby ponownie połączyć konta, lub Anuluj, aby wyłączyć grę międzyplatformową i zamknąć grę.",
+    "EOS_RETRY_LOGIN": "Ponów",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Anuluj",
+    "EOS_SERVER_BROWSER_INFO": "Wyświetlane są tylko poczekalnie z grą międzyplatformową.",
+    "EOS_TOGGLE_POPUP_TITLE": "Wymagany restart",
+    "EOS_TOGGLE_POPUP_MESSAGE": "Aby zmiany w grze międzyplatformowej zaczęły działać, wymagany jest restart gry. Naciśnij Teraz, aby zamknąć grę, lub Później, aby grać dalej.",
+    "EOS_TOGGLE_CLOSE_NOW": "Teraz",
+    "EOS_TOGGLE_CLOSE_LATER": "Później",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "OSTRZEŻENIE: Zmiana tego ustawienia wymaga restartu gry.\n\nGra międzyplatformowa pozwala użytkownikom Steam grać z użytkownikami Epic Games. Wymaga to połączenia konta Steam z kontem Epic Games.\n\nPo włączeniu gry międzyplatformowej zobaczysz tylko poczekalnie użytkowników Epic Games lub Steam z włączoną grą międzyplatformową.\n\nPo wyłączeniu gry międzyplatformowej zobaczysz tylko poczekalnie innych użytkowników Steam, którzy jej nie włączyli.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Nie można dołączyć do poczekalni",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Nie można dołączyć do poczekalni Steam bez gry międzyplatformowej, ponieważ gra międzyplatformowa jest włączona.  Tę opcję można zmienić w menu ustawień.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "Poczekalnia, do której próbujesz dołączyć, wymaga gry międzyplatformowej. Włącz ją w menu ustawień, aby dołączyć (wymaga restartu)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Poczekalnia, do której próbujesz dołączyć, ma wyłączoną grę międzyplatformową. Wyłącz ją w menu ustawień, aby dołączyć (wymaga restartu)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Przejdź do ustawień",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Połączenie lub utworzenie konta Epic Games pozwala zapraszać znajomych ze sklepu Epic Games Store i otrzymywać od nich zaproszenia.",
+    "OPTION_EOS_LINK_ACCOUNT": "Połącz swoje konto Epic Games"
+  }
+}

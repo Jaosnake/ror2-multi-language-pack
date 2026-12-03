@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Výběr postavy",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Vyber Přeživšího",
+    "SURVIVOR_OVERVIEW": "Přehled",
+    "SURVIVOR_SKILLS": "Schopnosti",
+    "SURVIVOR_LOADOUT": "Výbava",
+    "CHARACTER_SELECT_READY": "Připraven",
+    "CHARACTER_SELECT_LOCKED_IN": "Potvrzeno",
+    "LOADOUT_SKILL_PRIMARY": "Primární",
+    "LOADOUT_SKILL_SECONDARY": "Sekundární",
+    "LOADOUT_SKILL_UTILITY": "Pomocná",
+    "LOADOUT_SKILL_SPECIAL": "Speciální",
+    "LOADOUT_SKILL_MISC": "Různé",
+    "LOADOUT_SKIN": "Vzhled",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Náhodně",
+    "RANDOM_VOTE_DESCRIPTION": "Hlasovat pro náhodné volby."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Chọn nhân vật",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Chọn một Người sống sót",
+    "SURVIVOR_OVERVIEW": "Tổng quan",
+    "SURVIVOR_SKILLS": "Kỹ năng",
+    "SURVIVOR_LOADOUT": "Trang bị",
+    "CHARACTER_SELECT_READY": "Sẵn sàng",
+    "CHARACTER_SELECT_LOCKED_IN": "Đã chốt",
+    "LOADOUT_SKILL_PRIMARY": "Chính",
+    "LOADOUT_SKILL_SECONDARY": "Phụ",
+    "LOADOUT_SKILL_UTILITY": "Tiện ích",
+    "LOADOUT_SKILL_SPECIAL": "Đặc biệt",
+    "LOADOUT_SKILL_MISC": "Khác",
+    "LOADOUT_SKIN": "Trang phục",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Ngẫu nhiên",
+    "RANDOM_VOTE_DESCRIPTION": "Bình chọn cho các lựa chọn ngẫu nhiên."
+  }
+}

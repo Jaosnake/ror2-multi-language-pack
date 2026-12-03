@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "STEAM_PROMOTE_OWNER_TOOLTIP_BODY": "Povýšit na vedoucího lobby",
+    "STEAM_COPY_LOBBY": "Zkopírovat lobby do schránky",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Zkopíruje ID tvého aktuálního lobby do schránky.",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "ID lobby zkopírováno do schránky.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Připojit se k lobby ze schránky",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Připojeno k lobby s daným ID.",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "Neplatné ID lobby.",
+    "STEAM_LOBBY_PUBLIC": "Veřejné",
+    "STEAM_LOBBY_PRIVATE": "Soukromé",
+    "STEAM_LOBBY_FRIENDSONLY": "Jen pro přátele",
+    "STEAM_LOBBY_INVISIBLE": "Neviditelné",
+    "STEAM_LOBBY_STATUS_NOT_IN_LOBBY": "Nejsi v lobby",
+    "STEAM_LOBBY_STATUS_LAUNCHING_QUICKPLAY": "Vstup do rychlé hry...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_SEARCHING_FOR_EXISTING_LOBBY": "Hledání existujícího lobby...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_BELOW_MINIMUM_PLAYERS": "{0}/{1} v lobby. Čeká se na další hráče...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_ABOVE_MINIMUM_PLAYERS": "{0}/{1} v lobby. Spuštění za: {2}",
+    "STEAM_LOBBY_STATUS_OUT_OF_QUICKPLAY": "Nejsi ve frontě rychlé hry.",
+    "STEAM_LOBBY_STATUS_CONNECTING_TO_HOST": "Připojování k hostiteli...",
+    "STEAM_LOBBY_STATUS_STARTING_SERVER": "Spouštění serveru...",
+    "STEAM_LOBBY_STATUS_GAME_STARTING": "Hra se spouští...",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Neshoda verzí",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Nepodařilo se připojit k lobby. Hostitel hry používá verzi, která je starší nebo novější než tvoje.\nTvoje={0}\nJejich={1}"
+  }
+}

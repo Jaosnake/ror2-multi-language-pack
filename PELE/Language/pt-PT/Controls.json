@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Mover na horizontal",
+    "ACTION_MOVE_VERTICAL": "Mover na vertical",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Apontar na horizontal",
+    "ACTION_AIM_VERTICAL_MOUSE": "Apontar na vertical",
+    "ACTION_AIM_HORIZONTAL_STICK": "Apontar na horizontal",
+    "ACTION_AIM_VERTICAL_STICK": "Apontar na vertical",
+    "ACTION_JUMP": "Saltar",
+    "ACTION_SPRINT": "Alternar corrida",
+    "ACTION_INTERACT": "Interagir",
+    "ACTION_EQUIPMENT": "Ativar equipamento",
+    "ACTION_PRIMARY_SKILL": "Habilidade primária",
+    "ACTION_SECONDARY_SKILL": "Habilidade secundária",
+    "ACTION_UTILITY_SKILL": "Habilidade utilitária",
+    "ACTION_SPECIAL_SKILL": "Habilidade especial",
+    "ACTION_INFO": "Ecrã de informação",
+    "ACTION_PING": "Ping",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Avançar",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Recuar",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Mover para a direita",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Mover para a esquerda",
+    "INPUT_KEYBOARD_UNBOUND": "[SEM ATRIBUIÇÃO TECLADO/RATO]",
+    "INPUT_GAMEPAD_UNBOUND": "[SEM ATRIBUIÇÃO]"
+  }
+}

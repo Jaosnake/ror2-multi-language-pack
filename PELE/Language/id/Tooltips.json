@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "Kesulitan <i>SELALU</i> meningkat seiring waktu - mainlah dengan cepat!",
+    "TOOLTIP_EQUIPMENT": "<color=orange>Perlengkapan</color> adalah item aktif yang kuat.",
+    "TOOLTIP_SPRINT": "Berlarilah untuk menjelajahi peta!",
+    "TOOLTIP_WIP_CONTENT_NAME": "Dalam Pengerjaan",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Konten ini masih dalam pengembangan. Kembali lagi nanti ya!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Entri Buku Catatan Terbuka",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Entri ini sekarang akan muncul di Buku Catatan.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Item Terbuka",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Item ini sekarang akan muncul secara acak dalam permainan.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Perlengkapan Terbuka",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Perlengkapan ini sekarang akan muncul secara acak dalam permainan.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Survivor Terbuka",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Survivor ini sekarang tersedia.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Artefak Terbuka",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Artefak ini sekarang tersedia.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Terbuka",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Konten ini sekarang tersedia."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ECLIPSE_GAMEMODE_NAME": "Eclipse",
+    "ECLIPSE_GAMEMODE_DESCRIPTION": "<style=cIsUtility>Eclipse</style> adalah mode permainan yang menambahkan pengubah tantangan bertumpuk pada run-mu.\n\nSetiap kali kamu <style=cIsUtility>menamatkan permainan</style>, level Eclipse-mu <style=cIsUtility>naik secara permanen</style> untuk Survivor itu, hingga maksimum <style=cIsUtility>8</style> kali.",
+    "ECLIPSE_GAMEMODE_START": "Mulai Eclipse",
+    "ECLIPSE_1_NAME": "Eclipse (1)",
+    "ECLIPSE_2_NAME": "Eclipse (2)",
+    "ECLIPSE_3_NAME": "Eclipse (3)",
+    "ECLIPSE_4_NAME": "Eclipse (4)",
+    "ECLIPSE_5_NAME": "Eclipse (5)",
+    "ECLIPSE_6_NAME": "Eclipse (6)",
+    "ECLIPSE_7_NAME": "Eclipse (7)",
+    "ECLIPSE_8_NAME": "Eclipse (8)",
+    "ECLIPSE_1_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_2_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_3_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style></style>",
+    "ECLIPSE_4_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style>\n<mspace=0.5em>(4)</mspace> Kecepatan Musuh: <style=cIsHealth>+40%</style></style>",
+    "ECLIPSE_5_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style>\n<mspace=0.5em>(4)</mspace> Kecepatan Musuh: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Pemulihan Sekutu: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_6_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style>\n<mspace=0.5em>(4)</mspace> Kecepatan Musuh: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Pemulihan Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(6)</mspace> Emas dari Musuh: <style=cIsHealth>-20%</style></style>",
+    "ECLIPSE_7_DESCRIPTION": "Dimulai dari tingkat kesulitan dasar Monsoon.<style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style>\n<mspace=0.5em>(4)</mspace> Kecepatan Musuh: <style=cIsHealth>+40%</style>\n<mspace=0.5em>(5)</mspace> Pemulihan Sekutu: <style=cIsHealth>-50%</style>\n<mspace=0.5em>(6)</mspace> Emas dari Musuh: <style=cIsHealth>-20%</style>\n<mspace=0.5em>(7)</mspace> Cooldown Musuh: <style=cIsHealth>-50%</style></style>",
+    "ECLIPSE_8_DESCRIPTION": "\"Kalian hanya bisa bersorak di bawah cahaya... karena aku mengizinkannya.\" \n\nDimulai dari tingkat kesulitan dasar Monsoon. <style=cSub>\n\n<mspace=0.5em>(1)</mspace> Nyawa Awal Sekutu: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(2)</mspace> Radius Teleporter: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(3)</mspace> Damage Jatuh Sekutu: <style=cIsHealth>+100% dan mematikan</style> \n<mspace=0.5em>(4)</mspace> Kecepatan Musuh: <style=cIsHealth>+40%</style> \n<mspace=0.5em>(5)</mspace> Pemulihan Sekutu: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(6)</mspace> Emas dari Musuh: <style=cIsHealth>-20%</style> \n<mspace=0.5em>(7)</mspace> Cooldown Musuh: <style=cIsHealth>-50%</style> \n<mspace=0.5em>(8)</mspace> Sekutu menerima <style=cIsHealth>damage permanen</style></style>"
+  }
+}

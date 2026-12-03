@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "DISCORD_RICHPRESENCE_STATE_IN_SINGLEPLAYER_GAME": "Um jogador",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_GAME": "A jogar em grupo",
+    "DISCORD_RICHPRESENCE_STATE_IN_SERVER_GAME": "A jogar num servidor",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_MENU": "A criar um grupo"
+  }
+}

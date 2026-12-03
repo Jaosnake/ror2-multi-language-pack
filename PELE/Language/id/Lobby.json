@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "LOBBY_DEFAULT_NAME_FORMAT": "Lobi milik {0}",
+    "LOBBY_CONTROL_PANEL_NAME": "Lobi",
+    "LOBBY_CONTROL_PANEL_LEAVE": "Tinggalkan Lobi",
+    "LOBBY_CONTROL_PANEL_CREATE": "Buat Lobi"
+  }
+}

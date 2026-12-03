@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Venenoso</style><style=cSub>Causa dano igual a <style=cIsDamage>10%</style> da vida máxima ao longo de 10s. <i>O veneno não pode matar inimigos.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regenerativo</style><style=cSub>Cura <style=cIsHealing>5%</style> da tua vida máxima ao longo de 0.5s.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Ágil</style><style=cSub>A habilidade pode ser usada enquanto corres.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% HP</style><style=cSub>A habilidade custa <style=cIsHealth>X% da tua vida atual</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Estrondo Sónico</style><style=cSub><style=cIsUtility>Empurra</style> todos os inimigos atingidos. <style=cIsUtility>Empurra-te para trás</style> se estiveres no ar.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Enfraquecer</style><style=cSub>Reduz a velocidade de movimento e o dano em <style=cIsDamage>40%</style>. Reduz a armadura em <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Pesado</style><style=cSub>A habilidade causa mais dano quanto mais depressa te moveres.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Congelante</style><style=cSub>Congela os inimigos no lugar. Os inimigos congelados são <style=cIsHealth>mortos instantaneamente</style> se tiverem menos de <style=cIsHealth>30%</style> de vida.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Atordoante</style><style=cSub>Interrompe os inimigos e atordoa-os brevemente.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Expor</style><style=cSub>Atingir inimigos Expostos reduz o tempo de recarga de todas as habilidades em <style=cIsUtility>1.0s</style> e causa <style=cIsDamage>+350% de dano</style> adicional.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Chocante</style><style=cSub>Interrompe os inimigos e atordoa-os. O atordoamento é removido se o alvo sofrer mais de <style=cIsHealth>10%</style> da sua vida máxima em dano.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Carrasco</style><style=cSub>Causa até <style=cIsDamage>3x</style> de dano contra inimigos com pouca vida.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Hemorragia</style><style=cSub>Causa <style=cIsDamage>2000%</style> de dano base ao longo de 15s. <i>A Hemorragia pode acumular.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Incendiar</style><style=cSub>Causa um dano total adicional de <style=cIsDamage>+50%</style> ao longo do tempo.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Ponto Fraco</style><style=cSub>Partes dos inimigos são identificadas como contendo <style=cIsDamage>Pontos Fracos</style>. Acertar num <style=cIsDamage>Ponto Fraco</style> garante um <style=cIsDamage>Golpe crítico</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Recarga Ativa</style><style=cSub>Recarrega a tua railgun depois de disparar. Uma <style=cIsDamage>recarga perfeita</style> causa <style=cIsDamage>+500% de dano base</style> adicional no teu próximo disparo.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Corrupção</style><style=cSub>Ganha Corrupção ao receber dano, ao causar Golpes críticos ou ao possuir Itens do Vazio. Reduz a Corrupção ao curares.</style>"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Criar Jogo Multijogador",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Definições do Jogo",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Nome do Jogo",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "O nome do teu jogo.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Servidor de Escuta de {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Modo de Jogo",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "O modo de jogo que queres jogar.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Palavra-passe",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Uma palavra-passe opcional para o teu jogo. Os jogadores sem a palavra-passe não poderão entrar no teu jogo.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Máx. de Jogadores",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "O número máximo de jogadores permitidos no teu jogo.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 foi concebido para um máximo de 4 jogadores. O desempenho, a largura de banda, a estabilidade e o equilíbrio do jogo podem ser afetados negativamente.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Etiquetas Personalizadas",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Etiquetas opcionais para o teu jogo. Os jogadores podem filtrar a tua sala por etiquetas.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Permitir Votação de Regras",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Se os jogadores podem ou não votar na Dificuldade, nos Artefactos e mais durante a seleção de personagem.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Permitir Pausa em Multijogador",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Se os jogadores podem ou não pausar o jogo para si próprios e para os outros jogadores da sala.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Visibilidade da Sala",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Se o jogo é Público, Privado ou Só para Amigos.\n\nTem de estar Público para ser mostrado a outros utilizadores.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Visível para o Servidor Principal",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Se o jogo é ou não visível para outros jogadores no Navegador de Servidores.",
+    "HOSTGAMEPANEL_HOST": "Iniciar Jogo"
+  }
+}

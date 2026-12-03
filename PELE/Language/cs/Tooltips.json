@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "Obtížnost <i>VŽDY</i> roste s časem - hraj rychle!",
+    "TOOLTIP_EQUIPMENT": "<color=orange>Vybavení</color> jsou silné aktivovatelné předměty.",
+    "TOOLTIP_SPRINT": "Sprintuj, ať se po mapě dostaneš rychleji!",
+    "TOOLTIP_WIP_CONTENT_NAME": "Ve výstavbě",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Tento obsah je stále ve vývoji. Brzy se vrať!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Odemčen záznam v Deníku",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Tento záznam se nyní zobrazí v Deníku.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Odemčen předmět",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Tento předmět se nyní bude náhodně objevovat ve hrách.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Odemčeno vybavení",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Toto vybavení se nyní bude náhodně objevovat ve hrách.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Odemčen Přeživší",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Tento Přeživší je nyní dostupný.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Odemčen Artefakt",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Tento Artefakt je nyní dostupný.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Odemčeno",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Tento obsah je nyní dostupný."
+  }
+}

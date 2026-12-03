@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Δηλητηριώδες</style><style=cSub>Προκαλεί ζημιά ίση με το <style=cIsDamage>10%</style> της μέγιστης υγείας τους σε διάστημα 10 δευτ. <i>Το δηλητήριο δεν μπορεί να σκοτώσει εχθρούς.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Αναγεννητικό</style><style=cSub>Θεραπεύει το <style=cIsHealing>5%</style> της μέγιστης υγείας σας σε διάστημα 0,5 δευτ.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Ευέλικτο</style><style=cSub>Η ικανότητα μπορεί να χρησιμοποιηθεί ενώ τρέχετε.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% Υγεία</style><style=cSub>Η ικανότητα κοστίζει <style=cIsHealth>X% της τρέχουσας υγείας σας</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Ηχητική Έκρηξη</style><style=cSub><style=cIsUtility>Απωθεί</style> όλους τους εχθρούς που χτυπιούνται. <style=cIsUtility>Σας ωθεί προς τα πίσω</style> αν βρίσκεστε στον αέρα.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Εξασθένηση</style><style=cSub>Μειώνει την ταχύτητα κίνησης και τη ζημιά κατά <style=cIsDamage>40%</style>. Μειώνει τη θωράκιση κατά <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Βαρύ</style><style=cSub>Η ικανότητα προκαλεί περισσότερη ζημιά όσο πιο γρήγορα κινείστε.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Πάγωμα</style><style=cSub>Παγώνει τους εχθρούς επί τόπου. Οι παγωμένοι εχθροί <style=cIsHealth>σκοτώνονται ακαριαία</style> αν η υγεία τους πέσει κάτω από <style=cIsHealth>30%</style>.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Αναισθητοποίηση</style><style=cSub>Διακόπτει τους εχθρούς και τους ζαλίζει για λίγο.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Έκθεση</style><style=cSub>Το χτύπημα Εκτεθειμένων εχθρών μειώνει όλους τους χρόνους επαναφόρτισης ικανοτήτων κατά <style=cIsUtility>1,0 δευτ.</style> και προκαλεί επιπλέον <style=cIsDamage>+350% ζημιά</style>.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Ηλεκτροπληξία</style><style=cSub>Διακόπτει τους εχθρούς και τους αναισθητοποιεί. Η αναισθητοποίηση αφαιρείται αν ο στόχος δεχτεί ζημιά μεγαλύτερη από το <style=cIsHealth>10%</style> της μέγιστης υγείας του.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Φονικό</style><style=cSub>Προκαλεί έως και <style=cIsDamage>3x</style> ζημιά σε εχθρούς με χαμηλή υγεία.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Σοβαρή Αιμορραγία</style><style=cSub>Προκαλεί <style=cIsDamage>2000%</style> βασική ζημιά σε διάστημα 15 δευτ. <i>Η Σοβαρή Αιμορραγία μπορεί να συσσωρευτεί.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Ανάφλεξη</style><style=cSub>Προκαλεί επιπλέον <style=cIsDamage>+50%</style> συνολική ζημιά με την πάροδο του χρόνου.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Αδύναμο Σημείο</style><style=cSub>Τμήματα των εχθρών εντοπίζονται ως <style=cIsDamage>Αδύναμα Σημεία</style>. Το χτύπημα ενός <style=cIsDamage>Αδύναμου Σημείου</style> εγγυάται <style=cIsDamage>Κρίσιμο χτύπημα</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Ενεργή Επαναγέμιση</style><style=cSub>Επαναγεμίστε το ηλεκτρομαγνητικό σας όπλο μετά τη βολή. Μια <style=cIsDamage>τέλεια επαναγέμιση</style> προκαλεί επιπλέον <style=cIsDamage>+500% βασική ζημιά</style> στην επόμενη βολή σας.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Διαφθορά</style><style=cSub>Αποκτήστε Διαφθορά δεχόμενοι ζημιά, προκαλώντας Κρίσιμα χτυπήματα ή κρατώντας Αντικείμενα του Κενού. Μειώστε τη Διαφθορά με θεραπεία.</style>"
+  }
+}

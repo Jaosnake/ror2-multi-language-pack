@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Associar conta Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Conta Epic Games não associada",
+    "EOS_NOT_LINKED_MESSAGE": "O jogo cruzado entre plataformas foi ativado, mas não tens uma conta Epic Games associada à tua conta Steam. Prime Tentar novamente para associar as contas outra vez, ou Cancelar para desativar o jogo cruzado e sair do jogo.",
+    "EOS_RETRY_LOGIN": "Tentar novamente",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Cancelar",
+    "EOS_SERVER_BROWSER_INFO": "A mostrar apenas salas com jogo cruzado.",
+    "EOS_TOGGLE_POPUP_TITLE": "Reinício necessário",
+    "EOS_TOGGLE_POPUP_MESSAGE": "É necessário reiniciar o jogo para que as alterações ao jogo cruzado tenham efeito. Prime Agora para fechar o jogo ou Mais tarde para continuar a jogar.",
+    "EOS_TOGGLE_CLOSE_NOW": "Agora",
+    "EOS_TOGGLE_CLOSE_LATER": "Mais tarde",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "AVISO: Alterar esta definição exige o reinício do jogo.\n\nO jogo cruzado permite que utilizadores da Steam joguem com utilizadores da Epic Games. O jogo cruzado exige que associes a tua conta Steam a uma conta Epic Games.\n\nCom o jogo cruzado ativado, só verás salas de utilizadores da Epic Games ou da Steam que tenham o jogo cruzado ativado.\n\nCom o jogo cruzado desativado, só verás salas de outros utilizadores da Steam que não tenham ativado o jogo cruzado.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Não é possível entrar na sala",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Não é possível entrar numa sala Steam sem jogo cruzado porque o jogo cruzado está ativado.  Esta opção pode ser alterada no menu de definições.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "A sala em que tentas entrar exige jogo cruzado. Ativa o jogo cruzado no menu de definições para entrares na sala (requer reinício)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "A sala em que tentas entrar tem o jogo cruzado desativado. Desativa o jogo cruzado no menu de definições para entrares na sala (requer reinício)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Ir para as Definições",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Associar ou criar uma conta Epic Games permite-te convidar os teus amigos da Epic Games Store e receber convites deles.",
+    "OPTION_EOS_LINK_ACCOUNT": "Associa a tua conta Epic Games"
+  }
+}

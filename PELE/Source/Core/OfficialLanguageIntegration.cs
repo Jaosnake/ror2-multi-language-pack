@@ -17,6 +17,10 @@ public static partial class LanguageAPI
     private static object _peleJsonOverlay;
     private static Dictionary<string, Dictionary<string, string>> _officialTokens;
     private static Dictionary<string, Dictionary<string, string>> _officialOverlays;
+    // Tokens loaded from PELE/Language, by language folder. Used to tell P.E.L.E. text apart from other overlays.
+    private static Dictionary<string, Dictionary<string, string>> _peleOwnTokens =
+        new(StringComparer.OrdinalIgnoreCase);
+    internal static long PackOverrideHits => JaosnakeTextsServed;
 
     internal static void SetHooks()
     {
@@ -62,6 +66,7 @@ public static partial class LanguageAPI
         var replacement = _addOfficialOverlay.Invoke(null, new object[] { tokens });
         RemovePeleJsonOverlay();
         _peleJsonOverlay = replacement;
+        _peleOwnTokens = tokens;
     }
 
     private static void RemovePeleJsonOverlay()
@@ -94,6 +99,13 @@ public static partial class LanguageAPI
 
     private static bool ResolvePeleToken(Language __1, string __2, ref string __result)
     {
+        // Jaosnake translation packs always win (English and the generic fallback are not indexed).
+        if (LanguagePlugin.PackPriority && TryGetJaosnakeText(__1.name, __2, out var ours))
+        {
+            System.Threading.Interlocked.Increment(ref _jaosnakeHits);
+            __result = ours;
+            return false;
+        }
         if (!TryResolvePeleToken(__1.name, __2, out var value)) return true;
         __result = value;
         return false;
@@ -108,7 +120,9 @@ public static partial class LanguageAPI
 
     private static bool TryResolvePeleToken(string language, string token, out string value)
     {
-        if (TryGetToken(OverlayLanguage, language, token, out value)) return true;
+        value = null;
+        if (LanguagePlugin.PackPriority && TryGetJaosnakeText(language, token, out value)) return true;
+        value = null;
         var alias = PelePaths.LanguageAlias(language);
         if (alias != null && TryGetOfficialAlias(_officialOverlays, language, alias, token, out value))
             return true;

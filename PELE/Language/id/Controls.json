@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Gerak Horizontal",
+    "ACTION_MOVE_VERTICAL": "Gerak Vertikal",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Bidik Horizontal",
+    "ACTION_AIM_VERTICAL_MOUSE": "Bidik Vertikal",
+    "ACTION_AIM_HORIZONTAL_STICK": "Bidik Horizontal",
+    "ACTION_AIM_VERTICAL_STICK": "Bidik Vertikal",
+    "ACTION_JUMP": "Lompat",
+    "ACTION_SPRINT": "Alihkan Lari",
+    "ACTION_INTERACT": "Interaksi",
+    "ACTION_EQUIPMENT": "Aktifkan Perlengkapan",
+    "ACTION_PRIMARY_SKILL": "Skill Utama",
+    "ACTION_SECONDARY_SKILL": "Skill Sekunder",
+    "ACTION_UTILITY_SKILL": "Skill Utilitas",
+    "ACTION_SPECIAL_SKILL": "Skill Spesial",
+    "ACTION_INFO": "Layar Info",
+    "ACTION_PING": "Ping",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Maju",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Mundur",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Ke Kanan",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Ke Kiri",
+    "INPUT_KEYBOARD_UNBOUND": "[TANPA KEYBOARD/MOUSE]",
+    "INPUT_GAMEPAD_UNBOUND": "[BELUM DIATUR]"
+  }
+}

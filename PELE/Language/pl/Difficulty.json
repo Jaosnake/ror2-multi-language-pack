@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Bardzo łatwy",
+    "DIFFICULTY_BAR_1": "Łatwy",
+    "DIFFICULTY_BAR_2": "Średni",
+    "DIFFICULTY_BAR_3": "Trudny",
+    "DIFFICULTY_BAR_4": "Bardzo trudny",
+    "DIFFICULTY_BAR_5": "Szalony",
+    "DIFFICULTY_BAR_6": "Niemożliwy",
+    "DIFFICULTY_BAR_7": "WIDZĘ CIĘ",
+    "DIFFICULTY_BAR_8": "IDĘ PO CIEBIE",
+    "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Etap</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Poz.</style> {0}"
+  }
+}

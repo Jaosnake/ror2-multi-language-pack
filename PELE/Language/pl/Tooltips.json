@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "TOOLTIP_TIME_DIFFICULTY": "Trudność <i>ZAWSZE</i> rośnie z czasem - graj szybko!",
+    "TOOLTIP_EQUIPMENT": "<color=orange>Ekwipunek</color> to potężne, aktywowane przedmioty.",
+    "TOOLTIP_SPRINT": "Biegnij sprintem, by szybciej poruszać się po mapie!",
+    "TOOLTIP_WIP_CONTENT_NAME": "W budowie",
+    "TOOLTIP_WIP_CONTENT_DESCRIPTION": "Ta zawartość jest jeszcze w trakcie tworzenia. Wróć wkrótce!",
+    "TOOLTIP_UNLOCK_LOG_NAME": "Odblokowano wpis w Dzienniku",
+    "TOOLTIP_UNLOCK_LOG_DESCRIPTION": "Ten wpis pojawi się teraz w Dzienniku.",
+    "TOOLTIP_UNLOCK_ITEM_NAME": "Odblokowano przedmiot",
+    "TOOLTIP_UNLOCK_ITEM_DESCRIPTION": "Ten przedmiot będzie się teraz losowo pojawiał w rozgrywkach.",
+    "TOOLTIP_UNLOCK_EQUIPMENT_NAME": "Odblokowano ekwipunek",
+    "TOOLTIP_UNLOCK_EQUIPMENT_DESCRIPTION": "Ten ekwipunek będzie się teraz losowo pojawiał w rozgrywkach.",
+    "TOOLTIP_UNLOCK_SURVIVOR_NAME": "Odblokowano Ocalałego",
+    "TOOLTIP_UNLOCK_SURVIVOR_DESCRIPTION": "Ten Ocalały jest już dostępny.",
+    "TOOLTIP_UNLOCK_ARTIFACT_NAME": "Odblokowano Artefakt",
+    "TOOLTIP_UNLOCK_ARTIFACT_DESCRIPTION": "Ten Artefakt jest już dostępny.",
+    "TOOLTIP_UNLOCK_GENERIC_NAME": "Odblokowano",
+    "TOOLTIP_UNLOCK_GENERIC_DESCRIPTION": "Ta zawartość jest już dostępna."
+  }
+}

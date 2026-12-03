@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Beracun</style><style=cSub>Memberikan damage sebesar <style=cIsDamage>10%</style> dari nyawa maksimum mereka selama 10s. <i>Racun tidak bisa membunuh musuh.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regeneratif</style><style=cSub>Memulihkan <style=cIsHealing>5%</style> nyawa maksimummu selama 0,5s.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Gesit</style><style=cSub>Skill ini bisa digunakan saat berlari.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% HP</style><style=cSub>Skill ini memakan <style=cIsHealth>X% dari nyawamu saat ini</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Sonic Boom</style><style=cSub><style=cIsUtility>Mendorong</style> menjauh semua musuh yang terkena. <style=cIsUtility>Mendorongmu ke belakang</style> jika kamu sedang di udara.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Melemahkan</style><style=cSub>Mengurangi kecepatan gerak dan damage sebesar <style=cIsDamage>40%</style>. Mengurangi armor sebesar <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Berat</style><style=cSub>Skill ini memberikan lebih banyak damage semakin cepat kamu bergerak.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Membekukan</style><style=cSub>Membekukan musuh di tempat. Musuh yang membeku <style=cIsHealth>langsung terbunuh</style> jika nyawanya di bawah <style=cIsHealth>30%</style>.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Memingsankan</style><style=cSub>Menginterupsi musuh dan memingsankannya sesaat.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Ekspos</style><style=cSub>Mengenai musuh yang Terekspos mengurangi semua cooldown skill sebesar <style=cIsUtility>1,0s</style> dan memberikan tambahan <style=cIsDamage>+350% damage</style>.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Mengejutkan</style><style=cSub>Menginterupsi musuh dan memingsankannya. Efek pingsan hilang jika target menerima damage lebih dari <style=cIsHealth>10%</style> nyawa maksimumnya.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Slayer</style><style=cSub>Memberikan hingga <style=cIsDamage>3x</style> damage terhadap musuh bernyawa rendah.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Hemoragi</style><style=cSub>Memberikan <style=cIsDamage>2000%</style> damage dasar selama 15s. <i>Hemoragi dapat menumpuk.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Membakar</style><style=cSub>Memberikan tambahan <style=cIsDamage>+50%</style> total damage seiring waktu.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Titik Lemah</style><style=cSub>Bagian tubuh musuh tertentu ditandai sebagai <style=cIsDamage>Titik Lemah</style>. Mengenai <style=cIsDamage>Titik Lemah</style> dijamin menghasilkan <style=cIsDamage>Serangan Kritis</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Reload Aktif</style><style=cSub>Isi ulang railgun-mu setelah menembak. <style=cIsDamage>Reload sempurna</style> memberikan tambahan <style=cIsDamage>+500% damage dasar</style> pada tembakan berikutnya.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Korupsi</style><style=cSub>Dapatkan Korupsi dengan menerima damage, melakukan Serangan Kritis, atau memegang Item Void. Kurangi Korupsi dengan memulihkan nyawa.</style>"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Rất dễ",
+    "DIFFICULTY_BAR_1": "Dễ",
+    "DIFFICULTY_BAR_2": "Trung bình",
+    "DIFFICULTY_BAR_3": "Khó",
+    "DIFFICULTY_BAR_4": "Rất khó",
+    "DIFFICULTY_BAR_5": "Điên cuồng",
+    "DIFFICULTY_BAR_6": "Bất khả thi",
+    "DIFFICULTY_BAR_7": "TA THẤY NGƯƠI RỒI",
+    "DIFFICULTY_BAR_8": "TA ĐANG ĐẾN TÌM NGƯƠI",
+    "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Màn</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Cấp</style> {0}"
+  }
+}

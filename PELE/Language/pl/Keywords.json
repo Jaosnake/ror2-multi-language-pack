@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Trujące</style><style=cSub>Zadaje obrażenia równe <style=cIsDamage>10%</style> maks. zdrowia celu w ciągu 10s. <i>Trucizna nie może zabić przeciwników.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regenerujące</style><style=cSub>Leczy <style=cIsHealing>5%</style> twojego maks. zdrowia w ciągu 0,5s.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Zwinne</style><style=cSub>Umiejętności można używać podczas sprintu.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% HP</style><style=cSub>Umiejętność kosztuje <style=cIsHealth>X% twojego aktualnego zdrowia</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Huk dźwiękowy</style><style=cSub><style=cIsUtility>Odpycha</style> wszystkich trafionych przeciwników. <style=cIsUtility>Odpycha cię do tyłu</style>, jeśli jesteś w powietrzu.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Osłabienie</style><style=cSub>Zmniejsza szybkość ruchu i obrażenia o <style=cIsDamage>40%</style>. Zmniejsza pancerz o <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Ciężkie</style><style=cSub>Umiejętność zadaje tym więcej obrażeń, im szybciej się poruszasz.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Zamrażające</style><style=cSub>Zamraża przeciwników w miejscu. Zamrożeni przeciwnicy są <style=cIsHealth>natychmiast zabijani</style>, jeśli mają poniżej <style=cIsHealth>30%</style> zdrowia.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Ogłuszające</style><style=cSub>Przerywa działania przeciwników i na krótko ich ogłusza.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Odsłonięcie</style><style=cSub>Trafienie odsłoniętych przeciwników skraca czas odnowienia wszystkich umiejętności o <style=cIsUtility>1,0s</style> i zadaje dodatkowe <style=cIsDamage>+350% obrażeń</style>.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Porażające</style><style=cSub>Przerywa działania przeciwników i ich ogłusza. Ogłuszenie znika, jeśli cel otrzyma obrażenia większe niż <style=cIsHealth>10%</style> swojego maks. zdrowia.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Pogromca</style><style=cSub>Zadaje do <style=cIsDamage>3x</style> obrażeń przeciwnikom z niskim zdrowiem.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Krwotok</style><style=cSub>Zadaje <style=cIsDamage>2000%</style> podstawowych obrażeń w ciągu 15 s. <i>Krwotok może się kumulować.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Zapłon</style><style=cSub>Zadaje dodatkowe <style=cIsDamage>+50%</style> łącznych obrażeń w czasie.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Słaby punkt</style><style=cSub>Części ciała wrogów mogą zawierać <style=cIsDamage>Słabe punkty</style>. Trafienie w <style=cIsDamage>Słaby punkt</style> gwarantuje <style=cIsDamage>Trafienie krytyczne</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Aktywne przeładowanie</style><style=cSub>Przeładuj railgun po strzale. <style=cIsDamage>Idealne przeładowanie</style> zadaje dodatkowe <style=cIsDamage>+500% podstawowych obrażeń</style> przy następnym strzale.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Skażenie</style><style=cSub>Zyskujesz Skażenie, otrzymując obrażenia, zadając Trafienia krytyczne lub posiadając przedmioty Pustki. Leczenie zmniejsza Skażenie.</style>"
+  }
+}

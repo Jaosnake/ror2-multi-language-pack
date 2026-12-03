@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ARTIFACT_DEVOTION_NAME": "Artefacto da Devoção",
+    "ARTIFACT_DEVOTION_DESCRIPTION": "Substitui drones avariados por Ovos de Lemuriano. Oferece um item para ganhar seguidores.",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_NAME": "Provação da Devoção",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_DESCRIPTION": "Conclui a Provação da Devoção.",
+    "ARTIFACT_DELUSION_NAME": "Artefacto da Ilusão",
+    "ARTIFACT_DELUSION_DESCRIPTION": "Arrisca os teus itens após concluir o evento do teletransportador num teste de memória para ganhar mais itens.",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_NAME": "Provação da Ilusão",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_DESCRIPTION": "Conclui a Provação da Ilusão.",
+    "MAP_LAKES_TITLE": "Quedas Verdejantes",
+    "MAP_LAKES_SUBTITLE": "Marco Zero",
+    "MAP_LAKES_LORE": "<style=cMono>\nBem-vindo ao DataScraper (v3.5.16 – ramo beta)\n$ A extrair memória... concluído.\n$ A resolver... concluído.\n$ A pesquisar dados relevantes... concluído.\nConcluído!\nA apresentar transcrições de áudio locais...\n</style>\n\nDia 02\nO Garret praguejou o dia todo por termos perdido a nossa nave, o nosso rumo, a nossa carga. Pelo que ouvi sobre este planeta, podia ter sido pior. Sobrevivemos à base de plantas que o nosso xenobiólogo teria adorado estudar. Algum tipo de sinal da Alta Corte está a vigiar este buraco infernal. Parece exagero, mas espero que olhem para cá e estejam generosos.\nPor tentativa e erro, descobrimos a planta mais comestível - são nojentas cruas, mas depois de seladas são toleráveis, e o seu cheiro - um cheiro tão doce e poderoso que satura os nossos filtros. Lembra morangos. Aquecidos ao sol.\nPelo menos estamos vivos.\n\nDia 03\nA minha boca sabe a amargo a não ser que esteja a comer. O Garret diz o mesmo, a sua paranoia cresce todos os dias. Jura que vê a seiva estremecer e saltar sempre que abrimos estas plantas a golpes.\n\nDia 07\nPara ser sincero, estou a começar a preocupar-me.\nMais exausto a cada dia.\nTerríveis dores de estômago à noite.\nÉ claro que suspeitamos da comida, mas que outra escolha temos?\nA minha pele tem um tom alaranjado... talvez seja da minha visão.\nTudo o que cheiro ultimamente é a doçura da seiva.\nRezo para não estar a ficar doente.\nOdiaria que o Garret tivesse razão sobre alguma coisa.\n\nDia 08\nEstamos vivos.\nEstou cheio de esperança.\nUma batedora da Alta Corte... ou terá dito buscadora? Seja o que for, encontrou o nosso acampamento. Um pouco áspera q.b., mas deu-nos comida. Saboreei cada dentada. Disse que não é seguro viajar à noite e que nos tirará deste sarilho de manhã.\nPor baixo da terra.\nCom comida a sério para comer.\n\nKelvin desliga.",
+    "LEMURIAN_EGG_NAME": "Ovo de Lemuriano",
+    "LEMURIAN_EGG_CONTEXT": "Oferecer Item",
+    "LEMURIAN_EGG_POPUP_TEXT": "<b>Ovo de Lemuriano</b>\n<i><style=cSub><size=75%>Ganha um seguidor ao oferecer um item!</size></style></i>",
+    "DELUSION_MEMORYGAME_PROMPT": "Recorda com Sabedoria",
+    "DELUSION_MEMORYGAME_HEADER": "Recorda com Sabedoria",
+    "UNLOCKABLE_LOG_STAGES_LAKES": "Registo de Ambiente: Quedas Verdejantes",
+    "BAZAAR_SEER_LAKES": "<style=cWorldEvent>Sonhas com frutos doces e promessas amargas.</style>",
+    "MERC_SKIN_ALT3_NAME": "O Prisioneiro"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "DISCORD_RICHPRESENCE_STATE_IN_SINGLEPLAYER_GAME": "Chơi đơn",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_GAME": "Đang chơi theo nhóm",
+    "DISCORD_RICHPRESENCE_STATE_IN_SERVER_GAME": "Đang chơi trên máy chủ",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_MENU": "Đang tạo nhóm"
+  }
+}

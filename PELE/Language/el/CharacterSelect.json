@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Επιλογή Χαρακτήρα",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Επιλέξτε Επιζώντα",
+    "SURVIVOR_OVERVIEW": "Επισκόπηση",
+    "SURVIVOR_SKILLS": "Ικανότητες",
+    "SURVIVOR_LOADOUT": "Εξοπλισμός",
+    "CHARACTER_SELECT_READY": "Έτοιμος",
+    "CHARACTER_SELECT_LOCKED_IN": "Κλειδωμένο",
+    "LOADOUT_SKILL_PRIMARY": "Κύρια",
+    "LOADOUT_SKILL_SECONDARY": "Δευτερεύουσα",
+    "LOADOUT_SKILL_UTILITY": "Βοηθητική",
+    "LOADOUT_SKILL_SPECIAL": "Ειδική",
+    "LOADOUT_SKILL_MISC": "Διάφορα",
+    "LOADOUT_SKIN": "Εμφάνιση",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Τυχαία επιλογή",
+    "RANDOM_VOTE_DESCRIPTION": "Ψηφίστε για τυχαίες επιλογές."
+  }
+}

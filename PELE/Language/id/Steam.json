@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "STEAM_PROMOTE_OWNER_TOOLTIP_BODY": "Jadikan Pemimpin Lobi",
+    "STEAM_COPY_LOBBY": "Salin Lobi ke Papan Klip",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_TOOLTIP_BODY": "Salin ID Lobi saat ini ke Papan Klip-mu.",
+    "STEAM_COPY_LOBBY_TO_CLIPBOARD_MESSAGE": "ID Lobi disalin ke papan klip.",
+    "STEAM_JOIN_LOBBY_ON_CLIPBOARD": "Gabung Lobi dari Papan Klip",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_SUCCESS": "Berhasil bergabung ke ID Lobi.",
+    "STEAM_JOIN_LOBBY_CLIPBOARD_FAIL": "ID Lobi tidak valid.",
+    "STEAM_LOBBY_PUBLIC": "Publik",
+    "STEAM_LOBBY_PRIVATE": "Privat",
+    "STEAM_LOBBY_FRIENDSONLY": "Hanya Teman",
+    "STEAM_LOBBY_INVISIBLE": "Tak Terlihat",
+    "STEAM_LOBBY_STATUS_NOT_IN_LOBBY": "Tidak di lobi",
+    "STEAM_LOBBY_STATUS_LAUNCHING_QUICKPLAY": "Masuk ke QuickPlay...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_SEARCHING_FOR_EXISTING_LOBBY": "Mencari lobi yang sudah ada...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_BELOW_MINIMUM_PLAYERS": "{0}/{1} di lobi. Menunggu pemain lain...",
+    "STEAM_LOBBY_STATUS_QUICKPLAY_WAITING_ABOVE_MINIMUM_PLAYERS": "{0}/{1} di lobi. Dimulai dalam: {2}",
+    "STEAM_LOBBY_STATUS_OUT_OF_QUICKPLAY": "Tidak dalam antrean QuickPlay.",
+    "STEAM_LOBBY_STATUS_CONNECTING_TO_HOST": "Menyambung ke host...",
+    "STEAM_LOBBY_STATUS_STARTING_SERVER": "Memulai server...",
+    "STEAM_LOBBY_STATUS_GAME_STARTING": "Game dimulai...",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_TITLE": "Versi Tidak Cocok",
+    "STEAM_LOBBY_VERSION_MISMATCH_DIALOG_DESCRIPTION": "Tidak dapat bergabung ke lobi. Host game menjalankan versi yang lebih lama atau lebih baru dari milikmu.\nMilikmu={0}\nMilik mereka={1}"
+  }
+}

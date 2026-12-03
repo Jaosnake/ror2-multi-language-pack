@@ -12,6 +12,10 @@ public sealed partial class LanguagePreview
         LoadFlag(assets, "ar");
         LoadFlag(assets, "vi");
         LoadFlag(assets, "el");
+        LoadFlag(assets, "pt-PT");
+        LoadFlag(assets, "pl");
+        LoadFlag(assets, "cs");
+        LoadFlag(assets, "id");
     }
 
     private void LoadFlag(string assets, string lang)

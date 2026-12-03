@@ -1,12 +1,15 @@
 # Changelog
 
+## 1.1.0
+
+- Four new languages: Portuguese (Portugal), Polish, Czech and Indonesian. Greek and Vietnamese now have the full base game instead of a preview. The language menu shows all 24 languages in alphabetical order, each with its flag, and is translated in every language.
+- The Jaosnake LanguagePacks now win over P.E.L.E texts for the same line, and a text that no language provides shows the English version instead of an internal code. Both can be turned off in the config.
+- Faster loading, and a clear message in the log if the installed R2API Language is not the expected version. The new translations were not reviewed by native speakers; feedback is welcome on GitHub.
+
 ## 1.0.10
 
 - Added flags for every language in the pause-menu selector.
 - Fixed the SevenUI pause title not updating after a language change.
-- Latin, Esperanto and Ukrainian: restored missing color highlights, removed stray "@" signs and replaced leftover English.
-- The language window is now translated in Arabic, Hindi and Thai.
-- Updated Latin, Esperanto, Ukrainian, Arabic, Hindi and Thai for Risk of Rain 2 1.5.1: new texts and changed item and skill values.
 - Added Greek and Vietnamese as previews, with flags, fonts, and sample base-game translations.
 - Moved the pause language selector's control hints into the panel footer.
 - Kept the last valid translation on a failed reload and added automatic ShapeText recovery.

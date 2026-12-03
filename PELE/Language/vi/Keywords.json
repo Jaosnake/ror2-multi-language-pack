@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "KEYWORD_POISON": "<style=cKeywordName>Độc tố</style><style=cSub>Gây sát thương bằng <style=cIsDamage>10%</style> máu tối đa của kẻ địch trong 10 giây. <i>Độc tố không thể kết liễu kẻ địch.</i></style>",
+    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Hồi máu</style><style=cSub>Hồi <style=cIsHealing>5%</style> máu tối đa của bạn trong 0.5 giây.</style>",
+    "KEYWORD_AGILE": "<style=cKeywordName>Linh hoạt</style><style=cSub>Kỹ năng có thể sử dụng trong khi đang chạy nước rút.</style>",
+    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% Máu</style><style=cSub>Kỹ năng tiêu hao <style=cIsHealth>X% lượng máu hiện tại của bạn</style>.</style>",
+    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Sóng âm</style><style=cSub><style=cIsUtility>Đẩy lùi</style> tất cả kẻ địch trúng đòn. <style=cIsUtility>Đẩy bạn lùi lại</style> nếu đang ở trên không.</style>",
+    "KEYWORD_WEAK": "<style=cKeywordName>Suy yếu</style><style=cSub>Giảm tốc độ di chuyển và sát thương đi <style=cIsDamage>40%</style>. Giảm giáp đi <style=cIsDamage>20</style>.</style>",
+    "KEYWORD_HEAVY": "<style=cKeywordName>Nặng nề</style><style=cSub>Kỹ năng gây thêm sát thương khi bạn di chuyển càng nhanh.</style>",
+    "KEYWORD_FREEZING": "<style=cKeywordName>Đóng băng</style><style=cSub>Đóng băng kẻ địch tại chỗ. Kẻ địch bị đóng băng sẽ bị <style=cIsHealth>tiêu diệt ngay lập tức</style> nếu còn dưới <style=cIsHealth>30%</style> máu.</style>",
+    "KEYWORD_STUNNING": "<style=cKeywordName>Gây choáng</style><style=cSub>Ngắt quãng kẻ địch và làm choáng chúng trong chốc lát.</style>",
+    "KEYWORD_EXPOSE": "<style=cKeywordName>Lộ điểm yếu</style><style=cSub>Đánh trúng kẻ địch bị Lộ điểm yếu sẽ giảm hồi chiêu của tất cả kỹ năng đi <style=cIsUtility>1.0 giây</style> và gây thêm <style=cIsDamage>+350% sát thương</style>.",
+    "KEYWORD_SHOCKING": "<style=cKeywordName>Gây sốc</style><style=cSub>Ngắt quãng kẻ địch và làm choáng chúng. Hiệu ứng choáng sẽ bị xóa nếu mục tiêu nhận sát thương lớn hơn <style=cIsHealth>10%</style> máu tối đa của chúng.",
+    "KEYWORD_SLAYER": "<style=cKeywordName>Kết liễu</style><style=cSub>Gây tới <style=cIsDamage>3x</style> sát thương lên kẻ địch còn ít máu.</style>",
+    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Xuất huyết</style><style=cSub>Gây <style=cIsDamage>2000%</style> sát thương cơ bản trong 15 giây. <i>Xuất huyết có thể cộng dồn.</i></style>",
+    "KEYWORD_IGNITE": "<style=cKeywordName>Thiêu đốt</style><style=cSub>Gây thêm <style=cIsDamage>+50%</style> tổng sát thương theo thời gian.",
+    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Điểm yếu</style><style=cSub>Các vị trí trên kẻ địch được đánh dấu là <style=cIsDamage>Điểm yếu</style>. Bắn trúng <style=cIsDamage>Điểm yếu</style> đảm bảo gây <style=cIsDamage>Đòn chí mạng</style>.",
+    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Nạp đạn chủ động</style><style=cSub>Nạp lại súng điện từ của bạn sau khi bắn. Một lần <style=cIsDamage>nạp đạn hoàn hảo</style> gây thêm <style=cIsDamage>+500% sát thương cơ bản</style> cho phát bắn tiếp theo.",
+    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Tha hóa</style><style=cSub>Tích lũy Tha hóa khi nhận sát thương, gây Đòn chí mạng hoặc mang Vật phẩm Hư Không. Giảm Tha hóa bằng cách hồi máu.</style>"
+  }
+}

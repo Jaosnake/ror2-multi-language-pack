@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ARTIFACT_DEVOTION_NAME": "Artefak Pengabdian",
+    "ARTIFACT_DEVOTION_DESCRIPTION": "Gantikan drone yang rusak dengan Telur Lemurian. Persembahkan item untuk mendapatkan pengikut.",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_NAME": "Ujian Pengabdian",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_DESCRIPTION": "Selesaikan Ujian Pengabdian.",
+    "ARTIFACT_DELUSION_NAME": "Artefak Delusi",
+    "ARTIFACT_DELUSION_DESCRIPTION": "Pertaruhkan item kamu setelah menyelesaikan event teleporter dalam ujian ingatan untuk mendapatkan lebih banyak item.",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_NAME": "Ujian Delusi",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_DESCRIPTION": "Selesaikan Ujian Delusi.",
+    "MAP_LAKES_TITLE": "Air Terjun Rimbun",
+    "MAP_LAKES_SUBTITLE": "Titik Nol",
+    "MAP_LAKES_LORE": "<style=cMono>\nSelamat datang di DataScraper (v3.5.16 – cabang beta)\n$ Mengorek memori... selesai.\n$ Menyelesaikan... selesai.\n$ Menyisir data yang relevan... selesai.\nSelesai!\nMengeluarkan transkripsi audio lokal...\n</style>\n\nHari 02\nSepanjang hari Garret mengutuk kehilangan kapal, arah, dan kargo kami. Dari yang kudengar tentang planet ini, bisa saja lebih buruk. Kami bertahan hidup dengan tumbuhan yang pasti ingin dipelajari ahli xenobiologi kami. Semacam sinyal High Court sedang memantau lubang neraka ini. Rasanya mustahil, tapi aku berharap mereka menoleh ke sini dan sedang bermurah hati.\nLewat coba-coba, kami menemukan tumbuhan yang paling bisa dimakan - mentahnya menjijikkan, tapi setelah dipanggang cukup tertahankan, dan baunya - bau yang begitu manis dan kuat sampai memenuhi filter kami. Mengingatkanku pada stroberi. Yang dihangatkan di bawah matahari.\nSetidaknya kami masih hidup.\n\nHari 03\nMulutku terasa pahit kecuali saat makan. Garret melaporkan hal yang sama, paranoianya bertambah setiap hari. Dia bersumpah melihat getahnya bergetar dan memantul setiap kali kami membacok tumbuhan ini.\n\nHari 07\nJujur saja, aku mulai khawatir.\nSemakin lelah setiap hari.\nSakit perut parah di malam hari.\nTentu saja kami curiga pada makanannya, tapi apa pilihan lain yang kami punya?\nKulitku berwarna agak jingga... mungkin hanya penglihatanku.\nYang kucium akhir-akhir ini hanyalah manisnya getah.\nAku berdoa semoga aku tidak sakit.\nAku tak mau Garret ternyata benar tentang sesuatu.\n\nHari 08\nKami hidup.\nAku dipenuhi harapan.\nSeorang pengintai High Court... atau dia bilang pencari? Entah apa dia, dia menemukan kemah kami. Agak kasar di pinggirnya tapi memberi kami makanan. Kunikmati setiap suapan. Katanya tidak aman bepergian malam hari dan dia akan menuntun kami keluar dari kekacauan ini besok pagi.\nBawah tanah.\nDengan makanan sungguhan.\n\nKelvin selesai.",
+    "LEMURIAN_EGG_NAME": "Telur Lemurian",
+    "LEMURIAN_EGG_CONTEXT": "Persembahkan Item",
+    "LEMURIAN_EGG_POPUP_TEXT": "<b>Telur Lemurian</b>\n<i><style=cSub><size=75%>Dapatkan pengikut dengan mempersembahkan item!</size></style></i>",
+    "DELUSION_MEMORYGAME_PROMPT": "Ingat dengan Bijak",
+    "DELUSION_MEMORYGAME_HEADER": "Ingat dengan Bijak",
+    "UNLOCKABLE_LOG_STAGES_LAKES": "Catatan Lingkungan: Air Terjun Rimbun",
+    "BAZAAR_SEER_LAKES": "<style=cWorldEvent>Kamu bermimpi tentang buah-buah manis dan janji-janji pahit.</style>",
+    "MERC_SKIN_ALT3_NAME": "Sang Tahanan"
+  }
+}

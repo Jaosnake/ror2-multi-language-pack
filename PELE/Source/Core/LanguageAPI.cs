@@ -1,17 +1,15 @@
 using System;
 using System.Collections.Generic;
-using System.Collections.ObjectModel;
 using System.Linq;
 using System.IO;
 using System.Threading;
 using BepInEx;
 using BepInEx.Logging;
-using RoR2;
-using SimpleJSON;
-using UnityEngine;
 
 namespace R2API;
 
+// P.E.L.E. own token store. Only the language dialog texts live here (lowest precedence);
+// the PELE/Language JSONs are registered as an official R2API.Language overlay.
 public static partial class LanguageAPI
 {
     public const string PluginGUID = "jaosnake.pele.language.core";
@@ -23,13 +21,9 @@ public static partial class LanguageAPI
     internal static ManualLogSource Log { get; set; }
 
     private static readonly Dictionary<string, Dictionary<string, string>> CustomLanguage = new(StringComparer.OrdinalIgnoreCase);
-    private static readonly Dictionary<string, Dictionary<string, string>> OverlayLanguage = new(StringComparer.OrdinalIgnoreCase);
-    private static readonly List<LanguageOverlay> temporaryOverlays = new();
     private static readonly ReaderWriterLockSlim _rwLock = new(LockRecursionPolicy.NoRecursion);
     private static LanguageHotReload _hotReload;
 
-    private static Dictionary<string, int> _peleTokenCountCache;
-    private static DateTime _peleTokenCacheTime = DateTime.MinValue;
     private static int _cachedLanguageFileCount;
     private static int _cachedPeleJsonFileCount;
     private static string[] _cachedPeleFolders;
@@ -37,129 +31,9 @@ public static partial class LanguageAPI
     private static DateTime _diskCacheTime = DateTime.MinValue;
 
     private const string GenericLanguage = "generic";
-    private const string GenericLegacyName = "strings";
-
-    private static Dictionary<string, Dictionary<string, string>> LoadFile(string fileContent)
-    {
-        var result = new Dictionary<string, Dictionary<string, string>>();
-
-        try
-        {
-            var json = JSON.Parse(fileContent);
-            if (json == null) return null;
-
-            foreach (var language in json.Keys)
-            {
-                var langObj = json[language];
-                if (langObj == null) continue;
-
-                var langName = language == GenericLegacyName ? GenericLanguage : language;
-
-                if (!result.TryGetValue(langName, out var langDict))
-                {
-                    langDict = new Dictionary<string, string>();
-                    result[langName] = langDict;
-                }
-
-                foreach (var key in langObj.Keys)
-                    langDict[key] = langObj[key].Value;
-            }
-        }
-        catch (Exception ex)
-        {
-            Debug.LogFormat("Parsing error in language file, Error: {0}", ex);
-            return null;
-        }
-
-        return result.Count > 0 ? result : null;
-    }
-
-    public static void Add(string key, string value)
-    {
-        SetHooks();
-        Add(key, value, GenericLanguage);
-    }
-
-    public static void Add(string key, string value, string language)
-    {
-        SetHooks();
-
-        if (key == null) throw new ArgumentNullException(nameof(key));
-        if (value == null) throw new ArgumentNullException(nameof(value));
-        if (language == null) throw new ArgumentNullException(nameof(language));
-
-        _rwLock.EnterWriteLock();
-        try
-        {
-            if (!CustomLanguage.TryGetValue(language, out var langDict))
-            {
-                langDict = new Dictionary<string, string>();
-                CustomLanguage[language] = langDict;
-            }
-
-            if (!langDict.ContainsKey(key))
-                langDict[key] = value;
-        }
-        finally
-        {
-            _rwLock.ExitWriteLock();
-        }
-    }
-
-    public static void AddPath(string path)
-    {
-        SetHooks();
-
-        if (path == null) throw new ArgumentNullException(nameof(path));
-        Add(File.ReadAllText(path));
-    }
-
-    public static void Add(string file)
-    {
-        SetHooks();
-
-        if (file == null) throw new ArgumentNullException(nameof(file));
-        var dict = LoadFile(file);
-        if (dict != null) Add(dict);
-    }
-
-    public static void Add(Dictionary<string, string> tokenDictionary)
-    {
-        SetHooks();
-        Add(tokenDictionary, GenericLanguage);
-    }
-
-    public static void Add(Dictionary<string, string> tokenDictionary, string language)
-    {
-        SetHooks();
-
-        if (tokenDictionary == null) throw new ArgumentNullException(nameof(tokenDictionary));
-
-        foreach (var item in tokenDictionary)
-        {
-            if (item.Value != null)
-                Add(item.Key, item.Value, language);
-        }
-    }
-
-    public static void Add(Dictionary<string, Dictionary<string, string>> languageDictionary)
-    {
-        SetHooks();
-
-        if (languageDictionary == null) throw new ArgumentNullException(nameof(languageDictionary));
-
-        foreach (var kvp in languageDictionary)
-        {
-            if (kvp.Value != null)
-                Add(kvp.Value, kvp.Key);
-        }
-    }
-
-    #region New Features
 
     public static void AddOrUpdateToken(string key, string value)
     {
-        SetHooks();
         AddOrUpdateToken(key, value, GenericLanguage);
     }
 
@@ -187,40 +61,6 @@ public static partial class LanguageAPI
         }
     }
 
-    public static void RemoveToken(string key, string language = null)
-    {
-        SetHooks();
-
-        if (string.IsNullOrEmpty(key)) return;
-        var lang = language ?? GenericLanguage;
-
-        _rwLock.EnterWriteLock();
-        try
-        {
-            if (CustomLanguage.TryGetValue(lang, out var dict))
-                dict.Remove(key);
-        }
-        finally
-        {
-            _rwLock.ExitWriteLock();
-        }
-    }
-
-    public static void ClearAllTokens()
-    {
-        SetHooks();
-
-        _rwLock.EnterWriteLock();
-        try
-        {
-            CustomLanguage.Clear();
-        }
-        finally
-        {
-            _rwLock.ExitWriteLock();
-        }
-    }
-
     public static void EnableHotReload(string directory)
     {
         SetHooks();
@@ -238,174 +78,6 @@ public static partial class LanguageAPI
         LanguageHotReload.Instance.ReloadNow();
     }
 
-    public static ValidationResult ValidateLanguageFile(string filePath)
-    {
-        SetHooks();
-        return new LanguageFileValidator().ValidateFile(filePath);
-    }
-
-    public static List<DuplicateEntry> FindDuplicateTokens(string directory)
-    {
-        SetHooks();
-        return new DuplicateTokenDetector().FindDuplicateTokens(directory);
-    }
-
-    public static List<string> FindUnusedTokens(string directory)
-    {
-        SetHooks();
-        return new TokenUsageAnalyzer().FindUnusedTokens(directory);
-    }
-
-    public static void CompileLanguageFiles(string sourceDirectory, string outputDirectory)
-    {
-        SetHooks();
-        new LanguageFileCompiler().CompileLanguageFiles(sourceDirectory, outputDirectory);
-    }
-
-    #endregion
-
-    #region Language Overlay
-
-    public class LanguageOverlay
-    {
-        private readonly List<OverlayTokenData> _overlayTokenDatas;
-        public readonly ReadOnlyCollection<OverlayTokenData> readOnlyOverlays;
-
-        internal LanguageOverlay(List<OverlayTokenData> data)
-        {
-            _overlayTokenDatas = data;
-            readOnlyOverlays = data.AsReadOnly();
-            Apply();
-            temporaryOverlays.Add(this);
-        }
-
-        private void Apply()
-        {
-            _rwLock.EnterWriteLock();
-            try
-            {
-                ApplyUnderLock();
-            }
-            finally
-            {
-                _rwLock.ExitWriteLock();
-            }
-        }
-
-        private void ApplyUnderLock()
-        {
-            foreach (var item in readOnlyOverlays)
-            {
-                if (!OverlayLanguage.TryGetValue(item.lang, out var langDict))
-                {
-                    langDict = new Dictionary<string, string>();
-                    OverlayLanguage[item.lang] = langDict;
-                }
-                langDict[item.key] = item.value;
-            }
-        }
-
-        public void Remove()
-        {
-            SetHooks();
-            temporaryOverlays.Remove(this);
-
-            _rwLock.EnterWriteLock();
-            try
-            {
-                OverlayLanguage.Clear();
-                foreach (var item in temporaryOverlays)
-                    item.ApplyUnderLock();
-            }
-            finally
-            {
-                _rwLock.ExitWriteLock();
-            }
-        }
-    }
-
-    public static LanguageOverlay AddOverlay(string key, string value)
-    {
-        SetHooks();
-        return AddOverlay(key, value, GenericLanguage);
-    }
-
-    public static LanguageOverlay AddOverlay(string key, string value, string lang)
-    {
-        SetHooks();
-
-        if (key == null) throw new ArgumentNullException(nameof(key));
-        if (value == null) throw new ArgumentNullException(nameof(value));
-        if (lang == null) throw new ArgumentNullException(nameof(lang));
-
-        return new LanguageOverlay(new List<OverlayTokenData>(1)
-        {
-            new OverlayTokenData(key, value, lang)
-        });
-    }
-
-    public static LanguageOverlay AddOverlayPath(string path)
-    {
-        SetHooks();
-
-        if (path == null) throw new ArgumentNullException(nameof(path));
-        return AddOverlay(File.ReadAllText(path));
-    }
-
-    public static LanguageOverlay AddOverlay(string file)
-    {
-        SetHooks();
-
-        if (file == null) throw new ArgumentNullException(nameof(file));
-        var dict = LoadFile(file);
-        return dict != null ? AddOverlay(dict) : null;
-    }
-
-    public static LanguageOverlay AddOverlay(Dictionary<string, string> tokenDictionary)
-    {
-        SetHooks();
-        return AddOverlay(tokenDictionary, GenericLanguage);
-    }
-
-    public static LanguageOverlay AddOverlay(Dictionary<string, string> tokenDictionary, string language)
-    {
-        SetHooks();
-
-        if (tokenDictionary == null) throw new ArgumentNullException(nameof(tokenDictionary));
-        if (language == null) throw new ArgumentNullException(nameof(language));
-
-        var list = new List<OverlayTokenData>(tokenDictionary.Count);
-        foreach (var kvp in tokenDictionary)
-        {
-            if (kvp.Value != null)
-                list.Add(new OverlayTokenData(kvp.Key, kvp.Value, language));
-        }
-
-        return new LanguageOverlay(list);
-    }
-
-    public static LanguageOverlay AddOverlay(Dictionary<string, Dictionary<string, string>> languageDictionary)
-    {
-        SetHooks();
-
-        if (languageDictionary == null) throw new ArgumentNullException(nameof(languageDictionary));
-
-        var list = new List<OverlayTokenData>();
-        foreach (var (langName, tokens) in languageDictionary)
-        {
-            if (tokens == null) continue;
-            foreach (var (key, value) in tokens)
-            {
-                if (value != null)
-                    list.Add(new OverlayTokenData(key, value, langName));
-            }
-        }
-
-        return new LanguageOverlay(list);
-    }
-
-    #endregion
-
     #region Debug API
 
     internal static Dictionary<string, int> GetCustomTokenCounts()
@@ -416,8 +88,6 @@ public static partial class LanguageAPI
             var result = new Dictionary<string, int>();
             foreach (var kvp in CustomLanguage)
                 result[kvp.Key] = kvp.Value.Count;
-            foreach (var kvp in OverlayLanguage)
-                result[kvp.Key] = result.GetValueOrDefault(kvp.Key) + kvp.Value.Count;
             return result;
         }
         finally { _rwLock.ExitReadLock(); }
@@ -428,21 +98,7 @@ public static partial class LanguageAPI
         _rwLock.EnterReadLock();
         try
         {
-            return CustomLanguage.Sum(kvp => kvp.Value.Count)
-                 + OverlayLanguage.Sum(kvp => kvp.Value.Count);
-        }
-        finally { _rwLock.ExitReadLock(); }
-    }
-
-    internal static IEnumerable<string> GetCustomLanguages()
-    {
-        _rwLock.EnterReadLock();
-        try
-        {
-            return CustomLanguage.Keys.Union(OverlayLanguage.Keys)
-                .Distinct(StringComparer.OrdinalIgnoreCase)
-                .OrderBy(x => x)
-                .ToList();
+            return CustomLanguage.Sum(kvp => kvp.Value.Count);
         }
         finally { _rwLock.ExitReadLock(); }
     }
@@ -450,15 +106,16 @@ public static partial class LanguageAPI
     internal static void InvalidateDiskCache()
     {
         _diskCacheTime = DateTime.MinValue;
-        _peleTokenCacheTime = DateTime.MinValue;
     }
 
     internal static void RefreshDiskCache()
     {
         _diskCacheTime = DateTime.UtcNow;
 
-        try { _cachedLanguageFileCount = Directory.GetFiles(Paths.PluginPath, "*.language", SearchOption.AllDirectories).Length; }
-        catch (Exception ex) { Log?.LogWarning("GetLanguageFileCount: " + ex.Message); _cachedLanguageFileCount = 0; }
+        string[] languageFiles;
+        try { languageFiles = Directory.GetFiles(Paths.PluginPath, "*.language", SearchOption.AllDirectories); }
+        catch (Exception ex) { Log?.LogWarning("GetLanguageFileCount: " + ex.Message); languageFiles = Array.Empty<string>(); }
+        _cachedLanguageFileCount = languageFiles.Length;
 
         var peleDir = PelePaths.LanguageRoot(Paths.PluginPath);
         try
@@ -476,7 +133,7 @@ public static partial class LanguageAPI
         try
         {
             _cachedModFiles = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
-            foreach (var file in Directory.GetFiles(Paths.PluginPath, "*.language", SearchOption.AllDirectories))
+            foreach (var file in languageFiles)
             {
                 var dir = new DirectoryInfo(System.IO.Path.GetDirectoryName(file));
                 var modName = dir.Parent?.Name ?? dir.Name;
@@ -491,124 +148,39 @@ public static partial class LanguageAPI
         catch (Exception ex) { Log?.LogWarning("GetModFiles: " + ex.Message); _cachedModFiles ??= new Dictionary<string, List<string>>(); }
     }
 
-    internal static int GetLanguageFileCount()
+    private static void RefreshDiskCacheIfStale()
     {
         if (_diskCacheTime < DateTime.UtcNow.AddSeconds(-5)) RefreshDiskCache();
+    }
+
+    internal static int GetLanguageFileCount()
+    {
+        RefreshDiskCacheIfStale();
         return _cachedLanguageFileCount;
     }
 
     internal static int GetPeleJsonFileCount()
     {
-        if (_diskCacheTime < DateTime.UtcNow.AddSeconds(-5)) RefreshDiskCache();
+        RefreshDiskCacheIfStale();
         return _cachedPeleJsonFileCount;
     }
 
     internal static string[] GetPeleLanguageFolders()
     {
-        if (_diskCacheTime < DateTime.UtcNow.AddSeconds(-5)) RefreshDiskCache();
+        RefreshDiskCacheIfStale();
         return _cachedPeleFolders ?? Array.Empty<string>();
     }
 
     internal static Dictionary<string, List<string>> GetModFileGroups()
     {
-        if (_diskCacheTime < DateTime.UtcNow.AddSeconds(-5)) RefreshDiskCache();
+        RefreshDiskCacheIfStale();
         return _cachedModFiles ?? new Dictionary<string, List<string>>();
     }
 
-    internal static Dictionary<string, int> GetPeleTokenCounts()
-    {
-        if (_peleTokenCacheTime > DateTime.UtcNow.AddSeconds(-5))
-            return _peleTokenCountCache ?? new Dictionary<string, int>();
-
-        var result = new Dictionary<string, int>();
-        try
-        {
-            var peleDir = PelePaths.LanguageRoot(Paths.PluginPath);
-            if (!Directory.Exists(peleDir)) return result;
-
-            foreach (var langDir in Directory.GetDirectories(peleDir))
-            {
-                var langCode = System.IO.Path.GetFileName(langDir);
-                int count = 0;
-                foreach (var jsonFile in Directory.GetFiles(langDir, "*.json"))
-                {
-                    try
-                    {
-                        var json = SimpleJSON.JSON.Parse(File.ReadAllText(jsonFile));
-                        if (json != null) count += CountPeleJsonTokens(json);
-                    }
-                    catch (Exception ex)
-                    {
-                        Log?.LogWarning("Erro ao ler " + jsonFile + ": " + ex.Message);
-                    }
-                }
-                if (count > 0) result[langCode] = count;
-            }
-        }
-        catch (Exception ex)
-        {
-            Log?.LogWarning("GetPeleTokenCounts: " + ex.Message);
-        }
-
-        _peleTokenCountCache = result;
-        _peleTokenCacheTime = DateTime.UtcNow;
-        return result;
-    }
-
-    private static int CountPeleJsonTokens(JSONNode json)
-    {
-        if (json == null) return 0;
-
-        var strings = json["strings"];
-        if (strings != null && strings.Count > 0)
-            return CountTokenObject(strings);
-
-        return CountTokenObject(json, skipManifestKeys: true);
-    }
-
-    private static int CountTokenObject(JSONNode node, bool skipManifestKeys = false)
-    {
-        int count = 0;
-        foreach (var key in node.Keys)
-        {
-            if (skipManifestKeys && string.Equals(key, "language", StringComparison.OrdinalIgnoreCase))
-                continue;
-            if (skipManifestKeys && string.Equals(key, "strings", StringComparison.OrdinalIgnoreCase))
-                continue;
-            if (key.StartsWith("_", StringComparison.Ordinal))
-                continue;
-            if (node[key] != null && node[key].Count == 0)
-                count++;
-        }
-        return count;
-    }
+    // Token counts per language, as loaded by PeleJsonLoader (no extra disk read).
+    internal static Dictionary<string, int> GetPeleTokenCounts() => PeleJsonLoader.GetLoadedTokenCounts();
 
     internal static bool IsHotReloadEnabled => _hotReload?.IsEnabled ?? false;
 
     #endregion
-
-    public struct OverlayTokenData
-    {
-        public string key;
-        public string value;
-        public string lang;
-        public bool isGeneric;
-
-        internal OverlayTokenData(string _key, string _value, string _lang)
-        {
-            key = _key;
-            value = _value;
-            lang = _lang;
-            isGeneric = _lang == GenericLanguage;
-        }
-
-        internal OverlayTokenData(string _key, string _value)
-        {
-            key = _key;
-            value = _value;
-            lang = GenericLanguage;
-            isGeneric = true;
-        }
-    }
 }
-

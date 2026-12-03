@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Muito Fácil",
+    "DIFFICULTY_BAR_1": "Fácil",
+    "DIFFICULTY_BAR_2": "Médio",
+    "DIFFICULTY_BAR_3": "Difícil",
+    "DIFFICULTY_BAR_4": "Muito Difícil",
+    "DIFFICULTY_BAR_5": "Insano",
+    "DIFFICULTY_BAR_6": "Impossível",
+    "DIFFICULTY_BAR_7": "EU VEJO-TE",
+    "DIFFICULTY_BAR_8": "VOU ATRÁS DE TI",
+    "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Fase</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Nv.</style> {0}"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Deník",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Předměty a Vybavení",
+    "LOGBOOK_CATEGORY_ITEM": "Předmět",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Vybavení",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Výzva",
+    "LOGBOOK_CATEGORY_MONSTER": "Monstrum",
+    "LOGBOOK_CATEGORY_STAGE": "Prostředí",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Přeživší",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Fragment",
+    "LOGBOOK_CATEGORY_STATS": "Statistiky profilu",
+    "LOGBOOK_CATEGORY_MORGUE": "Historie her",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Najdi tento předmět ve světě a odemkneš tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Poraz toto monstrum a máš šanci odemknout tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Najdi a oprav na úrovni Radarovou věž a odemkneš tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Dohraj hru s tímto Přeživším a odemkneš tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Naverbuj tohoto dronu ve světě a odemkneš tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Podmínka odemčení tohoto záznamu je neznámá.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Přiblížit/Oddálit",
+    "LOGBOOK_ROTATE": "Otáčet",
+    "LOGBOOK_PAN": "Posouvat",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Třída: {0}</nobr>\n<nobr>Režim: {1}</nobr>\n<nobr>Konec: {2}</nobr>"
+  }
+}

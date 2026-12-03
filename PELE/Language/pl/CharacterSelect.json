@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "CHARACTER_SELECT_TITLE": "Wybór postaci",
+    "CHARACTER_SELECT_SELECT_SURVIVOR": "Wybierz Ocalałego",
+    "SURVIVOR_OVERVIEW": "Przegląd",
+    "SURVIVOR_SKILLS": "Umiejętności",
+    "SURVIVOR_LOADOUT": "Wyposażenie",
+    "CHARACTER_SELECT_READY": "Gotowy",
+    "CHARACTER_SELECT_LOCKED_IN": "Zatwierdzono",
+    "LOADOUT_SKILL_PRIMARY": "Główna",
+    "LOADOUT_SKILL_SECONDARY": "Poboczna",
+    "LOADOUT_SKILL_UTILITY": "Pomocnicza",
+    "LOADOUT_SKILL_SPECIAL": "Specjalna",
+    "LOADOUT_SKILL_MISC": "Inne",
+    "LOADOUT_SKIN": "Skórka",
+    "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
+    "RANDOM_VOTE_NAME": "Losowo",
+    "RANDOM_VOTE_DESCRIPTION": "Głosuj na losowe wybory."
+  }
+}

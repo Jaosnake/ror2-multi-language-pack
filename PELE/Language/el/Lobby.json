@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "LOBBY_DEFAULT_NAME_FORMAT": "Λόμπι του παίκτη {0}",
+    "LOBBY_CONTROL_PANEL_NAME": "Λόμπι",
+    "LOBBY_CONTROL_PANEL_LEAVE": "Αποχώρηση από το λόμπι",
+    "LOBBY_CONTROL_PANEL_CREATE": "Δημιουργία λόμπι"
+  }
+}

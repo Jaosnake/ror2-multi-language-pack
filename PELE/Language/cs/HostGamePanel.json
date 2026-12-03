@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "HOSTGAMEPANEL_TITLE": "Vytvořit hru pro více hráčů",
+    "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Nastavení hry",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Název hry",
+    "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "Název tvé hry.",
+    "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Listen server hráče {0}",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE": "Herní režim",
+    "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Herní režim, který chceš hrát.",
+    "HOSTGAMEPANEL_OPTION_PASSWORD": "Heslo",
+    "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Volitelné heslo pro tvou hru. Hráči bez hesla se k tvé hře nebudou moci připojit.",
+    "HOSTGAMEPANEL_MAX_PLAYERS": "Maximum hráčů",
+    "HOSTGAMEPANEL_MAX_PLAYERS_DESCRIPTION": "Nejvyšší počet hráčů povolený ve tvé hře.",
+    "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 je navržen pro maximálně 4 hráče. Výkon, přenosová kapacita, stabilita a vyváženost hry mohou být negativně ovlivněny.",
+    "HOSTGAMEPANEL_CUSTOM_TAGS": "Vlastní štítky",
+    "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Volitelné štítky pro tvou hru. Hráči mohou podle štítků filtrovat tvé lobby.",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Povolit hlasování o pravidlech",
+    "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Zda smějí hráči při výběru postavy hlasovat o obtížnosti, artefaktech a dalším.",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Povolit pauzu v multiplayeru",
+    "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Zda smějí hráči pozastavit hru sobě i ostatním hráčům v lobby.",
+    "HOSTGAMEPANEL_LOBBY_TYPE": "Viditelnost lobby",
+    "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Zda je hra veřejná, soukromá, nebo jen pro přátele.\n\nAby se zobrazovala ostatním uživatelům, musí být nastavena jako veřejná.",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Viditelné pro hlavní server",
+    "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Zda je hra viditelná ostatním hráčům v jejich prohlížeči serverů.",
+    "HOSTGAMEPANEL_HOST": "Spustit hru"
+  }
+}

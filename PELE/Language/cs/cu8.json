@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ARTIFACT_DEVOTION_NAME": "Artefakt oddanosti",
+    "ARTIFACT_DEVOTION_DESCRIPTION": "Rozbité drony se nahradí lemurianskými vejci. Obětuj předmět a získej následovníky.",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_NAME": "Zkouška oddanosti",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_DESCRIPTION": "Dokonči Zkoušku oddanosti.",
+    "ARTIFACT_DELUSION_NAME": "Artefakt klamu",
+    "ARTIFACT_DELUSION_DESCRIPTION": "Po dokončení události u teleportéru riskuj své předměty v testu paměti a získej jich více.",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_NAME": "Zkouška klamu",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_DESCRIPTION": "Dokonči Zkoušku klamu.",
+    "MAP_LAKES_TITLE": "Zelené vodopády",
+    "MAP_LAKES_SUBTITLE": "Nulový bod",
+    "MAP_LAKES_LORE": "<style=cMono>\nVítejte v DataScraper (v3.5.16 – větev beta)\n$ Prohledávání paměti... hotovo.\n$ Překlad adres... hotovo.\n$ Pročesávání relevantních dat... hotovo.\nDokončeno!\nVýstup místních zvukových přepisů...\n</style>\n\nDen 02\nGarret celý den proklíná, že jsme ztratili loď, cestu i náklad. Podle toho, co jsem o téhle planetě slyšel, mohlo to být horší. Živíme se rostlinami, které by náš xenobiolog rád studoval. Nějaký signál Vysokého dvora tuhle pekelnou díru zkoumá. Zdá se to přitažené za vlasy, ale doufám, že se podívají naším směrem a budou štědří.\nMetodou pokus–omyl jsme objevili nejjedlejší rostlinu - syrové jsou odporné, ale po opečení se dají snést, a jejich vůně - vůně tak sladká a silná, že nasytí naše filtry. Připomíná mi jahody. Prohřáté sluncem.\nAspoň žijeme.\n\nDen 03\nV ústech mám hořkou chuť, pokud zrovna nejím. Garret hlásí totéž, jeho paranoia každým dnem roste. Přísahá, že vidí, jak míza chvěje a poskakuje pokaždé, když ty rostliny rozsekneme.\n\nDen 07\nUpřímně, začínám se bát.\nKaždým dnem jsem vyčerpanější.\nV noci hrozné bolesti žaludku.\nSamozřejmě podezříváme jídlo, ale jakou další možnost máme?\nMoje kůže má oranžový nádech... možná je to jen můj zrak.\nV poslední době cítím jen sladkost té mízy.\nModlím se, abych nebyl nemocný.\nNerad bych, aby měl Garret v něčem pravdu.\n\nDen 08\nŽijeme.\nJsem plný naděje.\nZvěd Vysokého dvora... nebo řekla hledač? Ať je to cokoli, našla náš tábor. Trochu příkrá na první pohled, ale dala nám jídlo. Vychutnával jsem každé sousto. Řekla, že v noci není bezpečné cestovat, a ráno nás z tohohle průšvihu vyvede.\nPod zem.\nSe skutečným jídlem.\n\nKelvin končí.",
+    "LEMURIAN_EGG_NAME": "Lemurijské vejce",
+    "LEMURIAN_EGG_CONTEXT": "Obětovat předmět",
+    "LEMURIAN_EGG_POPUP_TEXT": "<b>Lemurijské vejce</b>\n<i><style=cSub><size=75%>Získej následovníka obětováním předmětu!</size></style></i>",
+    "DELUSION_MEMORYGAME_PROMPT": "Pamatuj si moudře",
+    "DELUSION_MEMORYGAME_HEADER": "Pamatuj si moudře",
+    "UNLOCKABLE_LOG_STAGES_LAKES": "Záznam prostředí: Zelené vodopády",
+    "BAZAAR_SEER_LAKES": "<style=cWorldEvent>Zdají se ti sladké plody a hořké sliby.</style>",
+    "MERC_SKIN_ALT3_NAME": "Vězeň"
+  }
+}

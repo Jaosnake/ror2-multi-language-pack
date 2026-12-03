@@ -28,8 +28,12 @@ internal static class LanguageNames
         { "th",     "Thai" },
         { "hi",     "Hindi" },
         { "ar",     "Arabic" },
-        { "vi",     "Tiếng Việt" },
-        { "el",     "Ελληνικά" },
+        { "vi",     "Vietnamese" },
+        { "el",     "Greek" },
+        { "pt-PT",  "Portuguese (Portugal)" },
+        { "pl",     "Polish" },
+        { "cs",     "Czech" },
+        { "id",     "Indonesian" },
     };
 
     internal static string GetFriendlyName(string langCode)
@@ -63,7 +67,7 @@ internal static class LanguageNames
                     }
                 }
 
-                return result.OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
+                return result.OrderBy(GetFriendlyName, StringComparer.OrdinalIgnoreCase).ThenBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
             }
         }
         catch { }

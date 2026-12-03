@@ -98,7 +98,7 @@ internal static class ConsoleCommands
         }
 
         if (registered > 0)
-            LanguagePlugin.Logger?.LogInfo($"Console commands registered ({registered}): /reloadlang, /langdebug, /langstatus, /langsource");
+            LanguagePlugin.Logger?.LogInfo($"Console commands registered ({registered}): /reloadlang, /langdebug, /langstatus, /langsource, /langconflicts");
     }
 
     [ConCommand(commandName = "reloadlang", flags = ConVarFlags.None,
@@ -107,6 +107,7 @@ internal static class ConsoleCommands
     {
         LanguageAPI.InvalidateDiskCache();
         LanguageAPI.ReloadAllLanguageFiles(Paths.PluginPath);
+        Debug.Log("[R2API.Language] " + LanguageAPI.RebuildJaosnakeIndex());
         Debug.Log("[R2API.Language] /reloadlang: traducoes do P.E.L.E. recarregadas.");
     }
 
@@ -132,6 +133,7 @@ internal static class ConsoleCommands
         var fallback = string.Join(", ", LanguagePlugin.GetFallbackLangs());
         var current  = Language.currentLanguageName;
         var apiTokens = LanguageAPI.GetTotalCustomTokens();
+        var jsonTokens = PeleJsonLoader.CountTokens();
         var langFiles = LanguageAPI.GetLanguageFileCount();
         var peleFiles = LanguageAPI.GetPeleJsonFileCount();
         var peleLangs = string.Join(", ", LanguageAPI.GetPeleLanguageFolders());
@@ -145,8 +147,18 @@ internal static class ConsoleCommands
         Debug.Log($"  .language files: {langFiles}");
         Debug.Log($"  PELE JSON files: {peleFiles}");
         Debug.Log($"  PELE language folders: {peleLangs}");
-        Debug.Log($"  API tokens: {apiTokens}");
+        Debug.Log($"  PELE JSON tokens: {jsonTokens}");
+        Debug.Log($"  Dialog tokens: {apiTokens}");
+        Debug.Log($"  Pack priority: {(LanguagePlugin.PackPriority ? "on (Jaosnake packs win)" : "off")}, indexed texts: {LanguageAPI.JaosnakeTextCount}, served: {LanguageAPI.PackOverrideHits}");
+        Debug.Log($"  English fallback: {(LanguagePlugin.EnglishFallbackEnabled ? "on" : "off")}, English copy: {EnglishFallback.SnapshotCount} texts, served: {EnglishFallback.Served}");
         Debug.Log("[R2API.Language] ===============");
+    }
+
+    [ConCommand(commandName = "langconflicts", flags = ConVarFlags.None,
+        helpText = "Gera o relatorio de tokens que existem no P.E.L.E. e em outros mods e mostra quem vence.")]
+    private static void CC_LangConflicts(ConCommandArgs args)
+    {
+        Debug.Log("[R2API.Language] " + LanguageAPI.WriteConflictReport("console"));
     }
 
     [ConCommand(commandName = "langsource", flags = ConVarFlags.None,

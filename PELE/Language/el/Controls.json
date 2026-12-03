@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ACTION_MOVE_HORIZONTAL": "Οριζόντια κίνηση",
+    "ACTION_MOVE_VERTICAL": "Κάθετη κίνηση",
+    "ACTION_AIM_HORIZONTAL_MOUSE": "Οριζόντια σκόπευση",
+    "ACTION_AIM_VERTICAL_MOUSE": "Κάθετη σκόπευση",
+    "ACTION_AIM_HORIZONTAL_STICK": "Οριζόντια σκόπευση",
+    "ACTION_AIM_VERTICAL_STICK": "Κάθετη σκόπευση",
+    "ACTION_JUMP": "Άλμα",
+    "ACTION_SPRINT": "Εναλλαγή τρεξίματος",
+    "ACTION_INTERACT": "Αλληλεπίδραση",
+    "ACTION_EQUIPMENT": "Ενεργοποίηση εξοπλισμού",
+    "ACTION_PRIMARY_SKILL": "Κύρια ικανότητα",
+    "ACTION_SECONDARY_SKILL": "Δευτερεύουσα ικανότητα",
+    "ACTION_UTILITY_SKILL": "Βοηθητική ικανότητα",
+    "ACTION_SPECIAL_SKILL": "Ειδική ικανότητα",
+    "ACTION_INFO": "Οθόνη πληροφοριών",
+    "ACTION_PING": "Σήμανση",
+    "ACTION_MOVE_VERTICAL_POSITIVE": "Κίνηση μπροστά",
+    "ACTION_MOVE_VERTICAL_NEGATIVE": "Κίνηση πίσω",
+    "ACTION_MOVE_HORIZONTAL_POSITIVE": "Κίνηση δεξιά",
+    "ACTION_MOVE_HORIZONTAL_NEGATIVE": "Κίνηση αριστερά",
+    "INPUT_KEYBOARD_UNBOUND": "[ΧΩΡΙΣ ΠΛΗΚΤΡΟ Π/Π]",
+    "INPUT_GAMEPAD_UNBOUND": "[ΧΩΡΙΣ ΑΝΑΘΕΣΗ]"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ARTIFACT_DEVOTION_NAME": "Cổ vật Sùng Kính",
+    "ARTIFACT_DEVOTION_DESCRIPTION": "Thay thế máy bay không người lái hỏng bằng Trứng Lemurian. Dâng tặng một vật phẩm để thu nhận tín đồ.",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_NAME": "Thử thách Sùng Kính",
+    "ACHIEVEMENT_OBTAINARTIFACTDEVOTION_DESCRIPTION": "Hoàn thành Thử thách Sùng Kính.",
+    "ARTIFACT_DELUSION_NAME": "Cổ vật Ảo Tưởng",
+    "ARTIFACT_DELUSION_DESCRIPTION": "Đánh cược vật phẩm của bạn sau khi hoàn thành sự kiện thiết bị dịch chuyển trong một bài kiểm tra trí nhớ để nhận thêm vật phẩm.",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_NAME": "Thử thách Ảo Tưởng",
+    "ACHIEVEMENT_OBTAINARTIFACTDELUSION_DESCRIPTION": "Hoàn thành Thử thách Ảo Tưởng.",
+    "MAP_LAKES_TITLE": "Thác Xanh Biếc",
+    "MAP_LAKES_SUBTITLE": "Tâm Chấn",
+    "MAP_LAKES_LORE": "<style=cMono>\nChào mừng đến với DataScraper (v3.5.16 – nhánh beta)\n$ Đang trích xuất bộ nhớ... xong.\n$ Đang phân giải... xong.\n$ Đang rà soát dữ liệu liên quan... xong.\nHoàn tất!\nĐang xuất bản chép lời âm thanh cục bộ...\n</style>\n\nNgày 02\nSuốt cả ngày Garret cứ chửi rủa vì mất tàu, lạc hướng, mất sạch hàng hóa. Theo những gì tôi từng nghe về hành tinh này, mọi chuyện lẽ ra còn tệ hơn nhiều. Chúng tôi đang sống sót nhờ mấy loài cây mà nhà ngoại sinh học của tàu hẳn sẽ mê mẩn muốn nghiên cứu. Có một loại tín hiệu nào đó của Tòa Án Tối Cao đang quét qua cái địa ngục này. Nghe có vẻ xa vời, nhưng tôi hy vọng họ sẽ để mắt tới hướng này và rộng lòng ra tay.\nQua bao lần thử sai, chúng tôi tìm ra loài cây ăn được nhất - ăn sống thì kinh khủng, nhưng áp chảo qua thì cũng nuốt nổi, còn mùi của nó - một mùi ngọt ngào nồng nàn đến mức thấm đẫm cả bộ lọc của chúng tôi. Làm tôi nhớ đến dâu tây. Dâu tây phơi ấm dưới nắng.\nÍt nhất thì chúng tôi vẫn còn sống.\n\nNgày 03\nMiệng tôi cứ đắng ngắt trừ khi đang ăn. Garret cũng bảo bị y hệt, sự hoang tưởng của anh ta ngày một nặng hơn. Anh ta thề rằng mình thấy nhựa cây rung rinh và nảy lên mỗi lần chúng tôi chặt mở mấy cái cây này.\n\nNgày 07\nThú thật là tôi bắt đầu thấy lo rồi.\nMỗi ngày lại kiệt sức hơn.\nĐêm nào bụng cũng đau quặn thắt.\nTất nhiên chúng tôi nghi ngờ thức ăn, nhưng biết làm sao khác được?\nDa tôi ánh lên sắc cam... có khi là do mắt tôi hoa.\nGần đây tôi chẳng ngửi thấy gì ngoài vị ngọt của nhựa cây.\nTôi cầu mong mình không bị nhiễm bệnh.\nTôi sẽ ghét cay ghét đắng nếu Garret nói đúng về chuyện gì đó.\n\nNgày 08\nChúng tôi sống rồi.\nLòng tôi tràn ngập hy vọng.\nMột trinh sát của Tòa Án Tối Cao... hay cô ấy tự xưng là người tầm đạo nhỉ? Dù là ai đi nữa, cô ấy đã tìm thấy trại của chúng tôi. Hơi sắc sảo khó gần một chút nhưng đã chia cho chúng tôi ít thức ăn. Tôi nhấm nháp từng miếng một. Cô ấy bảo đi lại ban đêm không an toàn và sáng mai sẽ dẫn chúng tôi thoát khỏi mớ hỗn độn này.\nXuống lòng đất.\nVới thức ăn tử tế để ăn.\n\nKelvin kết thúc ghi âm.",
+    "LEMURIAN_EGG_NAME": "Trứng Lemurian",
+    "LEMURIAN_EGG_CONTEXT": "Dâng Vật Phẩm",
+    "LEMURIAN_EGG_POPUP_TEXT": "<b>Trứng Lemurian</b>\n<i><style=cSub><size=75%>Thu nhận một tín đồ bằng cách dâng một vật phẩm!</size></style></i>",
+    "DELUSION_MEMORYGAME_PROMPT": "Hãy Ghi Nhớ Khôn Ngoan",
+    "DELUSION_MEMORYGAME_HEADER": "Hãy Ghi Nhớ Khôn Ngoan",
+    "UNLOCKABLE_LOG_STAGES_LAKES": "Nhật ký môi trường: Thác Xanh Biếc",
+    "BAZAAR_SEER_LAKES": "<style=cWorldEvent>Bạn mơ về những trái ngọt và những lời hứa cay đắng.</style>",
+    "MERC_SKIN_ALT3_NAME": "Tù Nhân"
+  }
+}

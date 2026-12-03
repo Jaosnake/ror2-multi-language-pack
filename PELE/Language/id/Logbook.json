@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Buku Catatan",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Item & Perlengkapan",
+    "LOGBOOK_CATEGORY_ITEM": "Item",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Perlengkapan",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Tantangan",
+    "LOGBOOK_CATEGORY_MONSTER": "Monster",
+    "LOGBOOK_CATEGORY_STAGE": "Lingkungan",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Survivor",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Fragmen",
+    "LOGBOOK_CATEGORY_STATS": "Statistik Profil",
+    "LOGBOOK_CATEGORY_MORGUE": "Riwayat Permainan",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Temukan item ini di dunia untuk membuka entri catatan ini.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Kalahkan monster ini untuk berkesempatan membuka entri catatan ini.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Temukan dan perbaiki Menara Radar di tahap ini untuk membuka entri catatan ini.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Tamatkan game dengan survivor ini untuk membuka entri catatan ini.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Rekrut drone ini di dunia untuk membuka entri catatan ini.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Entri catatan ini memiliki syarat pembukaan yang tidak diketahui.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Perbesar/Perkecil",
+    "LOGBOOK_ROTATE": "Putar",
+    "LOGBOOK_PAN": "Geser",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Kelas: {0}</nobr>\n<nobr>Mode: {1}</nobr>\n<nobr>Akhir: {2}</nobr>"
+  }
+}

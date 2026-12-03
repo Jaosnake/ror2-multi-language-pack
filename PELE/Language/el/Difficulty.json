@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Πολύ εύκολο",
+    "DIFFICULTY_BAR_1": "Εύκολο",
+    "DIFFICULTY_BAR_2": "Μέτριο",
+    "DIFFICULTY_BAR_3": "Δύσκολο",
+    "DIFFICULTY_BAR_4": "Πολύ δύσκολο",
+    "DIFFICULTY_BAR_5": "Τρελό",
+    "DIFFICULTY_BAR_6": "Αδύνατο",
+    "DIFFICULTY_BAR_7": "ΣΕ ΒΛΕΠΩ",
+    "DIFFICULTY_BAR_8": "ΕΡΧΟΜΑΙ ΓΙΑ ΣΕΝΑ",
+    "DIFFICULTY_BAR_9": "ΧΑΧΑΧΑΧΑΧΑΧΑ",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Στάδιο</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Επίπ.</style> {0}"
+  }
+}

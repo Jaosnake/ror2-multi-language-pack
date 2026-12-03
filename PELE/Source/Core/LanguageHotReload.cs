@@ -148,6 +148,8 @@ public class LanguageHotReload : IDisposable
         try { OnFileReloaded?.Invoke(file); } catch (Exception ex) { Debug.LogException(ex); }
     }
 
+    internal bool HasTokenListeners => OnTokenReloaded != null;
+
     internal void NotifyTokenReloaded(string language, string token)
     {
         try { OnTokenReloaded?.Invoke(language, token); } catch (Exception ex) { Debug.LogException(ex); }

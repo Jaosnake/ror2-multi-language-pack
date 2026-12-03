@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "DIFFICULTY_BAR_0": "Sangat Mudah",
+    "DIFFICULTY_BAR_1": "Mudah",
+    "DIFFICULTY_BAR_2": "Sedang",
+    "DIFFICULTY_BAR_3": "Sulit",
+    "DIFFICULTY_BAR_4": "Sangat Sulit",
+    "DIFFICULTY_BAR_5": "Gila",
+    "DIFFICULTY_BAR_6": "Mustahil",
+    "DIFFICULTY_BAR_7": "AKU MELIHATMU",
+    "DIFFICULTY_BAR_8": "AKU DATANG UNTUKMU",
+    "DIFFICULTY_BAR_9": "HAHAHAHAHAHA",
+    "STAGE_COUNT_FORMAT": "<style=cSub>Tahap</style> {0}",
+    "AMBIENT_LEVEL_DISPLAY_FORMAT": "<style=cSub>Lv.</style> {0}"
+  }
+}

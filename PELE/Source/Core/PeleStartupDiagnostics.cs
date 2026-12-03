@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using BepInEx;
-using SimpleJSON;
 
 namespace R2API;
 
@@ -58,7 +57,7 @@ internal static class PeleStartupDiagnostics
             if (!File.Exists(iconPath))
                 LanguagePlugin.Logger?.LogWarning("icon.png ausente para '" + lang + "': " + iconPath);
 
-            tokenCounts.Add(lang + "=" + CountJsonTokens(langDir));
+            tokenCounts.Add(lang + "=" + PeleJsonLoader.CountTokens(lang));
         }
 
         if (tokenCounts.Count > 0)
@@ -86,48 +85,5 @@ internal static class PeleStartupDiagnostics
         LanguagePlugin.Logger?.LogWarning("Detectadas " + dlls.Length + " copias de R2API.Language.dll no perfil.");
         foreach (var dll in dlls.OrderBy(path => path, StringComparer.OrdinalIgnoreCase))
             LanguagePlugin.Logger?.LogWarning("  R2API.Language.dll: " + dll);
-    }
-
-    private static int CountJsonTokens(string langDir)
-    {
-        var total = 0;
-        foreach (var jsonFile in Directory.GetFiles(langDir, "*.json"))
-        {
-            try
-            {
-                var json = JSON.Parse(File.ReadAllText(jsonFile));
-                if (json == null) continue;
-
-                var strings = json["strings"];
-                total += strings != null && strings.Count > 0
-                    ? CountTokenObject(strings)
-                    : CountTokenObject(json, skipManifestKeys: true);
-            }
-            catch (Exception ex)
-            {
-                LanguagePlugin.Logger?.LogWarning("Falha ao contar tokens em " + jsonFile + ": " + ex.Message);
-            }
-        }
-
-        return total;
-    }
-
-    private static int CountTokenObject(JSONNode node, bool skipManifestKeys = false)
-    {
-        var count = 0;
-        foreach (var key in node.Keys)
-        {
-            if (skipManifestKeys && string.Equals(key, "language", StringComparison.OrdinalIgnoreCase))
-                continue;
-            if (skipManifestKeys && string.Equals(key, "strings", StringComparison.OrdinalIgnoreCase))
-                continue;
-            if (key.StartsWith("_", StringComparison.Ordinal))
-                continue;
-            if (node[key] == null || node[key].Count > 0)
-                continue;
-            count++;
-        }
-
-        return count;
     }
 }

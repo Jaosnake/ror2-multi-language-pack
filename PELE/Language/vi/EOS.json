@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "EOS_LINK_ACCOUNT": "Liên kết tài khoản Epic Games",
+    "EOS_NOT_LINKED_TITLE": "Chưa liên kết tài khoản Epic Games",
+    "EOS_NOT_LINKED_MESSAGE": "Tính năng chơi chéo đã được bật, nhưng bạn chưa liên kết tài khoản Epic Games với tài khoản Steam. Nhấn Thử lại để liên kết lại tài khoản, hoặc Hủy để tắt chơi chéo và thoát trò chơi.",
+    "EOS_RETRY_LOGIN": "Thử lại",
+    "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Hủy",
+    "EOS_SERVER_BROWSER_INFO": "Chỉ hiển thị các phòng chờ chơi chéo.",
+    "EOS_TOGGLE_POPUP_TITLE": "Cần khởi động lại",
+    "EOS_TOGGLE_POPUP_MESSAGE": "Cần khởi động lại trò chơi để các thay đổi về chơi chéo có hiệu lực. Nhấn Ngay bây giờ để đóng trò chơi hoặc Để sau để tiếp tục chơi.",
+    "EOS_TOGGLE_CLOSE_NOW": "Ngay bây giờ",
+    "EOS_TOGGLE_CLOSE_LATER": "Để sau",
+    "EOS_TOGGLE_CROSSPLAY_DESCRIPTION": "CẢNH BÁO: Thay đổi cài đặt này sẽ yêu cầu khởi động lại trò chơi.\n\nTính năng chơi chéo cho phép người dùng Steam chơi cùng người dùng Epic Games. Chơi chéo yêu cầu bạn liên kết tài khoản Steam với tài khoản Epic Games.\n\nKhi bật chơi chéo, bạn sẽ chỉ thấy các phòng chờ từ người dùng Epic Games hoặc Steam đã bật chơi chéo.\n\nKhi tắt chơi chéo, bạn sẽ chỉ thấy các phòng chờ từ những người dùng Steam khác chưa bật chơi chéo.",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_HEADER": "Không thể tham gia phòng chờ",
+    "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Không thể tham gia phòng chờ Steam không bật chơi chéo vì tính năng chơi chéo đang được bật. Tùy chọn này có thể được bật/tắt trong menu cài đặt.",
+    "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "Phòng chờ bạn đang cố tham gia yêu cầu chơi chéo. Hãy bật chơi chéo trong menu cài đặt để tham gia phòng chờ (cần khởi động lại)",
+    "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Phòng chờ bạn đang cố tham gia đã tắt chơi chéo. Hãy tắt chơi chéo trong menu cài đặt để tham gia phòng chờ (cần khởi động lại)",
+    "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Đi tới Cài đặt",
+    "EOS_LINK_ACCOUNT_DESCRIPTION": "Việc liên kết hoặc tạo tài khoản Epic Games cho phép bạn mời bạn bè trên Epic Games Store và nhận lời mời từ họ.",
+    "OPTION_EOS_LINK_ACCOUNT": "Liên kết tài khoản Epic Games của bạn"
+  }
+}

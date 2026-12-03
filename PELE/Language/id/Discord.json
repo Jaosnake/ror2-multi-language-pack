@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "DISCORD_RICHPRESENCE_STATE_IN_SINGLEPLAYER_GAME": "Pemain Tunggal",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_GAME": "Bermain dalam Grup",
+    "DISCORD_RICHPRESENCE_STATE_IN_SERVER_GAME": "Bermain di Server",
+    "DISCORD_RICHPRESENCE_STATE_IN_LOBBY_MENU": "Membuat Grup"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "LOGBOOK": "Ημερολόγιο",
+    "LOGBOOK_CATEGORY_ITEMANDEQUIPMENT": "Αντικείμενα & Εξοπλισμός",
+    "LOGBOOK_CATEGORY_ITEM": "Αντικείμενο",
+    "LOGBOOK_CATEGORY_EQUIPMENT": "Εξοπλισμός",
+    "LOGBOOK_CATEGORY_ACHIEVEMENTS": "Πρόκληση",
+    "LOGBOOK_CATEGORY_MONSTER": "Τέρας",
+    "LOGBOOK_CATEGORY_STAGE": "Περιβάλλον",
+    "LOGBOOK_CATEGORY_SURVIVOR": "Επιζών",
+    "LOGBOOK_CATEGORY_FRAGMENT": "Θραύσμα",
+    "LOGBOOK_CATEGORY_STATS": "Στατιστικά Προφίλ",
+    "LOGBOOK_CATEGORY_MORGUE": "Ιστορικό Διαδρομών",
+    "LOGBOOK_UNLOCK_ITEM_LOG": "Βρείτε αυτό το αντικείμενο στον κόσμο για να ξεκλειδώσετε αυτήν την καταχώριση ημερολογίου.",
+    "LOGBOOK_UNLOCK_ITEM_MONSTER": "Νικήστε αυτό το τέρας για πιθανότητα να ξεκλειδώσετε αυτήν την καταχώριση ημερολογίου.",
+    "LOGBOOK_UNLOCK_ITEM_STAGE": "Βρείτε και επισκευάστε έναν Πύργο Ραντάρ στο στάδιο για να ξεκλειδώσετε αυτήν την καταχώριση ημερολογίου.",
+    "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Ολοκληρώστε το παιχνίδι με αυτόν τον επιζώντα για να ξεκλειδώσετε αυτήν την καταχώριση ημερολογίου.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Στρατολογήστε αυτό το drone στον κόσμο για να ξεκλειδώσετε αυτήν την καταχώριση ημερολογίου.",
+    "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Αυτή η καταχώριση ημερολογίου έχει άγνωστη συνθήκη ξεκλειδώματος.",
+    "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
+    "LOGBOOK_ZOOMINOUT": "Μεγέθυνση/Σμίκρυνση",
+    "LOGBOOK_ROTATE": "Περιστροφή",
+    "LOGBOOK_PAN": "Μετακίνηση",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_TITLE_FORMAT": "{0}",
+    "LOGBOOK_ENTRY_RUNREPORT_TOOLTIP_BODY_FORMAT": "<nobr>Κλάση: {0}</nobr>\n<nobr>Λειτουργία: {1}</nobr>\n<nobr>Τέλος: {2}</nobr>"
+  }
+}

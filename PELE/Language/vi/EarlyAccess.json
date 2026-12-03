@@ -1,0 +1,6 @@
+{
+  "strings": {
+    "EARLY_ACCESS_DISCLAIMER": "Cảm ơn bạn đã chơi Risk of Rain 2! \r\n\r\nXin lưu ý rằng RoR2 vẫn đang được phát triển tích cực trong giai đoạn Early Access! Bạn có thể gặp một số tính năng còn thiếu hoặc chưa hoàn thiện <sprite name=\"WIP\">.\r\n\r\nVui lòng gửi góp ý hoặc báo lỗi cho chúng tôi qua contact@hopoogames.com. Bạn cũng có thể tham gia kênh Discord chính thức của chúng tôi tại mục 'Âm nhạc & Khác'. \r\n\r\nHẹn gặp bạn trên hành tinh.\r\n\r\n<i>- Hopoo Games</i>",
+    "EARLY_ACCESS_LORE": "<style=cMono>\r\nChào mừng đến với DataScraper (v3.1.53 – nhánh beta)\r\n$ Đang trích xuất bộ nhớ... lỗi.\r\n$ Đang phân giải... lỗi.\r\n$ Đang rà soát dữ liệu liên quan...\r\nLỗi!\r\nĐang xuất nhật ký lỗi...\r\n</style>\r\n\r\nDường như không có dữ liệu nào. Vui lòng thử lại.\r\n"
+  }
+}
