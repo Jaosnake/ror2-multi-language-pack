@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Credits now name SandsweptTeam's official partial Russian translation, which the Russian texts build on. Added after the license of the original mod changed, to follow its rules.
+- Added credits and license sections to this page. No game text changed.
+
 ## 1.0.7
 
 - Added Greek, Vietnamese, Arabic, Hindi and Thai (selected through P.E.L.E).

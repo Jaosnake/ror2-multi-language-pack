@@ -1,6 +1,6 @@
 # Sandswept — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.7-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.8-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), by SandsweptTeam: items, equipment, skills, shrines, drones, achievements and logbook stories. Install it and play in your language.
 
@@ -18,6 +18,18 @@ These eight need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 
 - [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) `1.4.6`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Credits
+
+- Original mod: [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) by SandsweptTeam. This pack only adds translations; it does not change any Sandswept file.
+- Russian builds on the official partial Russian translation by SandsweptTeam, included in Sandswept.
+- Translations: Jaosnake.
+
+## License
+
+Sandswept 1.4.6 is under GPL-3.0, so these translations are too. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## Found a mistake?
 
