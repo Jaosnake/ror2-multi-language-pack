@@ -210,4 +210,11 @@ Community translation credits preserved from the original files include Kauzok, 
 
 ## 📜 License / Licença
 
-GPL-3.0. See [LICENSE.txt](LICENSE.txt).
+**Using these translations? / Vai usar estas traduções?** You are free to use, copy and adapt them. Just credit **Jaosnake** and link to the original source: https://github.com/Jaosnake/ror2-multi-language-pack / Pode usar, copiar e adaptar à vontade. Só dê os créditos ao **Jaosnake** e coloque o link da fonte original.
+
+- Translations / Traduções: [CC BY 4.0](LICENSE-TRANSLATIONS.md).
+- Code (P.E.L.E. plugins and tools) / Código: MIT. See [LICENSE.txt](LICENSE.txt).
+- Packs for mods whose license requires it (Starstorm 2 and Sandswept, GPL-3.0) follow that license. / Packs de mods cuja licença exige isso (Starstorm 2 e Sandswept, GPL-3.0) seguem essa licença.
+- Texts by the original mod authors and community translators keep their own terms. / Textos dos autores originais e de tradutores da comunidade mantêm os termos deles.
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
