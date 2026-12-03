@@ -1,48 +1,38 @@
-# 🌍 Jaosnake-Sandswept_ptBR_LanguagePack
+# Sandswept — Tradução em português
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.3-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
 
-Tradução dedicada em **Português (Brasil)** para o mod **Sandswept** (`1.4.6`), criado por **SandsweptTeam**.
+Traduz [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), de SandsweptTeam, para o português: itens, equipamentos, habilidades, santuários, drones, conquistas e histórias do Diário de Bordo.
 
-> Se você procura tradução em outros idiomas além do Português do Brasil, utilize o pacote multilíngue [Jaosnake-Sandswept_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/) (instale apenas um dos dois pacotes).
+Para outros idiomas além do português, use o [Sandswept_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/). Instale só um dos dois pacotes.
 
----
+## Idioma do jogo
 
-### 🇧🇷 Nota sobre o P.E.L.E (Opcional)
-Este pacote funciona diretamente com **R2API_Language** para jogar em **Português (Brasil)** — o [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** e serve para quem deseja jogar em idiomas adicionais como Ucraniano (`UA`), Esperanto (`eo`) ou Latim (`la`).
+![BR](https://flagcdn.com/20x15/br.png) Português (Brasil)
 
-### 🇺🇸 Note about P.E.L.E (Optional)
-This pack works directly with **R2API_Language** for **Brazilian Portuguese** — [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** and is intended for players who want additional languages such as Ukrainian (`UA`), Esperanto (`eo`), or Latin (`la`).
+## Requisitos
 
----
+- [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) `1.4.6`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-## 📦 Dependências
-| Pacote | Versão |
-|---------|---------|
-| SandsweptTeam-Sandswept | `1.4.6` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+## Créditos
 
-## 🌐 Idioma Suportado
-| Bandeira | Idioma | Código | Tokens |
-|:---:|---|:---:|:---:|
-| 🇧🇷 | Português (Brasil) | `pt-BR` | 265/265 |
+- Mod original: [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), de SandsweptTeam. Este pacote só traz traduções e um pequeno plugin próprio; não altera nenhum arquivo do Sandswept.
+- Tradução: Jaosnake.
 
-## 📥 Instalação Manual
-1. Instale **Sandswept** (`1.4.6`) e **R2API_Language** (`1.1.0`).
-2. Baixe e extraia este pacote.
-3. Copie a pasta `Jaosnake-Sandswept_ptBR_LanguagePack` para `BepInEx/plugins/`.
-4. No jogo, selecione **Português (Brasil)** nas opções de idioma.
+## Licença
 
-Este pacote contém apenas arquivos de tradução para `R2API.Language` e não modifica o código do Sandswept. Valores numéricos e atalhos refletem a configuração padrão do Sandswept `1.4.6`.
+O Sandswept 1.4.6 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os créditos ao **Jaosnake** e coloque o link da fonte: https://github.com/Jaosnake/ror2-multi-language-pack
 
-## 👤 Créditos
-| Função | Nome |
-|------|------|
-| Mod original | [SandsweptTeam](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/) |
-| Tradução pt-BR, revisão e pacote | Jaosnake |
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
----
+## Achou um erro?
+
+[Abra um chamado](https://github.com/Jaosnake/ror2-multi-language-pack/issues) com uma captura de tela.
+
+## 🐍 Mais mods do Jaosnake
+Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Apoie
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Apoiar-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Apoie no Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

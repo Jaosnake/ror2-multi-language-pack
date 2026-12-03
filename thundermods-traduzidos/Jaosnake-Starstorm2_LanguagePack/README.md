@@ -1,66 +1,45 @@
-# 🌍 Jaosnake-Starstorm2_LanguagePack
+# Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-2.0.6-blue)
-![MSU](https://img.shields.io/badge/%F0%9F%93%A6%20MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.7-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
-Multi-language translation pack for **Starstorm 2** (`v0.6.47`) by **TeamMoonstorm**.
+Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
 
-> **Dynamic values:** This pack registers its translations with Moonstorm Shared Utils (MSU). Item descriptions refresh after changes in Risk of Options. For Brazilian Portuguese, install the separate [Starstorm2_ptBR_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/).
+## Game languages
 
----
+![US](https://flagcdn.com/20x15/us.png) English · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano, Esperanto, Latim, árabe, hindi ou tailandês. Os demais 11 idiomas oficiais do jogo incluídos aqui funcionam normalmente apenas com `Starstorm 2` + `MoonstormSharedUtils`. Para Português (Brasil), utilize o pacote dedicado [Starstorm2_ptBR_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/).
+Brazilian Portuguese is in a separate pack: [Starstorm2_ptBR_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/).
 
-### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian, Esperanto, Latin, Arabic, Hindi, or Thai. The other 11 official game languages included here work directly with `Starstorm 2` + `MoonstormSharedUtils`. For Brazilian Portuguese (`pt-BR`), use the dedicated [Starstorm2_ptBR_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/).
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย
 
-## Updating to 2.0.6
+These eight need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above. For Greek and Vietnamese, P.E.L.E has only a sample of the base game texts.
 
-Update the existing multilingual pack through your mod manager. For manual installs, replace the previous multilingual package folder so its old translation files and bridge are removed. Restart the game to load the new plugin.
+## Requirements
 
-The multilingual pack handles English and the other languages listed below. For configurable Brazilian Portuguese descriptions, use the separate PT-BR 1.0.6 pack. The six languages marked ⚡ use P.E.L.E. for language selection.
+- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.48`
+- [MoonstormSharedUtils](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/) `2.6.3`
 
-## 📦 Dependencies
-| Package | Version | Required |
-|---|---|:---:|
-| TeamMoonstorm-Starstorm2 | `0.6.47` | Yes |
-| TeamMoonstorm-MoonstormSharedUtils | `2.6.3` | Yes |
-| [Jaosnake-Starstorm2_ptBR_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/) | `1.0.6` | Optional (`pt-BR`) |
-| [Jaosnake-PELE](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | Optional | No (custom language selection) |
+## Credits
 
-## 🌐 Supported Languages (17)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 1211/1211 |
-| 🇩🇪 | German | `de` | 1211/1211 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 1211/1211 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 1211/1211 |
-| 🇫🇷 | French | `FR` | 1211/1211 |
-| 🇮🇹 | Italian | `IT` | 1211/1211 |
-| 🇯🇵 | Japanese | `ja` | 1211/1211 |
-| 🇰🇷 | Korean | `ko` | 1211/1211 |
-| 🇷🇺 | Russian | `RU` | 1211/1211 |
-| 🇹🇷 | Turkish | `tr` | 1211/1211 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 1211/1211 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 1211/1211 |
-| 🟢 | Esperanto ⚡ | `eo` | 1211/1211 |
-| 🏛️ | Latin ⚡ | `la` | 1211/1211 |
-| 🌐 | Modern Standard Arabic ⚡ | `ar` | 1211/1211 |
-| 🇮🇳 | Hindi ⚡ | `hi` | 1211/1211 |
-| 🇹🇭 | Thai ⚡ | `th` | 1211/1211 |
+- Original mod: [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) by TeamMoonstorm. This pack only adds translations; it does not change any Starstorm 2 file.
+- Parts of French, Russian, Chinese, Spanish (Latin America) and Turkish build on the official community translations included in Starstorm 2, by Anreol, BannyDee (Spanish), MysticSword + DSOverlord (Russian), Damglador (Ukrainian), 乃茶, Etundit, Dying_Twilight + EternitySwarmCrowm (Chinese), Kauzok + Balorfist (Portuguese), StyleMyk & DarSitam (French).
+- Translations: Jaosnake.
 
----
+## License
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [TeamMoonstorm](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) |
-| Translations & MSU Loader | Jaosnake |
+Starstorm 2 is under GPL-3.0, so these translations are too. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
----
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

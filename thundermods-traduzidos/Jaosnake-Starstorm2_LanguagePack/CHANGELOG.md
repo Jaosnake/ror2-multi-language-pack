@@ -1,14 +1,22 @@
 # Changelog
 
+## 2.0.7
+
+- Added credits and license sections, naming the Starstorm 2 community translators whose work parts of French, Russian, Chinese, Spanish (Latin America) and Turkish build on.
+- Added Greek and Vietnamese (selected through P.E.L.E), for 19 languages.
+- Works with Starstorm 2 0.6.48: the Bandit's tranquilizer dart shows its damage again.
+- Revised item and monster stories in 11 languages and translated short texts that were still in English.
+
 ## 2.0.6
 
-- Adds Esperanto and Latin for a total of 17 languages, including Arabic, Hindi and Thai.
-- Loads translations through Moonstorm Shared Utils. Configurable item values refresh after changes in Risk of Options.
-- Fixes the Bandit's tranquilizer dart damage display and corrects item descriptions for Starstorm 2 0.6.47, including Strange Can, Broken Blood Tester, Rainbow Root and Relic of Force.
-- Works alongside the separate PT-BR 1.0.6 pack.
+- Added Esperanto and Latin; Arabic, Hindi and Thai are included too, for 17 languages.
+- Fixed item descriptions for Starstorm 2 0.6.47, and configurable values update after changes in Risk of Options.
+- Manual installs: delete the old pack folder before copying the new one. Works alongside the PT-BR 1.0.6 pack.
 
 ## 2.0.5
-- Updated translations for Starstorm 2 `0.6.47` across 12 languages.
+
+- Updated translations in 12 languages for Starstorm 2 0.6.47.
 
 ## 2.0.4
-- Previous multi-language release for Starstorm 2 `0.6.46`.
+
+- Multi-language release for Starstorm 2 0.6.46.
