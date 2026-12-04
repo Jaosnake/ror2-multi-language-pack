@@ -1,6 +1,6 @@
 # Driver — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/), by public_ParticleSystem: weapons, special ammo, upgrades, syringes, skins and achievements. Install it and play in your language.
 
@@ -16,8 +16,19 @@ These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 
 ## Requirements
 
-- [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/) `2.4.4`
+- [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/) `2.4.5`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Credits
+
+- Original mod: [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/) by public_ParticleSystem. This pack only adds translations; it does not change any Driver file.
+- Translations: Jaosnake.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## Found a mistake?
 

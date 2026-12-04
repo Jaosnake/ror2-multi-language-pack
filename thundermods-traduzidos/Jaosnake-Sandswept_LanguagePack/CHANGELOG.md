@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9
+
+- Added Portuguese (Portugal), Czech, Polish and Indonesian (selected through P.E.L.E).
+
 ## 1.0.8
 
 - Credits now name SandsweptTeam's official partial Russian translation, which the Russian texts build on. Added after the license of the original mod changed, to follow its rules.

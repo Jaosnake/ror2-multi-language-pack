@@ -1,7 +1,7 @@
 {
   "name": "Starstorm2_LanguagePack",
   "description": "Multi-language translation pack for Starstorm 2 by TeamMoonstorm.",
-  "version_number": "2.0.7",
+  "version_number": "2.0.8",
   "dependencies": [
     "TeamMoonstorm-Starstorm2-0.6.48",
     "TeamMoonstorm-MoonstormSharedUtils-2.6.3"

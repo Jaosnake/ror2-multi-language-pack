@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.8
+
+- Added Portuguese (Portugal), Czech, Polish and Indonesian (selected through P.E.L.E), for 23 languages.
+
 ## 2.0.7
 
 - Added credits and license sections, naming the Starstorm 2 community translators whose work parts of French, Russian, Chinese, Spanish (Latin America) and Turkish build on.

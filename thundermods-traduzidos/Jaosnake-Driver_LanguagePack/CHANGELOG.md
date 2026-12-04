@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Works with Driver 2.4.5, which fixes the startup error on the current game version. No text changed.
+- Added credits and license sections to this page.
+
 ## 1.0.5
 
 - Skill and weapon names and descriptions were translated again in 14 languages from the text Driver 2.4.4 really shows, with the current damage numbers.
