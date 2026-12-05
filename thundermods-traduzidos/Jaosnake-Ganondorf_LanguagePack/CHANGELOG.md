@@ -1,7 +1,11 @@
 # Changelog
 
-## [1.0.0] - 2026-11-01
-- Release for `Ethanol10-Ganondorf_Mod-3.2.4`.
-- Added complete localization across all 15 languages (`de`, `en`, `eo`, `es-419`, `es-ES`, `FR`, `IT`, `ja`, `ko`, `la`, `pt-BR`, `RU`, `tr`, `UA`, `zh-CN`) covering all 67 tokens.
-- **P.E.L.E. Notice**: Risk of Rain 2 does not natively support Ukrainian (`UA`), Esperanto (`eo`), or Latin (`la`) in the game selector. To use these 3 languages, download and install **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)**.
-- Verified UTF-8 (no BOM), zero mojibake, placeholder parity, and balanced TextMeshPro `<style>` / `<color>` tags.
+## 1.0.1
+
+- Monsoon, Mastery and the monsters in the Malice Bringer challenge now use the names the game shows in each language.
+- Brazilian Portuguese: small wording fixes. Removed a skin name that belongs to another mod.
+- Now lists R2API_Language as a requirement, and this page has credits and license sections.
+
+## 1.0.0
+
+- First release for Ganondorf 3.2.4, in 15 languages.

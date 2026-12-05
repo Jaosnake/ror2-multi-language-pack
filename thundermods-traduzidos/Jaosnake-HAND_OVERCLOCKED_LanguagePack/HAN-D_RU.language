@@ -7,7 +7,7 @@
         "MOFFEIN_HAND_BODY_OUTRO_FLAVOR": "..и он ушел, его сервоприводы пульсировали новой жизнью.",
         "MOFFEIN_HAND_BODY_OUTRO_FAILURE": "..и он исчез, не получив вознаграждения за все свои усилия.",
         "MOFFEIN_HAND_BODY_PASSIVE_NAME": "РОЕВАЯ_БРОНЯ",
-        "MOFFEIN_HAND_BODY_PASSIVE_DESC": "<style=cIsDamage>Уменьшает входящий урон</style> на <style=cIsDamage>0.3%</style> от вашего максимального здоровья за каждого активного <style=cIsUtility>дрона</style>.",
+        "MOFFEIN_HAND_BODY_PASSIVE_DESC": "<style=cIsDamage>Уменьшает входящий урон</style> на <style=cIsDamage>0,3%</style> от вашего максимального здоровья за каждого активного <style=cIsUtility>дрона</style>.",
         "MOFFEIN_HAND_BODY_PRIMARY_NAME": "ПРИЧИНИТЬ_ВРЕД",
         "MOFFEIN_HAND_BODY_PRIMARY_DESC": "Применяет силу к врагам, нанося <style=cIsDamage>390% урона</style>. <style=cIsDamage>Оглушает</style> врагов при активном <style=cIsDamage>РАЗГОНЕ</style>.",
         "MOFFEIN_HAND_BODY_PRIMARY_HAMMER_NAME": "КРУШЕНИЕ",

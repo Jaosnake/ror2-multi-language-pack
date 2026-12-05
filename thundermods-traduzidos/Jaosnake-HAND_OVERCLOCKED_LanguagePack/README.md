@@ -1,6 +1,6 @@
 # HAN-D OVERCLOCKED — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [HAN-D OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/), by EnforcerGang: skills, skins, achievements and lore. Install it and play in your language.
 
@@ -16,8 +16,19 @@ These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 
 ## Requirements
 
-- [HAND_OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/) `1.5.8` or newer
+- [HAND_OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/) `1.5.9`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Credits
+
+- Original mod: [HAN-D OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/) by EnforcerGang. This pack only adds translations; it does not change any HAN-D OVERCLOCKED file.
+- Translations: Jaosnake.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## Found a mistake?
 

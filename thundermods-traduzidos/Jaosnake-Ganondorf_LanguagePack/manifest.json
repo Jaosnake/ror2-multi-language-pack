@@ -1,9 +1,10 @@
 {
     "name": "Ganondorf_LanguagePack",
-    "version_number": "1.0.0",
+    "version_number": "1.0.1",
     "website_url": "https://thunderstore.io/c/riskofrain2/p/Ethanol10/Ganondorf_Mod/",
     "description": "Multi-language translation pack for Ganondorf by Ethanol10.",
     "dependencies": [
-        "Ethanol10-Ganondorf_Mod-3.2.4"
+        "Ethanol10-Ganondorf_Mod-3.2.4",
+        "RiskofThunder-R2API_Language-1.1.0"
     ]
 }

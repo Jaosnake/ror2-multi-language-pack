@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Now requires HAN-D OVERCLOCKED 1.5.9, the version these translations were reviewed against.
+- Portuguese, German and Russian: fixed a dash in the drone name and the decimal mark in the passive.
+- This page has a short description, credits and license.
+
 ## 1.0.4
 
 - Esperanto and Latin: fixed a text color in the HAN-D lore.

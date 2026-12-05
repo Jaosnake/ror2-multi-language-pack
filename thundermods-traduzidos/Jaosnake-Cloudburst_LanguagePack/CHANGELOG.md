@@ -1,7 +1,11 @@
 # Changelog
 
-## [1.0.3] - 2026-11-01
-- Release for `TeamCloudburst-Cloudburst-0.5.0`.
-- Added complete localization across all 15 languages (`de`, `en`, `eo`, `es-419`, `es-ES`, `FR`, `IT`, `ja`, `ko`, `la`, `pt-BR`, `RU`, `tr`, `UA`, `zh-CN`) covering all 78 tokens.
-- **P.E.L.E. Notice**: Risk of Rain 2 does not natively support Ukrainian (`UA`), Esperanto (`eo`), or Latin (`la`) in the game selector. To use these 3 languages, download and install **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)**.
-- Verified UTF-8 (no BOM), zero mojibake, placeholder parity, and balanced TextMeshPro `<style>` / `<color>` tags.
+## 1.0.4
+
+- Added Blast Boot and Rift Bubble, and the broken Glass Harvester now shows translated, in 15 languages.
+- Monsoon and Mastery now use the names the game shows in each language.
+- Now lists R2API_Language as a requirement, and this page has credits and license sections.
+
+## 1.0.3
+
+- Release for Cloudburst 0.5.0, in 15 languages.

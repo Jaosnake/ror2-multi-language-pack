@@ -1,70 +1,42 @@
-# 🌍 Jaosnake-Cloudburst_LanguagePack
+# Cloudburst — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.3-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
-[![PELE](https://img.shields.io/badge/%E2%9A%A1%20P.E.L.E.-Required%20for%20UA%20%2F%20eo%20%2F%20la-orange)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Complete multi-language translation pack for **Cloudburst** by **TeamCloudburst** (`TeamCloudburst-Cloudburst-0.5.0`), adding full localization across **15 languages** (**78 localized strings per language**).
+Translates [Cloudburst](https://thunderstore.io/c/riskofrain2/p/TeamCloudburst/Cloudburst/), by TeamCloudburst: items, equipment, the survivor Wyatt, enemies and achievements. Install it and play in your language.
 
-> ⚠️ **IMPORTANT NOTICE / AVISO IMPORTANTE (P.E.L.E. REQUIRED):**
-> **Ukrainian (`UA`)**, **Esperanto (`eo`)**, and **Latin (`la`)** translations are fully included in this pack, but **Risk of Rain 2 does not natively support or display these languages in the game menu**.
-> 
-> To play with any of these 3 languages, you **MUST download and install [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** (Language Expander & Loader), which unlocks and enables them in-game!
-> 
-> *Para jogar em Ucraniano, Esperanto ou Latim, é **obrigatório** instalar o mod **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)**, pois o Risk of Rain 2 padrão não oferece suporte nativo a esses idiomas no seletor do jogo.*
+## Game languages
 
----
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-## 📦 Dependencies
-| Package | Version | Requirement |
-|---------|---------|-------------|
-| `TeamCloudburst-Cloudburst-0.5.0` | `0.5.0` | Required |
-| `RiskofThunder-R2API_Language` | `1.1.0` | Required |
-| **[Jaosnake-PELE](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** | Latest | **Required for Ukrainian (`UA`), Esperanto (`eo`), and Latin (`la`)** |
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## 🌐 Languages (15)
-| Flag | Code | Language | Support & Requirements |
-|------|------|----------|------------------------|
-| 🇺🇸 | `en` | English | Native Base |
-| 🇧🇷 | `pt-BR` | Português (Brasil) | Native |
-| 🇪🇸 | `es-ES` | Español (España) | Native |
-| 🇲🇽 | `es-419` | Español (Latinoamérica) | Native |
-| 🇫🇷 | `FR` | Français | Native |
-| 🇮🇹 | `IT` | Italiano | Native |
-| 🇩🇪 | `de` | Deutsch | Native |
-| 🇷🇺 | `RU` | Русский | Native |
-| 🇺🇦 | `UA` | Українська | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
-| 🇹🇷 | `tr` | Türkçe | Native |
-| 🇨🇳 | `zh-CN` | 简体中文 | Native |
-| 🇯🇵 | `ja` | 日本語 | Native |
-| 🇰🇷 | `ko` | 한국어 | Native |
-| 🌐 | `eo` | Esperanto (x-system) | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
-| 🏛️ | `la` | Lingua Latina | ⚡ **[Requires P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** |
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
----
+## Requirements
 
-## 🎮 Gameplay & Configuration
-Skill and item values describe Cloudburst v0.5.0 default settings. Secondary DLL tokens hardcoded in C# default to English.
+- [Cloudburst](https://thunderstore.io/c/riskofrain2/p/TeamCloudburst/Cloudburst/) `0.5.0`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-## 📦 Installation / Instalação
+## Credits
 
-1. Install **Cloudburst** (`TeamCloudburst-Cloudburst-0.5.0`) via **r2modman** or **Thunderstore Mod Manager**.
-2. Install this language pack (`Jaosnake-Cloudburst_LanguagePack-1.0.3`).
-3. **If playing in Ukrainian, Esperanto, or Latin:**
-   - Download and install **[P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)** (required to enable these languages in-game).
-4. Launch Risk of Rain 2 — translations will load automatically according to your selected language!
+- Original mod: [Cloudburst](https://thunderstore.io/c/riskofrain2/p/TeamCloudburst/Cloudburst/) by TeamCloudburst. This pack only adds translations; it does not change any Cloudburst file.
+- Translations: Jaosnake.
 
----
+## License
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [TeamCloudburst](https://thunderstore.io/c/riskofrain2/p/TeamCloudburst/Cloudburst/) |
-| Translations | Jaosnake |
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
----
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

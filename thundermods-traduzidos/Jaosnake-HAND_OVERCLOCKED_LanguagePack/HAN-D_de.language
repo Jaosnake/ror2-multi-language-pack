@@ -23,7 +23,7 @@
     "MOFFEIN_HAND_BODY_UTILITY_DESC": "<style=cIsUtility>Boost</style>. Erhöhe <style=cIsUtility>Bewegungsgeschwindigkeit</style> und <style=cIsDamage>Angriffsgeschwindigkeit</style> um <style=cIsDamage>40%</style>. Triff Gegner, um die <style=cIsUtility>Dauer zu verlängern</style>.",
     "MOFFEIN_HAND_BODY_UTILITY_NEMESIS_NAME": "FOKUS",
     "MOFFEIN_HAND_BODY_UTILITY_NEMESIS_DESC": "<style=cIsUtility>Boost</style>. Erhalte <style=cIsDamage>+50 % Schaden</style> und <style=cIsUtility>50 Rüstung</style>. Triff Gegner um <style=cIsUtility>erhöhe die Dauer</style>.",
-    "MOFFEIN_HAND_BODY_SPECIAL_NAME": "DROHNE – HEILEN",
+    "MOFFEIN_HAND_BODY_SPECIAL_NAME": "DROHNE - HEILEN",
     "MOFFEIN_HAND_BODY_SPECIAL_DESC": "Feuere eine Drohne ab, die <style=cIsDamage>270 % Schaden</style> und <style=cIsHealing>Heilung in Höhe von 40 % des verursachten Schadens</style> verursacht. Kills und Nahkampftreffer <style=cIsUtility>Reduzieren Sie die Abklingzeit</style>.",
     "MOFFEIN_HAND_BODY_SPECIAL_SPEED_NAME": "DROHNE - GESCHWINDIGKEIT",
     "MOFFEIN_HAND_BODY_SPECIAL_SPEED_DESC": "Feuern Sie eine Drohne ab, die <style=cIsDamage>270 % Schaden verursacht</style> und <style=cIsDamage> gewährt vorübergehend Angriffsgeschwindigkeit</style>. Kills und Nahkampftreffer <style=cIsUtility>Reduzieren Sie die Abklingzeit</style>.",
