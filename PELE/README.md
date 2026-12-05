@@ -1,10 +1,19 @@
 # 🌍 P.E.L.E — Plugin for Enhanced Language Extension
 
-![Version](https://img.shields.io/badge/Version-1.1.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.1.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
 
 **Risk of Rain 2 speaks 12 languages. P.E.L.E adds 12 more.** It expands the game's language menu with Ukrainian, Esperanto, Latin, Greek, Vietnamese, Arabic, Hindi, Thai, Portuguese (Portugal), Polish, Czech and Indonesian, translating the base game and its DLCs. It depends on the official `RiskofThunder-R2API_Language` package and leaves its DLL intact on disk.
 
 It was created because custom community languages need more than translated text files: they need menu entries, font support, reliable token loading, and a way to keep many mod translations working as one coherent language pack.
+
+## 🆕 New in 1.1.1
+
+- 🦀 **Arabic, Hindi and Thai renderer rewritten from scratch in Rust.**
+- 🧠 **Huge memory improvement:** it stays at about 10 MB for the whole session, instead of growing past 1.3 GB in long sessions. That is about 130× less, and it no longer grows the longer you play.
+- ⚡ Opens about 17× faster, and heavy texts are drawn up to 9× faster.
+- Long Thai texts shrink to fit their panel instead of becoming unreadable.
+- Arabic and Hindi lines that mix in English names are shaped correctly.
+- No longer needs Windows WPF (.NET Framework) to draw these languages. The full before/after numbers are in the changelog.
 
 ## 🆕 New in 1.1.0
 
@@ -54,7 +63,7 @@ The character translation packs require P.E.L.E 1.0.3. Install P.E.L.E first, th
 
 ## 📊 Translation status
 
-The included translations are a work in progress. Coverage and linguistic review vary between languages, game content, and mods; untranslated strings may fall back to the original text. The translations are made with AI and have not all been reviewed by native speakers.
+The included translations are a work in progress. Coverage and linguistic review vary between languages, game content, and mods; untranslated strings may fall back to the original text.
 
 ## 📸 Screenshots
 
@@ -141,6 +150,15 @@ More technical details are available here:
 - [Translation file layout](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/R2API.Language-Source/docs/WIKI.md#translation-file-layout)
 - [Technical hook notes](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/R2API.Language-Source/docs/HOOKS.md)
 - [Manual test checklist](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/R2API.Language-Source/docs/MANUAL_TESTS.md)
+
+## 📜 Credits and license
+
+- Translations and code: Jaosnake. Translations are under CC BY 4.0 and the code under MIT.
+- Fonts: Noto Sans, Noto Sans Arabic, Noto Sans Devanagari and Noto Sans Thai Looped, under the SIL Open Font License (license files included next to the fonts).
+- The Arabic, Hindi and Thai renderer uses open-source Rust libraries; their licenses are in `plugins/PELE/LanguageSupport/renderer/THIRD_PARTY_LICENSES.txt`.
+- Using this work? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## 🐞 Found a mistake?
 

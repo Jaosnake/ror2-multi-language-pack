@@ -67,6 +67,7 @@ internal sealed class ExtendedScriptFont : IDisposable
         var getIndex = typeof(FontEngine).GetMethod("GetGlyphIndex", flags);
         var addGlyph = typeof(FontEngine).GetMethod("TryAddGlyphToTexture", flags);
 
+        var bold = new List<GlyphRect>();
         foreach (var range in ranges)
         {
             for (var code = (uint)range.First; code <= range.Last; code++)
@@ -81,10 +82,12 @@ internal sealed class ExtendedScriptFont : IDisposable
                         throw new InvalidOperationException("Font atlas is full at U+" + code.ToString("X4"));
                     glyph = (Glyph)args[7];
                     glyphs.Add(index, glyph);
+                    if (!IsGreek(code)) bold.Add(glyph.glyphRect);
                 }
                 characters.Add(new TMP_Character(code, glyph));
             }
         }
+        Embolden(atlas, bold);
         atlas.Apply();
         asset = ScriptableObject.CreateInstance<TMP_FontAsset>();
         asset.name = "P.E.L.E. Noto Sans " + Path.GetFileNameWithoutExtension(path);
@@ -106,6 +109,38 @@ internal sealed class ExtendedScriptFont : IDisposable
         asset.material = material;
         asset.ReadFontAssetDefinition();
         log.LogInfo($"Fonte alternativa {asset.name}: {characters.Count} caracteres.");
+    }
+
+    // The game's font is much heavier than Noto Sans Regular, so Latin letters that only this
+    // fallback has (Polish ą ę ś ź ż ń, Czech ř ě, Vietnamese tones) looked thin next to the
+    // rest of the word. Moving the edge of the distance field outward thickens their strokes.
+    // Greek is left alone: the game draws plain Greek letters with its own thin fallback, and
+    // only the accented ones come from here, so thickening them would make words uneven.
+    // Values at 0 stay 0, so the empty atlas and the glyph borders do not change.
+    private const int Thicken = 30;
+
+    private static bool IsGreek(uint code) => code >= 0x0370 && code <= 0x03FF;
+
+    private static void Embolden(Texture2D texture, List<GlyphRect> rects)
+    {
+        var data = texture.GetRawTextureData();
+        foreach (var rect in rects)
+        {
+            var x0 = Math.Max(0, rect.x - Padding);
+            var y0 = Math.Max(0, rect.y - Padding);
+            var x1 = Math.Min(AtlasSize, rect.x + rect.width + Padding);
+            var y1 = Math.Min(AtlasSize, rect.y + rect.height + Padding);
+            for (var y = y0; y < y1; y++)
+            for (var x = x0; x < x1; x++)
+            {
+                var i = y * AtlasSize + x;
+                int value = data[i];
+                if (value == 0) continue;
+                value = value <= 128 ? value * (128 + Thicken) / 128 : value + Thicken;
+                data[i] = (byte)Math.Min(255, value);
+            }
+        }
+        texture.LoadRawTextureData(data);
     }
 
     private void SetFontField(string name, object value) =>

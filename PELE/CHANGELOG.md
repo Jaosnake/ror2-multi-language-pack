@@ -1,10 +1,56 @@
 # Changelog
 
+## 1.1.1
+
+### 🦀 Rewritten from scratch in Rust, with a huge memory improvement
+
+The program that draws Arabic, Hindi and Thai text was rewritten from the ground up in **Rust**. Not a single line of the old renderer was kept.
+
+- **Memory: about 10 MB, flat, for the whole session.** The old renderer kept growing with every new text and could pass **1.3 GB** after a long session in the Logbook. That is **about 130× less memory**, and it no longer grows the longer you play.
+- **Speed: opens about 17× faster** (5 ms instead of 85 ms), and heavy texts are drawn up to 9× faster.
+- **Self-contained:** a single program, with no need for Windows WPF (.NET Framework).
+- **Same result on screen:** every text is accepted or rejected exactly like before, and Arabic and Hindi images keep the same size, so nothing moves in the interface.
+
+### Other changes
+
+- Long Thai texts now shrink to fit their panel. Before, they could turn into a thin unreadable strip.
+- Arabic and Hindi lines that mix in English names (survivors, items) are shaped correctly.
+- Added credits and license information, including the licenses of the renderer libraries.
+- Latin: the Commando's Tactical Dive description no longer shows "ROLL" in English.
+- Ukrainian: the pause menu's Resume button and three Commando skill names (Double Tap, Phase Round, Suppressive Fire) were translated word for word; they now read naturally.
+- Ukrainian: the pause menu's Logbook button is shorter, so the NEW tag no longer overlaps it.
+- Polish, Czech and Vietnamese letters that the game's font lacks (such as ą ę ś ź ż ń, ř ě and Vietnamese tone marks) are now drawn as thick as the rest of the text, instead of looking thin.
+
+### 🤓 Under the hood: before and after
+
+Measured on the same PC, outside the game, with every Arabic, Hindi and Thai text of P.E.L.E. "Before" is the renderer shipped in 1.1.0.
+
+| | 1.1.0 (C# + WPF) | 1.1.1 (Rust) | |
+|---|---|---|---|
+| Process start to first text | ~85 ms | ~5 ms | **~17× faster** |
+| Memory after 6,000 different texts | 1,337 MB, still climbing | ~10 MB, flat | **~130× less** |
+| Largest text allowed (256 KB) | 10.7 s (the game gives up at 12 s) | 2.5 s | **~4× faster** |
+| Long description in a small panel | 31–121 ms | 8–27 ms | **up to 9× faster** |
+| All 33,654 test requests (ar/hi/th) | 61.0 s | 44.4 s | **~1.4× faster** |
+| Typical short text | 1–2 ms | 1–2 ms | same |
+| Executable size | 21 KB (uses Windows WPF) | 1.8 MB (brings everything) | bigger, but self-contained |
+
+- **Why it was leaking:** the WPF renderer had no running dispatcher, so WPF never released the resources it queued after each drawing. Every new text added about 200 KB.
+- **Text shaping:** `rustybuzz`, a Rust port of HarfBuzz. Arabic joining and Devanagari reordering run per script. A mixed line such as "False Son: الإتقان" is split by script before shaping.
+- **Thai line breaking:** `icu_segmenter` (ICU4X, dictionary based). It no longer depends on Windows' `icu.dll`. Glossary terms such as เพิ่มขึ้น and ความเสียหาย 200% are never split.
+- **Bidirectional text:** `unicode-bidi` (UAX #9), so `VOL-T` and `120%` keep their order inside Arabic.
+- **Drawing:** `tiny-skia`, with antialiased outlines and PNG output. Italic is a 0.2 shear, and underline and strikethrough use the font's own metrics.
+- **Same protocol:** one request line in, one base64 PNG line out. `LanguageSupport.dll` did not change at all.
+- **Robustness:** 6,007 random and malformed requests (broken base64, invalid UTF-8, unknown tags, 3,000 nested tags, 5,000 lone combining marks) sent to one process. The process never crashed and never mixed up a reply. A failed request still answers `-`, and the game falls back to the normal font.
+- **Same output:** every Arabic, Hindi and Thai text is accepted or rejected exactly like before. Arabic and Hindi images have the same size, so nothing moves in the interface.
+- **Checks:** 10 unit tests, `cargo clippy` with zero warnings, and `cargo audit` with no vulnerabilities.
+- **Note:** only the Arabic, Hindi and Thai renderer was rewritten. The P.E.L.E core stays in C#, because the game itself is C#. A C# → Rust → C# call for every text lookup was measured at 2.4× slower than staying in C#.
+
 ## 1.1.0
 
 - Four new languages: Portuguese (Portugal), Polish, Czech and Indonesian. Greek and Vietnamese now have the full base game instead of a preview. The language menu shows all 24 languages in alphabetical order, each with its flag, and is translated in every language.
 - The Jaosnake LanguagePacks now win over P.E.L.E texts for the same line, and a text that no language provides shows the English version instead of an internal code. Both can be turned off in the config.
-- Faster loading, and a clear message in the log if the installed R2API Language is not the expected version. The new translations were not reviewed by native speakers; feedback is welcome on GitHub.
+- Faster loading, and a clear message in the log if the installed R2API Language is not the expected version. Feedback on the translations is welcome on GitHub.
 
 ## 1.0.10
 

@@ -23,7 +23,7 @@
     "COMMANDO_SECONDARY_ALT1_NAME": "Displosio Phasica",
     "COMMANDO_SECONDARY_ALT1_DESCRIPTION": "Ignis duo flatibus proximis distantibus, qui faciunt damnum <style=cIsDamage>8x200%</style> totalium.",
     "COMMANDO_UTILITY_NAME": "Saltus Tacticus",
-    "COMMANDO_UTILITY_DESCRIPTION": "<style=cIsUtility>ROLL</style> exiguum intervallum.",
+    "COMMANDO_UTILITY_DESCRIPTION": "Per exiguum intervallum <style=cIsUtility>provolvere</style>.",
     "COMMANDO_UTILITY_ALT_NAME": "Lapsus Tacticus",
     "COMMANDO_UTILITY_ALT_DESCRIPTION": "Brevi spatio in terra <style=cIsUtility>labere</style>. <style=cIsDamage>Inter labendum telum mittere</style> potes.",
     "COMMANDO_SPECIAL_NAME": "Ignis Supprimens",

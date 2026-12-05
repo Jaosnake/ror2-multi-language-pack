@@ -1,8 +1,12 @@
 # P.E.L.E. language presentation
 
-The game plugin for P.E.L.E. 1.1.0 handles complex text presentation, fallback fonts, the language selector and HUD updates. It exchanges requests with the local ShapeText executable through standard input and output. See the [build instructions](../README.md) for the plugin.
+The game plugin for P.E.L.E. handles complex text presentation, fallback fonts, the language selector and HUD updates. It exchanges requests with the local ShapeText executable through standard input and output. See the [build instructions](../README.md) for the plugin.
 
-## Build the text renderer on Windows
+## Text renderer
+
+Since 1.1.1 the package ships the Rust renderer in [ShapeText-rs](ShapeText-rs/) (same protocol; memory stays flat at about 10 MB). The WPF version below is kept for reference; it is what 1.0.8 to 1.1.0 shipped.
+
+## Build the WPF renderer on Windows (up to 1.1.0)
 
 From a PowerShell window in `ShapeText`, using the .NET Framework 4 compiler installed with Windows:
 

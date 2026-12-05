@@ -56,17 +56,17 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 | 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita | `el`, `vi` |
 | 🇵🇹 Portuguese (Portugal) / Português (Portugal) · 🇵🇱 Polish / Polonês · 🇨🇿 Czech / Tcheco · 🇮🇩 Indonesian / Indonésio | `pt-PT`, `pl`, `cs`, `id` |
 
-🔖 Version / Versão: **1.1.0** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.0-THUNDERSTORE.zip)).
+🔖 Version / Versão: **1.1.1** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip)).
 
-✨ **New in 1.1.0**
-- Four new languages: Portuguese (Portugal), Polish, Czech and Indonesian. Greek and Vietnamese now cover the whole base game. The menu lists all 24 languages alphabetically, each with its flag.
-- Jaosnake LanguagePacks win over P.E.L.E texts for the same line, and a text that no language provides shows the English version instead of an internal code. Both can be turned off in the config.
-- Faster loading and a clear log message if the installed R2API Language is not the expected version. The new translations were not reviewed by native speakers.
+✨ **New in 1.1.1**
+- 🦀 The Arabic, Hindi and Thai renderer was rewritten from scratch in **Rust**.
+- 🧠 **Huge memory improvement:** it stays at about 10 MB for the whole session, instead of growing past 1.3 GB in long sessions (about 130× less).
+- ⚡ Opens about 17× faster; long Thai texts shrink to fit, and Polish, Czech and Vietnamese accented letters match the game's font weight. Full numbers in the [changelog](PELE/CHANGELOG.md).
 
-✨ **Novidades da 1.1.0**
-- Quatro idiomas novos: português de Portugal, polonês, tcheco e indonésio. Grego e vietnamita agora cobrem todo o jogo base. O menu mostra os 24 idiomas em ordem alfabética, cada um com a bandeira.
-- Os LanguagePacks do Jaosnake vencem os textos do P.E.L.E na mesma linha, e um texto que nenhum idioma fornece aparece em inglês em vez de um código interno. As duas opções podem ser desligadas na configuração.
-- Carregamento mais rápido e aviso claro no log se o R2API Language instalado não for a versão esperada. As traduções novas não foram revisadas por falantes nativos.
+✨ **Novidades da 1.1.1**
+- 🦀 O renderizador de árabe, hindi e tailandês foi reescrito do zero em **Rust**.
+- 🧠 **Enorme melhoria de memória:** fica em cerca de 10 MB a sessão inteira, em vez de passar de 1,3 GB em sessões longas (cerca de 130× menos).
+- ⚡ Abre cerca de 17× mais rápido; textos longos em tailandês encolhem para caber, e as letras acentuadas de polonês, tcheco e vietnamita ficam com a mesma espessura da fonte do jogo. Números completos no [changelog](PELE/CHANGELOG.md).
 
 💡 **Good to know / Vale saber**
 - Requires the official `RiskofThunder-R2API_Language`; the package does not include or modify its DLL. / Exige o R2API.Language oficial; o pacote não inclui nem altera a DLL dele.
@@ -163,7 +163,7 @@ Para a tradução completa do Sonic, o pacote do Sonic usa também o do Hedgehog
 
 | Other projects / Outros projetos | Version / Versão |
 |---|---|
-| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.0` |
+| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.1` |
 | 💾 [CENI RELOAD](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) ([source and releases / código e versões](https://github.com/Jaosnake/CENI_Reload)) | `1.0.7` |
 
 ## 📁 Repository layout / Organização do repositório

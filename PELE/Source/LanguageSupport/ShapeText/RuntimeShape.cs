@@ -46,6 +46,10 @@ internal static class RuntimeShape
                     int.Parse(columns[4], CultureInfo.InvariantCulture),
                     columns[5] == "1", int.Parse(columns[6], CultureInfo.InvariantCulture), columns[7], markup);
                 Console.WriteLine(id + "\t" + (png == null ? "-" : Convert.ToBase64String(png)));
+                // This process has no running WPF dispatcher, so WPF never ran its deferred releases of
+                // render resources and memory grew by about 200 KB per text. Let it run them now.
+                System.Windows.Threading.Dispatcher.CurrentDispatcher.Invoke(
+                    System.Windows.Threading.DispatcherPriority.Background, new Action(() => { }));
             }
             catch (Exception error)
             {
