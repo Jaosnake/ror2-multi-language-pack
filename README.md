@@ -72,6 +72,7 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 - Requires the official `RiskofThunder-R2API_Language`; the package does not include or modify its DLL. / Exige o R2API.Language oficial; o pacote não inclui nem altera a DLL dele.
 - Thai, Hindi and Arabic may briefly show question marks while a new screen loads. / Tailandês, hindi e árabe podem mostrar interrogações por um instante ao abrir uma tela.
 - Translations are a work in progress. / As traduções ainda estão em andamento.
+- If the [package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [`mods/PELE`](mods/PELE/) and add it in your mod manager with **Import local mod**. / Se a página do pacote estiver indisponível (site fora do ar ou versão nova aguardando moderação), baixe o mesmo ZIP em [`mods/PELE`](mods/PELE/) e adicione no gerenciador de mods com **Import local mod**.
 - The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs require P.E.L.E. / Os pacotes de Goku, Vegeta e Trunks exigem o P.E.L.E.
 
 📚 More / Mais: [P.E.L.E. README](PELE/README.md) · [Changelog](PELE/CHANGELOG.md) · [Manual técnico (PT-BR)](docs/PELE.md) · [Source and build](PELE/Source/README.md)
