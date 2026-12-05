@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.4
+
+- Updated for Deputy 0.3.7: added the modder's note and fixed several skill descriptions, in 15 languages.
+- Mastery now uses the name the game shows; removed an empty skin name.
+- This page now has credits and license sections.
+
 ## 1.0.3
 - Reviewed the translations in all 15 languages against Deputy 0.3.5.
 - Restored survivor tips and corrected names and skill descriptions.

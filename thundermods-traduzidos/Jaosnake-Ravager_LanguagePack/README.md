@@ -1,52 +1,42 @@
-# 🌍 Jaosnake-Ravager_LanguagePack
+# Ravager — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
-![PELE](https://img.shields.io/badge/PELE-Required-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Ravager** by **public_ParticleSystem**.
+Translates [Ravager](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Ravager/), by public_ParticleSystem: skills, tips, lore, skins and achievements. Install it and play in your language.
 
-> 🌐 🇻🇦 🇺🇦 Latim, Esperanto, and Ukrainian are included in this pack. To enable them as selectable in-game languages, install [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), where they are supported natively.
+## Game languages
 
----
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Jaosnake-PELE | `1.0.2` |
-| public_ParticleSystem-Ravager | `1.6.0` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+## Extra languages with P.E.L.E
 
-## 🌐 Languages
-| Flag | Language |
-|------|----------|
-| 🇨🇳 | Chinese (Simplified) |
-| 🇺🇸 | English |
-| 🌐 | Esperanto |
-| 🇫🇷 | French |
-| 🇩🇪 | German |
-| 🇮🇹 | Italian |
-| 🇯🇵 | Japanese |
-| 🇰🇷 | Korean |
-| 🇻🇦 | Latin |
-| 🇧🇷 | Portuguese (BR) |
-| 🇷🇺 | Russian |
-| 🇪🇸 | Spanish (LATAM) |
-| 🇪🇸 | Spanish (Spain) |
-| 🇹🇷 | Turkish |
-| 🇺🇦 | Ukrainian |
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## Gameplay configuration
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-Some of the original mod’s options can alter behaviors described by the translations.
+## Requirements
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [public_ParticleSystem](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Ravager/) |
-| Translations | Jaosnake |
+- [Ravager](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Ravager/) `1.6.0`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
----
+## Credits
+
+- Original mod: [Ravager](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Ravager/) by public_ParticleSystem. This pack only adds translations; it does not change any Ravager file.
+- Translations: Jaosnake. Russian and Simplified Chinese build on the translations included in the mod.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

@@ -6,15 +6,15 @@
         "KINGMOD_VEGETA_SKIN_BADMAN": "Badman",
         "Saiyan Blood": "Sango de Saiyan",
         "Skills also require <color=#03bcff>Ki</color> to be used!\nPerform a <color=#FF5400>Main Transformation</color> by tapping <color=#03f4fc>C</color> (View Transformations Tab for more info).\n<color=#FF5400>Power down</color> by tapping <color=#03f4fc>X</color>.\n<color=#FF5400>Fly</color> by holding <color=#03f4fc>Jump</color>.": "Kapabloj ankaux postulas <color=#03bcff>Ki</color> por esti uzataj!\nPlenumu <color=#FF5400>Cxefan Transformigxon</color> premante <color=#03f4fc>C</color> (Vidu la langeton pri Transformigxoj por pliaj informoj).\n<color=#FF5400>Malaktivigu formon</color> premante <color=#03f4fc>X</color>.\n<color=#FF5400>Flugu</color> tenante <color=#03f4fc>Salti</color>.",
-        "Melee Strike": "Proksima Bato",
+        "Melee Strike": "Melee Strike",
         "Deal <color=#E5C962>280% Damage</color> each strike!\nGain <color=#03bcff>9% Ki</color> Per Hit!\n<color=#03f4fc>Auto-moves to targeted enemies.</color>": "Kauxzas <color=#E5C962>280% da Damagxo</color> je cxiu bato!\nGajnu <color=#03bcff>9% da Ki</color> por Trafito!\n<color=#03f4fc>Auxtomate movigxas al celitaj malamikoj.</color>",
-        "Continuous Energy Blast": "Dauxra Energia Eksplodo",
+        "Continuous Energy Blast": "Continuous Energy Blast",
         "Costs <color=#03bcff>10 Ki</color>\nConcentrate and rapidly fire Ki Blasts, Dealing <color=#E5C962>120% Damage</color> with each one!\n<color=#03f4fc>Holding this skill drains </color><color=#03bcff>18 Ki </color><color=#03f4fc>per second.</color>": "Kostas <color=#03bcff>10 Ki</color>\nKoncentrigxu kaj rapide pafu Ki-Pafajxojn, kauxzante <color=#E5C962>120% da Damagxo</color> per cxiu!\n<color=#03f4fc>Teni cxi tiun kapablon konsumas </color><color=#03bcff>18 Ki </color><color=#03f4fc>cxiusekunde.</color>",
-        "Rising Sledgehammer": "Levigxanta Martelego",
+        "Rising Sledgehammer": "Rising Sledgehammer",
         "Costs <color=#03bcff>30 Ki</color>\nStrike and launch enemies upwards, dealing <color=#E5C962>400% Damage</color>!\nHolding the button follows-up with an additional downward strike, knocking-down enemies and dealing <color=#E5C962>1100% Damage</color>!\n": "Kostas <color=#03bcff>30 Ki</color>\nBatu kaj jxetu malamikojn supren, kauxzante <color=#E5C962>400% da Damagxo</color>!\nTenado de la butono sekvas per aldona malsuprenira bato, faligante malamikojn kaj kauxzante <color=#E5C962>1100% da Damagxo</color>!\n",
-        "Empowered Ki Charge": "Plifortigita Ki-Sxargxo",
+        "Empowered Ki Charge": "Empowered Ki Charge",
         "Hold and Regenerate <color=#03bcff>30% Ki</color> Per Second!": "Tenu kaj Regeneru <color=#03bcff>30% da Ki</color> Cxiusekunde!",
-        "Flip": "Salto",
+        "Flip": "Flip",
         "Costs <color=#03bcff>20 Ki</color>\nPerform a quick flip in a direction.\n<color=#03f4fc>Gain Invulnerability whilst skill is active</color>": "Kostas <color=#03bcff>20 Ki</color>\nPlenumu rapidan kaptranssalton en direkto.\n<color=#03f4fc>Gajnu Nevundeblon dum la kapablo estas aktiva</color>",
         "Galick Gun": "Galick Gun",
         "Costs <color=#03bcff>40 Ki</color>\nCharge and unleash a Galick Gun, Dealing <color=#E5C962>1500% Damage</color> per second whilst the blast is active! \nConsume additional Ki and increase damage by <color=#E5C962>800% Damage</color> per second of charging!\n<color=#03f4fc>Ki consumption gradually increases the longer you charge!</color>": "Kostas <color=#03bcff>40 Ki</color>\nSxargxu kaj liberigu Galick Gun, kauxzante <color=#E5C962>1500% da Damagxo</color> cxiusekunde dum la radio estas aktiva! \nKonsumu aldonan Ki kaj pliigu damagxon je <color=#E5C962>800% da Damagxo</color> por sekundo da sxargxado!\n<color=#03f4fc>Ki-konsumo iom post iom kreskas ju pli longe vi sxargxas!</color>",
@@ -80,6 +80,8 @@
         "KINGMOD_TRANSFORMATIONS": "Transformoj",
         "KINGMOD_TRANSFORMATION": "Transformo",
         "KINGMOD_BASE_FORM": "Baza Formo",
-        "KINGMOD_LEVEL": "Nivelo"
+        "KINGMOD_LEVEL": "Nivelo",
+        "KINGMOD_TUTORIALS_DISABLED": "Lerniloj malsxaltitaj",
+        "KINGMOD_TUTORIALS_ENABLED": "Lerniloj sxaltitaj"
     }
 }

@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.4
+
+- Added the Ribbon keyword and rebuilt the six attack keywords to follow Dancer 0.11.1, in 15 languages.
+- Ribboned enemies are highlighted in the special skill, and the ENV Suit uses the name the game shows.
+- Removed a skin name the mod no longer uses. This page now has credits and license sections.
+
 ## 1.0.3
 
 - Reviewed all 15 languages against the original Dancer mod.

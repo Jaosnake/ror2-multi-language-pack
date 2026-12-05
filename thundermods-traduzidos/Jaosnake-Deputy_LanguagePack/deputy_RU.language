@@ -1,12 +1,11 @@
 {
     "RU": {
         "BOG_DEPUTY_BODY_NAME": "Deputy",
-        "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy — это гиперагрессивный демон скорости, который вершит правосудие с помощью своих парных револьверов и смертоносных ударов ногами.<color=#CCD3E0>\n\n< ! > Нажатие на курок обладает идеальной точностью и не теряет урон с расстоянием, но его дальность ограничена по сравнению с большинством огнестрельного оружия.\n\n< ! > Револьверы, брошенные при помощи Бросок револьверов, всегда выбирают ближайшего врага.\n\n< ! > Посмотрите вверх, чтобы направить Падающая Звезда немного выше.\n\n< ! > На высокой скорости Падающая комета может нанести огромный разовый урон. Накопите заряды Горячая погоня стрельбой, затем атакуйте.</color>",
+        "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy — это гиперагрессивный демон скорости, который вершит правосудие с помощью своих парных револьверов и смертоносных ударов ногами.<color=#CCD3E0>\n\n< ! > Нажатие на курок обладает идеальной точностью и не теряет урон с расстоянием, но его дальность ограничена по сравнению с большинством огнестрельного оружия.\n\n< ! > Револьверы, брошенные при помощи Бросок револьверов, всегда выбирают ближайшего врага.\n\n< ! > Посмотрите вверх, чтобы направить Падающая Звезда немного выше.\n\n< ! > На высокой скорости Падающая комета может нанести огромный разовый урон. Накопите заряды Горячая погоня стрельбой, затем атакуйте.\n\n\n<style=cShrine>Заметка автора мода:</style> <style=cUserSetting>Спасибо за интерес к <color=#e1c100>The Deputy</color>! С отзывами и сообщениями об ошибках обращайтесь к <style=cIsUtility>Bog#4770</style> в Discord.</style>",
         "BOG_DEPUTY_BODY_SUBTITLE": "Стремительная красавица",
         "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..и так она ушла под звуки громовых аплодисментов.",
         "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..и так она исчезла, её представление наконец подошло к концу.",
         "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Обычный",
-        "BOG_DEPUTY_BODY_MASTERY_SKIN_NAME": "Мастерство",
         "BOG_DEPUTY_BODY_PASSIVE_NAME": "Горячая погоня",
         "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy может бежать в любом направлении. Попадание по врагам её навыками даёт накапливаемый эффект <style=cIsUtility>скорости передвижения</style>.",
         "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Нажатие на курок",
@@ -16,12 +15,12 @@
         "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Падающая Звезда",
         "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Оглушающий</style>. Прыгните вперёд и выстрелите во врага под вами, нанося <style=cIsDamage>4x150% урона</style>.",
         "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Падающая комета",
-        "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Тяжёлый</style>. <style=cIsUtility>Рывок</style> и рикошет от врага, нанося <style=cIsDamage>800% урона</style>. <style=cIsUtility>Убийства сбрасывают перезарядку вашего утилитарного навыка</style>.",
+        "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Тяжёлый</style>. Совершите <style=cIsUtility>рывок</style> вперёд и оттолкнитесь от врага, нанося <style=cIsDamage>800% урона</style>. <style=cIsUtility>Убийства сбрасывают перезарядку вспомогательного навыка</style>.",
         "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Пулевой Рай",
         "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Подпрыгните высоко в воздух и яростно стреляйте пулями вниз, каждая нанося <style=cIsDamage>150% урона</style>. Количество выстрелов масштабируется со скоростью атаки.",
-        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Mastery",
-        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Deputy, пройдите игру или уничтожьте себя у обелиска на Monsoon.",
-        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Mastery",
+        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: мастерство",
+        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Deputy, пройдите игру или уничтожьтесь на сложности Monsoon.",
+        "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: мастерство",
         "BOG_DEPUTY_BODY_LORE": ""
     }
 }

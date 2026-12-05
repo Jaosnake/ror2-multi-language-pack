@@ -3,9 +3,9 @@
     "name": "Mortician_LanguagePack",
     "description": "Multi-language translation pack for Mortician by Bog.",
     "dependencies": [
-        "Bog-Mortician-0.1.5",
+        "Bog-Mortician-0.1.6",
         "RiskofThunder-R2API_Language-1.1.0"
     ],
-    "version_number": "1.0.4",
+    "version_number": "1.0.5",
     "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
 }

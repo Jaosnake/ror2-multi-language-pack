@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.5
+
+- Added Esperanto and Latin; the pack now has 15 languages.
+- Updated for Rocket 1.1.6: achievement titles translated, and Mastery and the Celestial Portal use the names the game shows.
+- Fixed tips, endings and skill descriptions in several languages. This page now has credits and license sections.
+
 ## 1.0.4
 - Closed the survivor description style tag in every language to prevent formatting from leaking into other interface text.
 

@@ -1,25 +1,25 @@
 {
-  "tr": {
-    "BASTIAN_NAME": "Translator",
-    "BASTIAN_SUBTITLE": "Model 4.I.N.K.",
-    "BASTIAN_DESCRIPTION": "Kontrolden çıkmış bir çevirmen. Bu yeni ve geliştirilmiş model, önceki modelleri ne pahasına olursa olsun geçmek istiyor.<style=cSub>\r\n\r\n< ! > Mimarın Patlaması hasarını biriktirmek için İyon Salınımı kullanın.\n</style><style=cSub>\r\n\r\n< ! > Mikro Kurşun yaklaşan tehlikeleri sersemleterek çatışmada kalmanızı sağlar.\n</style><style=cSub>\r\n\r\n< ! > Nano Yay düşmanları sersemletip kalabalıktan çıkmanıza ve birkaç saniye soluklanmanıza yardım eder.\n</style><style=cSub>\r\n\r\n< ! > YALNIZCA ACİL DURUMLARDA! Tüm Bastian modelleri, modeli ve çevresindeki her şeyi patlatan Mimarın Patlaması adlı kendi kendine kullanılan iyon yükü / acil iç patlama düzeneğiyle donatılmıştır. Hayatta kalmak mümkündür, ancak kullanımdan HEMEN sonra harekete geçmek gerekir.</style>",
-    "BASTIAN_NAME_EPIC": "Bastian",
-    "BASTIAN_ROO_DESCRIPTION": "Çevirmen Bastian, Model 4.I.N.K.",
-    "BASTIAN_OUTRO": "..ve böylece ayrıldı; adına konuştuğu kişilere olan inancı azalırken benlik duygusu çiçek açıyordu.",
-    "BASTIAN_FAIL": "..ve böylece değişim akışındaki tek bir kıvılcım olarak kayboldu.",
-    "BASTIAN_M1": "İyon Salınımı",
-    "BASTIAN_M1_DESCRIPTION": "<style=cIsDamage>%250 hasar</style> veren bir yumruk at ve <style=cIsUtility>İyon Yükleri</style> biriktir. <color=#E9AFEA>Kaçınma</color> durumunda hasar yarıya iner.",
-    "BASTIAN_M2": "Mikro Kurşun",
-    "BASTIAN_M2_DESCRIPTION": "Her biri <style=cIsDamage>%250 hasar</style> veren ve sersemleten en fazla 5 enerji mermisi ateşle. <color=#E9AFEA>Kaçınma</color> durumunda bekleme süresi yoktur ve sersemletmez.",
-    "BASTIAN_UTIL": "Nano Yay",
-    "BASTIAN_UTIL_DESCRIPTION": "Herhangi bir yöne hızla atıl ve yolundaki düşmanları sersemlet.",
-    "BASTIAN_SPEC": "Mimarın Patlaması",
-    "BASTIAN_SPEC_DESCRIPTION": "Büyük bir patlamayla <style=cIsDamage>%500-%3000 hasar</style> vermek için <style=cIsHealth>mevcut canının %33’ünü</style> ve <style=cIsUtility>tüm İyonik Yükleri</style> harca. Kullanımdan sonra 10 saniye boyunca <color=#E9AFEA>Kaçınma</color> durumuna geç.",
-    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Kaçınma</style><style=cSub>Hareket hızını %35, yenilenmeni %20 artırır ve yeteneklerini güçlendirir.</style>",
-    "BASTIANBODY_DEFAULT_SKIN_NAME": "Varsayılan",
-    "BASTIANBODY_MASTERY_SKIN_NAME": "Yaratıcı",
-    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Mastery",
-    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Translator ile Monsoon zorluğunda oyunu bitir veya kendini yok et.",
-    "BASTIAN_LORE": "Yabancı gezegen organlarıyla anlaşmaların müzakere edilmesine yardımcı olmak için yapılmış yerel bir robot. Orijinal amacı, normal bir insanın dayanamayacağı hava ve sıcaklıklara sahip gezegenlerde hayatta kalmak için tasarlanmış bir aracı olarak işlev görmekti. Bir acil durum planının parçası olarak UES Contact Light'a getirildi. Ancak, basit bir getir ve taşı görevi olmasına rağmen, savaş için yeniden programlandı. Plan, gerekirse diğer mürettebatın hayatta kalması için yapılacak görüşmelere hazırlık içindi."
-  }
+    "tr": {
+        "BASTIAN_NAME": "Translator",
+        "BASTIAN_SUBTITLE": "Model 4.I.N.K.",
+        "BASTIAN_DESCRIPTION": "Kontrolden çıkmış bir çevirmen. Bu yeni ve geliştirilmiş model, önceki modelleri ne pahasına olursa olsun geçmek istiyor.<style=cSub>\r\n\r\n< ! > Mimarın Patlaması hasarını biriktirmek için İyon Salınımı kullanın.\n<style=cSub>\r\n\r\n< ! > Mikro Kurşun yaklaşan tehlikeleri sersemleterek çatışmada kalmanızı sağlar.\n<style=cSub>\r\n\r\n< ! > Nano Yay düşmanları sersemletip kalabalıktan çıkmanıza ve birkaç saniye soluklanmanıza yardım eder.\n<style=cSub>\r\n\r\n< ! > YALNIZCA ACİL DURUMLARDA! Tüm Bastian modelleri, modeli ve çevresindeki her şeyi patlatan Mimarın Patlaması adlı kendi kendine kullanılan iyon yükü / acil iç patlama düzeneğiyle donatılmıştır. Hayatta kalmak mümkündür, ancak kullanımdan HEMEN sonra harekete geçmek gerekir.",
+        "BASTIAN_NAME_EPIC": "Bastian",
+        "BASTIAN_ROO_DESCRIPTION": "Çevirmen Bastian, Model 4.I.N.K.",
+        "BASTIAN_OUTRO": "..ve böylece ayrıldı; adına konuştuğu kişilere olan inancı azalırken benlik duygusu çiçek açıyordu.",
+        "BASTIAN_FAIL": "..ve böylece değişim akışındaki tek bir kıvılcım olarak kayboldu.",
+        "BASTIAN_M1": "İyon Salınımı",
+        "BASTIAN_M1_DESCRIPTION": "<style=cIsDamage>%250 hasar</style> veren bir yumruk at. <style=cIsUtility>İyon Yükleri</style> biriktirir. <color=#E9AFEA>Kaçınma</color> durumundayken hasar <style=cIsHealth>yarıya</style> iner.",
+        "BASTIAN_M2": "Mikro Kurşun",
+        "BASTIAN_M2_DESCRIPTION": "Her biri <style=cIsDamage>%250 hasar</style> veren en fazla 5 <style=cIsUtility>sersemletici</style> enerji mermisi ateşle. <color=#E9AFEA>Kaçınma</color> durumundayken bekleme süresi yoktur ve <style=cIsUtility>sersemletmez</style>.",
+        "BASTIAN_UTIL": "Nano Yay",
+        "BASTIAN_UTIL_DESCRIPTION": "Herhangi bir yöne hızlı bir atılma yap ve yolundaki düşmanları <style=cIsUtility>sersemlet</style>.",
+        "BASTIAN_SPEC": "Mimarın Patlaması",
+        "BASTIAN_SPEC_DESCRIPTION": "Büyük bir patlamayla <style=cIsDamage>500-%3000 hasar</style> vermek için <style=cIsHealth>mevcut canının %33'ünü</style> ve <style=cIsUtility>tüm İyon Yüklerini</style> harca. Ardından 10 saniye boyunca <color=#E9AFEA>Kaçınma</color> durumunda olursun.",
+        "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Kaçınma</style><style=cSub><style=cIsUtility>%35 hareket hızı</style> ve <style=cIsUtility>%20 yenilenme</style> kazandırır, ayrıca yeteneklerini güçlendirir.</style>",
+        "BASTIANBODY_DEFAULT_SKIN_NAME": "Varsayılan",
+        "BASTIANBODY_MASTERY_SKIN_NAME": "Yaratıcı",
+        "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Ustalık",
+        "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Translator olarak oyunu Monsoon zorluğunda bitir veya kendini yok et.",
+        "BASTIAN_LORE": "Yabancı gezegen organlarıyla anlaşmaların müzakere edilmesine yardımcı olmak için yapılmış yerel bir robot. Orijinal amacı, normal bir insanın dayanamayacağı hava ve sıcaklıklara sahip gezegenlerde hayatta kalmak için tasarlanmış bir aracı olarak işlev görmekti. Bir acil durum planının parçası olarak UES Contact Light'a getirildi. Ancak, basit bir getir ve taşı görevi olmasına rağmen, savaş için yeniden programlandı. Plan, gerekirse diğer mürettebatın hayatta kalması için yapılacak görüşmelere hazırlık içindi."
+    }
 }

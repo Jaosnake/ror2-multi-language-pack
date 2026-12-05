@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Added European Portuguese and the messages shown when tutorials are turned on or off; now 16 languages.
+- Mastery menu text now matches the mod, and attack names stay as in the original in every language.
+- Now requires P.E.L.E 1.1.0 and R2API_Language. This page now has credits and license sections.
+
 ## 1.0.0
 
 - Initial translation release for `kinggrinyov-Trunks-1.3.2` with 15 languages.

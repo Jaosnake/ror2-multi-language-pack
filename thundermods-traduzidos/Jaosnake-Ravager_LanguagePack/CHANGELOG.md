@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.5
+
+- Achievement titles are now translated, and Mastery and Commando use the names the game shows, in 15 languages.
+- Language files now use the standard language codes, and the Lunar passive cost reads correctly.
+- No longer requires P.E.L.E for the game languages. This page now has credits and license sections.
+
 ## 1.0.4
 - Reviewed all 15 languages against Ravager 1.6.0, correcting abilities, names, lore and formatting.
 - Clarified the charged teleport health and shield cost.

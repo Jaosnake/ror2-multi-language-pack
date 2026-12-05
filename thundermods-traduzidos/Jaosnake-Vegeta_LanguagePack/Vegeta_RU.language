@@ -6,15 +6,15 @@
         "KINGMOD_VEGETA_SKIN_BADMAN": "Badman",
         "Saiyan Blood": "Кровь Saiyan",
         "Skills also require <color=#03bcff>Ki</color> to be used!\nPerform a <color=#FF5400>Main Transformation</color> by tapping <color=#03f4fc>C</color> (View Transformations Tab for more info).\n<color=#FF5400>Power down</color> by tapping <color=#03f4fc>X</color>.\n<color=#FF5400>Fly</color> by holding <color=#03f4fc>Jump</color>.": "Навыки также требуют <color=#03bcff>Ki</color> для использования!\nВыполните <color=#FF5400>Основную трансформацию</color>, нажав <color=#03f4fc>C</color> (см. вкладку трансформаций для подробностей).\n<color=#FF5400>Отмените форму</color>, нажав <color=#03f4fc>X</color>.\n<color=#FF5400>Летайте</color>, удерживая <color=#03f4fc>Прыжок</color>.",
-        "Melee Strike": "Ближний удар",
+        "Melee Strike": "Melee Strike",
         "Deal <color=#E5C962>280% Damage</color> each strike!\nGain <color=#03bcff>9% Ki</color> Per Hit!\n<color=#03f4fc>Auto-moves to targeted enemies.</color>": "Наносит <color=#E5C962>280% урона</color> за каждый удар!\nДаёт <color=#03bcff>9% Ki</color> за попадание!\n<color=#03f4fc>Автоматически перемещает к выбранным врагам.</color>",
-        "Continuous Energy Blast": "Непрерывный энергетический залп",
+        "Continuous Energy Blast": "Continuous Energy Blast",
         "Costs <color=#03bcff>10 Ki</color>\nConcentrate and rapidly fire Ki Blasts, Dealing <color=#E5C962>120% Damage</color> with each one!\n<color=#03f4fc>Holding this skill drains </color><color=#03bcff>18 Ki </color><color=#03f4fc>per second.</color>": "Стоит <color=#03bcff>10 Ki</color>\nСконцентрируйтесь и быстро выпускайте заряды Ki, нанося <color=#E5C962>120% урона</color> каждым из них!\n<color=#03f4fc>Удержание этого навыка расходует </color><color=#03bcff>18 Ki </color><color=#03f4fc>в секунду.</color>",
-        "Rising Sledgehammer": "Восходящий кувалдный удар",
+        "Rising Sledgehammer": "Rising Sledgehammer",
         "Costs <color=#03bcff>30 Ki</color>\nStrike and launch enemies upwards, dealing <color=#E5C962>400% Damage</color>!\nHolding the button follows-up with an additional downward strike, knocking-down enemies and dealing <color=#E5C962>1100% Damage</color>!\n": "Стоит <color=#03bcff>30 Ki</color>\nНанесите удар и подбросьте врагов вверх, нанося <color=#E5C962>400% урона</color>!\nУдержание кнопки проводит дополнительный удар сверху вниз, сбивая врагов с ног и нанося <color=#E5C962>1100% урона</color>!\n",
-        "Empowered Ki Charge": "Усиленный заряд Ki",
+        "Empowered Ki Charge": "Empowered Ki Charge",
         "Hold and Regenerate <color=#03bcff>30% Ki</color> Per Second!": "Удерживайте, чтобы восстанавливать <color=#03bcff>30% Ki</color> в секунду!",
-        "Flip": "Сальто",
+        "Flip": "Flip",
         "Costs <color=#03bcff>20 Ki</color>\nPerform a quick flip in a direction.\n<color=#03f4fc>Gain Invulnerability whilst skill is active</color>": "Стоит <color=#03bcff>20 Ki</color>\nСовершите быстрое сальто в выбранном направлении.\n<color=#03f4fc>Даёт неуязвимость, пока навык активен</color>",
         "Galick Gun": "Galick Gun",
         "Costs <color=#03bcff>40 Ki</color>\nCharge and unleash a Galick Gun, Dealing <color=#E5C962>1500% Damage</color> per second whilst the blast is active! \nConsume additional Ki and increase damage by <color=#E5C962>800% Damage</color> per second of charging!\n<color=#03f4fc>Ki consumption gradually increases the longer you charge!</color>": "Стоит <color=#03bcff>40 Ki</color>\nЗарядите и выпустите Galick Gun, нанося <color=#E5C962>1500% урона</color> в секунду, пока луч активен! \nРасходуйте дополнительную Ki и увеличивайте урон на <color=#E5C962>800% урона</color> за каждую секунду зарядки!\n<color=#03f4fc>Расход Ki постепенно увеличивается по мере зарядки!</color>",
@@ -80,6 +80,8 @@
         "KINGMOD_TRANSFORMATIONS": "Превращения",
         "KINGMOD_TRANSFORMATION": "Превращение",
         "KINGMOD_BASE_FORM": "Базовая форма",
-        "KINGMOD_LEVEL": "Уровень"
+        "KINGMOD_LEVEL": "Уровень",
+        "KINGMOD_TUTORIALS_DISABLED": "Обучение отключено",
+        "KINGMOD_TUTORIALS_ENABLED": "Обучение включено"
     }
 }

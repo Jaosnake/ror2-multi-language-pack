@@ -1,33 +1,42 @@
-# 🌍 Jaosnake-Rocket_LanguagePack
+# Rocket — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue)
-![R2API](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Rocket** by **EnforcerGang**.
+Translates [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/), by EnforcerGang: skills, tips, lore and achievements. Install it and play in your language.
 
-Version 1.0.3 revises character names, skills, unlock requirements, and lore in the included languages. The English language tokens were compared with Rocket 1.1.3 and 1.1.6.
+## Game languages
 
-## 📦 Dependencies
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-| Package | Minimum version |
-|---|---|
-| EnforcerGang-Rocket | `1.1.3` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+## Extra languages with P.E.L.E
 
-## 🌐 Languages
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-English, German, Spanish (Latin America and Spain), French, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Turkish, Ukrainian, and Simplified Chinese.
+These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-Ukrainian may require a compatible language selector such as P.E.L.E.
+## Requirements
 
-## 👤 Credits
+- [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/) `1.1.6`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-- Original mod: [EnforcerGang](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/)
-- Translation and packaging: Jaosnake
-- Some translations were created with AI assistance and reviewed or edited by Jaosnake.
+## Credits
+
+- Original mod: [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/) by EnforcerGang. This pack only adds translations; it does not change any Rocket file.
+- Translations: Jaosnake. French, Russian, Ukrainian, Japanese, Korean, Brazilian Portuguese and Simplified Chinese build on the translations included in the mod.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 ## ☕ Support
 
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
-
-Report translation issues at [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

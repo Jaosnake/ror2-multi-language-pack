@@ -1,10 +1,11 @@
 {
-  "name": "Vegeta_LanguagePack",
-  "version_number": "1.0.0",
-  "website_url": "https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/",
-  "description": "Multi-language translation pack for Vegeta by kinggrinyov.",
-  "dependencies": [
-    "kinggrinyov-Vegeta-1.5.2",
-    "Jaosnake-PELE-1.0.3"
-  ]
+    "name": "Vegeta_LanguagePack",
+    "version_number": "1.0.1",
+    "website_url": "https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/",
+    "description": "Multi-language translation pack for Vegeta by kinggrinyov.",
+    "dependencies": [
+        "kinggrinyov-Vegeta-1.5.2",
+        "Jaosnake-PELE-1.1.0",
+        "RiskofThunder-R2API_Language-1.1.0"
+    ]
 }

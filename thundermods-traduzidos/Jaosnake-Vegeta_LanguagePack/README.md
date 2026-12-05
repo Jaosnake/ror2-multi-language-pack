@@ -1,23 +1,45 @@
-# Vegeta Multi-Language Pack
+# Vegeta — Translations
 
-> **Required in every language:** Install [P.E.L.E. 1.0.3](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/). Its separate KingModUtilities compatibility DLL enables the translated transformation menus and tutorials for Goku, Vegeta and Trunks. The mod manager installs P.E.L.E. as a dependency.
->
-> **Obrigatório em todos os idiomas:** instale o [P.E.L.E. 1.0.3](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/). A DLL de compatibilidade incluída nele habilita a tradução dos menus de transformações e dos tutoriais de Goku, Vegeta e Trunks. O gerenciador instala o P.E.L.E. automaticamente como dependência.
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![P.E.L.E](https://img.shields.io/badge/P.E.L.E-required-ff69b4)
 
-Community translation for [Vegeta by kinggrinyov](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/), checked against version 1.5.2.
+> **Required in every language:** [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) 1.1.0 or newer. The character selection screen, with its many powers and transformations, and the in-match HUD are built by the mod’s own code, so translation files alone do not reach them. P.E.L.E brings a compatibility DLL that bridges this and shows Goku, Vegeta and Trunks translated. The mod manager installs it as a dependency.
 
-## Languages
+Translates [Vegeta](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/), by kinggrinyov: skills, transformations, mastery menus, tutorials, skins and achievements. Install it and play in your language.
 
-English, Brazilian Portuguese, German, Spanish (Latin America and Spain), French, Italian, Japanese, Korean, Russian, Simplified Chinese, Turkish, Ukrainian, Esperanto and Latin. Ukrainian, Esperanto and Latin are available in the language selector through P.E.L.E.
+## Game languages
 
-## Installation
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-Install P.E.L.E. 1.0.3, the original Vegeta mod and this pack with your mod manager. The original mod provides KingModUtilities as a dependency. For manual installations, install all required dependencies and keep only one copy of the P.E.L.E. compatibility DLL.
+## Extra languages with P.E.L.E
 
-Skill descriptions and numbers can depend on the original mod version and its settings. If you change those settings, some descriptions may fall back to the original text.
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal)
 
-## Credits and feedback
+P.E.L.E also gives access to these languages.
 
-Original Vegeta mod and KingModUtilities by kinggrinyov. Translation pack by Jaosnake. [Project and feedback](https://github.com/Jaosnake/ror2-multi-language-pack).
+## Requirements
 
-[Support Jaosnake on Ko-fi](https://ko-fi.com/jaosnake)
+- [Vegeta](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/) `1.5.2`
+- [PELE](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) `1.1.0`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Credits
+
+- Original mod: [Vegeta](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/) by kinggrinyov. This pack only adds translations; it does not change any Vegeta file.
+- Translations: Jaosnake.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+## ☕ Support
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

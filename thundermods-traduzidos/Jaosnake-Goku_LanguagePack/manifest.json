@@ -1,11 +1,11 @@
 {
-  "name": "Goku_LanguagePack",
-  "version_number": "1.0.1",
-  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
-  "description": "Multi-language translation pack for Goku by kinggrinyov.",
-  "dependencies": [
-    "bbepis-BepInExPack-5.4.2117",
-    "kinggrinyov-Goku-2.13.3",
-    "Jaosnake-PELE-1.0.3"
-  ]
+    "name": "Goku_LanguagePack",
+    "version_number": "1.0.2",
+    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+    "description": "Multi-language translation pack for Goku by kinggrinyov.",
+    "dependencies": [
+        "kinggrinyov-Goku-2.13.3",
+        "Jaosnake-PELE-1.1.0",
+        "RiskofThunder-R2API_Language-1.1.0"
+    ]
 }

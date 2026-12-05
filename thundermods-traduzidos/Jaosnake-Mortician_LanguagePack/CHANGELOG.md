@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.5
+
+- Updated for Mortician 0.1.6: Tombstone colors now match the mod, in 15 languages.
+- Achievements use the name Morris as the mod does; removed three skin names the mod does not use.
+- This page now has credits and license sections.
+
 ## 1.0.4
 - Compared Mortician 0.1.6 with 0.1.5 and added two default skin tokens for the ghoul and tombstone.
 - Kept the minimum dependency at 0.1.5 for backwards compatibility.

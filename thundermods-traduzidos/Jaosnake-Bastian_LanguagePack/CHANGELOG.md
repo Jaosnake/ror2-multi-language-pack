@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.4
+
+- Skill text, colors and highlights now follow Bastian 3.0.0, including Ion Charges, in 15 languages.
+- Skill and character names now match what the game shows.
+- This page now has credits and license sections.
+
 ## 1.0.3
 - Reviewed all 15 languages against Bastian 3.0.0 and corrected abilities, names, lore and tips.
 - Documented default-config values and removed redundant copies from the package.
