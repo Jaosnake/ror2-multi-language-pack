@@ -9,8 +9,25 @@ Instalador para Windows do **P.E.L.E** e dos nossos pacotes de tradução de **R
 
 [All versions / Todas as versões](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Changelog](CHANGELOG.md) · [Report a bug / Reportar erro](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)
 
-**Windows warning / Aviso do Windows:** the `.exe` is not code-signed yet, so SmartScreen may say "unknown publisher". Check the SHA-256 (below), then choose **More info → Run anyway**.
-O `.exe` ainda não é assinado, então o SmartScreen pode dizer "editor desconhecido". Confira o SHA-256 (abaixo) e escolha **Mais informações → Executar assim mesmo**.
+## ⚠ Windows SmartScreen warning / Aviso do SmartScreen
+
+The `.exe` is not code-signed yet, so Windows may warn you the first time. This is how to run it:
+
+1. Download `PELE-Installer.exe` from the link above. If the browser warns about the download, open the warning's menu and choose **Keep**.
+2. Open the file. A blue window says **"Windows protected your PC"**.
+3. Click **More info**.
+4. Click **Run anyway**.
+
+O `.exe` ainda não é assinado, então o Windows pode avisar na primeira vez. Para executar:
+
+1. Baixe o `PELE-Installer.exe` pelo link acima. Se o navegador avisar sobre o download, abra o menu do aviso e escolha **Manter**.
+2. Abra o arquivo. Uma janela azul diz **"O Windows protegeu o computador"**.
+3. Clique em **Mais informações**.
+4. Clique em **Executar assim mesmo**.
+
+**Optional check / Conferência opcional:** in PowerShell, run `Get-FileHash PELE-Installer.exe -Algorithm SHA256` and compare with the SHA-256 on the [release page](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest). / No PowerShell, rode o comando e compare com o SHA-256 da página da versão.
+
+If Windows 11 **Smart App Control** blocks it with no "Run anyway" button, install with a mod manager instead (do not turn the protection off for this). / Se o **Controle Inteligente de Aplicativos** bloquear sem o botão de executar, instale pelo gerenciador de mods (não desligue a proteção por causa disto).
 
 ## 🇺🇸 English
 
