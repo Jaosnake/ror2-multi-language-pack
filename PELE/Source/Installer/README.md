@@ -8,8 +8,8 @@
 
 **👆 Click the green button · Clique no botão verde**
 
-**Install P.E.L.E and the Risk of Rain 2 translation packs in a few clicks.**<br>
-**Instale o P.E.L.E e os pacotes de tradução de Risk of Rain 2 em poucos cliques.**
+**Install P.E.L.E and the Risk of Rain 2 translation packs in a few clicks, in 24 languages.**<br>
+**Instale o P.E.L.E e os pacotes de tradução de Risk of Rain 2 em poucos cliques, em 24 idiomas.**
 
 ![Version](https://img.shields.io/github/v/release/Jaosnake/ror2-multi-language-pack?label=release&color=2f7bc4)
 ![Downloads](https://img.shields.io/github/downloads/Jaosnake/ror2-multi-language-pack/PELE-Installer.exe?label=downloads&color=2f7bc4)
@@ -24,6 +24,49 @@
 <img src="screenshots/dependencies.png" width="31%" alt="Dependencies step">&nbsp;
 <img src="screenshots/translations.png" width="31%" alt="Translations step">&nbsp;
 <img src="screenshots/install.png" width="31%" alt="Review and install step">
+
+<br>
+
+### 🌍 The installer speaks 24 languages · O instalador fala 24 idiomas
+
+<table>
+<tr>
+<td><img src="assets/flags/en.png" width="26" alt="">&nbsp; English</td>
+<td><img src="assets/flags/pt-BR.png" width="26" alt="">&nbsp; Português (Brasil)</td>
+<td><img src="assets/flags/pt-PT.png" width="26" alt="">&nbsp; Português (Portugal)</td>
+<td><img src="assets/flags/es-ES.png" width="26" alt="">&nbsp; Español (España)</td>
+</tr>
+<tr>
+<td><img src="assets/flags/es-419.png" width="26" alt="">&nbsp; Español (Latinoamérica)</td>
+<td><img src="assets/flags/fr.png" width="26" alt="">&nbsp; Français</td>
+<td><img src="assets/flags/it.png" width="26" alt="">&nbsp; Italiano</td>
+<td><img src="assets/flags/de.png" width="26" alt="">&nbsp; Deutsch</td>
+</tr>
+<tr>
+<td><img src="assets/flags/pl.png" width="26" alt="">&nbsp; Polski</td>
+<td><img src="assets/flags/cs.png" width="26" alt="">&nbsp; Čeština</td>
+<td><img src="assets/flags/tr.png" width="26" alt="">&nbsp; Türkçe</td>
+<td><img src="assets/flags/id.png" width="26" alt="">&nbsp; Bahasa Indonesia</td>
+</tr>
+<tr>
+<td><img src="assets/flags/vi.png" width="26" alt="">&nbsp; Tiếng Việt</td>
+<td><img src="assets/flags/eo.png" width="26" alt="">&nbsp; Esperanto</td>
+<td><img src="assets/flags/la.png" width="26" alt="">&nbsp; Latina</td>
+<td><img src="assets/flags/el.png" width="26" alt="">&nbsp; Ελληνικά</td>
+</tr>
+<tr>
+<td><img src="assets/flags/ru.png" width="26" alt="">&nbsp; Русский</td>
+<td><img src="assets/flags/uk.png" width="26" alt="">&nbsp; Українська</td>
+<td><img src="assets/flags/ar.png" width="26" alt="">&nbsp; العربية</td>
+<td><img src="assets/flags/hi.png" width="26" alt="">&nbsp; हिन्दी</td>
+</tr>
+<tr>
+<td><img src="assets/flags/th.png" width="26" alt="">&nbsp; ไทย</td>
+<td><img src="assets/flags/zh-CN.png" width="26" alt="">&nbsp; 简体中文</td>
+<td><img src="assets/flags/ja.png" width="26" alt="">&nbsp; 日本語</td>
+<td><img src="assets/flags/ko.png" width="26" alt="">&nbsp; 한국어</td>
+</tr>
+</table>
 
 </div>
 
@@ -44,6 +87,7 @@
 | 🌍 **Adds translations** | Finds your installed mods and installs their translation packs from this repository. |
 | 💾 **Backs up first** | A backup is made before anything changes. |
 | 🔄 **Updates itself** | One click, with release notes of every version you skipped. |
+| 🗣 **24 languages** | Pick yours at the top of the window. |
 
 **Before you start:** close the game and the mod manager.
 
@@ -95,6 +139,7 @@ Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer it
 | 🌍 **Põe as traduções** | Encontra os mods instalados e instala os pacotes de tradução deles a partir deste repositório. |
 | 💾 **Faz backup antes** | Nada muda sem um backup feito. |
 | 🔄 **Atualiza sozinho** | Um clique, com as novidades de todas as versões que você pulou. |
+| 🗣 **24 idiomas** | Escolha o seu no alto da janela. |
 
 **Antes de começar:** feche o jogo e o gerenciador de mods.
 
