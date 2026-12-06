@@ -1,6 +1,6 @@
 [package]
 name = "pele-installer"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 license = "MIT"
 description = "Installer for P.E.L.E (Risk of Rain 2 language mod)"

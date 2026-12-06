@@ -1772,7 +1772,8 @@ impl App {
         ui.label(self.t("packs_intro"));
         let green = egui::Color32::from_rgb(80, 170, 90);
         for (e, m, have) in &rows {
-            row(ui, rtl, |ui| {
+            // Long names: the state and the link go to the next line instead of being cut.
+            wrapped_row(ui, rtl, |ui| {
                 let mut on = self.packs_sel.contains(&e.package);
                 if ui
                     .checkbox(&mut on, format!("{m} → {} {}", e.package, e.version))
@@ -1800,6 +1801,7 @@ impl App {
                 }
                 ui.hyperlink_to("GitHub", format!("{MIRROR_TREE_URL}{}", e.mod_name));
             });
+            ui.add_space(4.0);
         }
         let chosen: Vec<IndexEntry> = rows
             .iter()
