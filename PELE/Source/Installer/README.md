@@ -4,10 +4,12 @@
 
 # P.E.L.E Installer
 
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
+
+**👆 Click the green button · Clique no botão verde**
+
 **Install P.E.L.E and the Risk of Rain 2 translation packs in a few clicks.**<br>
 **Instale o P.E.L.E e os pacotes de tradução de Risk of Rain 2 em poucos cliques.**
-
-[![Download PELE-Installer.exe](https://img.shields.io/badge/⬇_Download-PELE--Installer.exe-2ea44f?style=for-the-badge)](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe)
 
 ![Version](https://img.shields.io/github/v/release/Jaosnake/ror2-multi-language-pack?label=release&color=2f7bc4)
 ![Downloads](https://img.shields.io/github/downloads/Jaosnake/ror2-multi-language-pack/PELE-Installer.exe?label=downloads&color=2f7bc4)
@@ -137,6 +139,8 @@ Use **Desinstalar** no último passo para tirar o P.E.L.E. Para tirar o instalad
 ---
 
 <div align="center">
+
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
 
 **Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE.txt](../../../LICENSE.txt)
 
