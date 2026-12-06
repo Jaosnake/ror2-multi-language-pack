@@ -52,3 +52,7 @@ The original mod uses the generic tokens `Jellyfish` and `Wisp` for skins. Their
 For translation issues or suggestions, open a ticket at https://github.com/Jaosnake/ror2-multi-language-pack/issues
 
 > **Note**: Game loading times may increase slightly as additional language packs are processed during startup.
+
+🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

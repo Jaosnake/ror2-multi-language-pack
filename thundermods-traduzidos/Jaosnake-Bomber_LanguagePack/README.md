@@ -67,3 +67,7 @@ For complete compatibility with all language features and support for Ukrainian 
 ## 👥 Credits
 - **Original Mod**: Created by **Dragonyck**.
 - **Translations & Packaging**: Authored by **Jaosnake**.
+
+🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

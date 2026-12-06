@@ -17,3 +17,7 @@ Os avisos aleatórios do Êxodo continuam em inglês porque são definidos no mo
 ## Credits
 
 Original mod by duckduckgreyduck. Translation pack by Jaosnake, with AI-assisted localization.
+
+🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

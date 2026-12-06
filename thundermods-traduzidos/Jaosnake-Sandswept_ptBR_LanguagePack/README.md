@@ -36,3 +36,5 @@ Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.i
 ## ☕ Apoie
 
 [![Apoie no Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
