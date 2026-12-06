@@ -1,0 +1,10 @@
+[package]
+name = "pele-sign"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+description = "Signs the download index of the P.E.L.E installer (Ed25519). Not shipped to players."
+
+[dependencies]
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+rand_core = { version = "0.6", features = ["getrandom"] }

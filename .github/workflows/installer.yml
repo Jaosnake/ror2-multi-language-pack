@@ -1,0 +1,56 @@
+name: PELE Installer
+
+# Builds PELE-Installer.exe and publishes it as a Release when a tag "installer-v*" is pushed.
+on:
+  push:
+    tags: ['installer-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: PELE/Source/Installer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: PELE/Source/Installer
+      - name: Rust
+        run: |
+          rustup toolchain install 1.99.0 --profile minimal
+          rustup default 1.99.0
+      - name: Tag must match Cargo.toml
+        run: |
+          $v = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          if ("installer-v$v" -ne $env:GITHUB_REF_NAME) { throw "tag $env:GITHUB_REF_NAME does not match version $v" }
+          "VERSION=$v" | Out-File -Append -Encoding utf8 $env:GITHUB_ENV
+      - name: Tests
+        run: cargo test --locked -- --skip windows_fonts
+      - name: Build
+        run: |
+          $flags = @(
+            "--remap-path-prefix=$((Get-Location).Path)=installer",
+            "--remap-path-prefix=$env:USERPROFILE\.cargo=cargo",
+            "--remap-path-prefix=$env:USERPROFILE\.rustup=rustup",
+            "-Ctarget-feature=+crt-static"
+          )
+          $env:CARGO_ENCODED_RUSTFLAGS = $flags -join [char]0x1f
+          cargo build --release --locked
+          Copy-Item target\release\pele-installer.exe PELE-Installer.exe
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $hash = (Get-FileHash PELE-Installer.exe -Algorithm SHA256).Hash.ToLower()
+          @(
+            "Windows installer for P.E.L.E and our translation packs.",
+            "",
+            "SHA-256 of PELE-Installer.exe: ``$hash``",
+            "",
+            "Not code-signed yet: Windows SmartScreen may warn. Check the SHA-256, then More info and Run anyway."
+          ) | Set-Content -Encoding utf8 notes.md
+          gh release create $env:GITHUB_REF_NAME PELE-Installer.exe --repo $env:GITHUB_REPOSITORY --title "P.E.L.E Installer $env:VERSION" --notes-file notes.md --latest
