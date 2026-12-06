@@ -16,7 +16,7 @@ jobs:
         shell: pwsh
         working-directory: PELE/Source/Installer
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           sparse-checkout: PELE/Source/Installer
       - name: Rust
