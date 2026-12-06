@@ -1,0 +1,6 @@
+mods/index.json -text
+mods/PELE/latest.json -text
+mods/SHA256SUMS.txt -text
+mods/index.json.sig -text
+mods/PELE/latest.json.sig -text
+mods/SHA256SUMS.txt.sig -text
