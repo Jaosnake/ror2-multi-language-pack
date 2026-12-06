@@ -89,7 +89,7 @@ Versions checked on 29 November 2026. The package page always has the latest one
 Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>67 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>69 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -130,6 +130,7 @@ Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a 
 | [MinerUnearthed](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MinerUnearthed_LanguagePack/) | `1.0.4` | [EnforcerGang-MinerUnearthed 1.10.1](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/MinerUnearthed/v/1.10.1/) |
 | [Mortician](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Mortician_LanguagePack/) | `1.0.5` | [Bog-Mortician 0.1.6](https://thunderstore.io/c/riskofrain2/p/Bog/Mortician/v/0.1.6/) |
 | [Myst](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Myst_LanguagePack/) | `1.0.4` | [JavAngle-Myst 1.2.18](https://thunderstore.io/c/riskofrain2/p/JavAngle/Myst/v/1.2.18/) |
+| [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Jaosnake/NarutoCollection_LanguagePack/) | `1.0.0` | [Zerneas-NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) |
 | [Paladin](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Paladin_LanguagePack/) | `1.0.6` | [Paladin_Alliance-PaladinMod 2.3.3](https://thunderstore.io/c/riskofrain2/p/Paladin_Alliance/PaladinMod/v/2.3.3/) |
 | [Pathfinder](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Pathfinder_LanguagePack/) | `1.0.4` | [Bog-Pathfinder 0.5.4](https://thunderstore.io/c/riskofrain2/p/Bog/Pathfinder/v/0.5.4/) |
 | [Pilot](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Pilot_LanguagePack/) | `1.0.4` | [EnforcerGang-Pilot 0.6.5](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Pilot/v/0.6.5/) |
@@ -137,6 +138,7 @@ Versões conferidas em 29 de novembro de 2026. A página do pacote sempre tem a 
 | [RealerMysticsItems](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RealerMysticsItems_LanguagePack/) | `1.0.2` | [Phreel-RealerMysticsItems 2.1.32](https://thunderstore.io/c/riskofrain2/p/Phreel/RealerMysticsItems/v/2.1.32/) |
 | [Red_Alert](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Red_Alert_LanguagePack/) | `1.0.3` | [TheTimesweeper-Red_Alert 3.3.10](https://thunderstore.io/c/riskofrain2/p/TheTimesweeper/Red_Alert/v/3.3.10/) |
 | [Rifter](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Rifter_LanguagePack/) | `1.0.4` | [Hippo-Rifter 2.1.0](https://thunderstore.io/c/riskofrain2/p/Hippo/Rifter/v/2.1.0/) |
+| [RiskOfRoutes](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RiskOfRoutes_LanguagePack/) | `1.0.0` | [burboni4-RiskOfRoutes 1.1.1](https://thunderstore.io/c/riskofrain2/p/burboni4/RiskOfRoutes/v/1.1.1/) |
 | [RiskyTweaks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RiskyTweaks_LanguagePack/) | `1.0.4` | [Risky_Lives-RiskyTweaks 1.11.2](https://thunderstore.io/c/riskofrain2/p/Risky_Lives/RiskyTweaks/v/1.11.2/) |
 | [Robomando](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Robomando_LanguagePack/) | `1.0.5` | [The_Bozos-RobomandoMod 1.0.22](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/v/1.0.22/) |
 | [Rocket](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Rocket_LanguagePack/) | `1.0.5` | [EnforcerGang-Rocket 1.1.6](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/v/1.1.6/) |

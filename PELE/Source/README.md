@@ -7,7 +7,7 @@
 - [Base game and DLC translations](../Language/), [complex-script translations and assets](../LanguageSupport/), and [Cyrillic font](../Fonts/).
 - [Greek and Vietnamese Starstorm 2 samples](Examples/Starstorm2/) for Coffee Bag, Guarding Amulet and Relic of Mass. These belong to the separate pilot LanguagePack.
 
-The historical [R2API.Language fork](../../R2API.Language-Source/) predates this architecture. A 1.1.0 installation uses the official dependency and the separate P.E.L.E. assemblies. The [Thunderstore upload ZIP](../../mods/PELE/Jaosnake-PELE-1.1.0-THUNDERSTORE.zip) preserves the audited runtime code and resources. Its SHA-256 is `762cf990ba1201a3c8d9f2a070f7f277692f2ab5d6e045061edbc7d2203616a2`.
+The historical [R2API.Language fork](../../R2API.Language-Source/) predates this architecture. Since 1.1.0 an installation uses the official dependency and the separate P.E.L.E. assemblies. The [1.1.1 Thunderstore ZIP](../../mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip) is in `mods/PELE/`. Its SHA-256 is `d629e0355815e6e7cb672e63f7b2be9000c4c6cc4b3cb0a64a5789ab1e331166`.
 
 ## Build the game plugins on Windows
 

@@ -2,9 +2,6 @@
 
 [← README](../../README.md)
 
-These short instructions were written with AI assistance and have not been reviewed by native speakers.
-Estas instruções curtas foram escritas com ajuda de IA e não foram revisadas por falantes nativos.
-
 ## 🇧🇷 Português (Brasil) (`pt-BR`)
 
 1. Instale o pacote do seu mod pelo r2modman ou Thunderstore Mod Manager.
@@ -50,7 +47,7 @@ Estas instruções curtas foram escritas com ajuda de IA e não foram revisadas 
 
 1. Zainstaluj pakiet językowy swojego moda przez r2modman lub Thunderstore Mod Manager.
 2. Wybierz język w grze.
-3. Polski może wymagać dodatkowego moda dodającego ten język do menu. P.E.L.E. go nie dodaje.
+3. Zainstaluj także P.E.L.E.: dodaje język polski do menu gry.
 
 ## 🇰🇷 한국어 (`ko`)
 
@@ -97,4 +94,3 @@ Estas instruções curtas foram escritas com ajuda de IA e não foram revisadas 
 - Use the identifier the mod's loader actually reads; do not rename folders or JSON keys to match the vanilla menu.
 - Keep the spelling and case already used by a package unless the file is not loading.
 
-Ukrainian note: [Sandswept/UA-LANGUAGE-NOTE.md](../../Sandswept/UA-LANGUAGE-NOTE.md)

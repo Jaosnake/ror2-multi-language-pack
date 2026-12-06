@@ -1,5 +1,5 @@
 {
-  "serial": 1796599854,
+  "serial": 1796599996,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -59,6 +59,18 @@
       "code": false,
       "for": [
         "Brynzananas-Caeli_Imperium"
+      ]
+    },
+    {
+      "mod": "burboni4-RiskOfRoutes",
+      "package": "Jaosnake-RiskOfRoutes_LanguagePack",
+      "version": "1.0.0",
+      "file": "burboni4-RiskOfRoutes/Jaosnake-RiskOfRoutes_LanguagePack-1.0.0.zip",
+      "sha256": "610f91e6f71911f9e7889287fcee116d9a3b3638866d2c438af6db12e8200f68",
+      "size": 150867,
+      "code": false,
+      "for": [
+        "burboni4-RiskOfRoutes"
       ]
     },
     {
@@ -831,6 +843,16 @@
       "for": [
         "Wunt-Fisherman"
       ]
+    },
+    {
+      "mod": "Zerneas-NarutoCollection",
+      "package": "Jaosnake-NarutoCollection_LanguagePack",
+      "version": "1.0.0",
+      "file": "Zerneas-NarutoCollection/Jaosnake-NarutoCollection_LanguagePack-1.0.0.zip",
+      "sha256": "db3a2fa92dc11caa2ad94f67ff8e3ca644dee7a9707a6f248e80e6041caa7d06",
+      "size": 1093049,
+      "code": true,
+      "for": []
     }
   ],
   "deps": [

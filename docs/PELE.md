@@ -12,7 +12,7 @@ O **P.E.L.E. (Plugin for Enhanced Language Extension)** amplia a localização d
 
 O número do manifesto de uma compilação local pode coincidir com o da versão pública. Para identificar o que realmente roda, confira o ZIP de origem, o hash da DLL e o perfil no `BepInEx/LogOutput.log`. A lista do gerenciador, sozinha, não distingue os dois binários.
 
-O [ZIP 1.1.0](../mods/PELE/Jaosnake-PELE-1.1.0-THUNDERSTORE.zip) e as [instruções de compilação](../PELE/Source/README.md) estão neste repositório.
+O [ZIP 1.1.1](../mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip) e as [instruções de compilação](../PELE/Source/README.md) estão neste repositório.
 
 Este manual fica em `docs/PELE.md`, fora da árvore de arquivos do pacote. Mantenha-o no repositório e confira que ele está ausente do ZIP de distribuição.
 

@@ -1,0 +1,10 @@
+{
+    "author": "Jaosnake",
+    "name": "NarutoCollection_LanguagePack",
+    "description": "Multi-language translation pack for NarutoCollection by Zerneas.",
+    "dependencies": [
+        "RiskofThunder-R2API_Language-1.1.0"
+    ],
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+}

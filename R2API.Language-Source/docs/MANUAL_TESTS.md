@@ -1,3 +1,7 @@
+> ⚠ **Historical document: do not follow it.** This is the old P.E.L.E fork of `R2API.Language`, replaced since 1.1.0. **Never replace, delete or edit the official `R2API.Language.dll`**: keep `RiskofThunder-R2API_Language` installed as a normal dependency. Current instructions: [P.E.L.E README](https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/PELE/README.md).
+>
+> ⚠ **Documento histórico: não siga.** Este é o antigo fork do P.E.L.E, substituído desde a 1.1.0. **Nunca substitua, apague ou edite a `R2API.Language.dll` oficial**: mantenha o `RiskofThunder-R2API_Language` instalado como dependência normal.
+
 # PELE manual regression checklist
 
 Use este checklist depois de qualquer mudanca em hooks, fontes, hot reload ou UI.
