@@ -29,7 +29,7 @@ These twelve need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PEL
 
 Sandswept 1.4.6 is under GPL-3.0, so these translations are too. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
 ## Found a mistake?
 

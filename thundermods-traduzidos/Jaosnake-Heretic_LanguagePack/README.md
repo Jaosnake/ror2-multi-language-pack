@@ -48,6 +48,8 @@ Multi-language translation pack for **Heretic** (`Moffein-Heretic`) by **Moffein
 | Original Mod | [Moffein](https://thunderstore.io/c/riskofrain2/p/Moffein/Heretic/) |
 | Translations | Jaosnake |
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

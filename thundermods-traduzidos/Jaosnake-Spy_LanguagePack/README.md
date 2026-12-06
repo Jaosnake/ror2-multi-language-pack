@@ -14,6 +14,8 @@ Install this pack through your mod manager. It includes translations for 15 lang
 
 Original mod by **tsuyoikenko**. Translations by **Jaosnake**.
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 ## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
 🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 

@@ -220,7 +220,7 @@ Community translation credits preserved from the original files include Kauzok, 
 - Packs for mods whose license requires it (Starstorm 2 and Sandswept, GPL-3.0) follow that license. / Packs de mods cuja licença exige isso (Starstorm 2 e Sandswept, GPL-3.0) seguem essa licença.
 - Texts by the original mod authors and community translators keep their own terms. / Textos dos autores originais e de tradutores da comunidade mantêm os termos deles.
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 

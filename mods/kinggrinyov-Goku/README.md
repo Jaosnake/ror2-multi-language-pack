@@ -20,6 +20,8 @@ Skill descriptions and numbers can depend on the original mod version and its se
 
 Original Goku mod and KingModUtilities by kinggrinyov. Translation pack by Jaosnake. [Project and feedback](https://github.com/Jaosnake/ror2-multi-language-pack).
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

@@ -48,6 +48,8 @@ Multi-language translation pack for **Interrogator** (`tsuyoikenko-Interrogator`
 | Original Mod | [tsuyoikenko](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/) |
 | Translations | Jaosnake |
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

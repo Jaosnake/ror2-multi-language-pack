@@ -55,6 +55,8 @@ For complete compatibility with all language features and support for Ukrainian 
 | Original Mod | [ds_gaming](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/) |
 | Translations | Jaosnake |
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)

@@ -21,6 +21,8 @@ For complete compatibility with all language features and support for Ukrainian 
 | DDL-DrowRanger | `0.4.0` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 ## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
 🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 

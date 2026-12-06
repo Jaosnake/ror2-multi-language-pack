@@ -73,6 +73,8 @@ Unused and hidden items or equipment that the mod names for fun are not translat
 
 ---
 
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 ## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
 🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 

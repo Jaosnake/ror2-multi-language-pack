@@ -25,7 +25,7 @@ Primeira tradução pt-BR: Kauzok e Balorfist. O P.E.L.E não é necessário.
 
 O Starstorm 2 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os créditos ao **Jaosnake** e coloque o link da fonte: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
 ## Achou um erro?
 

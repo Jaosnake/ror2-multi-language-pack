@@ -14,4 +14,4 @@ Exception: translations of mods whose own license requires it (for example Stars
 
 Texts written by the original mod authors or by community translators keep their own authors and terms. / Textos dos autores originais dos mods ou de tradutores da comunidade continuam com seus autores e termos.
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**

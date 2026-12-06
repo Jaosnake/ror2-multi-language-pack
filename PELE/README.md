@@ -158,7 +158,7 @@ More technical details are available here:
 - The Arabic, Hindi and Thai renderer uses open-source Rust libraries; their licenses are in `plugins/PELE/LanguageSupport/renderer/THIRD_PARTY_LICENSES.txt`.
 - Using this work? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
 ## 🐞 Found a mistake?
 

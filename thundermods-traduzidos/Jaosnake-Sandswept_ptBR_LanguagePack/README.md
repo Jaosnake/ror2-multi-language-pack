@@ -24,7 +24,7 @@ Para outros idiomas além do português, use o [Sandswept_LanguagePack](https://
 
 O Sandswept 1.4.6 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os créditos ao **Jaosnake** e coloque o link da fonte: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
 ## Achou um erro?
 
