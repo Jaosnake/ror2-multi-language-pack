@@ -1,5 +1,5 @@
 {
-  "serial": 1796599279,
+  "serial": 1796599854,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -881,14 +881,18 @@
     }
   ],
   "installer": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "changes": [
+      {
+        "version": "1.0.1",
+        "notes": "### Fixed\n- Translations step: long names no longer push the status and the GitHub link out of the window."
+      },
       {
         "version": "1.0.0",
         "notes": "- First version: installs, updates, checks, uninstalls and restores P.E.L.E in Thunderstore Mod Manager and r2modman profiles, or in the game folder.\n- Installs the missing dependencies, pinned by SHA-256 in the signed index.\n- Finds the installed mods and installs their translation packs.\n- Signed index (Ed25519) and SHA-256 check of every download; a backup before every change.\n- Step-by-step window in 24 languages, with background music that can be muted.\n- Updates itself: downloads the new version, checks it and opens it."
       }
     ],
     "size": 4850688,
-    "sha256": "9da63eb196932bb399ad6fa0826ac19253686732e626b8c90ba9d94d28379e0c"
+    "sha256": "3f94e6b6e891f3b0cc5a54f5c6c8315e37dcec900c075fb2fe716d90cae6d28d"
   }
 }
