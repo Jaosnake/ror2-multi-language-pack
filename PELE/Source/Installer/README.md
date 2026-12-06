@@ -17,7 +17,7 @@
 ![Languages](https://img.shields.io/badge/languages-24-2f7bc4)
 ![License](https://img.shields.io/badge/license-MIT-2f7bc4)
 
-[English](#english) · [Português](#português) · [Changelog](CHANGELOG.md) · [All versions](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Report a bug](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)
+[English](#english) · [Português](#português) · [Changelog](CHANGELOG.md) · [Code signing policy](#code-signing-policy) · [All versions](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Report a bug](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)
 
 <br>
 
@@ -181,12 +181,21 @@ Use **Desinstalar** no último passo para tirar o P.E.L.E. Para tirar o instalad
 
 </details>
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+*Application in progress: the releases published so far are not signed yet.*
+
+- Committers, reviewers and approvers: [Jaosnake](https://github.com/Jaosnake)
+- Privacy: on start the program downloads two signed list files from this GitHub repository. Other downloads happen only when you ask for them. It sends no data about you or your computer. The servers see your IP address, as in any download: see the privacy statements of [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Thunderstore](https://pages.thunderstore.io/p/privacy-policy).
+
 ---
 
 <div align="center">
 
 <a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
 
-**Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE.txt](../../../LICENSE.txt)
+**Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE](LICENSE)
 
 </div>

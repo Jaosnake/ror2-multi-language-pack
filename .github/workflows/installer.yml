@@ -51,6 +51,8 @@ jobs:
             "",
             "SHA-256 of PELE-Installer.exe: ``$hash``",
             "",
-            "Not code-signed yet: Windows SmartScreen may warn. Check the SHA-256, then More info and Run anyway."
+            "Not code-signed yet: Windows SmartScreen may warn. Check the SHA-256, then More info and Run anyway.",
+            "",
+            "[Code signing policy](https://github.com/$env:GITHUB_REPOSITORY/tree/main/PELE/Source/Installer#code-signing-policy)"
           ) | Set-Content -Encoding utf8 notes.md
           gh release create $env:GITHUB_REF_NAME PELE-Installer.exe --repo $env:GITHUB_REPOSITORY --title "P.E.L.E Installer $env:VERSION" --notes-file notes.md --latest
