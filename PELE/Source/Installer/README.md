@@ -3,6 +3,8 @@
 Windows installer for **P.E.L.E** and our **Risk of Rain 2** translation packs.
 Instalador para Windows do **P.E.L.E** e dos nossos pacotes de tradução de **Risk of Rain 2**.
 
+![Downloads](https://img.shields.io/github/downloads/Jaosnake/ror2-multi-language-pack/PELE-Installer.exe?label=downloads)
+
 ## ⬇ [Download PELE-Installer.exe](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe)
 
 [All versions / Todas as versões](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Changelog](CHANGELOG.md) · [Report a bug / Reportar erro](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)

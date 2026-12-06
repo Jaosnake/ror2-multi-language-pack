@@ -1,5 +1,5 @@
 {
-  "serial": 0,
+  "serial": 1796599279,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -832,5 +832,63 @@
         "Wunt-Fisherman"
       ]
     }
-  ]
+  ],
+  "deps": [
+    {
+      "id": "bbepis/BepInExPack/5.4.2122",
+      "size": 653022,
+      "sha256": "8a98c3cfa83c920d21c447e0b7606c8a26ab218c35c478394a1fb080efbdb527"
+    },
+    {
+      "id": "RiskofThunder/HookGenPatcher/1.2.9",
+      "size": 2021860,
+      "sha256": "b9cd878ab28a3a938c0e7ff651044c81b59ead78ebc45e51cb6733cabbac9f5d"
+    },
+    {
+      "id": "RiskofThunder/R2API_Core/5.3.0",
+      "size": 41666,
+      "sha256": "95d6ecd1f7d977917ce74e0d72881728e6c97af7d5a82fe968a88567597ffcbd"
+    },
+    {
+      "id": "RiskofThunder/R2API_Language/1.1.0",
+      "size": 16694,
+      "sha256": "faf2fe2c71c058c648d475c00a3e1e558b4f27c4b7d00507a47a13c7beb9d172"
+    },
+    {
+      "id": "RiskofThunder/RoR2BepInExPack/1.50.1",
+      "size": 7566335,
+      "sha256": "1088d91221a91796a741cadf4284022ca1d25a3ee6dc3359258e8b1da62de746"
+    },
+    {
+      "id": "RiskofThunder/BepInEx_GUI/3.0.3",
+      "size": 3610811,
+      "sha256": "a2c5d6209c42a22c39da6c84d3d490f5bf5c0e9f69c060de49f2318a1d6a1cfa"
+    },
+    {
+      "id": "RiskofThunder/FixPluginTypesSerialization/1.1.0",
+      "size": 111870,
+      "sha256": "d60e3f82436d55e474fa8e98bb1efc961e773e075a4597a6283f1ec50c95660f"
+    },
+    {
+      "id": "pseudopulse/SeekersPatcher/1.4.4",
+      "size": 70044,
+      "sha256": "e0f4900fb6bab73aabb2234b6ba5f50b37bb9b790fba9f0e6c5dd525004a1509"
+    },
+    {
+      "id": "score/MiscFixes/1.6.2",
+      "size": 104224,
+      "sha256": "473f308d4fc11d1c8a738d3a446494deaed534cd7d34a6cfb577c1dda2dbfdf0"
+    }
+  ],
+  "installer": {
+    "version": "1.0.0",
+    "changes": [
+      {
+        "version": "1.0.0",
+        "notes": "- First version: installs, updates, checks, uninstalls and restores P.E.L.E in Thunderstore Mod Manager and r2modman profiles, or in the game folder.\n- Installs the missing dependencies, pinned by SHA-256 in the signed index.\n- Finds the installed mods and installs their translation packs.\n- Signed index (Ed25519) and SHA-256 check of every download; a backup before every change.\n- Step-by-step window in 24 languages, with background music that can be muted.\n- Updates itself: downloads the new version, checks it and opens it."
+      }
+    ],
+    "size": 4850688,
+    "sha256": "9da63eb196932bb399ad6fa0826ac19253686732e626b8c90ba9d94d28379e0c"
+  }
 }

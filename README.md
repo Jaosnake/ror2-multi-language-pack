@@ -3,6 +3,10 @@
 Translation packs for **Risk of Rain 2** mods, plus **P.E.L.E.**, a plugin that adds extra languages to the game.
 Pacotes de tradução para mods de **Risk of Rain 2**, e o **P.E.L.E.**, plugin que adiciona idiomas ao jogo.
 
+🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
 **[🇺🇸 English](#-english) · [🇧🇷 Português](#-português) · [🌍 P.E.L.E.](#-pele) · [📦 Published / Publicados](#published-on-thunderstore--publicados-no-thunderstore)**
 
 🗣 **Quick instructions / Instruções rápidas:**
