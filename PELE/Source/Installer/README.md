@@ -34,7 +34,7 @@
 
 ## English
 
-| | |
+| Feature | What you get |
 |---|---|
 | 🔎 **Finds your game** | Thunderstore Mod Manager and r2modman profiles, Steam and Epic folders, or any folder you choose. |
 | 📦 **Installs P.E.L.E** | Install, update, check, uninstall and restore. |
@@ -85,7 +85,7 @@ Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer it
 
 ## Português
 
-| | |
+| Função | O que ele faz |
 |---|---|
 | 🔎 **Acha o seu jogo** | Perfis do Thunderstore Mod Manager e do r2modman, pastas da Steam e da Epic, ou uma pasta que você escolher. |
 | 📦 **Instala o P.E.L.E** | Instala, atualiza, verifica, desinstala e restaura. |
