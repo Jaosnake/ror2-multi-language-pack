@@ -15,7 +15,7 @@
 ![Languages](https://img.shields.io/badge/languages-24-2f7bc4)
 ![License](https://img.shields.io/badge/license-MIT-2f7bc4)
 
-[🇺🇸 English](#-english) · [🇧🇷 Português](#-português) · [Changelog](CHANGELOG.md) · [All versions](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Report a bug](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)
+[English](#english) · [Português](#português) · [Changelog](CHANGELOG.md) · [All versions](https://github.com/Jaosnake/ror2-multi-language-pack/releases) · [Report a bug](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new)
 
 <br>
 
@@ -32,7 +32,7 @@
 > **O Windows pode avisar na primeira vez**, porque o `.exe` ainda não é assinado.
 > Clique em **Mais informações** → **Executar assim mesmo**.
 
-## 🇺🇸 English
+## English
 
 | | |
 |---|---|
@@ -83,7 +83,7 @@ Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer it
 
 </details>
 
-## 🇧🇷 Português
+## Português
 
 | | |
 |---|---|
