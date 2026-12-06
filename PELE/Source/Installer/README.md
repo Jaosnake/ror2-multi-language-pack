@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon_128.png" width="112" alt="P.E.L.E">
+<img src="../../icon.png" width="256" alt="P.E.L.E">
 
 # P.E.L.E Installer
 
