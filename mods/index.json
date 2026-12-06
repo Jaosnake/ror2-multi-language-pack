@@ -1,5 +1,5 @@
 {
-  "serial": 1796599996,
+  "serial": 1796600096,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -823,10 +823,10 @@
     {
       "mod": "Wolfo-WolfoQualityOfLife",
       "package": "Jaosnake-WolfoQualityOfLife_LanguagePack",
-      "version": "1.0.0",
-      "file": "Wolfo-WolfoQualityOfLife/Jaosnake-WolfoQualityOfLife_LanguagePack-1.0.0.zip",
-      "sha256": "57afc68da8a7eca3129628af238919236f42bbfccccdd076674ba33999538c81",
-      "size": 225064,
+      "version": "1.0.1",
+      "file": "Wolfo-WolfoQualityOfLife/Jaosnake-WolfoQualityOfLife_LanguagePack-1.0.1.zip",
+      "sha256": "c3521dba372987b8356027556be6bd42787a7d637306d0ebca7683c26fd67a29",
+      "size": 262959,
       "code": false,
       "for": [
         "Wolfo-WolfoQualityOfLife"

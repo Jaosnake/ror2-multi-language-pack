@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Adds 6 languages: Czech, Greek, Indonesian, Polish, Portuguese (Portugal) and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
 ## 1.0.0
 
 - All the languages shipped with the original mod were reviewed and fixed because of numerous errors: Portuguese (Brazil), Simplified Chinese, Russian, German and English.

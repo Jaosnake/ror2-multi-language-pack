@@ -1,9 +1,9 @@
 # 🌍 Jaosnake-WolfoQualityOfLife_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.0-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.1-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **WolfoQualityOfLife** (`Wolfo-WolfoQualityOfLife`) by **Wolfo** (v5.2.6).
+Multi-language translation pack for **WolfoQualityOfLife** (`Wolfo-WolfoQualityOfLife`) by **Wolfo** (v5.2.5).
 
 It translates the death and results screen, chat messages, objective reminders, drone info and the item and map texts the mod changes.
 
@@ -12,20 +12,20 @@ English, Brazilian Portuguese, Russian, Simplified Chinese and a few German name
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional**, mas **necessário** para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Hindi (`hi`) ou Tailandês (`th`), que o jogo não oferece. Os outros 8 idiomas funcionam apenas com `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional**, mas **necessário** para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Hindi (`hi`), Tailandês (`th`), Tcheco (`cs`), Grego (`el`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`) ou Vietnamita (`vi`), que o jogo não oferece. Os outros 8 idiomas funcionam apenas com `R2API.Language`.
 
 ### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional**, but **required** if you want to play in Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Hindi (`hi`) or Thai (`th`), which the game does not offer. The other 8 languages work with `R2API.Language` alone.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional**, but **required** if you want to play in Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Hindi (`hi`), Thai (`th`), Czech (`cs`), Greek (`el`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`) or Vietnamese (`vi`), which the game does not offer. The other 8 languages work with `R2API.Language` alone.
 
 ---
 
 ## 📦 Dependencies
 | Package | Version |
 |---------|---------|
-| Wolfo-WolfoQualityOfLife | `5.2.6` |
+| Wolfo-WolfoQualityOfLife | `5.2.5` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
-## 🌐 Added Languages (14)
+## 🌐 Added Languages (20)
 | Flag | Language | Code | Tokens |
 |:---:|---|:---:|:---:|
 | 🇩🇪 | German ¹ | `de` | 297 |
@@ -42,6 +42,12 @@ English, Brazilian Portuguese, Russian, Simplified Chinese and a few German name
 | 🇸🇦 | Arabic ⚡ | `ar` | 235 |
 | 🇮🇳 | Hindi ⚡ | `hi` | 235 |
 | 🇹🇭 | Thai ⚡ | `th` | 235 |
+| 🇨🇿 | Czech ⚡ | `cs` | 235 |
+| 🇬🇷 | Greek ⚡ | `el` | 235 |
+| 🇮🇩 | Indonesian ⚡ | `id` | 235 |
+| 🇵🇱 | Polish ⚡ | `pl` | 235 |
+| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 235 |
+| 🇻🇳 | Vietnamese ⚡ | `vi` | 235 |
 
 ⚡ Needs P.E.L.E. For these languages, base game texts that the mod only recolours or extends keep the P.E.L.E translation.
 
