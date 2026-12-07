@@ -85,7 +85,7 @@ Versions checked on 7 December 2026. The package page always has the latest one.
 Versões conferidas em 7 de dezembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>70 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>71 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -120,6 +120,7 @@ Versões conferidas em 7 de dezembro de 2026. A página do pacote sempre tem a m
 | [Henry](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Henry_LanguagePack/) | `1.0.4` | [TheTimesweeper-HenryMod 2.2.1](https://thunderstore.io/c/riskofrain2/p/TheTimesweeper/HenryMod/v/2.2.1/) |
 | [Heretic](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Heretic_LanguagePack/) | `1.0.5` | [Moffein-Heretic 1.2.11](https://thunderstore.io/c/riskofrain2/p/Moffein/Heretic/v/1.2.11/) |
 | [HexingChaos](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HexingChaos_LanguagePack/) | `1.0.1` | [duckduckgreyduck-HexingChaos 1.1.5](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/v/1.1.5/) |
+| [Hivekeeper](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Hivekeeper_LanguagePack/) | `1.0.0` | [TheFriendlyMinersInc-Hivekeeper 1.0.4](https://thunderstore.io/c/riskofrain2/p/TheFriendlyMinersInc/Hivekeeper/v/1.0.4/) |
 | [HUNK](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HUNK_LanguagePack/) | `1.0.4` | [rob-HUNK 1.6.1](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/v/1.6.1/) |
 | [Interrogator](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Interrogator_LanguagePack/) | `1.0.3` | [tsuyoikenko-Interrogator 0.8.2](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/v/0.8.2/) |
 | [Lee_Hyperreal](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lee_Hyperreal_LanguagePack/) | `1.0.4` | [PopcornFactory-Lee_Hyperreal 2.2.0](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Lee_Hyperreal/v/2.2.0/) |

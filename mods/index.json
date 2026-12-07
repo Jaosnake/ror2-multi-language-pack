@@ -1,5 +1,5 @@
 {
-  "serial": 1796619403,
+  "serial": 1796667102,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -696,6 +696,18 @@
       "code": true,
       "for": [
         "The_Bozos-RobomandoMod"
+      ]
+    },
+    {
+      "mod": "TheFriendlyMinersInc-Hivekeeper",
+      "package": "Jaosnake-Hivekeeper_LanguagePack",
+      "version": "1.0.0",
+      "file": "TheFriendlyMinersInc-Hivekeeper/Jaosnake-Hivekeeper_LanguagePack-1.0.0.zip",
+      "sha256": "30f14682f68808aac2d67de75f099471e692ed496f95ddcb66c8d1c100022c8f",
+      "size": 174180,
+      "code": false,
+      "for": [
+        "TheFriendlyMinersInc-Hivekeeper"
       ]
     },
     {
