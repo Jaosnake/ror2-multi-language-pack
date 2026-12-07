@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+
 ## 1.0.4
 - Updated for **Hippo-Rifter `2.1.0`** across all 15 languages.
 - Added translations for the new secondary skill **Warp Rift** (`450%` damage, critically strikes at max distance).

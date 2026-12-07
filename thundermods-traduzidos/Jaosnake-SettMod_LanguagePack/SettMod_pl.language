@@ -1,0 +1,29 @@
+{
+  "pl": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>Szef</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>Obsydianowy Smok</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>Basenowy</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>Obsydianowy Smok (Prestiżowa Edycja)</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>Królestwa Mecha</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>Fajerwerk</color>",
+    "SETT_DESCRIPTION": "Sett to Szef: samodzielny przedsiębiorca i wojownik, w połowie Vastajanin, w połowie Noxianin, zarządzający podziemnymi arenami walk w Ionii.<color=#CCD3E0>\n\n< ! > Podstawowe ataki Setta naprzemiennie wyprowadzają lewy i prawy cios. Prawy cios jest nieco silniejszy i szybszy. Sett nie znosi przegrywać, zyskując dodatkową regenerację zdrowia zależną od brakującego zdrowia.\n\n< ! > Sett przyciąga wszystkich przeciwników po przeciwnych stronach siebie, zadając obrażenia i ogłuszając ich. Jeśli przeciwnicy znajdowali się tylko po jednej stronie, zostają spowolnieni zamiast ogłuszeni.\n\n< ! > Sett chwyta wrogiego bohatera, unosi go w powietrze i ciska nim o ziemię, zadając obrażenia i spowalniając wszystkich przeciwników w pobliżu miejsca uderzenia.\n\n< ! > Sett biernie gromadzi otrzymane obrażenia jako Zadziorność. Po użyciu wydaje całą zgromadzoną Zadziorność, aby zyskać tarczę i uderzyć w obszar, zadając nieuchronne obrażenia w centrum oraz obrażenia fizyczne po bokach.</color>",
+    "SETT_LORE": "Przywódca rosnącego przestępczego półświatka Ionii, Sett zyskał rozgłos w następstwie wojny z Noxus. Choć zaczynał jako skromny pretendent na arenach walk w Navori, szybko zdobył sławę dzięki swojej dzikiej sile i zdolności do przyjmowania pozornie nieskończonych ilości ciosów. Teraz, wspiąwszy się po szczeblach lokalnych wojowników, Sett siłą mięśni dotarł na sam szczyt, rządząc arenami, na których kiedyś walczył.",
+    "SETT_OUTRO_FLAVOR": "..i tak odszedł, z nowo zdobytą potęgą, której miał dochować.",
+    "SETT_OUTRO_FAILURE": "..i tak powrócił, niezawodny bastion prawdziwie uwieczniony.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>Domyślna</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>SERCE PÓŁBESTII</color>",
+    "SETT_PASSIVE_DESC": "Sett <color=#c9aa71>regeneruje</color> dodatkowo <color=#008744>0.25 zdrowia na sekundę</color> <color=#d62d20>(+ 0.25 co 4 poziomy)</color> za każde <color=#f68835>5%</color> swojego <color=#d62d20>brakującego zdrowia.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>KNYKCIE</color>",
+    "SETT_PRIMARY_DESC": "<color=#c9aa71>Podstawowe ataki</color> Setta naprzemiennie wyprowadzają Lewy Cios <color=#f68835>(260% obrażeń)</color> i Prawy Cios <color=#f68835>(320% obrażeń)</color>. <color=#c9aa71>Trafienia krytyczne</color> resetują licznik podstawowego ataku Setta i sprawiają, że następny podstawowy atak zadaje <color=#d62d20>podwójne obrażenia.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>ROZBIJACZ TWARZY</color>",
+    "SETT_SECONDARY_DESC": "Sett <color=#c9aa71>przyciąga</color> wszystkich przeciwników w promieniu <color=#0057e7>20 metrów</color> od siebie, zadając <color=#f68835>380% </color>obrażeń. <color=#c9aa71>Ogłusza i Spowalnia</color> przy trafieniu.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>KONIEC PRZEDSTAWIENIA</color>",
+    "SETT_UTILITY_DESC": "Sett <color=#c9aa71>unosi</color> przeciwnika w powietrze i ciska nim o ziemię, zadając <color=#f68835>1600%</color> <color=#d62d20>(+10% maksymalnego zdrowia i maksymalnej tarczy głównego celu)</color> obrażeń wszystkim przeciwnikom w pobliżu miejsca uderzenia.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>SIERPOWY</color>",
+    "SETT_SPECIAL_DESC": "Sett biernie gromadzi otrzymane obrażenia jako <color=#ffffff>Zadziorność</color>. Po użyciu Sett wydaje całą zgromadzoną <color=#ffffff>Zadziorność</color>, aby zyskać <color=#ffffff>Tarczę</color> i uderzyć w obszar, zadając <color=#f68835>2700%</color> <color=#d62d20>(+75% wydanej Zadziorności +5% co 4 poziomy)</color> <color=#ffffff>NIEUCHRONNYCH</color> obrażeń.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Mistrzostwo",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Sett ukończ grę lub dokonaj unicestwienia na poziomie Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Mistrzostwo"
+  }
+}

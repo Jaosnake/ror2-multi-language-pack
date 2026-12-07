@@ -1,58 +1,43 @@
-# 🌍 Jaosnake-SettMod_LanguagePack
+# SettMod — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.0-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **SettMod** by **lemonlust**.
+Translates [SettMod](https://thunderstore.io/c/riskofrain2/p/lemonlust/SettMod/), by lemonlust: survivor skills, passive, skin names, story, ending lines and achievements. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo) e Latim (la), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| lemonlust-SettMod | `4.9.2` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 25/25 |
-| 🇩🇪 | German | `de` | 25/25 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 25/25 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 25/25 |
-| 🇫🇷 | French | `FR` | 25/25 |
-| 🇮🇹 | Italian | `IT` | 25/25 |
-| 🇯🇵 | Japanese | `ja` | 25/25 |
-| 🇰🇷 | Korean | `ko` | 25/25 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 25/25 |
-| 🇷🇺 | Russian | `RU` | 25/25 |
-| 🇹🇷 | Turkish | `tr` | 25/25 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 25/25 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 25/25 |
-| 🟩 | Esperanto | `eo` | 25/25 |
-| 🏛️ | Latin | `la` | 25/25 |
+If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [lemonlust](https://thunderstore.io/c/riskofrain2/p/lemonlust/SettMod/) |
-| Translations | Jaosnake |
+## Requirements
+
+- [SettMod](https://thunderstore.io/c/riskofrain2/p/lemonlust/SettMod/) `4.9.2`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## Credits and license
+
+Original mod by lemonlust. Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
-
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

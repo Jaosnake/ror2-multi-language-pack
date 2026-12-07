@@ -22,12 +22,12 @@
         "SPEARMAN_ALTM2_DESCRIPTION": "Зарядіть смертельний спис, збільшуючи шкоду та відстань, завдаючи <style=cIsDamage>400-1500% шкоди</style> та <style=cDeath>страчуючи</style> ворогів з низьким здоров'ям.",
         "SPEARMAN_INTERACTABLE_NAME": "Спис Списоносця",
         "SPEARMAN_INTERACTABLE_CONTEXT": "Знищити",
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "A Planet of Agony",
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "Retrieve the weapon embedded in the skull.",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Spearman: Mastery",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "As Spearman, beat the game or obliterate on Monsoon.",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Spearman: To Know Strength",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "As Spearman, kill 10 enemies in one cast of Warriors Spear.",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "Планета агонії",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "Дістаньте зброю, що застрягла в черепі.",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Spearman: Майстерність",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "Граючи за Spearman, пройдіть гру або знищіть себе на складності Monsoon.",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Spearman: Пізнати силу",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "Граючи за Spearman, убийте 10 ворогів за одне застосування «Списа Воїна».",
         "SPEARMAN_ALTM1": "Стійка Воїна",
         "SPEARMAN_ALTM1_DESCRIPTION": "Зробіть випад списом вперед, завдаючи <style=cIsDamage>400% шкоди</style>, та викиньте лезо вітру на <style=cIsDamage>200% шкоди</style>."
     }

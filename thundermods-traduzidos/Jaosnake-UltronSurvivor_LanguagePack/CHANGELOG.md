@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+
 ## 1.0.1
 
 - Updated Esperanto spelling for clearer text in-game.

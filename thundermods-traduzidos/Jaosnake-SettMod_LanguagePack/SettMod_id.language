@@ -1,0 +1,29 @@
+{
+  "id": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>Sang Bos</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>Naga Obsidian</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>Pesta Kolam</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>Naga Obsidian Prestise</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>Kerajaan Mecha</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>Petasan</color>",
+    "SETT_DESCRIPTION": "Sett adalah Sang Bos: seorang pengusaha dan petarung mandiri, setengah Vastaya dan setengah Noxus, yang menjalankan arena pertarungan bawah tanah Ionia.<color=#CCD3E0>\r\n\r\n< ! > Serangan dasar Sett bergantian antara pukulan kiri dan kanan. Pukulan kanan sedikit lebih kuat dan lebih cepat. Sett juga benci kalah, memperoleh regenerasi nyawa tambahan berdasarkan nyawanya yang hilang.\r\n\r\n< ! > Sett menarik semua musuh di sisi yang berlawanan darinya, memberikan damage dan memingsankan mereka. Jika musuh hanya berada di satu sisi, mereka akan diperlambat alih-alih dipingsankan.\r\n\r\n< ! > Sett membawa champion musuh ke udara dan membantingnya ke tanah, memberikan damage dan memperlambat semua musuh di dekat lokasi mendarat.\r\n\r\n< ! > Sett secara pasif menyimpan damage yang diterimanya sebagai Keteguhan. Saat digunakan, Sett menghabiskan semua Keteguhan yang tersimpan untuk memperoleh perisai dan memukul suatu area, memberikan damage murni di bagian tengah dan damage fisik di bagian samping.</color>",
+    "SETT_LORE": "Sebagai pemimpin dunia kriminal bawah tanah Ionia yang terus berkembang, Sett meraih ketenaran setelah perang melawan Noxus. Meskipun ia memulai sebagai penantang sederhana di arena pertarungan Navori, ia dengan cepat dikenal karena kekuatannya yang buas serta kemampuannya menahan serangan yang tampaknya tiada habisnya. Kini, setelah menapaki jajaran petarung lokal, Sett menerobos ke puncak dengan ototnya, menguasai arena tempat ia dulu bertarung.",
+    "SETT_OUTRO_FLAVOR": "..dan ia pun pergi, membawa kekuatan baru yang patut dihormati.",
+    "SETT_OUTRO_FAILURE": "..dan ia pun kembali, benteng tak tergoyahkan yang benar-benar abadi.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>Bawaan</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>JANTUNG SETENGAH BUAS</color>",
+    "SETT_PASSIVE_DESC": "Sett <color=#c9aa71>meregenerasi</color> tambahan <color=#008744>0.25 nyawa per detik</color> <color=#d62d20>(+ 0.25 setiap 4 level)</color> untuk setiap <color=#f68835>5%</color> dari <color=#d62d20>nyawanya yang hilang.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>HANTAMAN BERTUBI</color>",
+    "SETT_PRIMARY_DESC": "<color=#c9aa71>Serangan dasar</color> Sett bergantian antara Pukulan Kiri <color=#f68835>(260% damage)</color> dan Pukulan Kanan <color=#f68835>(320% damage)</color>. <color=#c9aa71>Serangan kritis</color> mereset pengatur waktu serangan dasar Sett dan membuat serangan dasar berikutnya memberikan <color=#d62d20>damage ganda.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>PENGHANCUR WAJAH</color>",
+    "SETT_SECONDARY_DESC": "Sett <color=#c9aa71>menarik</color> semua musuh dalam radius <color=#0057e7>20 meter</color> darinya, memberikan <color=#f68835>380% </color>damage. <color=#c9aa71>Memingsankan & Memperlambat</color> saat mengenai target.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>PENUTUP PERTUNJUKAN</color>",
+    "SETT_UTILITY_DESC": "Sett <color=#c9aa71>membawa</color> musuh ke udara dan membantingnya ke tanah, memberikan <color=#f68835>1600%</color> <color=#d62d20>(+10% dari nyawa maksimum & perisai maksimum target utama)</color> damage kepada semua musuh di dekat lokasi mendarat.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>PUKULAN MAUT</color>",
+    "SETT_SPECIAL_DESC": "Sett secara pasif menyimpan damage yang diterimanya sebagai <color=#ffffff>Keteguhan</color>. Saat digunakan, Sett menghabiskan semua <color=#ffffff>Keteguhan</color> yang tersimpan untuk memperoleh <color=#ffffff>Perisai</color> dan memukul suatu area, memberikan <color=#f68835>2700%</color> <color=#d62d20>(+75% dari Keteguhan yang dihabiskan +5% setiap 4 level)</color> damage <color=#ffffff>MURNI</color>.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Penguasaan",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Sebagai Sett, tamatkan game atau musnahkan dirimu pada Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Penguasaan"
+  }
+}

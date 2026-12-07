@@ -1,13 +1,20 @@
+# Changelog
+
+## 1.0.4
+
+- Translated the achievement titles and descriptions that were still in English (11 languages).
+- Spanish (Spain): the Monsoon achievement now asks to obliterate on Monsoon, not to destroy Monsoon.
+
 ## 1.0.3
-- Aligned compatibility with SaucySquash-Spearman 1.0.7.
-- Complete revision and verification of all 30 tokens across all 15 languages.
-- Added Esperanto (`eo`) and Latin (`la`).
-- Corrected package icon to standard Jaosnake translation pack branding.
-- 100% tag balance, placeholder parity, and UTF-8 zero BOM.
+
+- Works with Spearman 1.0.7, reviewed in 15 languages.
+- Added Esperanto and Latin.
+- Brought back the standard translation pack icon.
 
 ## 1.0.2
-- Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
-- Rebuilt the R2API.Language package for manual Thunderstore upload.
+
+- Fixed broken accents and texts that still showed in English.
 
 ## 1.0.1
-- Fixed credits that were polluting the interface due to an error during file upload.
+
+- Fixed credits that appeared in the game interface.

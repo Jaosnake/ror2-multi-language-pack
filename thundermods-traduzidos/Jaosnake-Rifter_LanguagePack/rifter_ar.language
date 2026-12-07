@@ -1,0 +1,32 @@
+{
+  "ar": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "يستخدم Rifter التمركز الاستراتيجي لفتح صدوع مدمّرة في نسيج الواقع.<color=#CCD3E0>\n\n<!> تتقارب الصدوع عند مسافة مثالية -- التمركز هو المفتاح!\n\n<!> يمكن استخدام الصدع المتجول كمصدر متنقل لإلحاق الضرر.\n\n<!> بعض المهارات تنقل الأعداء آنيًا، بينما يعتمد بعضها الآخر على شروط محددة. استغلال هذه القوة يبقي الأعداء بعيدًا عنك.\n\n<!> يمكن أن يكون قفل الزمن أداة قوية لجمع الأعداء وتفجيرهم جميعًا دفعة واحدة!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "المتصدّع",
+    "BLAKE_RIFTER_LORE": "\"...مضحك...\"\r\n\r\n\"أجل. مضحك للغاية.\"\r\n\r\n\"لقد... ظهر هكذا فجأة؟\"\r\n\r\n\"حسنًا، هذه هي الرواية التي يتمسكون بها على الأقل.\"\r\n\r\n\"همم. لم أتخيل قط أننا <i>نحن</i> من سيخفون عنهم الأسرار.\"\r\n\r\n\"أعتقد أنهم لا يستطيعون ترك قسم العلوم يعرف كل ما يصل إليهم.\"\r\n\r\nحدّق Hannegan عبر المادة الزجاجية الغريبة. أراد أن يصفها بالزجاج، لكن حاجته إلى دليل ملموس تغلبت عليه. كما أراد أن ينقر عليها.\r\n\r\nفنقر عليها.\r\n\r\nرنّت بتردد غريب للغاية، كما لو أنها... تومض دخولًا وخروجًا من الزمن؟ احتفظ بالفكرة في ذهنه، لكنه تردد في استخلاص استنتاجات منها.\r\n\r\n\"Hannegan، أنت تعرف كم أكره أن تلمس العينات دون إذن.\"\r\n\r\n\"إذن للمسها؟\"\r\n\r\n\"...نعم... إنها لا تتفاعل مع اللمس.\"\r\n\r\n\"هل حددوا طبيعة مادة هذا... الشيء الزجاجي؟\"\r\n\r\n\"لا. وهذا ليس محور اهتمامنا.\"\r\n\r\nأشار كبير العلماء، D.O. Harold Schmeuller، نحو المادة الزجاجية، لكن ليس إلى المادة نفسها. بل أشار إلى ما كان <i>بالداخل</i>.\r\n\r\n\"يقولون إنهم حصلوا على قراءات لجسم بدائي، لكنه متقدم على نحو يفوق الإدراك، يمتلك القدرة على نقل الأجسام آنيًا.\"\r\n\r\n\"أنت تجعل الأمر يبدو مميزًا. لقد توصلنا بالفعل إلى طريقة لنقل الأشياء آنيًا. ما الفرق؟\"\r\n\r\n\"المعلومات التي تلقيتها تشير إلى أنه ظهر -- ليس عبر المكان فحسب -- بل عبر <i>الزمن</i>.\"\r\n\r\n\"الزمن؟ هذا مستحي-\"\r\n\r\n\"مستحيل، نعم. ما لم يكن كذلك. مهمتنا هنا هي اكتشاف كيفية انتقال هذا الشيء عبر الزمان والمكان، ثم استنساخه. مشروع Rifter، هكذا يسمونه. وتذكر أيضًا يا Hannegan، نحن نختبر أسلحة، <i>لا</i> أدوات للرفاهية.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..وهكذا مضى تاركًا خلفه عالمًا متصدّعًا.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..وهكذا تلاشى من جميع العوالم.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "خبير البقاء",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "تحطيم",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "يوقف الأعداء في أماكنهم ويخفض درعهم بمقدار 30 لمدة 3 ثوانٍ.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "صدع مركّز",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "صوّب وأطلق صدعًا يلحق <style=cIsDamage>350% ضرر</style>. <style=cIsDamage>يوجّه ضربة حرجة</style> عند أقصى مسافة.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "صدوع متقاربة",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "صوّب وأطلق ستة صدوع تلحق <style=cIsDamage>100% ضرر</style> لكل منها. يتجاهل التضاريس.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "صدع خامل",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "صوّب وارمِ صدعًا خاملًا يمكن تفعيله لإلحاق <style=cIsDamage>300% ضرر</style> حتى أربع مرات. وعند التفعيل الخامس، يلحق <style=cIsDamage>600% ضرر</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "صدع الانتقال",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "صوّب وانتقل آنيًا إلى صدع لإلحاق <style=cIsDamage>450% ضرر</style>. <style=cIsDamage>يوجّه ضربة حرجة</style> عند أقصى مسافة.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "تيار الانزلاق",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "تيار الانزلاق الفائق",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>انتقل آنيًا</style> إلى الخلف، تاركًا دوامة تجذب الأعداء إلى داخلها. استمر بالضغط للحفاظ على موقعك و<style=cIsUtility>المناعة التامة</style> لمدة تصل إلى 3 ثوانٍ.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "قفل الزمن",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>ساحق</style>. أنشئ حقلًا يطبّق التحطيم ويجبر الأعداء المصابين بالصدوع على الانتقال الآني إليه. <style=cIsUtility>إصابته بصدع</style> تفجّر قفل الزمن وتلحق <style=cIsDamage>500% ضرر</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "نحو التفرد",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "ضع 10 صدوع متراكبة تلحق <style=cIsDamage>350% ضرر</style> <style=cStack>(* 120% لكل صدع)</style>. كل صدع <style=cIsDamage>أصغر بنسبة 5%</style> من سابقه.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: الإتقان",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "بشخصية Rifter، اختم اللعبة أو امحُ نفسك على صعوبة Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "انقل 10 أعداء أو أكثر آنيًا دفعة واحدة!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>ساحق</style><style=cSub>يزداد الضرر بنسبة <style=cIsDamage>120%</style> لكل عدو يُصاب.</style>"
+  }
+}

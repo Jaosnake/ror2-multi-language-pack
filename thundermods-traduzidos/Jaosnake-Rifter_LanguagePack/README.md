@@ -1,60 +1,43 @@
-# 🌍 Jaosnake-Rifter_LanguagePack
+# Rifter — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Rifter** (`Hippo-Rifter`) by **Hippo** (original author **Blake**).
+Translates [Rifter](https://thunderstore.io/c/riskofrain2/p/Hippo/Rifter/), by Hippo (original author Blake): survivor skills, passive, skin, story, ending lines and achievements. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Hippo-Rifter | `2.1.0` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 29/29 |
-| 🇩🇪 | German | `de` | 29/29 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 29/29 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 29/29 |
-| 🇫🇷 | French | `FR` | 29/29 |
-| 🇮🇹 | Italian | `IT` | 29/29 |
-| 🇯🇵 | Japanese | `ja` | 29/29 |
-| 🇰🇷 | Korean | `ko` | 29/29 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 29/29 |
-| 🇷🇺 | Russian | `RU` | 29/29 |
-| 🇹🇷 | Turkish | `tr` | 29/29 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 29/29 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 29/29 |
-| 🟢 | Esperanto ⚡ | `eo` | 29/29 |
-| 🏛️ | Latin ⚡ | `la` | 29/29 |
+If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
----
+## Requirements
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [Hippo / Blake](https://thunderstore.io/c/riskofrain2/p/Hippo/Rifter/) |
-| Translations | Jaosnake |
+- [Rifter](https://thunderstore.io/c/riskofrain2/p/Hippo/Rifter/) `2.1.0`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## Credits and license
+
+Original mod by Hippo (original author Blake). Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
-
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

@@ -1,0 +1,29 @@
+{
+  "ar": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>الزعيم</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>تنين السبج</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>حفلة المسبح</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>تنين السبج الفاخر</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>ممالك الميكا</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>المفرقعات النارية</color>",
+    "SETT_DESCRIPTION": "Sett هو الزعيم: مقاتل ورجل أعمال عصامي، نصف فاستايا ونصف نوكسي، يدير حلبات القتال السرية في أيونيا.<color=#CCD3E0>\r\n\r\n< ! > تتناوب الهجمات الأساسية لـ Sett بين اللكمة اليسرى واللكمة اليمنى. اللكمة اليمنى أقوى وأسرع قليلا. كما يكره Sett الخسارة، فيكتسب تجدد صحة إضافيا بناء على صحته المفقودة.\r\n\r\n< ! > يسحب Sett جميع الأعداء الموجودين على جانبين متقابلين منه، فيلحق بهم الضرر ويصيبهم بالذهول. وإذا كان الأعداء في جانب واحد فقط، يتباطؤون بدلا من الذهول.\r\n\r\n< ! > يحمل Sett بطلا عدوا في الهواء ويرطمه بالأرض، فيلحق الضرر بجميع الأعداء القريبين من موقع السقوط ويبطئهم.\r\n\r\n< ! > يخزن Sett تلقائيا الضرر الذي يتلقاه كعزيمة. وعند الإطلاق، ينفق Sett كل العزيمة المخزنة ليكتسب درعا ويلكم منطقة أمامه، ملحقا ضررا حقيقيا في المركز وضررا جسديا على الجانبين.</color>",
+    "SETT_LORE": "بصفته زعيما في عالم الجريمة المتنامي في أيونيا، صعد نجم Sett في أعقاب الحرب مع نوكسوس. ورغم أنه بدأ كمتحد متواضع في حلبات القتال في نافوري، سرعان ما ذاع صيته لقوته الوحشية وقدرته المذهلة على تحمل كميات لا تنتهي من الضربات. والآن، بعد أن شق طريقه عبر صفوف المقاتلين المحليين، فرض Sett هيمنته على القمة، ليحكم الحلبات التي كان يقاتل فيها يوما ما.",
+    "SETT_OUTRO_FLAVOR": "..وهكذا رحل، وبحوزته قوة جديدة يعتز بها.",
+    "SETT_OUTRO_FAILURE": "..وهكذا عاد، حصنا منيعا خلد اسمه بحق.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>افتراضي</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>قلب نصف الوحش</color>",
+    "SETT_PASSIVE_DESC": "<color=#c9aa71>يجدد</color> Sett مقدارا إضافيا قدره <color=#008744>0.25 صحة في الثانية</color> <color=#d62d20>(+ 0.25 كل 4 مستويات)</color> مقابل كل <color=#f68835>5%</color> من <color=#d62d20>صحته المفقودة.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>قبضة حديدية</color>",
+    "SETT_PRIMARY_DESC": "تتناوب <color=#c9aa71>الهجمات الأساسية</color> لـ Sett بين لكمة يسرى <color=#f68835>(260% ضرر)</color> ولكمة يمنى <color=#f68835>(320% ضرر)</color>. تعيد <color=#c9aa71>الضربات الحرجة</color> ضبط مؤقت الهجوم الأساسي لـ Sett وتجعل الهجوم الأساسي التالي يلحق <color=#d62d20>ضررا مضاعفا.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>محطم الوجوه</color>",
+    "SETT_SECONDARY_DESC": "<color=#c9aa71>يسحب</color> Sett جميع الأعداء ضمن نطاق <color=#0057e7>20 مترا</color> حوله، ملحقا ضررا قدره <color=#f68835>380%</color>. <color=#c9aa71>يصيب بالذهول ويبطئ</color> عند الإصابة.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>خاتمة العرض</color>",
+    "SETT_UTILITY_DESC": "<color=#c9aa71>يحمل</color> Sett عدوا في الهواء ويرطمه بالأرض، ملحقا ضررا قدره <color=#f68835>1600%</color> <color=#d62d20>(+10% من أقصى صحة وأقصى درع للهدف الأساسي)</color> بجميع الأعداء القريبين من موقع السقوط.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>الضربة القاضية</color>",
+    "SETT_SPECIAL_DESC": "يخزن Sett تلقائيا الضرر الذي يتلقاه كـ <color=#ffffff>عزيمة</color>. عند الإطلاق، ينفق Sett كل <color=#ffffff>العزيمة</color> المخزنة ليكتسب <color=#ffffff>درعا</color> ويلكم منطقة أمامه، ملحقا ضررا <color=#ffffff>حقيقيا</color> قدره <color=#f68835>2700%</color> <color=#d62d20>(+75% من العزيمة المنفقة +5% كل 4 مستويات)</color>.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: الإتقان",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "بشخصية Sett، اختم اللعبة أو امحُ نفسك على صعوبة Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: الإتقان"
+  }
+}

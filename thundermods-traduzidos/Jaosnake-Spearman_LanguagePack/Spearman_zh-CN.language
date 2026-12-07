@@ -22,12 +22,12 @@
         "SPEARMAN_ALTM2_DESCRIPTION": "蓄力一支致命长矛,增加伤害和距离,造成<style=cIsDamage>400-1500%伤害</style>并<style=cDeath>处决</style>低血量敌人。",
         "SPEARMAN_INTERACTABLE_NAME": "枪兵的长矛",
         "SPEARMAN_INTERACTABLE_CONTEXT": "根除",
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "A Planet of Agony",
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "Retrieve the weapon embedded in the skull.",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Spearman: Mastery",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "As Spearman, beat the game or obliterate on Monsoon.",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Spearman: To Know Strength",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "As Spearman, kill 10 enemies in one cast of Warriors Spear.",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "痛苦星球",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "取回嵌在颅骨中的武器。",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Spearman：精通",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "作为Spearman，在季风难度下通关游戏或抹除自己。",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Spearman：认识力量",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "作为Spearman，单次施放战士之矛击杀10名敌人。",
         "SPEARMAN_ALTM1": "战士姿态",
         "SPEARMAN_ALTM1_DESCRIPTION": "向前刺出长矛造成<style=cIsDamage>400%伤害</style>,并释放风刃造成<style=cIsDamage>200%伤害</style>。"
     }

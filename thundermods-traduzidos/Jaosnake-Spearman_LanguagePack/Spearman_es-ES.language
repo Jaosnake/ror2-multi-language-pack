@@ -1,8 +1,8 @@
 {
     "es-ES": {
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "A Planet of Agony",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Spearman: Mastery",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Spearman: To Know Strength",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_NAME": "Un planeta de agonía",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_NAME": "Lancero: Maestría",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_NAME": "Lancero: Conocer la fuerza",
         "SPEARMAN_NAME": "Lancero",
         "SPEARMAN_DESCRIPTION": "El lancero es un guerrero equilibrado que utiliza su lanza para infligir daños devastadores de cerca y de lejos. Empuñando únicamente su confiable lanza, busca el poder absoluto.",
         "SPEARMAN_SUBTITLE": "Dios de Petricor",
@@ -25,9 +25,9 @@
         "SPEARMAN_ALTM2_DESCRIPTION": "Carga una lanza mortal, aumenta el daño y la distancia, causando <style=cIsDamage>400-1500% de daño</style> y <style=cDeath>ejecutando</style> enemigos con poca salud.",
         "SPEARMAN_INTERACTABLE_NAME": "Lanza de lancero",
         "SPEARMAN_INTERACTABLE_CONTEXT": "Erradicar",
-        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "Recupera el arma incrustada en el cráneo.",
-        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "Como Spearman, completa el juego o destruye Monsoon.",
-        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "Como Spearman, mata a 10 enemigos en un lanzamiento de Warriors Spear.",
+        "ACHIEVEMENT_SPEARMAN_SURVIVORUNLOCKABLE_DESCRIPTION": "Recupera el arma clavada en el cráneo.",
+        "ACHIEVEMENT_SPEARMAN_MASTERYUNLOCKABLE_DESCRIPTION": "Con el Lancero, completa el juego o destrúyete en Monzón.",
+        "ACHIEVEMENT_SPEARMAN_SECONDARYALTUNLOCKABLE_DESCRIPTION": "Con el Lancero, mata a 10 enemigos con un solo uso de Lanza de guerreros.",
         "SPEARMAN_ALTM1": "Postura del guerrero",
         "SPEARMAN_ALTM1_DESCRIPTION": "Empuja la lanza hacia adelante causando <style=cIsDamage>400% de daño</style> y lanza una hoja de viento para <style=cIsDamage>200% de daño</style>."
     }

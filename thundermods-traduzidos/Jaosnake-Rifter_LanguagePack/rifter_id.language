@@ -1,0 +1,32 @@
+{
+  "id": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "Rifter memanfaatkan posisi strategis untuk menciptakan retakan penghancur pada realitas.<color=#CCD3E0>\n\n<!> Retakan bertemu pada jarak ideal -- posisi adalah kuncinya!\n\n<!> Retakan Pengembara dapat digunakan sebagai sumber damage yang bergerak.\n\n<!> Beberapa skill tertentu dapat menteleportasi musuh, sementara beberapa lainnya bersyarat. Menggunakan kekuatan ini dapat menjaga jarak dari musuh.\n\n<!> Kunci Waktu dapat menjadi alat ampuh untuk mengumpulkan musuh dan meledakkan semuanya sekaligus!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "Sang Terpecah",
+    "BLAKE_RIFTER_LORE": "\"...Lucu...\"\r\n\r\n\"Ya. Lucu sekali.\"\r\n\r\n\"Benda itu cuma... muncul begitu saja?\"\r\n\r\n\"Yah, setidaknya itulah cerita yang tetap mereka pegang.\"\r\n\r\n\"Hah. Tidak pernah terbayang <i>kita</i> yang bakal jadi pihak yang mereka tutupi rahasianya.\"\r\n\r\n\"Kurasa mereka tidak bisa membiarkan Divisi Sains tahu segala hal yang sampai ke tangan mereka.\"\r\n\r\nHannegan menatap menembus zat aneh menyerupai kaca itu. Ia ingin menyebutnya kaca, tetapi kebutuhannya akan bukti nyata lebih kuat. Ia juga ingin mengetuknya.\r\n\r\nIa pun mengetuknya.\r\n\r\nZat itu beresonansi pada frekuensi yang sangat ganjil, nyaris... seperti keluar masuk dari aliran waktu? Ia menyimpan pikiran itu dalam benaknya, tetapi ragu untuk menarik kesimpulan darinya.\r\n\r\n\"Hannegan, kau tahu betapa aku benci kalau kau menyentuh sampel tanpa izin.\"\r\n\r\n\"Izin untuk menyentuhnya?\"\r\n\r\n\"...Ya... Benda itu tidak bereaksi terhadap sentuhan.\"\r\n\r\n\"Apa mereka menyebutkan bahan dari... benda mirip kaca ini?\"\r\n\r\n\"Tidak. Dan bukan itu yang menjadi fokus kita.\"\r\n\r\nIlmuwan kepala, D.O. Harold Schmeuller, menunjuk ke arah zat menyerupai kaca itu, tetapi bukan pada zat itu sendiri. Ia menunjuk pada apa yang ada di <i>dalamnya</i>.\r\n\r\n\"Mereka bilang mereka mendapat pembacaan dari sebuah objek kasar, namun maju secara tak terpahami, yang memiliki kemampuan untuk menteleportasi objek.\"\r\n\r\n\"Kau membuatnya terdengar istimewa. Kita sudah menemukan cara untuk menteleportasi berbagai hal. Apa bedanya?\"\r\n\r\n\"Informasi yang diberikan kepadaku menunjukkan benda itu muncul -- bukan sekadar menembus ruang -- melainkan menembus <i>waktu</i>.\"\r\n\r\n\"Waktu? Itu musta-\"\r\n\r\n\"Mustahil, ya. Kecuali jika tidak. Tugas kita di sini adalah mencari tahu bagaimana benda ini berteleportasi menembus waktu dan ruang, lalu menirunya. Proyek Rifter, begitu mereka menyebutnya. Selain itu, ingat, Hannegan, kita menguji senjata, <i>bukan</i> barang praktis.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..dan demikianlah ia meninggalkan dunia yang retak di belakangnya.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..dan demikianlah ia lenyap dari semua alam.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "Penyintas",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "Pecah",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "Menghentikan musuh di tempat dan mengurangi armor sebesar 30 selama 3s.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "Retakan Terfokus",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "Bidik dan tembakkan retakan sebesar <style=cIsDamage>350% damage</style>. <style=cIsDamage>Serangan kritis</style> pada jarak maksimum.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "Retakan Konvergen",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "Bidik dan tembakkan enam retakan sebesar <style=cIsDamage>100% damage</style> masing-masing. Mengabaikan medan.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "Retakan Dorman",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "Bidik dan lemparkan retakan dorman yang dapat aktif sebesar <style=cIsDamage>300% damage</style> hingga empat kali. Pada aktivasi kelima, berikan <style=cIsDamage>600% damage</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "Retakan Lompatan",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Bidik dan melompatlah ke sebuah retakan sebesar <style=cIsDamage>450% damage</style>. <style=cIsDamage>Serangan kritis</style> pada jarak maksimum.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Arus Selip",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Arus Selip Prestise",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Teleportasi</style> ke belakang, meninggalkan pusaran yang menarik musuh ke dalam. Tahan untuk mempertahankan posisi dan <style=cIsUtility>kekebalan</style> hingga 3 detik.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Kunci Waktu",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Penghancur</style>. Ciptakan medan yang memicu Pecah dan membuat musuh yang terkena retakan berteleportasi ke medan tersebut. <style=cIsUtility>Mengenainya dengan retakan</style> meruntuhkan kunci waktu sebesar <style=cIsDamage>500% damage</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "Menuju Singularitas",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "Posisikan 10 retakan bertumpuk, memberikan <style=cIsDamage>350% damage</style> <style=cStack>(* 120% per retakan)</style>. Setiap retakan <style=cIsDamage>5% lebih kecil</style> dari sebelumnya.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Penguasaan",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Sebagai Rifter, tamatkan game atau musnahkan dirimu pada Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teleportasikan 10 atau lebih musuh sekaligus!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Penghancur</style><style=cSub>Damage meningkat sebesar <style=cIsDamage>120%</style> per musuh yang terkena.</style>"
+  }
+}

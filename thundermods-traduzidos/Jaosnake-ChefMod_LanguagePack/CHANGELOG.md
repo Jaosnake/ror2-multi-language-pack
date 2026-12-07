@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+
 ## 1.0.2
 
 - Ukrainian: fixed extra text colors and a spelling mistake in the Blaze keyword.

@@ -1,0 +1,32 @@
+{
+  "pt-PT": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "O Rifter utiliza posicionamento estratégico para criar fendas devastadoras na realidade.<color=#CCD3E0>\n\n<!> As fendas convergem a uma distância ideal -- o posicionamento é fundamental!\n\n<!> A Fenda Errante pode ser usada como uma fonte móvel de dano.\n\n<!> Certas habilidades podem teletransportar inimigos, enquanto outras são condicionais. Usar este poder pode manter os inimigos à distância.\n\n<!> O Bloqueio Temporal pode ser uma ferramenta poderosa para reunir inimigos e explodi-los a todos de uma vez!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "O Fraturado",
+    "BLAKE_RIFTER_LORE": "\"...Engraçado...\"\n\n\"Pois. Muito engraçado.\"\n\n\"Simplesmente... apareceu?\"\n\n\"Bem, é nessa versão que eles insistem, pelo menos.\"\n\n\"Hã. Nunca imaginei que <i>nós</i> seríamos aqueles de quem esconderiam segredos.\"\n\n\"Suponho que não podem deixar a Divisão Científica saber tudo o que lhes chega às mãos.\"\n\nHannegan espreitou através da estranha substância vítrea. Queria descrevê-la como vidro, mas a sua necessidade de provas concretas falou mais alto. Também lhe apetecia dar-lhe um leve toque.\n\nDeu-lhe um toque.\n\nRessoou numa frequência muito peculiar, quase... como se estivesse a entrar e a sair do tempo? Guardou o pensamento para si, mas hesitou em tirar conclusões a partir dele.\n\n\"Hannegan, sabes o quanto odeio quando tocas nas amostras sem permissão.\"\n\n\"Permissão para lhe tocar?\"\n\n\"...Sim... Não reage ao toque.\"\n\n\"Especificaram o material desta... coisa vítrea?\"\n\n\"Não. E não é isso que nos interessa.\"\n\nO cientista-chefe, D.O. Harold Schmeuller, gesticulou na direção da substância vítrea, mas não para a substância em si. Apontou para o que estava <i>lá dentro</i>.\n\n\"Dizem que obtiveram leituras de um objeto rudimentar, mas incompreensivelmente avançado, que tem a capacidade de teletransportar objetos.\"\n\n\"Fazes isso soar especial. Já descobrimos uma forma de teletransportar coisas. Qual é a diferença?\"\n\n\"As informações que recebi sugerem que apareceu -- não apenas através do espaço -- mas através do <i>tempo</i>.\"\n\n\"Tempo? Isso é impossí-\"\n\n\"Impossível, sim. A menos que não seja. A nossa tarefa aqui é descobrir como esta coisa se teletransporta através do tempo e do espaço, e replicá-la. Projeto Rifter, é assim que lhe chamam. Além disso, lembra-te, Hannegan, nós testamos armas, <i>não</i> artigos de conveniência.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..e assim deixou um mundo fraturado para trás.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..e assim desapareceu de todos os reinos.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "Sobrevivencialista",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "Estilhaçamento",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "Imobiliza os inimigos no lugar e reduz a armadura em 30 durante 3s.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "Fenda Focada",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "Mira e dispara uma fenda para causar <style=cIsDamage>350% de dano</style>. <style=cIsDamage>Causa acerto crítico</style> à distância máxima.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "Fendas Convergentes",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "Mira e dispara seis fendas para causar <style=cIsDamage>100% de dano</style> cada uma. Ignora o terreno.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "Fenda Adormecida",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "Mira e lança uma fenda adormecida que se pode ativar até quatro vezes, causando <style=cIsDamage>300% de dano</style>. Na quinta ativação, causa <style=cIsDamage>600% de dano</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "Fenda de Dobra",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Mira e teletransporta-te para uma fenda para causar <style=cIsDamage>450% de dano</style>. <style=cIsDamage>Causa acerto crítico</style> à distância máxima.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Deslize Dimensional",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Deslize Dimensional de Prestígio",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Teletransporta-te</style> para trás, deixando um vórtice que puxa os inimigos para dentro. Mantém premido para conservar a posição e a <style=cIsUtility>invulnerabilidade</style> durante até 3 segundos.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Bloqueio Temporal",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Esmagador</style>. Cria um campo que estilhaça e faz com que inimigos afetados por fendas se teletransportem até ele. <style=cIsUtility>Acertar-lhe com uma fenda</style> faz colapsar o bloqueio temporal, causando <style=cIsDamage>500% de dano</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "À Singularidade",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "Posiciona 10 fendas empilhadas, causando <style=cIsDamage>350% de dano</style> <style=cStack>(* 120% por fenda)</style>. Cada fenda é <style=cIsDamage>5% menor</style> do que a anterior.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mestria",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Como Rifter, termina o jogo ou oblitera-te em Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teletransporta 10 ou mais inimigos de uma só vez!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Esmagador</style><style=cSub>Dano aumentado em <style=cIsDamage>120%</style> por inimigo atingido.</style>"
+  }
+}

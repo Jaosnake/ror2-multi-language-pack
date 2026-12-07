@@ -1,0 +1,29 @@
+{
+  "pt-PT": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>O Chefe</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>Dragão de Obsidiana</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>Festa na Piscina</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>Dragão de Obsidiana de Prestígio</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>Reinos Mecha</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>Panchão</color>",
+    "SETT_DESCRIPTION": "Sett é o Chefe: um empreendedor e lutador que se fez a si próprio, meio-vastaya e meio-noxiano, que gere as arenas de combate clandestinas de Ionia.<color=#CCD3E0>\n\n< ! > Os ataques básicos de Sett alternam entre murro esquerdo e direito. O murro direito é ligeiramente mais forte e rápido. Sett também odeia perder, ganhando regeneração adicional de vida com base na sua vida em falta.\n\n< ! > Sett puxa todos os inimigos em lados opostos a si, causando dano e atordoando-os. Se os inimigos estiverem apenas de um lado, ficam abrandados em vez de atordoados.\n\n< ! > Sett transporta um campeão inimigo pelo ar e esmaga-o contra o chão, causando dano e abrandando todos os inimigos perto do local onde aterram.\n\n< ! > Sett armazena passivamente o dano que sofre como Garra. Ao lançar, Sett gasta toda a Garra armazenada para ganhar um escudo e esmurrar uma área, causando dano verdadeiro no centro e dano físico nas laterais.</color>",
+    "SETT_LORE": "Líder do crescente submundo do crime de Ionia, Sett ganhou destaque na sequência da guerra contra Noxus. Embora tenha começado como um humilde desafiante nas arenas de combate de Navori, depressa ganhou notoriedade pela sua força selvagem e pela sua capacidade de suportar castigo aparentemente interminável. Agora, depois de subir na hierarquia dos combatentes locais, Sett abriu caminho à força até ao topo, reinando sobre as arenas onde outrora lutou.",
+    "SETT_OUTRO_FLAVOR": "..e assim partiu, com um novo poder a honrar.",
+    "SETT_OUTRO_FAILURE": "..e assim regressou, bastião infalível verdadeiramente imortalizado.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>Predefinida</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>CORAÇÃO DA MEIA-FERA</color>",
+    "SETT_PASSIVE_DESC": "Sett <color=#c9aa71>regenera</color> mais <color=#008744>0.25 de vida por segundo</color> <color=#d62d20>(+ 0.25 a cada 4 níveis)</color> por cada <color=#f68835>5%</color> da sua <color=#d62d20>vida em falta.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>APERTAR OS PUNHOS</color>",
+    "SETT_PRIMARY_DESC": "Os <color=#c9aa71>ataques básicos</color> de Sett alternam entre um Murro Esquerdo <color=#f68835>(260% de dano)</color> e um Murro Direito <color=#f68835>(320% de dano)</color>. Os <color=#c9aa71>acertos críticos</color> reiniciam o temporizador de ataque básico de Sett e fazem com que o próximo ataque básico cause <color=#d62d20>o dobro do dano.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>QUEBRA-CRÂNIOS</color>",
+    "SETT_SECONDARY_DESC": "Sett <color=#c9aa71>puxa</color> todos os inimigos num raio de <color=#0057e7>20 metros</color> à sua volta, causando <color=#f68835>380% </color>de dano. <color=#c9aa71>Atordoa e Abranda</color> ao atingir.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>FIM DO ESPETÁCULO</color>",
+    "SETT_UTILITY_DESC": "Sett <color=#c9aa71>transporta</color> um inimigo pelo ar e esmaga-o contra o chão, causando <color=#f68835>1600%</color> <color=#d62d20>(+10% da vida máxima e escudo máximo do alvo principal)</color> de dano a todos os inimigos perto do local onde aterram.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>GOLPE DEVASTADOR</color>",
+    "SETT_SPECIAL_DESC": "Sett armazena passivamente o dano que sofre como <color=#ffffff>Garra</color>. Ao lançar, Sett gasta toda a <color=#ffffff>Garra</color> armazenada para ganhar um <color=#ffffff>Escudo</color> e esmurrar uma área, causando <color=#f68835>2700%</color> <color=#d62d20>(+75% da Garra gasta +5% a cada 4 níveis)</color> de dano <color=#ffffff>VERDADEIRO</color>.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Mestria",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Como Sett, vence o jogo ou oblitera-te em Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Mestria"
+  }
+}

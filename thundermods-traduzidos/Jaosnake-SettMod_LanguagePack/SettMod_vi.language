@@ -1,0 +1,29 @@
+{
+  "vi": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>Đại Ca</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>Rồng Hắc Diện Thạch</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>Tiệc Bể Bơi</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>Rồng Hắc Diện Thạch Hàng Hiệu</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>Vương Quốc Mecha</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>Pháo Hoa</color>",
+    "SETT_DESCRIPTION": "Sett là Đại Ca: một doanh nhân kiêm đấu sĩ tự thân, mang nửa dòng máu Vastaya và nửa dòng máu Noxus, điều hành các đấu trường ngầm ở Ionia.<color=#CCD3E0>\r\n\r\n< ! > Đòn đánh thường của Sett luân phiên giữa cú đấm trái và đấm phải. Cú đấm phải mạnh hơn và nhanh hơn một chút. Sett cũng ghét thua cuộc, nhận thêm hồi máu dựa trên lượng máu đã mất.\r\n\r\n< ! > Sett kéo tất cả kẻ địch ở hai phía đối diện lại gần mình, gây sát thương và làm choáng chúng. Nếu kẻ địch chỉ ở một phía, chúng sẽ bị làm chậm thay vì bị làm choáng.\r\n\r\n< ! > Sett nhấc bổng một tướng địch lên không trung rồi đập mạnh xuống đất, gây sát thương và làm chậm tất cả kẻ địch xung quanh điểm đáp.\r\n\r\n< ! > Sett tích trữ nội tại sát thương gánh chịu thành Gan Góc. Khi thi triển, Sett tiêu hao toàn bộ Gan Góc đã tích trữ để nhận lá chắn và tung cú đấm vào một khu vực, gây sát thương chuẩn ở chính giữa và sát thương vật lý ở hai bên.</color>",
+    "SETT_LORE": "Là thủ lĩnh của thế giới ngầm tội phạm đang lớn mạnh ở Ionia, Sett nổi lên sau cuộc chiến với Noxus. Dù khởi đầu chỉ là một kẻ thách đấu khiêm tốn tại các đấu trường Navori, hắn nhanh chóng khét tiếng nhờ sức mạnh hoang dã và khả năng chịu đòn tưởng như vô tận. Giờ đây, sau khi vượt qua hàng ngũ các đấu sĩ địa phương, Sett đã dùng chính cơ bắp của mình leo lên đỉnh cao, thống trị những đấu trường nơi hắn từng chiến đấu.",
+    "SETT_OUTRO_FLAVOR": "..và thế là hắn rời đi, mang theo sức mạnh mới để khẳng định danh dự.",
+    "SETT_OUTRO_FAILURE": "..và thế là hắn trở lại, một pháo đài bất khả chiến bại thực sự bất tử.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>Mặc Định</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>TRÁI TIM BÁN THÚ</color>",
+    "SETT_PASSIVE_DESC": "Sett <color=#c9aa71>hồi phục</color> thêm <color=#008744>0.25 máu mỗi giây</color> <color=#d62d20>(+ 0.25 mỗi 4 cấp)</color> với mỗi <color=#f68835>5%</color> <color=#d62d20>máu đã mất.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>KHÔNG TRƯỢT PHÁT NÀO</color>",
+    "SETT_PRIMARY_DESC": "<color=#c9aa71>Đòn đánh thường</color> của Sett luân phiên giữa Cú Đấm Trái <color=#f68835>(260% sát thương)</color> và Cú Đấm Phải <color=#f68835>(320% sát thương)</color>. <color=#c9aa71>Đòn chí mạng</color> đặt lại thời gian chờ đòn đánh thường của Sett và khiến đòn đánh thường kế tiếp gây <color=#d62d20>gấp đôi sát thương.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>SONG THỦ ĐẬP</color>",
+    "SETT_SECONDARY_DESC": "Sett <color=#c9aa71>kéo</color> tất cả kẻ địch trong bán kính <color=#0057e7>20 mét</color> quanh mình, gây <color=#f68835>380% </color>sát thương. <color=#c9aa71>Làm Choáng & Làm Chậm</color> khi trúng đích.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>HỦY DIỆT ĐẤU TRƯỜNG</color>",
+    "SETT_UTILITY_DESC": "Sett <color=#c9aa71>nhấc bổng</color> một kẻ địch lên không trung rồi đập mạnh xuống đất, gây <color=#f68835>1600%</color> <color=#d62d20>(+10% máu tối đa & lá chắn tối đa của mục tiêu chính)</color> sát thương lên tất cả kẻ địch xung quanh điểm đáp.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>CUỒNG THÚ QUYỀN</color>",
+    "SETT_SPECIAL_DESC": "Sett tích trữ nội tại sát thương gánh chịu thành <color=#ffffff>Gan Góc</color>. Khi thi triển, Sett tiêu hao toàn bộ <color=#ffffff>Gan Góc</color> đã tích trữ để nhận <color=#ffffff>Lá Chắn</color> và tung cú đấm vào một khu vực, gây <color=#f68835>2700%</color> <color=#d62d20>(+75% Gan Góc đã tiêu hao +5% mỗi 4 cấp)</color> sát thương <color=#ffffff>CHUẨN</color>.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Tinh Thông",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Với tư cách Sett, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Tinh Thông"
+  }
+}

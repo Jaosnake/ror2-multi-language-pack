@@ -1,7 +1,10 @@
+# Changelog
+
+## 1.0.1
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+- Fixed Darth Vader's description in every language: it now matches the mod, including a tip that was missing.
+
 ## 1.0.0
-- Initial release for PopcornFactory-DarthVaderMod-2.2.4.
-- Complete translation catalog with 41 tokens across 15 supported languages.
-- Full localization of skills, passives, skins, lore, and achievements.
-- Native TextMeshPro formatting with 100% tag balancing and style preservation.
-- Full compatibility with P.E.L.E Language System.
-- Clean UTF-8 encoding without BOM.
+
+- First release: skills, passives, skins, story and achievements in 15 languages.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+
 ## 1.0.3
 
 - Updated for Caeli Imperium 0.13.6.

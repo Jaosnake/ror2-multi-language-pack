@@ -1,0 +1,32 @@
+{
+  "pl": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "Rifter wykorzystuje strategiczne pozycjonowanie, aby tworzyć niszczycielskie szczeliny w rzeczywistości.<color=#CCD3E0>\n\n<!> Szczeliny zbiegają się w idealnej odległości -- kluczowe jest ustawienie!\n\n<!> Wędrująca Szczelina może służyć jako mobilne źródło obrażeń.\n\n<!> Niektóre umiejętności potrafią teleportować przeciwników, a część działa warunkowo. Wykorzystywanie tej mocy pozwala trzymać wrogów na dystans.\n\n<!> Blokada Czasowa to potężne narzędzie do skupiania przeciwników i wysadzania ich wszystkich naraz!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "Rozszczepiony",
+    "BLAKE_RIFTER_LORE": "\"...Zabawne...\"\n\n\"Taa. Bardzo zabawne.\"\n\n\"To po prostu... się pojawiło?\"\n\n\"Cóż, przynajmniej takiej wersji się trzymają.\"\n\n\"Hm. Nigdy nie przypuszczałem, że to przed <i>nami</i> będą ukrywać sekrety.\"\n\n\"Chyba nie mogą pozwolić, żeby Dział Naukowy wiedział o wszystkim, co trafia w ich ręce.\"\n\nHannegan zajrzał przez dziwną, szklistą substancję. Chciał opisać ją jako szkło, ale potrzeba konkretnych dowodów wzięła górę. Chciał też w nią stuknąć.\n\nStuknął.\n\nZarezonowała z bardzo osobliwą częstotliwością, niemal... jakby przeskakiwała w czasie i poza nim? Zachował tę myśl w pamięci, ale wahał się wyciągać z niej wnioski.\n\n\"Hannegan, dobrze wiesz, jak bardzo nienawidzę, kiedy dotykasz próbek bez pozwolenia.\"\n\n\"Pozwolenie na dotknięcie?\"\n\n\"...Tak... Nie reaguje na dotyk.\"\n\n\"Określili materiał, z jakiego wykonano tę... szklistą substancję?\"\n\n\"Nie. I nie to nas interesuje.\"\n\nGłówny naukowiec, D.O. Harold Schmeuller, wskazał dłonią w stronę szklistej substancji, ale nie na samą materię. Wskazał na to, co było <i>w środku</i>.\n\n\"Mówią, że zarejestrowali odczyty prymitywnego, a jednocześnie niewyobrażalnie zaawansowanego obiektu, który potrafi teleportować przedmioty.\"\n\n\"Mówisz o tym, jakby to było coś wyjątkowego. Już opracowaliśmy sposób na teleportowanie rzeczy. Jaka jest różnica?\"\n\n\"Informacje, które otrzymałem, sugerują, że pojawił się -- nie tylko poprzez przestrzeń -- ale poprzez <i>czas</i>.\"\n\n\"Czas? To niemożli-\"\n\n\"Niemożliwe, tak. Chyba że jednak nie. Naszym zadaniem jest odkryć, jak to coś teleportuje się w czasie i przestrzeni, oraz to odtworzyć. Projekt Rifter, tak to nazywają. I pamiętaj, Hannegan, testujemy broń, <i>nie</i> gadżety ułatwiające życie.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..i tak pozostawił po sobie rozszczepiony świat.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..i tak zniknął ze wszystkich wymiarów.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "Surwiwalista",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "Roztrzaskanie",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "Zatrzymuje przeciwników w miejscu i zmniejsza ich pancerz o 30 na 3s.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "Skupiona Szczelina",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "Wyceluj i wystrzel szczelinę zadającą <style=cIsDamage>350% obrażeń</style>. <style=cIsDamage>Trafia krytycznie</style> na maksymalnym zasięgu.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "Zbieżne Szczeliny",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "Wyceluj i wystrzel sześć szczelin zadających po <style=cIsDamage>100% obrażeń</style> każda. Ignoruje teren.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "Uśpiona Szczelina",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "Wyceluj i rzuć uśpioną szczelinę, która może aktywować się do czterech razy, zadając <style=cIsDamage>300% obrażeń</style>. Przy piątej aktywacji zadaje <style=cIsDamage>600% obrażeń</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "Szczelina Skoku",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Wyceluj i przenieś się do szczeliny, zadając <style=cIsDamage>450% obrażeń</style>. <style=cIsDamage>Trafia krytycznie</style> na maksymalnym zasięgu.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Strumień Przestrzenny",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Prestiżowy Strumień Przestrzenny",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Teleportuj się</style> do tyłu, pozostawiając wir wciągający przeciwników. Przytrzymaj, aby utrzymać pozycję i <style=cIsUtility>niewrażliwość</style> przez maksymalnie 3 sekundy.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Blokada Czasowa",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Miażdżące</style>. Stwórz pole, które nakłada Roztrzaskanie i sprawia, że wrogowie dotknięci szczeliną teleportują się do niego. <style=cIsUtility>Trafienie go szczeliną</style> powoduje zapadnięcie się blokady czasowej za <style=cIsDamage>500% obrażeń</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "Ku Osobliwości",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "Rozmieść 10 skumulowanych szczelin zadających <style=cIsDamage>350% obrażeń</style> <style=cStack>(* 120% za każdą szczelinę)</style>. Każda kolejna szczelina jest o <style=cIsDamage>5% mniejsza</style> od poprzedniej.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mistrzostwo",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Rifter ukończ grę lub unicestwij się na poziomie Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teleportuj naraz 10 lub więcej przeciwników!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Miażdżące</style><style=cSub>Obrażenia zwiększone o <style=cIsDamage>120%</style> za każdego trafionego przeciwnika.</style>"
+  }
+}

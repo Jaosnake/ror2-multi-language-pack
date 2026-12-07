@@ -1,0 +1,29 @@
+{
+  "cs": {
+    "SETT_NAME": "<color=#ffa700>Sett</color>",
+    "SETT_NAME_SUBTITLE": "<color=#ffa700>Šéf</color>",
+    "OBSIDIAN_SETT_NAME": "<color=#ffa700>Obsidiánový drak</color>",
+    "POOL_SETT_NAME": "<color=#ffa700>Bazénový</color>",
+    "PRESTIGE_SETT_NAME": "<color=#ffa700>Prestižní Obsidiánový drak</color>",
+    "MECHA_SETT_NAME": "<color=#ffa700>Mecha království</color>",
+    "FIRECRACKER_SETT_NAME": "<color=#ffa700>Petarda</color>",
+    "SETT_DESCRIPTION": "Sett je Šéf: samostatný podnikatel a bojovník, napůl Vastajec a napůl Noxijec, který vede podzemní bojové arény v Ionii.<color=#CCD3E0>\n\n< ! > Settovy základní útoky se střídají mezi levým a pravým úderem. Pravý úder je o něco silnější a rychlejší. Sett také nesnáší prohry a získává dodatečnou regeneraci zdraví podle svého chybějícího zdraví.\n\n< ! > Sett přitáhne všechny nepřátele na opačných stranách od sebe, způsobí jim poškození a omráčí je. Pokud byli nepřátelé jen na jedné straně, jsou místo omráčení zpomaleni.\n\n< ! > Sett popadne nepřátelského šampiona, vynese ho do vzduchu a praští s ním o zem, čímž způsobí poškození a zpomalí všechny nepřátele poblíž místa dopadu.\n\n< ! > Sett si pasivně ukládá utrpěné poškození jako Kuráž. Při seslání Sett spotřebuje veškerou uloženou Kuráž, získá štít a udeří do oblasti, přičemž ve středu způsobí přímé poškození a po stranách fyzické poškození.</color>",
+    "SETT_LORE": "Vůdce rostoucího zločineckého podsvětí Ionie, Sett se dostal do popředí v důsledku války s Noxem. Ačkoli začínal jako skromný vyzyvatel v bojových arénách v Navori, rychle si získal proslulost díky své divoké síle a schopnosti ustát zdánlivě nekonečné množství ran. Nyní, když se probojoval žebříčkem místních zápasníků, se Sett svaly prodral až na vrchol a vládne arénám, ve kterých kdysi bojoval.",
+    "SETT_OUTRO_FLAVOR": "..a tak odešel, s nově nabytou mocí, kterou musí ctít.",
+    "SETT_OUTRO_FAILURE": "..a tak se vrátil, neomylná bašta skutečně zvěčněná.",
+    "SETT_DEFAULT_SKIN_NAME": "<color=#ffa700>Výchozí</color>",
+    "SETT_PASSIVE_NAME": "<color=#ffa700>SRDCE PŮLBESTIE</color>",
+    "SETT_PASSIVE_DESC": "Sett <color=#c9aa71>regeneruje</color> dodatečných <color=#008744>0.25 zdraví za sekundu</color> <color=#d62d20>(+ 0.25 každé 4 úrovně)</color> za každých <color=#f68835>5%</color> svého <color=#d62d20>chybějícího zdraví.</color>",
+    "SETT_PRIMARY_NAME": "<color=#ffa700>NATÁHNOUT PĚSTI</color>",
+    "SETT_PRIMARY_DESC": "Settovy <color=#c9aa71>základní útoky</color> se střídají mezi Levým úderem <color=#f68835>(260% poškození)</color> a Pravým úderem <color=#f68835>(320% poškození)</color>. <color=#c9aa71>Kritické zásahy</color> vynulují časovač Settova základního útoku a způsobí, že další základní útok udělí <color=#d62d20>dvojnásobné poškození.</color>",
+    "SETT_SECONDARY_NAME": "<color=#ffa700>DRŽKOPÁD</color>",
+    "SETT_SECONDARY_DESC": "Sett <color=#c9aa71>přitáhne</color> všechny nepřátele v okruhu <color=#0057e7>20 metrů</color> kolem sebe a způsobí jim <color=#f68835>380% </color>poškození. Při zásahu <color=#c9aa71>omráčí a zpomalí</color>.",
+    "SETT_UTILITY_NAME": "<color=#ffa700>VRCHOL VEČERA</color>",
+    "SETT_UTILITY_DESC": "Sett <color=#c9aa71>vynese</color> nepřítele do vzduchu a praští s ním o zem, čímž způsobí <color=#f68835>1600%</color> <color=#d62d20>(+10% maximálního zdraví a maximálního štítu hlavního cíle)</color> poškození všem nepřátelům poblíž místa dopadu.",
+    "SETT_SPECIAL_NAME": "<color=#ffa700>DRŤÁK</color>",
+    "SETT_SPECIAL_DESC": "Sett si pasivně ukládá utrpěné poškození jako <color=#ffffff>Kuráž</color>. Při seslání Sett spotřebuje veškerou uloženou <color=#ffffff>Kuráž</color>, získá <color=#ffffff>Štít</color> a udeří do oblasti, čímž způsobí <color=#f68835>2700%</color> <color=#d62d20>(+75% spotřebované Kuráže +5% každé 4 úrovně)</color> <color=#ffffff>PŘÍMÉHO</color> poškození.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Mistrovství",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Sett dohraj hru nebo se nech vyhladit na obtížnosti Monsoon.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Mistrovství"
+  }
+}

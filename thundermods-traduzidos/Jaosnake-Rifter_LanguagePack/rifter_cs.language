@@ -1,0 +1,32 @@
+{
+  "cs": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "Rifter využívá strategické postavení k vytváření ničivých trhlin v realitě.<color=#CCD3E0>\n\n<!> Trhliny se sbíhají v ideální vzdálenosti -- správné postavení je klíčové!\n\n<!> Putující trhlina může sloužit jako pohyblivý zdroj poškození.\n\n<!> Některé schopnosti dokážou teleportovat nepřátele, zatímco jiné jsou podmíněné. Využití této síly udrží nepřátele v odstupu.\n\n<!> Časový zámek může být mocným nástrojem pro shromáždění nepřátel a jejich zničení najednou!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "Roztříštěný",
+    "BLAKE_RIFTER_LORE": "\"...Zvláštní...\"\n\n\"Jo. Opravdu zvláštní.\"\n\n\"Prostě se to... objevilo?\"\n\n\"No, téhle verze se aspoň drží.\"\n\n\"Hm. Nikdy by mě nenapadlo, že právě před <i>námi</i> budou tajit věci.\"\n\n\"Asi nemůžou nechat Vědeckou divizi vědět o všem, co se jim dostane do rukou.\"\n\nHannegan se zadíval skrz podivnou, sklovitou látku. Chtěl ji popsat jako sklo, ale jeho potřeba konkrétních důkazů zvítězila. Také do ní chtěl ťuknout.\n\nŤuknul do ní.\n\nZarezonovala na velmi zvláštní frekvenci, skoro... jako by problikávala časem tam a zpět? Tu myšlenku si uchoval v paměti, ale zdráhal se z ní vyvozovat závěry.\n\n\"Hannegan, víš, jak nesnáším, když saháš na vzorky bez dovolení.\"\n\n\"Dovolení se toho dotknout?\"\n\n\"...Ano... Na dotek nereaguje.\"\n\n\"Určili materiál téhle... sklovité věci?\"\n\n\"Ne. A to není předmětem našeho zájmu.\"\n\nHlavní vědec, D.O. Harold Schmeuller, pokynul směrem ke sklovité látce, ale ne k ní samotné. Ukázal na to, co bylo <i>uvnitř</i>.\n\n\"Říkají, že naměřili hodnoty hrubého, a přesto nepochopitelně pokročilého objektu, který dokáže teleportovat předměty.\"\n\n\"Říkáš to, jako by to bylo něco výjimečného. Způsob, jak teleportovat věci, už jsme přece vyvinuli. V čem je rozdíl?\"\n\n\"Informace, které jsem dostal, naznačují, že se objevil -- nejen skrze prostor -- ale skrze <i>čas</i>.\"\n\n\"Čas? To je nemož-\"\n\n\"Nemožné, ano. Pokud to ovšem možné není. Naším úkolem je zjistit, jak se tahle věc teleportuje časem a prostorem, a napodobit to. Říkají tomu Projekt Rifter. A pamatuj, Hannegan, my testujeme zbraně, <i>ne</i> praktické pomůcky.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..a tak za sebou zanechal roztříštěný svět.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..a tak zmizel ze všech říší.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "Přeživší",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "Roztříštění",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "Zastaví nepřátele na místě a sníží jejich brnění o 30 na 3s.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "Soustředěná trhlina",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "Zamiř a vystřel trhlinu za <style=cIsDamage>350% poškození</style>. <style=cIsDamage>Zasahuje kriticky</style> na maximální vzdálenost.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "Sbíhavé trhliny",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "Zamiř a vystřel šest trhlin, každá za <style=cIsDamage>100% poškození</style>. Ignoruje terén.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "Spící trhlina",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "Zamiř a hoď spící trhlinu, která se může aktivovat až čtyřikrát za <style=cIsDamage>300% poškození</style>. Při páté aktivaci způsobí <style=cIsDamage>600% poškození</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "Skoková trhlina",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Zamiř a přenes se k trhlině za <style=cIsDamage>450% poškození</style>. <style=cIsDamage>Zasahuje kriticky</style> na maximální vzdálenost.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Dimenzionální skluz",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Prestižní dimenzionální skluz",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Teleportuj se</style> zpět a zanech za sebou vír, který vtahuje nepřátele. Podrž pro udržení pozice a <style=cIsUtility>nezranitelnosti</style> po dobu až 3 sekund.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Časový zámek",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Drtivý</style>. Vytvoř pole, které způsobuje Roztříštění a přiměje nepřátele zasažené trhlinou, aby se k němu teleportovali. <style=cIsUtility>Zasažením trhlinou</style> se časový zámek zhroutí za <style=cIsDamage>500% poškození</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "K singularitě",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "Umísti 10 naskládaných trhlin způsobujících <style=cIsDamage>350% poškození</style> <style=cStack>(* 120% za každou trhlinu)</style>. Každá trhlina je o <style=cIsDamage>5% menší</style> než předchozí.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mistrovství",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Rifter vyhraj hru nebo se nech vymazat na obtížnosti Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teleportuj 10 nebo více nepřátel najednou!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Drtivý</style><style=cSub>Poškození zvýšeno o <style=cIsDamage>120%</style> za každého zasaženého nepřítele.</style>"
+  }
+}

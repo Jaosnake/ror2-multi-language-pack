@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).
+- The difficulty name Monsoon is now kept in English in every language.
+
 ## 1.0.1
 
 - Monsoon, Mastery and the monsters in the Malice Bringer challenge now use the names the game shows in each language.

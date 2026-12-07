@@ -1,0 +1,32 @@
+{
+  "vi": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "Rifter tận dụng vị trí chiến lược để tạo ra những khe nứt hủy diệt trong thực tại.<color=#CCD3E0>\n\n<!> Các khe nứt hội tụ ở khoảng cách lý tưởng -- chọn vị trí là chìa khóa!\n\n<!> Khe Nứt Lang Thang có thể được dùng như một nguồn gây sát thương di động.\n\n<!> Một số kỹ năng nhất định có thể dịch chuyển kẻ địch, trong khi một số khác có điều kiện. Sử dụng sức mạnh này có thể giữ kẻ địch ở xa.\n\n<!> Khóa Thời Gian có thể là công cụ mạnh mẽ để gom kẻ địch lại và thổi bay tất cả cùng lúc!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "Kẻ Rạn Nứt",
+    "BLAKE_RIFTER_LORE": "\"...Buồn cười thật...\"\r\n\r\n\"Ừ. Buồn cười thật đấy.\"\r\n\r\n\"Nó chỉ... xuất hiện vậy thôi sao?\"\r\n\r\n\"Ít nhất thì đó là lời giải thích mà họ vẫn khăng khăng giữ nguyên.\"\r\n\r\n\"Hừm. Chưa từng nghĩ <i>chúng ta</i> lại là những người bị họ giấu giếm bí mật.\"\r\n\r\n\"Tôi đoán họ không thể để Ban Khoa Học biết mọi thứ rơi vào tay họ.\"\r\n\r\nHannegan nhìn xuyên qua thứ vật chất kỳ lạ trong suốt như thủy tinh ấy. Anh muốn mô tả nó là thủy tinh, nhưng nhu cầu về bằng chứng cụ thể đã thắng thế. Anh cũng muốn gõ thử vào nó.\r\n\r\nAnh gõ vào nó.\r\n\r\nNó cộng hưởng ở một tần số hết sức kỳ dị, gần như... cứ như thể nó đang chập chờn ra vào dòng thời gian vậy? Anh giữ ý nghĩ đó trong đầu, nhưng do dự chưa vội rút ra kết luận.\r\n\r\n\"Hannegan, anh biết tôi ghét thế nào khi anh chạm vào mẫu vật mà chưa được phép mà.\"\r\n\r\n\"Cho phép chạm vào nó ư?\"\r\n\r\n\"...Ừ... Nó không phản ứng với tiếp xúc.\"\r\n\r\n\"Họ có nói rõ chất liệu của cái... thứ giống thủy tinh này không?\"\r\n\r\n\"Không. Và đó không phải điều chúng ta quan tâm.\"\r\n\r\nNhà khoa học trưởng, D.O. Harold Schmeuller, ra hiệu về phía thứ vật chất như thủy tinh, nhưng không phải bản thân chất đó. Ông chỉ vào thứ nằm <i>bên trong</i>.\r\n\r\n\"Họ nói họ thu được dữ liệu đo đạc về một vật thể thô sơ, nhưng lại tiên tiến một cách khó hiểu, có khả năng dịch chuyển tức thời các vật thể.\"\r\n\r\n\"Ông nói nghe như đặc biệt lắm vậy. Chúng ta đã tìm ra cách dịch chuyển mọi thứ rồi. Có gì khác biệt đâu?\"\r\n\r\n\"Thông tin tình báo tôi nhận được cho thấy nó xuất hiện -- không chỉ xuyên qua không gian -- mà còn xuyên qua <i>thời gian</i>.\"\r\n\r\n\"Thời gian ư? Điều đó bất khả-\"\r\n\r\n\"Bất khả thi, đúng vậy. Trừ khi nó không phải. Nhiệm vụ của chúng ta ở đây là tìm ra cách thứ này dịch chuyển xuyên thời gian và không gian, rồi tái tạo lại nó. Dự án Rifter, họ gọi nó như thế. Ngoài ra, hãy nhớ lấy, Hannegan, chúng ta thử nghiệm vũ khí, <i>không phải</i> đồ dùng tiện ích.\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..và thế là anh bỏ lại phía sau một thế giới rạn nứt.",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..và thế là anh biến mất khỏi mọi cõi giới.",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "Người Sinh Tồn",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "Nghiền Vụn",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "Chặn đứng kẻ địch tại chỗ và giảm giáp đi 30 trong 3 giây.",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "Khe Nứt Tập Trung",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "Ngắm và bắn ra một khe nứt gây <style=cIsDamage>350% sát thương</style>. <style=cIsDamage>Đánh chí mạng</style> ở tầm tối đa.",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "Khe Nứt Hội Tụ",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "Ngắm và bắn ra sáu khe nứt, mỗi khe gây <style=cIsDamage>100% sát thương</style>. Bỏ qua địa hình.",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "Khe Nứt Ngủ Yên",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "Ngắm và ném một khe nứt ngủ yên có thể kích hoạt gây <style=cIsDamage>300% sát thương</style> tối đa bốn lần. Ở lần kích hoạt thứ năm, gây <style=cIsDamage>600% sát thương</style>.",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "Khe Nứt Biến Dạng",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Ngắm và dịch chuyển tới một khe nứt gây <style=cIsDamage>450% sát thương</style>. <style=cIsDamage>Đánh chí mạng</style> ở tầm tối đa.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Dòng Trượt",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Dòng Trượt Danh Giá",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Dịch chuyển</style> lùi về sau, để lại một vòng xoáy hút kẻ địch vào trong. Giữ để duy trì vị trí và <style=cIsUtility>bất khả xâm phạm</style> trong tối đa 3 giây.",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Khóa Thời Gian",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Nghiền Nát</style>. Tạo ra một trường lực gây Nghiền Vụn và khiến kẻ địch dính khe nứt dịch chuyển vào chính nó. <style=cIsUtility>Bắn trúng nó bằng khe nứt</style> sẽ làm sụp đổ khóa thời gian, gây <style=cIsDamage>500% sát thương</style>.",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "Hướng Tới Điểm Kỳ Dị",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "Đặt 10 khe nứt xếp chồng, gây <style=cIsDamage>350% sát thương</style> <style=cStack>(* 120% mỗi khe nứt)</style>. Mỗi khe nứt <style=cIsDamage>nhỏ hơn 5%</style> so với khe trước.",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Tinh Thông",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Rifter, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon.",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Dịch chuyển 10 kẻ địch trở lên cùng một lúc!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Nghiền Nát</style><style=cSub>Sát thương tăng thêm <style=cIsDamage>120%</style> với mỗi kẻ địch trúng đòn.</style>"
+  }
+}

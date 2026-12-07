@@ -1,90 +1,43 @@
-# 🌍 Jaosnake-Gunslinger_LanguagePack
+# Gunslinger — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.0-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Gunslinger** by **Dragonyck**.
+Translates [Gunslinger](https://thunderstore.io/c/riskofrain2/p/Dragonyck/Gunslinger/), by Dragonyck: the Gunslinger survivor: skills, passive, items, lore, achievements and unlocks. Install it and play in your language.
 
----
+## Game languages
 
-### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (`UA`), Esperanto (`eo`) e Latim (`la`), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (`UA`), Esperanto (`eo`), and Latin (`la`), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+## Extra languages with P.E.L.E
 
----
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Dragonyck-Gunslinger | `1.10.3` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 94/94 |
-| 🇧🇷 | Portuguese (Brazil) | `pt-BR` | 94/94 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 94/94 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 94/94 |
-| 🇫🇷 | French | `FR` | 94/94 |
-| 🇮🇹 | Italian | `IT` | 94/94 |
-| 🇩🇪 | German | `de` | 94/94 |
-| 🇷🇺 | Russian | `RU` | 94/94 |
-| 🇹🇷 | Turkish | `tr` | 94/94 |
-| 🇺🇦 | Ukrainian | `UA` | 94/94 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 94/94 |
-| 🇯🇵 | Japanese | `ja` | 94/94 |
-| 🇰🇷 | Korean | `ko` | 94/94 |
-| 🟢 | Esperanto | `eo` | 94/94 |
-| 🏛️ | Latin | `la` | 94/94 |
+If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
----
+## Requirements
 
-## 🎮 Included Translation
-- **Survivor Identity**: Gunslinger ("Peacekeeper"), overview, description, and lore.
-- **Victory & Defeat Outros**: Outro flavor ("..singing Take Me Home") and void defeat lines.
-- **Passive & Keywords**: Wraith Form passive and Hover keywords.
-- **Complete Combat Kit**:
-  - **Primary**: Vendetta (with reload mechanics and 6th bullet crit)
-  - **Alt Primary / Secondary**: Unload (with stacking crit/damage mechanics)
-  - **Secondary**: Accursed Arm & Accursed Orb
-  - **Utility**: Wraith Step & Wraith Frenzy
-  - **Special**: Soul Piercer & Deadeye (both targeting and hovering forms)
-- **Custom Mod Items**:
-  - **Wicked Ring**: Name, pickup, full stats description, and item lore.
-  - **Infinity Gauntlet**: Name, pickup, full description, and lore quote.
-- **All 12 In-game Achievements & Unlockables**:
-  - Reborn (`GUNSLINGER_UNLOCKABLE_*`)
-  - Gunslinger: Mastery (`GUNSLINGER_MASTERY_*`)
-  - Gunslinger: Elite Mastery (`GUNSLINGER_ELITE_*`)
-  - Gunslinger: I Kill With My Heart (`GUNSLINGER_DEADEYE_*`)
-  - Gunslinger: BFG On His Hip (`GUNSLINGER_PREON_*`)
-  - Gunslinger: Dead Man Walkin' (`GUNSLINGER_DEATHMARK_*`)
-  - Gunslinger: End Of The Line (`GUNSLINGER_UNLOAD_*`)
-  - Gunslinger: Electric Organs (`GUNSLINGER_LORD_*`)
-  - Gunslinger: Wicked Entity (`GUNSLINGER_WICKED_*`)
-  - Gunslinger: Vasto Lorde (`GUNSLINGER_HOLLOW_*`)
-  - Salvation (`GUNSLINGER_GAUNTLET_*`)
-  - Gunslinger: Lucky 7 (`GUNSLINGER_GAMBLE_*`)
+- [Gunslinger](https://thunderstore.io/c/riskofrain2/p/Dragonyck/Gunslinger/) `1.10.3`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
----
+## Found a mistake?
 
-## 📥 Installation
-1. Install [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager) or [r2modman](https://github.com/ebkr/r2modmanPlus).
-2. Install **Dragonyck-Gunslinger** and **R2API_Language**.
-3. Install **Jaosnake-Gunslinger_LanguagePack**.
-4. Launch the game in your preferred language!
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
 
----
+## Credits and license
 
-## 👥 Credits
-- **Original Mod**: Created by **Dragonyck**.
-- **Translations & Packaging**: Authored by **Jaosnake**.
+Original mod by Dragonyck. Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+## ☕ Support
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

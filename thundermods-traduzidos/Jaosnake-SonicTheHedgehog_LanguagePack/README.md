@@ -1,67 +1,43 @@
-# 🌍 Jaosnake-SonicTheHedgehog_LanguagePack
+# Sonic the Hedgehog — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.1-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Sonic the Hedgehog** (`ds_gaming-SonicTheHedgehog`) by **ds_gaming** (v5.0.4).
+Translates [Sonic the Hedgehog](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/), by ds_gaming: the Sonic survivor: skills, skins, buffs, lore, achievements and unlocks. Install it and play in your language. Complete Sonic translation needs both packs: this one and [HedgehogUtils Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/).
 
----
+## Game languages
 
-## Install both / Instale os dois
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-**Complete Sonic translation requires both packs.** Install this pack together with [HedgehogUtils Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/). Sonic’s skills and forms are translated here. HedgehogUtils supplies shared text for Chaos Emeralds and Super Forms.
+## Extra languages with P.E.L.E
 
-**A tradução completa do Sonic precisa dos dois pacotes.** Instale este pacote junto com [HedgehogUtils Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/). Este pacote traduz as habilidades e formas do Sonic. O HedgehogUtils traduz os textos compartilhados, como as Esmeraldas do Caos e as Superformas.
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
 
-### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (`UA`/`uk`), Esperanto (`eo`) e Latim (`la`), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) (opcional para este mod).
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (`UA`/`uk`), Esperanto (`eo`), and Latin (`la`), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) (optional for this mod).
+If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
----
+## Requirements
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| ds_gaming-SonicTheHedgehog | `5.0.4` |
-| [Jaosnake-HedgehogUtils_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/) | `1.0.1` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+- [Sonic the Hedgehog](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/) `5.0.4`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 87/87 |
-| 🇩🇪 | German | `de` | 87/87 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 87/87 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 87/87 |
-| 🇫🇷 | French | `FR` | 87/87 |
-| 🇮🇹 | Italian | `IT` | 87/87 |
-| 🇯🇵 | Japanese | `ja` | 87/87 |
-| 🇰🇷 | Korean | `ko` | 87/87 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 87/87 |
-| 🇷🇺 | Russian | `RU` | 87/87 |
-| 🇹🇷 | Turkish | `tr` | 87/87 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 87/87 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 87/87 |
-| 🟢 | Esperanto ⚡ | `eo` | 87/87 |
-| 🏛️ | Latin ⚡ | `la` | 87/87 |
+## Found a mistake?
 
----
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [ds_gaming](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/) |
-| Translations | Jaosnake |
+## Credits and license
+
+Original mod by ds_gaming. Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
-
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

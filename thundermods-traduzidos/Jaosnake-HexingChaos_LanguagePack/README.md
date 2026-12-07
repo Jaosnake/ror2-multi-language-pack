@@ -1,25 +1,43 @@
-# HexingChaos Language Pack
+# HexingChaos — Translations
 
-Translations for [HexingChaos 1.1.5](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/v/1.1.5/) by duckduckgreyduck. Covers the names, pickup text and descriptions of all nine Hexes, plus the Immortal Snail helper text.
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Translations are available in English, Brazilian Portuguese, German, Latin American Spanish, European Spanish, French, Italian, Japanese, Korean, Russian, Turkish, Ukrainian, Simplified Chinese, Esperanto and Latin.
+Translates [HexingChaos](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/), by duckduckgreyduck: the names, pickup text and descriptions of all nine Hexes, plus the Immortal Snail text. Install it and play in your language. The random Exodus notifications are built into the mod and stay in English.
 
-Install through your Thunderstore mod manager and restart the game after changing the installed files. [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is optional and is used to select Ukrainian, Esperanto or Latin.
+## Game languages
 
-The random Exodus notifications are embedded in HexingChaos and still display in English. The localized descriptions were checked against version 1.1.5.
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-## Português do Brasil
+## Extra languages with P.E.L.E
 
-Traduções dos nomes, textos de coleta e descrições das nove maldições do HexingChaos 1.1.5, em 15 idiomas. Instale pelo gerenciador do Thunderstore e reinicie o jogo. O [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é opcional e permite selecionar ucraniano, esperanto ou latim.
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
 
-Os avisos aleatórios do Êxodo continuam em inglês porque são definidos no mod original.
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## Credits
+If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
-Original mod by duckduckgreyduck. Translation pack by Jaosnake, with AI-assisted localization.
+## Requirements
+
+- [HexingChaos](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/) `1.1.5`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## Credits and license
+
+Original mod by duckduckgreyduck. Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+## ☕ Support
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

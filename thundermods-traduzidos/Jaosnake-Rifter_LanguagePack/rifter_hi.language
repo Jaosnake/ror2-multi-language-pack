@@ -1,0 +1,32 @@
+{
+  "hi": {
+    "BLAKE_RIFTER_NAME": "Rifter",
+    "BLAKE_RIFTER_DESCRIPTION": "Rifter वास्तविकता में विनाशकारी दरारें बनाने के लिए रणनीतिक स्थिति का उपयोग करता है।<color=#CCD3E0>\n\n<!> दरारें एक आदर्श दूरी पर आकर मिलती हैं -- सही स्थिति ही कुंजी है!\n\n<!> भटकती दरार का उपयोग चलते-फिरते क्षति पहुँचाने के लिए किया जा सकता है।\n\n<!> कुछ कौशल दुश्मनों को टेलीपोर्ट कर सकते हैं, जबकि कुछ शर्तों पर निर्भर करते हैं। इस शक्ति का उपयोग करके दुश्मनों को दूर रखा जा सकता है।\n\n<!> समय-बंध दुश्मनों को एक साथ इकट्ठा करने और उन सभी पर एक साथ विस्फोट करने का एक शक्तिशाली साधन हो सकता है!\n\n</color>",
+    "BLAKE_RIFTER_SUBTITLE": "विखंडित",
+    "BLAKE_RIFTER_LORE": "\"...मज़ेदार...\"\r\n\r\n\"हाँ। वाकई मज़ेदार।\"\r\n\r\n\"यह बस... अचानक प्रकट हो गया?\"\r\n\r\n\"खैर, कम से कम वे इसी बात पर अड़े हुए हैं।\"\r\n\r\n\"हूँ। कभी सोचा नहीं था कि <i>हम</i> वे लोग होंगे जिनसे वे राज़ छिपाएँगे।\"\r\n\r\n\"लगता है वे अपने विज्ञान विभाग को हर उस चीज़ की खबर नहीं होने दे सकते जो उनके हाथ लगती है।\"\r\n\r\nHannegan ने उस अजीब, काँच जैसे पदार्थ के आर-पार झाँका। वह उसे काँच कहना चाहता था, लेकिन ठोस प्रमाण की उसकी ज़रूरत उस पर हावी हो गई। उसका मन उसे थपथपाकर देखने का भी कर रहा था।\r\n\r\nउसने उसे थपथपा दिया।\r\n\r\nवह एक बेहद विचित्र आवृत्ति पर गूँज उठा, लगभग... जैसे वह समय के भीतर और बाहर टिमटिमा रहा हो? उसने यह विचार अपने मन में रखा, लेकिन उससे कोई निष्कर्ष निकालने में हिचकिचाया।\r\n\r\n\"Hannegan, तुम जानते हो मुझे कितनी चिढ़ होती है जब तुम बिना अनुमति के नमूनों को छूते हो।\"\r\n\r\n\"इसे छूने की अनुमति?\"\r\n\r\n\"...हाँ... यह स्पर्श पर प्रतिक्रिया नहीं करता।\"\r\n\r\n\"क्या उन्होंने इस... काँच जैसी चीज़ के पदार्थ के बारे में कुछ बताया?\"\r\n\r\n\"नहीं। और हमारी रुचि का विषय वह नहीं है।\"\r\n\r\nमुख्य वैज्ञानिक, D.O. Harold Schmeuller ने उस काँच जैसे पदार्थ की ओर इशारा किया, लेकिन स्वयं उस पदार्थ की ओर नहीं। उन्होंने उस चीज़ की ओर इशारा किया जो उसके <i>अंदर</i> थी।\r\n\r\n\"उनका कहना है कि उन्हें एक कच्ची, फिर भी अकल्पनीय रूप से उन्नत वस्तु के संकेत मिले हैं जिसमें वस्तुओं को टेलीपोर्ट करने की क्षमता है।\"\r\n\r\n\"आप तो इसे ऐसे बता रहे हैं जैसे कोई खास बात हो। हम पहले ही चीज़ों को टेलीपोर्ट करने का तरीका निकाल चुके हैं। इसमें अलग क्या है?\"\r\n\r\n\"मुझे जो खुफिया जानकारी दी गई है, वह संकेत देती है कि यह केवल स्थान से नहीं -- बल्कि <i>समय</i> से होकर प्रकट हुआ है।\"\r\n\r\n\"समय? यह असं-\"\r\n\r\n\"असंभव, हाँ। जब तक कि यह संभव न हो। यहाँ हमारा काम यह पता लगाना है कि यह चीज़ समय और स्थान के आर-पार कैसे टेलीपोर्ट करती है, और इसकी नकल तैयार करना है। प्रोजेक्ट Rifter, वे इसे यही कह रहे हैं। और हाँ, याद रखना Hannegan, हम हथियारों का परीक्षण करते हैं, सुविधा की चीज़ों का <i>नहीं</i>।\"",
+    "BLAKE_RIFTER_OUTRO_FLAVOR": "..और इस तरह वह अपने पीछे एक विखंडित संसार छोड़ गया।",
+    "BLAKE_RIFTER_OUTRO_FAILURE": "..और इस तरह वह सभी लोकों से ओझल हो गया।",
+    "BLAKE_RIFTER_MASTERY_SKIN_NAME": "उत्तरजीवी",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST": "विखंडन",
+    "BLAKE_RIFTER_PASSIVE_RIFT_BOOST_DESCRIPTION": "दुश्मनों को वहीं रोक देता है और 3s के लिए कवच 30 कम कर देता है।",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED": "केंद्रित दरार",
+    "BLAKE_RIFTER_PRIMARY_GAUNTLET_RANGED_DESCRIPTION": "निशाना लगाकर एक दरार दागें जो <style=cIsDamage>350% क्षति</style> पहुँचाती है। अधिकतम दूरी पर <style=cIsDamage>गंभीर प्रहार</style> करती है।",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT": "अभिसारी दरारें",
+    "BLAKE_RIFTER_PRIMARY_BUCKSHOT_DESCRIPTION": "निशाना लगाकर छह दरारें दागें, जिनमें से प्रत्येक <style=cIsDamage>100% क्षति</style> पहुँचाती है। भूभाग को अनदेखा करती हैं।",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE": "सुप्त दरार",
+    "BLAKE_RIFTER_SECONDARY_FAULT_LINE_DESCRIPTION": "निशाना लगाकर एक सुप्त दरार फेंकें जो अधिकतम चार बार सक्रिय होकर <style=cIsDamage>300% क्षति</style> पहुँचा सकती है। पाँचवीं बार सक्रिय होने पर <style=cIsDamage>600% क्षति</style> पहुँचाती है।",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT": "वॉर्प दरार",
+    "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "निशाना लगाकर एक दरार तक वॉर्प करें और <style=cIsDamage>450% क्षति</style> पहुँचाएँ। अधिकतम दूरी पर <style=cIsDamage>गंभीर प्रहार</style> करती है।",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "विस्थापन धारा",
+    "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "प्रतिष्ठित विस्थापन धारा",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "पीछे की ओर <style=cIsUtility>टेलीपोर्ट</style> करें और एक भँवर छोड़ें जो दुश्मनों को अंदर खींचता है। अधिकतम 3 सेकंड तक अपनी स्थिति और <style=cIsUtility>अभेद्यता</style> बनाए रखने के लिए दबाए रखें।",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK": "समय-बंध",
+    "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>कुचलने वाला</style>। एक क्षेत्र बनाएँ जो विखंडन लागू करता है और दरार से प्रभावित दुश्मनों को अपनी ओर टेलीपोर्ट करता है। <style=cIsUtility>इसे किसी दरार से भेदने पर</style> समय-बंध ढह जाता है और <style=cIsDamage>500% क्षति</style> पहुँचाता है।",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "सिंग्युलैरिटी की ओर",
+    "BLAKE_RIFTER_SPECIAL_RECURSION_DESCRIPTION_SCEPTER": "10 परतदार दरारें स्थापित करें, जो <style=cIsDamage>350% क्षति</style> <style=cStack>(* 120% प्रति दरार)</style> पहुँचाती हैं। प्रत्येक दरार पिछली से <style=cIsDamage>5% छोटी</style> होती है।",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: महारत",
+    "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Rifter के रूप में, Monsoon पर गेम जीतें या खुद को अस्तित्व से मिटा दें।",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "एक ही बार में 10 या अधिक दुश्मनों को टेलीपोर्ट करें!",
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>कुचलने वाला</style><style=cSub>प्रत्येक प्रहार किए गए दुश्मन के लिए क्षति <style=cIsDamage>120%</style> बढ़ जाती है।</style>"
+  }
+}
