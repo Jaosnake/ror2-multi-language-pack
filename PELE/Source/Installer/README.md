@@ -4,19 +4,15 @@
 
 # P.E.L.E Installer
 
-**⚠️ Download temporarily unavailable · Download temporariamente indisponível**
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
 
-
-> [!WARNING]
-> **The installer download is temporarily unavailable.** Windows Defender flags `PELE-Installer.exe` as `Trojan:Win32/Bearfoos.A!ml`. We believe this is a false positive, but the download stays off until Microsoft has reviewed the file. If your antivirus quarantined it, leave it there.
-> Meanwhile, install P.E.L.E with your mod manager, or use "Import local mod" with [the ZIP](../../../mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip).
->
-> **O download do instalador está temporariamente indisponível.** O Windows Defender marca o `PELE-Installer.exe` como `Trojan:Win32/Bearfoos.A!ml`. Acreditamos que seja um falso positivo, mas o download fica fora do ar até a Microsoft analisar o arquivo. Se o antivírus o colocou em quarentena, deixe lá.
-> Enquanto isso, instale o P.E.L.E pelo gerenciador de mods, ou use "Import local mod" com [o ZIP](../../../mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip).
+**👆 Click the green button · Clique no botão verde**
 
 **Install P.E.L.E and the Risk of Rain 2 translation packs in a few clicks, in 24 languages.**<br>
 **Instale o P.E.L.E e os pacotes de tradução de Risk of Rain 2 em poucos cliques, em 24 idiomas.**
 
+![Version](https://img.shields.io/github/v/release/Jaosnake/ror2-multi-language-pack?label=release&color=2f7bc4)
+![Downloads](https://img.shields.io/github/downloads/Jaosnake/ror2-multi-language-pack/PELE-Installer.exe?label=downloads&color=2f7bc4)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-2f7bc4)
 ![Languages](https://img.shields.io/badge/languages-24-2f7bc4)
 ![License](https://img.shields.io/badge/license-MIT-2f7bc4)
@@ -198,7 +194,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 <div align="center">
 
-**⚠️ Download temporarily unavailable · Download temporariamente indisponível**
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
 
 **Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE](LICENSE)
 
