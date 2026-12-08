@@ -52,7 +52,7 @@
     "ITEM_BORBOBIGBATTERY_PICKUP": "提高护盾充能速度。护盾激活时获得攻击速度加成。",
     "ITEM_BORBOBIGBATTERY_DESCRIPTION": "获得相当于最大生命值<style=cIsHealing>4%</style>的<style=cIsHealing>护盾</style>。<style=cIsUtility>护盾充能延迟</style>缩短<style=cIsUtility>1.0秒</style>。护盾激活时，<style=cIsDamage>攻击速度</style>提高<style=cIsDamage>20%</style><style=cStack>（每层+20%）</style>。",
     "ITEM_BORBOBIGBATTERY_LORE": "订单：原型电池\r\n物流单号：11***********\r\n预计送达：2056/5/6\r\n配送方式：加急\r\n收货地址：太阳 帕利亚研究站\r\n发货详情：\r\n\r\n好吧，这个怎么样？\r\n\r\n我们呃，\r\n\r\n*偷笑*\r\n\r\n呃，我们看了你对上一个原型的备注，然后，呃\r\n\r\n（背景嘈杂的交谈声）\r\n\r\n我们稍微调整了一下尺寸\r\n\r\n*偷笑*\r\n\r\n现在它比你那个发电机稍微长了一点，不过，呃\r\n\r\n（压抑的笑声）\r\n\r\n我们还画了这个小小的，呃，接头之类的东西…\r\n\r\n（你们他妈都闭嘴）\r\n\r\n呃，反正你就像演示视频里那样直接插进去就行了\r\n\r\n（沉重的脚步声）\r\n\r\n说真的我觉得我们，\r\n\r\n*偷笑*\r\n\r\n我觉得我们这次真的搞出名堂了，老兄\r\n\r\n这玩意儿说不定能成为，呃\r\n\r\n新的标准电源\r\n\r\n*偷笑*\r\n\r\n你懂的吧？",
-    "ITEM_BINARYSHIELD_NAME": "镀甲步足",
+    "ITEM_BINARYSHIELD_NAME": "诺娜的蟹腿",
     "ITEM_BINARYSHIELD_PICKUP": "护盾耗尽时提高移动速度。",
     "ITEM_BINARYSHIELD_DESCRIPTION": "获得<style=cIsHealing>25.0点护盾</style>和<style=cIsUtility>5%<style=cStack>（每层+19%）</style>移动速度</style>。护盾耗尽时，<style=cIsUtility>移动速度</style>提高<style=cIsUtility>19%</style><style=cStack>（每层+19%）</style>。<style=cIsVoid>腐蚀所有“保罗的山羊蹄”。</style>",
     "ITEM_BIRDBAND_NAME": "开发者的物品",

@@ -52,7 +52,7 @@
     "ITEM_BORBOBIGBATTERY_PICKUP": "シールドの再充電速度が上昇する。シールドが有効な間、攻撃速度ボーナスを得る。",
     "ITEM_BORBOBIGBATTERY_DESCRIPTION": "最大体力の<style=cIsHealing>4%</style>に等しい<style=cIsHealing>シールド</style>を獲得する。<style=cIsUtility>シールドの再充電待機時間</style>を<style=cIsUtility>1.0秒</style>短縮する。シールドが有効な間、<style=cIsDamage>攻撃速度</style>が<style=cIsDamage>20%</style><style=cStack>（スタックごとに+20%）</style>上昇する。",
     "ITEM_BORBOBIGBATTERY_LORE": "注文品：試作型バッテリー\r\n追跡番号：11***********\r\n到着予定日：2056/5/6\r\n配送方法：優先配送\r\n配送先住所：太陽 パリア研究ステーション\r\n配送詳細：\r\n\r\nよし、これはどうかな？\r\n\r\nえーっと、\r\n\r\n*クスクス*\r\n\r\n前回の試作品に関する君のメモを確認して、えー、\r\n\r\n（背景の話し声）\r\n\r\n寸法を少し調整したんだ\r\n\r\n*クスクス*\r\n\r\n今回のは君の発電機アレより少し長めなんだけど、えー\r\n\r\n（押し殺した笑い声）\r\n\r\nこの小さな、えー、コネクタみたいなのも描いてみたんだけど…\r\n\r\n（お前ら黙れって）\r\n\r\nえー、とにかく、デモ動画みたいにそのままグサッと差し込めばいいから\r\n\r\n（大きな足音）\r\n\r\n正直なところ、俺たちは、\r\n\r\n*クスクス*\r\n\r\n本当にいい線いってると思うんだよね\r\n\r\nこれが新しい、えー\r\n\r\n標準電源になるかもしれないし\r\n\r\n*クスクス*\r\n\r\nだろ？",
-    "ITEM_BINARYSHIELD_NAME": "装甲ペレオポッド",
+    "ITEM_BINARYSHIELD_NAME": "ノナのカニ足",
     "ITEM_BINARYSHIELD_PICKUP": "シールドが切れている間、移動速度が上昇する。",
     "ITEM_BINARYSHIELD_DESCRIPTION": "<style=cIsHealing>シールド25.0</style>と<style=cIsUtility>移動速度5%<style=cStack>（スタックごとに+19%）</style></style>を獲得する。シールドが切れている間、<style=cIsUtility>移動速度</style>が<style=cIsUtility>19%</style><style=cStack>（スタックごとに+19%）</style>上昇する。<style=cIsVoid>すべての「ポールのヤギのひづめ」を汚染する。</style>",
     "ITEM_BIRDBAND_NAME": "開発者のアイテム",

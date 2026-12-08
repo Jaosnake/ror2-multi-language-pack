@@ -1,5 +1,5 @@
 {
-  "serial": 1796667102,
+  "serial": 1796733130,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -484,10 +484,10 @@
     {
       "mod": "RiskOfBrainrot-SwanSongExtended",
       "package": "Jaosnake-SwanSongExtended_LanguagePack",
-      "version": "1.0.2",
-      "file": "RiskOfBrainrot-SwanSongExtended/Jaosnake-SwanSongExtended_LanguagePack-1.0.2.zip",
-      "sha256": "495b3a024748314319b60c979522b71a1d593acf6426b484505f59e8c2cfb4a0",
-      "size": 393385,
+      "version": "1.0.3",
+      "file": "RiskOfBrainrot-SwanSongExtended/Jaosnake-SwanSongExtended_LanguagePack-1.0.3.zip",
+      "sha256": "7b370f4981810730557eb5f31e0d393430d513f7237511d0d86c01c797511133",
+      "size": 392546,
       "code": false,
       "for": [
         "RiskOfBrainrot-SwanSongExtended"

@@ -52,7 +52,7 @@
     "ITEM_BORBOBIGBATTERY_PICKUP": "보호막 재충전 속도가 증가합니다. 보호막이 활성화된 동안 공격 속도 보너스를 얻습니다.",
     "ITEM_BORBOBIGBATTERY_DESCRIPTION": "최대 체력의 <style=cIsHealing>4%</style>에 해당하는 <style=cIsHealing>보호막</style>을 얻습니다. <style=cIsUtility>보호막 재충전 대기시간</style>을 <style=cIsUtility>1.0초</style> 단축합니다. 보호막이 활성화된 동안 <style=cIsDamage>공격 속도</style>가 <style=cIsDamage>20%</style><style=cStack>(중첩당 +20%)</style> 증가합니다.",
     "ITEM_BORBOBIGBATTERY_LORE": "주문품: 시제품 배터리\r\n송장 번호: 11***********\r\n예상 배송일: 2056/5/6\r\n배송 방법: 우선 배송\r\n배송지: 태양 팔리아 연구 기지\r\n배송 상세:\r\n\r\n자, 이건 어때요?\r\n\r\n저희가 어,\r\n\r\n*킥킥*\r\n\r\n지난 시제품에 대한 메모를 검토해 봤는데, 어,\r\n\r\n(배경 잡담 소리)\r\n\r\n치수를 살짝 조정했습니다\r\n\r\n*킥킥*\r\n\r\n이번 건 당신 발전기 그거보다 약간 더 길긴 한데, 어\r\n\r\n(참는 웃음소리)\r\n\r\n이 작은, 어, 커넥터 같은 것도 그려봤어요...\r\n\r\n(닥쳐 이 자식들아)\r\n\r\n어, 어쨌든, 데모 영상처럼 그냥 거기다 푹 꽂으면 돼요\r\n\r\n(큰 발소리)\r\n\r\n솔직히 말해서 저희가,\r\n\r\n*킥킥*\r\n\r\n진짜 대단한 걸 찾아낸 것 같아요, 진짜로\r\n\r\n이게 새로운 어\r\n\r\n표준 전원 공급 장치가 될 수도 있잖아요\r\n\r\n*킥킥*\r\n\r\n안 그래요?",
-    "ITEM_BINARYSHIELD_NAME": "판금 페레오포드",
+    "ITEM_BINARYSHIELD_NAME": "노나의 게다리",
     "ITEM_BINARYSHIELD_PICKUP": "보호막이 꺼져 있는 동안 이동 속도가 증가합니다.",
     "ITEM_BINARYSHIELD_DESCRIPTION": "<style=cIsHealing>보호막 25.0</style> 및 <style=cIsUtility>이동 속도 5%<style=cStack>(중첩당 +19%)</style></style>를 얻습니다. 보호막이 꺼져 있는 동안 <style=cIsUtility>이동 속도</style>가 <style=cIsUtility>19%</style><style=cStack>(중첩당 +19%)</style> 증가합니다. <style=cIsVoid>모든 '폴의 염소발' 아이템을 타락시킵니다.</style>",
     "ITEM_BIRDBAND_NAME": "개발자의 아이템",
