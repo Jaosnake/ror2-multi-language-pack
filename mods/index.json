@@ -1,5 +1,5 @@
 {
-  "serial": 1796733130,
+  "serial": 1796828528,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -840,6 +840,18 @@
       "code": false,
       "for": [
         "tsuyoikenko-Wanderer"
+      ]
+    },
+    {
+      "mod": "Tymmey-Lemurian",
+      "package": "Jaosnake-Lemurian_LanguagePack",
+      "version": "1.0.0",
+      "file": "Tymmey-Lemurian/Jaosnake-Lemurian_LanguagePack-1.0.0.zip",
+      "sha256": "a92aa804c3e4532d44c5af58b56c3a4a01a5f4043865ffcdd99d191687ffe69b",
+      "size": 197146,
+      "code": false,
+      "for": [
+        "Tymmey-Lemurian"
       ]
     },
     {

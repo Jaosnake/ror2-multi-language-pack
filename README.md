@@ -81,11 +81,11 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 
 ## 📦 Published on Thunderstore / Publicados no Thunderstore
 
-Versions checked on 8 December 2026. The package page always has the latest one.
-Versões conferidas em 8 de dezembro de 2026. A página do pacote sempre tem a mais recente.
+Versions checked on 9 December 2026. The package page always has the latest one.
+Versões conferidas em 9 de dezembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>71 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>72 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -124,6 +124,7 @@ Versões conferidas em 8 de dezembro de 2026. A página do pacote sempre tem a m
 | [HUNK](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HUNK_LanguagePack/) | `1.0.4` | [rob-HUNK 1.6.1](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/v/1.6.1/) |
 | [Interrogator](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Interrogator_LanguagePack/) | `1.0.3` | [tsuyoikenko-Interrogator 0.8.2](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/v/0.8.2/) |
 | [Lee_Hyperreal](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lee_Hyperreal_LanguagePack/) | `1.0.4` | [PopcornFactory-Lee_Hyperreal 2.2.0](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Lee_Hyperreal/v/2.2.0/) |
+| [Lemurian](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lemurian_LanguagePack/) | `1.0.0` | [Tymmey-Lemurian 8.1.4](https://thunderstore.io/c/riskofrain2/p/Tymmey/Lemurian/v/8.1.4/) |
 | [LunarDragon](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LunarDragon_LanguagePack/) | `1.0.1` | [mwmw-LunarDragon 1.2.5](https://thunderstore.io/c/riskofrain2/p/mwmw/LunarDragon/v/1.2.5/) |
 | [MinerUnearthed](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MinerUnearthed_LanguagePack/) | `1.0.4` | [EnforcerGang-MinerUnearthed 1.10.1](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/MinerUnearthed/v/1.10.1/) |
 | [Mortician](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Mortician_LanguagePack/) | `1.0.5` | [Bog-Mortician 0.1.6](https://thunderstore.io/c/riskofrain2/p/Bog/Mortician/v/0.1.6/) |
