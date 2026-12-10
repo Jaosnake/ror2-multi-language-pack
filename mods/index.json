@@ -1,5 +1,5 @@
 {
-  "serial": 1796828528,
+  "serial": 1796905485,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -239,6 +239,18 @@
       "code": false,
       "for": [
         "Gnome-ChefMod"
+      ]
+    },
+    {
+      "mod": "Gobo-The_Helldiver",
+      "package": "Jaosnake-The_Helldiver_LanguagePack",
+      "version": "1.0.0",
+      "file": "Gobo-The_Helldiver/Jaosnake-The_Helldiver_LanguagePack-1.0.0.zip",
+      "sha256": "5df2372bb499220c284de8df94685a174f312761fd7f35955e5fce6644fa7b8a",
+      "size": 281432,
+      "code": true,
+      "for": [
+        "Gobo-The_Helldiver"
       ]
     },
     {
