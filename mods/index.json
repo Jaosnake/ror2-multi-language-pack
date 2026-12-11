@@ -1,5 +1,5 @@
 {
-  "serial": 1796905485,
+  "serial": 1797016382,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -708,6 +708,18 @@
       "code": true,
       "for": [
         "The_Bozos-RobomandoMod"
+      ]
+    },
+    {
+      "mod": "The_Constellate-Shock_Trooper",
+      "package": "Jaosnake-Shock_Trooper_LanguagePack",
+      "version": "1.0.0",
+      "file": "The_Constellate-Shock_Trooper/Jaosnake-Shock_Trooper_LanguagePack-1.0.0.zip",
+      "sha256": "ae142050d2d591a9262cefc64219de43f7eafce534bb0d9c0619b89ef6345637",
+      "size": 172894,
+      "code": false,
+      "for": [
+        "The_Constellate-Shock_Trooper"
       ]
     },
     {
