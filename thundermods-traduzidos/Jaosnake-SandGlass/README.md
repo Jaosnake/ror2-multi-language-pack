@@ -19,6 +19,8 @@ P.E.L.E is optional. Install [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/J
 
 ---
 
+> ⚠️ **Unofficial, fan-made translation.** This pack is **not** made, endorsed or supported by the Sandswept team, who have nothing to do with it. It is made by a fan, with AI assistance. Please do **not** report problems with it to the Sandswept team. Complaints, bug reports and suggestions only through [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+
 ## 📦 Dependencies
 | Package | Version |
 |---------|---------|

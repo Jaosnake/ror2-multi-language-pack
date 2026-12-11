@@ -4,6 +4,8 @@
 
 Translates [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), by SandsweptTeam: items, equipment, skills, shrines, drones, achievements and logbook stories. Install it and play in your language.
 
+> ⚠️ **Unofficial, fan-made translation.** This pack is **not** made, endorsed or supported by the Sandswept team, who have nothing to do with it. It is made by a fan, with AI assistance. Please do **not** report problems with it to the Sandswept team. Complaints, bug reports and suggestions only through [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+
 ## Game languages
 
 ![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어

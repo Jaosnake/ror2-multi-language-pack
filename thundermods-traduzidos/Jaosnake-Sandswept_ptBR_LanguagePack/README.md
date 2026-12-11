@@ -6,6 +6,8 @@ Traduz [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswe
 
 Para outros idiomas além do português, use o [Sandswept_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/). Instale só um dos dois pacotes.
 
+> ⚠️ **Tradução não oficial, feita por um fã.** Este pacote **não** é feito, aprovado nem suportado pela equipe do Sandswept, que não tem nada a ver com ele. É feito por um fã, com auxílio de IA. **Não** reporte problemas dele à equipe do Sandswept. Reclamações, erros e sugestões somente pelo [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+
 ## Idioma do jogo
 
 ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil)

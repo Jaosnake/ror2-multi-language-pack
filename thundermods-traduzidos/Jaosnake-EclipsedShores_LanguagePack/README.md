@@ -6,6 +6,8 @@ Traduz para o português mods do modpack [Eclipsed Shores](https://thunderstore.
 
 O pacote só traduz: não instala o modpack nem os mods, e cada tradução vale quando o mod está instalado. Textos escritos direto no código de um mod continuam em inglês.
 
+> ⚠️ **Tradução não oficial, feita por um fã.** Este pacote **não** é feito, aprovado nem suportado pelo Smxrez (autor do modpack Eclipsed Shores) nem pelos autores dos mods traduzidos, que não têm nada a ver com ele. É feito por um fã, com auxílio de IA. **Não** reporte problemas dele a eles. Reclamações, erros e sugestões somente pelo [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+
 ## Idioma do jogo
 
 ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil)
