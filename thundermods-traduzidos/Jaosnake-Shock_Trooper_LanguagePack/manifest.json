@@ -1,0 +1,10 @@
+{
+  "name": "Shock_Trooper_LanguagePack",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Multi-language translation pack for Shock Trooper by The_Constellate.",
+  "dependencies": [
+    "The_Constellate-Shock_Trooper-1.2.7",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ]
+}
