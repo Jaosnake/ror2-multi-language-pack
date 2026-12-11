@@ -56,12 +56,20 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 | 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita | `el`, `vi` |
 | 🇵🇹 Portuguese (Portugal) / Português (Portugal) · 🇵🇱 Polish / Polonês · 🇨🇿 Czech / Tcheco · 🇮🇩 Indonesian / Indonésio | `pt-PT`, `pl`, `cs`, `id` |
 
-🔖 Version / Versão: **1.1.1** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.1-THUNDERSTORE.zip)).
+🔖 Version / Versão: **1.1.2** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.2-THUNDERSTORE.zip)).
+
+✨ **New in 1.1.2**
+- 🐛 Fixed the first tab of the character select screen: it said "Transformations" for every survivor. Now only Goku, Vegeta and Trunks show it; everyone else shows "Overview".
+- 🌐 Added the word "Transformations" to 9 languages.
 
 ✨ **New in 1.1.1**
 - 🦀 The Arabic, Hindi and Thai renderer was rewritten from scratch in **Rust**.
 - 🧠 **Huge memory improvement:** it stays at about 10 MB for the whole session, instead of growing past 1.3 GB in long sessions (about 130× less).
 - ⚡ Opens about 17× faster; long Thai texts shrink to fit, and Polish, Czech and Vietnamese accented letters match the game's font weight. Full numbers in the [changelog](PELE/CHANGELOG.md).
+
+✨ **Novidades da 1.1.2**
+- 🐛 Corrigida a primeira aba da seleção de personagem: dizia "Transformações" para todos. Agora só Goku, Vegeta e Trunks a mostram; os outros mostram "Visão geral".
+- 🌐 A palavra "Transformações" foi acrescentada em 9 idiomas.
 
 ✨ **Novidades da 1.1.1**
 - 🦀 O renderizador de árabe, hindi e tailandês foi reescrito do zero em **Rust**.
@@ -170,7 +178,7 @@ Para a tradução completa do Sonic, o pacote do Sonic usa também o do Hedgehog
 
 | Other projects / Outros projetos | Version / Versão |
 |---|---|
-| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.1` |
+| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.2` |
 | 💾 [CENI RELOAD](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) ([source and releases / código e versões](https://github.com/Jaosnake/CENI_Reload)) | `1.0.7` |
 
 ## 📁 Repository layout / Organização do repositório
