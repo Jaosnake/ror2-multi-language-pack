@@ -1,5 +1,7 @@
 {
   "ar": {
+    "KINGMOD_TRANSFORMATIONS": "التحولات",
+    "KINGMOD_TRANSFORMATION": "التحول",
     "COST_PAGE_FORMAT": "{0} صفحة",
     "PAGE_CAULDRON_NAME": "المرجل",
     "PAGE_CAULDRON_CONTEXT": "أعد الكتابة",

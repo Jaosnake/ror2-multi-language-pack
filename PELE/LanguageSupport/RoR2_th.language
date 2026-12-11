@@ -1,5 +1,7 @@
 {
   "th": {
+    "KINGMOD_TRANSFORMATIONS": "การแปลงร่าง",
+    "KINGMOD_TRANSFORMATION": "การแปลงร่าง",
     "COST_PAGE_FORMAT": "{0} หน้า",
     "PAGE_CAULDRON_NAME": "หม้อปรุง",
     "PAGE_CAULDRON_CONTEXT": "เขียนใหม่",

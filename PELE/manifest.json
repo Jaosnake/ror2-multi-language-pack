@@ -1,6 +1,6 @@
 {
   "name": "PELE",
-  "version_number": "1.1.1",
+  "version_number": "1.1.2",
   "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
   "description": "Adds twelve languages to Risk of Rain 2, including Polish, Czech, Indonesian, Portuguese (Portugal), Greek and Vietnamese.",
   "dependencies": [

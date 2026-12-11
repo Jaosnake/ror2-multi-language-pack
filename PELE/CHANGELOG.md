@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Fixed the first tab of the character select screen. It said "Transformations" for every survivor; now only Goku, Vegeta and Trunks show it, and everyone else shows "Overview" in the chosen language.
+- Added the word "Transformations" to Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+
 ## 1.1.1
 
 ### 🦀 Rewritten from scratch in Rust, with a huge memory improvement

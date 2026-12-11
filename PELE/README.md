@@ -1,10 +1,15 @@
 # 🌍 P.E.L.E — Plugin for Enhanced Language Extension
 
-![Version](https://img.shields.io/badge/Version-1.1.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.1.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
 
 **Risk of Rain 2 speaks 12 languages. P.E.L.E adds 12 more.** It expands the game's language menu with Ukrainian, Esperanto, Latin, Greek, Vietnamese, Arabic, Hindi, Thai, Portuguese (Portugal), Polish, Czech and Indonesian, translating the base game and its DLCs. It depends on the official `RiskofThunder-R2API_Language` package and leaves its DLL intact on disk.
 
 It was created because custom community languages need more than translated text files: they need menu entries, font support, reliable token loading, and a way to keep many mod translations working as one coherent language pack.
+
+## 🆕 New in 1.1.2
+
+- Fixed the first tab of the character select screen: it said "Transformations" for every survivor. Now only Goku, Vegeta and Trunks show it; everyone else shows "Overview" in the chosen language.
+- Added the word "Transformations" to Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
 
 ## 🆕 New in 1.1.1
 

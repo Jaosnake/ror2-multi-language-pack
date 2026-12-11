@@ -1,5 +1,7 @@
 {
   "hi": {
+    "KINGMOD_TRANSFORMATIONS": "रूपांतरण",
+    "KINGMOD_TRANSFORMATION": "रूपांतरण",
     "COST_PAGE_FORMAT": "{0} पृष्ठ",
     "PAGE_CAULDRON_NAME": "कड़ाह",
     "PAGE_CAULDRON_CONTEXT": "पुनः लिखें",
