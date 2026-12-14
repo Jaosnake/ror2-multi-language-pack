@@ -1,0 +1,694 @@
+{
+ "language": "vi",
+ "panel": {
+  "Stats": "Thống kê",
+  "Damage": "Sát thương",
+  "Attack Speed": "Tốc độ đánh",
+  "Crit Chance": "Tỷ lệ chí mạng",
+  "Crit Stats": "Chí mạng",
+  "Bleed Chance": "Tỷ lệ chảy máu",
+  "Regen": "Hồi máu",
+  "Armor": "Giáp",
+  "Speed": "Tốc độ",
+  "Jumps": "Lần nhảy",
+  "Kills": "Hạ gục",
+  "Total Kills": "Tổng hạ gục",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Thời gian combo",
+  "Max Combo": "Combo tối đa",
+  "Mountain Shrines": "Đền thờ Ngọn núi",
+  "Portals": "Cổng",
+  "Portal": "Cổng",
+  "Luck": "May mắn",
+  "Max Hp": "Máu tối đa",
+  "Ehp": "Máu hiệu dụng",
+  "Ping": "Ping",
+  "Gold": "Vàng",
+  "Shop": "Cửa hàng",
+  "Celestial": "Thiên giới",
+  "Void": "Hư Không",
+  "Curse": "Lời nguyền"
+ },
+ "portals": {
+  "Bazaar": "Chợ",
+  "Gold": "Vàng",
+  "Node": "Nút",
+  "Encrypted": "Mã hóa",
+  "Storm": "Bão",
+  "Void": "Hư Không",
+  "Celestial": "Thiên giới",
+  "Artifact": "Cổ vật",
+  "None": "Không có"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Rực Cháy",
+   "description": "Để lại vệt lửa gây hại cho kẻ địch và khi đánh trúng gây <style=\"cIsDamage>bỏng</style> bằng 50% tổng sát thương."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Quá Tải",
+   "description": "Các đòn tấn công để lại quả cầu quá tải, sau một lúc ngắn sẽ phát nổ gây 50% TỔNG sát thương trong bán kính 3m. 50% <style=\"cIsHealing>máu</style> được thay bằng <style=\"cIsUtility>khiên</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Băng Giá",
+   "description": "Để lại vụ nổ băng khi chết và khi đánh trúng gây <style=\"cIsUtility>làm chậm</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachite",
+   "description": "Thỉnh thoảng bắn gai nhím và khi đánh trúng gây <style=\"cIsHealth>vô hiệu hóa hồi máu trong 8s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Celestine",
+   "description": "Khiến đồng minh gần đó <style=\"cIsUtility>tàng hình</style> và khi đánh trúng gây <style=\"cIsUtility>làm chậm</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Hoàn Mỹ",
+   "description": "<style=\"cIsUtility>Làm tàn phế</style> khi đánh trúng. Thỉnh thoảng bắn 4 quả bom vào kẻ địch. Nhận thêm 30% <style=\"cIsUtility>tốc độ di chuyển</style> và 25% <style=\"cIsHealth>máu tối đa</style>. Toàn bộ máu được thay bằng <style=\"cIsUtility>khiên</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Nhiễm Độc Malachite",
+   "description": "Vô hiệu hóa mọi hồi phục, kể cả hồi máu tự nhiên."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Áo Choàng Celestine",
+   "description": "Bạn đang <style=\"cIsUtility>tàng hình</style> nhờ một đồng minh Celestine."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Đầu Lâu Kẻ Cướp",
+   "description": "Desperado nhận <style=\"cIsDamage>10% sát thương</style> mỗi tầng."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Tăng Giáp Mạnh",
+   "description": "Nhận <style=\"cIsUtility>+200 giáp.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Tăng Giáp Nhỏ",
+   "description": "Nhận <style=\"cIsUtility>+100 giáp</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Tái Tạo",
+   "description": "Nhận <style=\"cIsHealing>hồi máu</style> bằng 5% <style=\"cIsHealing>máu tối đa</style> của bạn."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Suy Yếu",
+   "description": "Giảm <style=\"cIsUtility>giáp</style> 30%, giảm <style=\"cIsUtility>tốc độ di chuyển và sát thương</style> 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Vướng Víu",
+   "description": "Vô hiệu hóa <style=\"cIsUtility>di chuyển.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Kết Trái",
+   "description": "Khi chết tạo ra 2-8 trái cây <style=\"cIsHealing>hồi máu</style>."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Lộ Sơ Hở",
+   "description": "Sẽ nhận <style=\"cIsDamage>350% sát thương</style> từ đòn tấn công tiếp theo."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Hồi Máu Hộp Cứu Thương",
+   "description": "Nhận <style=\"cIsHealing>máu</style> sau độ trễ 2 giây."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Cờ Chiến Trận",
+   "description": "Nhận <style=\"cIsUtility>+30% tốc độ đánh</style> và <style=\"cIsUtility>tốc độ di chuyển</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Nhẫn Nguyên Tố Sẵn Sàng",
+   "description": "Có thể kích hoạt các nhẫn nguyên tố."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Nhẫn Nguyên Tố Hồi Chiêu",
+   "description": "Các Nhẫn Nguyên Tố đang hồi chiêu."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Tăng Tốc Roi",
+   "description": "Nhận <style=\"cIsUtility>+30% tốc độ di chuyển</style> cho mỗi Roi Đỏ."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Tốc Độ Đánh Khi Chí Mạng",
+   "description": "Nhận <style=\"cIsUtility>+12% tốc độ đánh</style> mỗi tầng."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Tàng Hình",
+   "description": "<style=\"cIsUtility>Biến mất</style>. Kẻ địch không thể nhắm vào đồng minh đang tàng hình."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Tốc Độ Tàng Hình",
+   "description": "Nhận <style=\"cIsUtility>+40% tốc độ di chuyển</style> khi đang tàng hình."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Nạp Năng Lượng",
+   "description": "Nhận <style=\"cIsUtility>+70% tốc độ đánh</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Dấu Ấn Tử Thần",
+   "description": "Tăng <style=\"cIsDamage>sát thương nhận vào</style> từ <style=\"cIsHealth>mọi nguồn</style> thêm 50% trong 7 (+7 mỗi tầng) giây."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Không Hồi Chiêu",
+   "description": "Thời gian hồi chiêu kỹ năng giảm còn 0,5s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Nạp Hạ Gục Đĩa Cộng Hưởng",
+   "description": "Nhận một tầng cho mỗi lần hạ gục, kéo dài 7 giây. Ở 4 tầng, Đĩa Cộng Hưởng khai hỏa và đặt lại mọi tầng."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Trường Tesla",
+   "description": "Giật điện kẻ địch gần đó gây <style=\"cIsDamage>200% sát thương</style> mỗi 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Nghiền Nát",
+   "description": "Giảm <style=\"cIsUtility>giáp</style> 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Tích Lũy Nghiền Nát",
+   "description": "Khi đạt 5 tầng, đặt lại mọi tầng và áp dụng debuff Nghiền Nát."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Xương Sống Bất Định",
+   "description": "Nhận <style=\"cIsDamage>+50% sát thương</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Rễ Mặt Trăng",
+   "description": "Vô hiệu hóa <style=\"cIsUtility>di chuyển</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Hủy Diệt",
+   "description": "Tiêu hao các tầng Hủy Diệt để gây 300% <style=\"cIsDamage>sát thương</style> cộng thêm 120% <style=\"cIsDamage>sát thương</style> mỗi tầng Hủy Diệt."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Tăng Giáp Voi",
+   "description": "Nhận <style=\"cShrine>+500 giáp</style>, vô hiệu hóa hầu hết đòn tấn công."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Chí Mạng Tuyệt Đối",
+   "description": "Nhận <style=\"cIsDamage>100% tỷ lệ chí mạng</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Hút Máu",
+   "description": "<style=\"cIsHealing>Hồi</style> 20% <style=\"cIsDamage>sát thương</style> gây ra."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Tiếng Hô Chiến Đấu Đồng Đội",
+   "description": "Nhận <style=\"cIsUtility>+50% tốc độ di chuyển</style> và <style=\"cIsUtility>+100% tốc độ đánh</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Tiếng Hô Chiến Đấu",
+   "description": "Nhận <style=\"cIsUtility>+50% tốc độ di chuyển</style> và <style=\"cIsUtility>+100% tốc độ đánh</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Thuốc Bổ Spinel",
+   "description": "Nhận các tăng cường sau:\n<style=\"cIsHealing>+150% máu tối đa</style>\n<style=\"cIsHealing>+400% hồi máu</style>\n<style=\"cIsUtility>+170% tốc độ đánh</style>\n<style=\"cIsUtility>+130% tốc độ di chuyển</style>\n<style=\"cIsUtility>+20 giáp</style>\n<style=\"cIsDamage>+200% sát thương cơ bản</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Miễn Nhiễm",
+   "description": "Trở nên miễn nhiễm với mọi đòn tấn công."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Bất Khả Chiến Bại Ẩn",
+   "description": "Trở nên miễn nhiễm với mọi đòn tấn công."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Lời Nguyền Vĩnh Viễn",
+   "description": "Máu tối đa bị giảm."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Chảy Máu",
+   "description": "Gây <style=\"cIsDamage>240% sát thương</style> theo thời gian. Làm mới thời lượng khi áp dụng lại."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Xuất Huyết",
+   "description": "<style=\"cIsDamage>2000% sát thương cơ bản</style> trong 15s. Làm mới thời lượng khi áp dụng lại."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Trúng Độc",
+   "description": "Gây 1% <style=\"cIsDamage>máu tối đa</style> của nạn nhân mỗi giây."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Bệnh Dịch",
+   "description": "Gây <style=\"cIsDamage>20% chỉ số sát thương cơ bản</style> mỗi nhịp."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Bị Thiêu Đốt",
+   "description": "Gây một phần trăm <style=\"cIsDamage>sát thương</style> theo thời gian và <style=\"cIsHealth>vô hiệu hóa hồi máu.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Bỏng Mạnh",
+   "description": "Một vết bỏng có hiệu quả ít nhất gấp 4 lần Thiêu Đốt thông thường. Hồi máu bị vô hiệu hóa."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Làm Chậm 30%",
+   "description": "Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Làm Chậm 50%",
+   "description": "Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Làm Chậm 60%",
+   "description": "Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Làm Chậm 80%",
+   "description": "Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Nước Ép Bọ Cánh Cứng",
+   "description": "Giảm 5% <style=\"cIsDamage>tốc độ di chuyển</style>, <style=\"cIsHealing>sát thương của nhân vật</style> và <style=\"cIsDamage>tốc độ đánh</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Tàn Phế",
+   "description": "Giảm <style=\"cIsUtility>giáp</style> 20. Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Vô Hiệu",
+   "description": "Vô hiệu hóa <style=\"cIsUtility>di chuyển</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Tích Lũy Vô Hiệu",
+   "description": "Khi đạt 3 tầng, đặt lại mọi tầng và áp dụng debuff Vô Hiệu."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Quá Nhiệt",
+   "description": "Tăng thời lượng sát thương bỏng từ đòn tấn công mặt trời của Kẻ Tổ Phụ."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Nhựa Đường",
+   "description": "Giảm <style=\"cIsUtility>tốc độ di chuyển</style> 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Sương Mù Hư Không",
+   "description": "Gây một lượng nhỏ <style=\"cIsDamage>sát thương</style> nhiều lần mỗi giây, <style=\"cIsHealth>tăng dần theo mỗi nhịp</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Sương Mù Hư Không",
+   "description": "Gây một lượng vừa <style=\"cIsDamage>sát thương</style> nhiều lần mỗi giây, <style=\"cIsHealth>tăng dần theo mỗi nhịp</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Sự Hủ Hóa Hư Không",
+   "description": "+100 giáp và kỹ năng của bạn bị <style=\"cIsVoid>Hủ Hóa.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Giáp Opal",
+   "description": "Nhận <style=\"cShrine>+100 giáp</style>. Bị gỡ khi trúng đòn."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Hạ Gục Bằng Lao Móc",
+   "description": "Nhận <style=\"cIsUtility>+25% tốc độ di chuyển</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Phi Tiêu Shuriken",
+   "description": "Đòn tấn công chính tiếp theo của bạn phóng một Shuriken sát thương cao."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Giảm Giáp Bọ Cạp",
+   "description": "Giảm <style=\"cIsUtility>giáp</style> 2 mỗi tầng cho đến hết màn hoặc đến khi bị hạ gục."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Miễn Nhiễm Debuff",
+   "description": "Sẽ <style=\"cIsUtility>ngăn</style> debuff tiếp theo và thêm 10% Rào Chắn."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Miễn Nhiễm Debuff Hồi Chiêu",
+   "description": "Áo Mưa của Ben đang hồi chiêu."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Sụp Đổ",
+   "description": "3 giây sau khi áp dụng tầng đầu tiên, gây 400% <style=\"cIsDamage>sát thương</style> mỗi tầng và gỡ mọi tầng."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Hồi Máu Nấm Than Khóc",
+   "description": "<style=\"cIsHealing>Hồi máu</style> khi chạy nước rút."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Không Gian An Toàn Hơn Sẵn Sàng",
+   "description": "Vô hiệu hóa nguồn sát thương tiếp theo, rồi chuyển sang hồi chiêu."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Không Gian An Toàn Hơn Hồi Chiêu",
+   "description": "Việc vô hiệu hóa sát thương đang hồi chiêu."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Nhẫn Kỳ Dị Sẵn Sàng",
+   "description": "Có thể kích hoạt Nhẫn Kỳ Dị."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Nhẫn Kỳ Dị Hồi Chiêu",
+   "description": "Nhẫn Kỳ Dị đang hồi chiêu."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Chữa Lành",
+   "description": "<style=\"cIsHealing>Hồi máu</style> cho đồng minh gần đó không phải loại Chữa Lành. Tạo ra một <style=\"cIsHealing>lõi chữa lành</style> khi chết, phát nổ và hồi máu cho mọi đồng minh gần đó."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Hư Không Chạm Tới",
+   "description": "<style=\"cIsDamage>Sụp đổ</style> khi đánh trúng và <style=\"cIsUtility>chặn một đòn</style> mỗi 15 giây."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Sương Mù Voidling",
+   "description": "Gây một lượng nhỏ <style=\"cIsDamage>sát thương</style> nhiều lần mỗi giây, <style=\"cIsHealth>tăng dần theo mỗi nhịp</style>. Cho đến khi bạn quay lại chỗ Voidling."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Tĩnh Lặng",
+   "description": "Cải thiện kỹ năng của Seeker theo nhiều cách."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Ân Sủng Cứu Rỗi",
+   "description": "Tăng chỉ số của bạn 7%. Seeker có thể hồi sinh bạn bằng Thiền Định."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Ân Sủng Đã Dùng",
+   "description": "Bạn đã được Seeker hồi sinh và cô ấy không thể hồi sinh bạn lần nữa cho đến màn tiếp theo."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Vâng, CHEF!",
+   "description": "Đòn tấn công tiếp theo của CHEF sẽ được nâng cấp."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Dính Dầu",
+   "description": "Bạn nhận +300% sát thương bỏng."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Sương Giá",
+   "description": "Làm chậm bạn theo từng tầng. Đóng băng khi đạt 6 tầng hoặc nếu bạn đang dính dầu."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Nấu Ăn",
+   "description": "Kẻ địch có 2 buff Nấu Ăn sẽ rơi Thức Ăn. Thức Ăn hồi 2 máu + 4% máu tối đa cho mỗi buff Nấu Ăn khác nhau."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Nấu Ăn",
+   "description": "Kẻ địch có 2 buff Nấu Ăn sẽ rơi Thức Ăn. Thức Ăn hồi 2 máu + 4% máu tối đa cho mỗi buff Nấu Ăn khác nhau."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Nấu Ăn",
+   "description": "Kẻ địch có 2 buff Nấu Ăn sẽ rơi Thức Ăn. Thức Ăn hồi 2 máu + 4% máu tối đa cho mỗi buff Nấu Ăn khác nhau."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Nấu Ăn",
+   "description": "Kẻ địch có 2 buff Nấu Ăn sẽ rơi Thức Ăn. Thức Ăn hồi 2 máu + 4% máu tối đa cho mỗi buff Nấu Ăn khác nhau."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Nấu Ăn",
+   "description": "Kẻ địch có 2 buff Nấu Ăn sẽ rơi Thức Ăn. Thức Ăn hồi 2 máu + 4% máu tối đa cho mỗi buff Nấu Ăn khác nhau."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Lõi Nạp Năng Lượng",
+   "description": "Các thay đổi chỉ số từ Can Thiệp Mặt Trăng sẽ hiệu quả gấp ba lần."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Hủy Hoại Mặt Trăng",
+   "description": "Tăng sát thương nhận vào 10% mỗi buff. Giảm hồi phục 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Kỹ Năng Bị Vô Hiệu",
+   "description": "Kỹ năng và trang bị của bạn bị vô hiệu hóa."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Mạng Thêm",
+   "description": "Hồi sinh nếu bạn chết trong màn này."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Cái Giá Linh Hồn",
+   "description": "Giảm máu 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Đèn Lồng Cổ Vũ",
+   "description": "Nhận tăng tốc độ đánh vì có đồng minh ở gần."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Tiếng Vang Méo Mó",
+   "description": "Tiếng Vang Méo Mó đã sẵn sàng chia sẻ sát thương."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Vang Vọng Sát Thương",
+   "description": "Các lần sát thương có Tiếng Vang sẽ bị chia nhỏ."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Gạc Hươu Thoắt Ẩn",
+   "description": "Tạm thời tăng tốc độ 12% trong 12s. Làm mới thời lượng tầng khi áp dụng lại."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Mở Rộng Mãn Tính",
+   "description": "Tăng sát thương của bạn."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Vây Xé Sóng Sẵn Sàng",
+   "description": "Vây Xé Sóng đã sẵn sàng."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Vây Xé Sóng Hồi Chiêu",
+   "description": "Vây Xé Sóng đang hồi chiêu trong 15s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Kinh Nghiệm Chuỗi Hạt Cầu Nguyện",
+   "description": "Kinh nghiệm được lưu trữ, sẽ cho chỉ số của 0,2 (+0,05 mỗi Chuỗi Hạt Cầu Nguyện) cấp khi gỡ một Chuỗi Hạt Cầu Nguyện."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Điện Tích Rực Rỡ",
+   "description": "Tia sét được lưu trữ cho đòn tấn công chính tiếp theo. Chỉ có thể dùng khi có từ 3 tầng trở lên."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Hào Quang Chiều Không Gian",
+   "description": "Bộ Phát Bất Ổn đã kích hoạt một Hào Quang chiều không gian. Kẻ địch chạm vào nó và chết sẽ tăng thời lượng thêm 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Mật Hoa Tăng Trưởng",
+   "description": "Tăng mọi chỉ số 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Tên Lửa Trái Phiếu Chiến Tranh",
+   "description": "Tên lửa được lưu trữ gây sát thương bằng 2,5% máu tối đa, cho lần chạm trán boss hoặc Kẻ Nhặt Rác tiếp theo."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Mua Miễn Phí",
+   "description": "Lần mua tiếp theo của bạn là miễn phí."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Ánh Kim",
+   "description": "Bắn một Gai Ánh Kim mỗi 10-15s. Gây sát thương có cơ hội tạo thêm Vàng."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Vặn Vẹo",
+   "description": "Cho đồng minh gần đó 300 giáp. Giải phóng một Gai Vặn Vẹo sau khi đồng minh gần đó bị thương 10 lần. Khả năng này có thời gian hồi chiêu 10s."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Giáp Vặn Vẹo",
+   "description": "Nhận 300 giáp."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Mũi Tiêm Kích Thích",
+   "description": "Tăng <style=cIsDamage>tốc độ đánh</style> và <style=cIsDamage>tốc độ di chuyển</style> thêm <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Bọ Nano",
+   "description": "Bọ Nano"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Tập Thể",
+   "description": "Tạo một mái vòm 30m bảo vệ bạn khỏi đòn tấn công từ bên ngoài. Mọi đồng minh bên trong nhận giảm 25% thời gian hồi chiêu."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Một Phần Tập Thể",
+   "description": "Nhận giảm 25% thời gian hồi chiêu."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Vật Phẩm Bị Vô Hiệu",
+   "description": "Mọi vật phẩm của bạn tạm thời bị vô hiệu hóa."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Dính Mỡ",
+   "description": "Bị thiêu đốt hoặc trúng đòn kiểu lửa sẽ khiến bạn phát nổ."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Ma Trận Giam Cầm",
+   "description": "Tăng giáp cơ bản 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Chìa Khóa Canh Gác",
+   "description": "Tăng tốc độ di chuyển 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Biến Rác Thành Báu Vật Thường",
+   "description": "Tăng tốc độ di chuyển 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Biến Rác Thành Báu Vật Hiếm",
+   "description": "Tăng hồi máu cơ bản thêm 3 máu/giây."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Biến Rác Thành Báu Vật Huyền Thoại",
+   "description": "Tăng tốc độ đánh 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Biến Rác Thành Báu Vật Boss",
+   "description": "Giảm thời gian hồi chiêu kỹ năng 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Nạp Faraday",
+   "description": "Tăng tốc độ di chuyển 1,6% và độ cao nhảy 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Cơn Nghiện Sưu Tầm",
+   "description": "Tăng mọi chỉ số 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Nỗi Đau Kết Nối",
+   "description": "Nỗi đau của bạn được kết nối thành mạng."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Sức Chứa Nỗi Đau Kết Nối",
+   "description": "Mạng nỗi đau của bạn đã đạt sức chứa tối đa."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Nỗi Đau Kết Nối Đầy",
+   "description": "Mạng nỗi đau của bạn đã đạt sức chứa tối đa."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Chất Dẫn Nạp Năng Lượng",
+   "description": "Tăng tốc độ đánh và tốc độ di chuyển 30%. Mọi đòn tấn công điện đều gây sát thương chí mạng."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Làm Nguội",
+   "description": "Ngay lập tức gỡ mọi hiệu ứng quá nhiệt và bỏng."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Bữa Ăn Tối Thượng",
+   "description": "+2 May mắn mỗi Bữa Ăn Tối Thượng."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Giày Leo Núi",
+   "description": "+1% tỷ lệ chí mạng và sát thương."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Gạt Đỡ",
+   "description": "Chặn sát thương nhận vào một lần và biến nó thành phước lành."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Phước Lành Deus Ex Machina",
+   "description": "Đòn tấn công tiếp theo của bạn kích hoạt mọi hiệu ứng dựa trên xác suất khi đánh trúng và khi hạ gục."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Làm Chậm 10%",
+   "description": "Giảm tốc độ di chuyển 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Hồi Máu Nova Khẩn Cấp",
+   "description": "Nhận <style=\"cIsHealing>hồi máu</style> bằng 2,5% <style=\"cIsHealing>máu tối đa</style> của bạn."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Quả Nặng Netronium",
+   "description": "Quả Nặng Netronium đang làm giảm mọi chỉ số của bạn."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Bị Giam",
+   "description": "Bị bất động."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Làm Chậm Đầm Lầy",
+   "description": "Giảm tốc độ di chuyển -50% khi đứng trên bề mặt này."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Âm Ty",
+   "description": "Đồng minh bị hạ gục trong bán kính 60m sẽ hồi sinh thành hồn ma bất khả xâm phạm với +45 tốc độ di chuyển và giảm 70% thời gian hồi chiêu kỹ năng. Hồn ma tồn tại 15 giây. Tối đa 3 hồn ma."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Bộ Đếm Mảnh Vỡ Thì Thầm",
+   "description": "Khi đạt 5, nhận một linh hồn quay quanh từ Mảnh Vỡ Thì Thầm."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Lò Luyện Giấc Mơ Sẵn Sàng",
+   "description": "Lò Luyện Giấc Mơ có thể ngăn một vật phẩm rơi vào hồi chiêu."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Lò Luyện Giấc Mơ Hồi Chiêu",
+   "description": "Lò Luyện Giấc Mơ đang nạp lại."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Nhảy Bình Giam Đất",
+   "description": "Một cú nhảy thêm. Tăng giáp 5 một cách bị động cho đến khi tiếp đất sau khi dùng."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Tích Lũy Dấu Ấn Linh Hồn",
+   "description": "Khi đạt 10 tầng, bạn bị đóng Dấu Ấn Linh Hồn."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Dấu Ấn Linh Hồn",
+   "description": "Thành viên cùng đội có thể gây sát thương cho bạn và sẽ nhắm vào bạn."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Dấu Ấn Địa Ngục Hồi Chiêu",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Vật Tổ Tham Lam Hồi Chiêu",
+   "description": "Vật Tổ Tham Lam đang hồi chiêu."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Vật Tổ Tham Lam Sẵn Sàng",
+   "description": "Có thể dùng Vật Tổ Tham Lam."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Bị bất động."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Mũ Nghi Lễ Hồi Chiêu",
+   "description": "Mũ Nghi Lễ cần được nạp lại bằng cách chạy nước rút."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Mũ Nghi Lễ Sẵn Sàng",
+   "description": "Có thể dùng Mũ Nghi Lễ."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Tốc Độ Mũ Nghi Lễ",
+   "description": "Tăng tốc độ di chuyển +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Linh Hồn Báo Thù",
+   "description": "Tăng tốc độ đánh +40% và giảm thời gian hồi chiêu kỹ năng 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Lời Nguyền Kiên Nhẫn",
+   "description": "Nhận sát thương. Lượng sát thương tăng sau mỗi 10 giây."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Lời Nguyền Nhảy Vọt",
+   "description": "Giảm độ cao nhảy 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Minh Mẫn",
+   "description": "Giảm thời gian hồi chiêu kỹ năng và trang bị 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Hiến Tế",
+   "description": "Nhận sát thương."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Điểm Tập Kết",
+   "description": "Nhận rào chắn bằng 10% máu tối đa của bạn khi hạ gục."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Bị Khiêu Khích",
+   "description": "Giảm giáp 10. Nhân vật do AI điều khiển di chuyển hung hăng hơn."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Ân Huệ của N'kuhana",
+   "description": "Tăng tốc độ đánh 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Sự Ưu Ái của N'kuhana",
+   "description": "Tăng tốc độ đánh 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Bị Ám",
+   "description": "Nhận 50% sát thương mỗi giây và thả ra một oan hồn truy đuổi khi chết."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Độc Lynx",
+   "description": "Nhận 45% sát thương mỗi giây."
+  }
+ }
+}

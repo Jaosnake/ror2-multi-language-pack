@@ -1,14 +1,14 @@
 # Risk Of Routes — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Risk Of Routes](https://thunderstore.io/c/riskofrain2/p/burboni4/RiskOfRoutes/), by burboni4: the route map, portal modifiers, route nodes, punishment and the Artifact of Mystery. Install it and play in your language.
 
 ## Game languages
 
-![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어 · ![RU](https://flagcdn.com/20x15/ru.png) Русский
 
-![RU](https://flagcdn.com/20x15/ru.png) Русский comes with Risk Of Routes itself, so this pack does not change it.
+The Russian text is the one that Risk Of Routes 1.1.1 itself ships, by its author burboni4.
 
 ## Extra languages with P.E.L.E
 

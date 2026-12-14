@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "O benim botumda, ben patlayana dek.",
         "ITEM_SLOWRADIUS_NAME": "Yarık Balonu",
         "ITEM_SLOWRADIUS_PICKUP": "Alınan geri tepmeyi azaltır ve yakındaki düşmanları yavaşlatır.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(yığın başına +5m)</style> içindeki düşmanların <style=cIsUtility>saldırı hızı</style> <style=cIsUtility>%50</style> ve <style=cIsUtility>hareket hızı</style> <style=cIsUtility>%33</style> azalır. Alınan <style=cIsUtility>geri tepme</style> <style=cIsUtility>%50</style> azalır."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(yığın başına +5m)</style> içindeki düşmanların <style=cIsUtility>saldırı hızı</style> <style=cIsUtility>%50</style> ve <style=cIsUtility>hareket hızı</style> <style=cIsUtility>%33</style> azalır. Alınan <style=cIsUtility>geri tepme</style> <style=cIsUtility>%50</style> azalır.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Cam Hasatçı (Kırık)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Hasat Biçildi. Deneyime değer miydi?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Kalan gücü olmayan, tükenmiş bir eşya."
     }
 }

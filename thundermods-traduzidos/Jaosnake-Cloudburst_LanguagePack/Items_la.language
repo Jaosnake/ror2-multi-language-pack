@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Illa in caliga mea donec displodam.",
         "ITEM_SLOWRADIUS_NAME": "Bulla rimae",
         "ITEM_SLOWRADIUS_PICKUP": "Repulsum acceptum minuit et hostes proximos tardat.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Hostes intra <style=cIsUtility>5m</style> <style=cStack>(+5m per acervum)</style> <style=cIsUtility>celeritatem impetus</style> <style=cIsUtility>50%</style> et <style=cIsUtility>celeritatem motus</style> <style=cIsUtility>33%</style> minutam habent. <style=cIsUtility>Repulsum</style> acceptum <style=cIsUtility>50%</style> minuit."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Hostes intra <style=cIsUtility>5m</style> <style=cStack>(+5m per acervum)</style> <style=cIsUtility>celeritatem impetus</style> <style=cIsUtility>50%</style> et <style=cIsUtility>celeritatem motus</style> <style=cIsUtility>33%</style> minutam habent. <style=cIsUtility>Repulsum</style> acceptum <style=cIsUtility>50%</style> minuit.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Messor Vitri (Fractus)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Messis collecta. Dignumne erat experientia?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Res consumpta sine ulla vi reliqua."
     }
 }

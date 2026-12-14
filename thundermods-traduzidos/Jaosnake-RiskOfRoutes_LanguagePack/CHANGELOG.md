@@ -1,6 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Added Russian, using the translation that Risk Of Routes 1.1.1 ships, so every language of the pack is in one place.
+
 ## 1.0.0
 
 - First release: route map, portal modifiers, route nodes and the Artifact of Mystery from Risk Of Routes 1.1.1, in 22 languages besides English.
-- Russian is not included because Risk Of Routes already ships its own Russian translation.

@@ -1,0 +1,694 @@
+{
+ "language": "zh-CN",
+ "panel": {
+  "Stats": "状态",
+  "Damage": "伤害",
+  "Attack Speed": "攻击速度",
+  "Crit Chance": "暴击几率",
+  "Crit Stats": "暴击",
+  "Bleed Chance": "流血几率",
+  "Regen": "生命恢复",
+  "Armor": "护甲",
+  "Speed": "移动速度",
+  "Jumps": "跳跃",
+  "Kills": "击败",
+  "Total Kills": "总击败",
+  "DPS": "DPS",
+  "Combo": "连击",
+  "Combo Timer": "连击计时",
+  "Max Combo": "最大连击",
+  "Mountain Shrines": "山之神龛",
+  "Portals": "传送门",
+  "Portal": "传送门",
+  "Luck": "幸运值",
+  "Max Hp": "最大生命",
+  "Ehp": "有效生命",
+  "Ping": "延迟",
+  "Gold": "金色",
+  "Shop": "商店",
+  "Celestial": "天界",
+  "Void": "虚空",
+  "Curse": "诅咒"
+ },
+ "portals": {
+  "Bazaar": "集市",
+  "Gold": "金色",
+  "Node": "节点",
+  "Encrypted": "加密",
+  "Storm": "风暴",
+  "Void": "虚空",
+  "Celestial": "天界",
+  "Artifact": "神器",
+  "None": "无"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "燃烧",
+   "description": "留下伤害敌人的火焰轨迹，命中时造成相当于总伤害50%的<style=\"cIsDamage>灼烧</style>。"
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "超载",
+   "description": "攻击会留下超载光球，短暂延迟后在3米半径内爆炸，造成50%的总伤害。50%的<style=\"cIsHealing>生命</style>被<style=\"cIsUtility>护盾</style>取代。"
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "结冰",
+   "description": "死亡时留下冰爆，命中时施加80%的<style=\"cIsUtility>减速</style>。"
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "孔雀石",
+   "description": "偶尔发射海胆刺，命中时施加<style=\"cIsHealth>8秒的治疗禁用</style>。"
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "天青石",
+   "description": "使附近的盟友<style=\"cIsUtility>隐身</style>，命中时施加80%的<style=\"cIsUtility>减速</style>。"
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "无懈可击",
+   "description": "命中时造成<style=\"cIsUtility>致残</style>。偶尔向敌人发射4枚炸弹弹射物。获得30%的<style=\"cIsUtility>移动速度</style>提升和25%的<style=\"cIsHealth>最大生命</style>提升。所有生命都被<style=\"cIsUtility>护盾</style>取代。"
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "孔雀石中毒",
+   "description": "禁用所有治疗，包括生命恢复。"
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "天青石隐匿",
+   "description": "由于天青石盟友的缘故，你处于<style=\"cIsUtility>隐身</style>状态。"
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "匪徒头骨",
+   "description": "Desperado每层获得<style=\"cIsDamage>10%的伤害</style>。"
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "强效护甲提升",
+   "description": "获得<style=\"cIsUtility>+200护甲。</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "小幅护甲提升",
+   "description": "获得<style=\"cIsUtility>+100护甲</style>。"
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "再生",
+   "description": "获得相当于你5%<style=\"cIsHealing>最大生命</style>的<style=\"cIsHealing>生命恢复</style>。"
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "虚弱",
+   "description": "<style=\"cIsUtility>护甲</style>降低30%，<style=\"cIsUtility>移动速度和伤害</style>降低40%。"
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "缠绕",
+   "description": "禁用<style=\"cIsUtility>移动。</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "结果",
+   "description": "死亡时生成2-8个<style=\"cIsHealing>治疗</style>果实。"
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "暴露",
+   "description": "下次受到攻击时将承受<style=\"cIsDamage>350%的伤害</style>。"
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "医疗包治疗",
+   "description": "2秒延迟后获得<style=\"cIsHealing>生命</style>。"
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "战旗",
+   "description": "获得<style=\"cIsUtility>攻击速度</style>和<style=\"cIsUtility>移动速度</style>30%的提升。"
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "元素手环就绪",
+   "description": "元素手环可以激活。"
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "元素手环冷却",
+   "description": "元素手环正在冷却。"
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "鞭子加成",
+   "description": "每有一条红鞭子，获得<style=\"cIsUtility>+30%移动速度</style>。"
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "暴击攻速",
+   "description": "每层获得<style=\"cIsUtility>+12%攻击速度</style>。"
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "隐匿",
+   "description": "<style=\"cIsUtility>消失</style>。敌人无法以隐身的盟友为目标。"
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "隐匿速度",
+   "description": "隐身时获得<style=\"cIsUtility>+40%移动速度</style>。"
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "充能",
+   "description": "获得<style=\"cIsUtility>+70%攻击速度</style>。"
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "湮灭标记",
+   "description": "在7（每层+7）秒内，使来自<style=\"cIsHealth>所有来源</style>的<style=\"cIsDamage>受到的伤害</style>提高50%。"
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "无冷却",
+   "description": "技能冷却时间缩短至0.5秒。"
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "共鸣圆盘击败充能",
+   "description": "每次击败获得一层，持续7秒。达到4层时，共鸣圆盘发射并重置所有层数。"
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "特斯拉力场",
+   "description": "每0.5秒电击附近敌人，造成<style=\"cIsDamage>200%的伤害</style>。"
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "粉碎",
+   "description": "<style=\"cIsUtility>护甲</style>降低60。"
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "粉碎累积",
+   "description": "达到5层时，重置所有层数并施加粉碎减益。"
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "变化叶脊",
+   "description": "获得<style=\"cIsDamage>+50%伤害</style>。"
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "月之根",
+   "description": "禁用<style=\"cIsUtility>移动</style>。"
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "毁坏",
+   "description": "消耗毁坏层数，造成300%的<style=\"cIsDamage>伤害</style>，并且每层毁坏额外造成120%的<style=\"cIsDamage>伤害</style>。"
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "大象护甲提升",
+   "description": "获得<style=\"cShrine>+500护甲</style>，抵消大多数攻击。"
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "必定暴击",
+   "description": "获得<style=\"cIsDamage>100%的暴击</style>几率。"
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "生命偷取",
+   "description": "<style=\"cIsHealing>治疗</style>造成<style=\"cIsDamage>伤害</style>的20%。"
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "团队战吼",
+   "description": "获得<style=\"cIsUtility>+50%移动速度</style>和<style=\"cIsUtility>+100%攻击速度</style>。"
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "战吼",
+   "description": "获得<style=\"cIsUtility>+50%移动速度</style>和<style=\"cIsUtility>+100%攻击速度</style>。"
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "尖晶强心剂",
+   "description": "获得以下增益：\n<style=\"cIsHealing>+150%最大生命</style>\n<style=\"cIsHealing>+400%生命恢复</style>\n<style=\"cIsUtility>+170%攻击速度</style>\n<style=\"cIsUtility>+130%移动速度</style>\n<style=\"cIsUtility>+20护甲</style>\n<style=\"cIsDamage>+200%基础伤害</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "免疫",
+   "description": "免疫所有攻击。"
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "隐藏无敌",
+   "description": "免疫所有攻击。"
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "永久诅咒",
+   "description": "最大生命降低。"
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "流血",
+   "description": "随时间造成<style=\"cIsDamage>240%的伤害</style>。再次施加时刷新持续时间。"
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "大出血",
+   "description": "15秒内造成<style=\"cIsDamage>2000%基础伤害</style>。再次施加时刷新持续时间。"
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "中毒",
+   "description": "每秒造成受害者<style=\"cIsDamage>最大生命</style>1%的伤害。"
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "枯萎",
+   "description": "每次触发造成<style=\"cIsDamage>20%基础伤害属性</style>。"
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "点燃",
+   "description": "随时间造成一定百分比的<style=\"cIsDamage>伤害</style>，并<style=\"cIsHealth>禁用生命恢复。</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "强效灼烧",
+   "description": "效果至少为普通点燃4倍的灼烧。生命恢复被禁用。"
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "30%减速",
+   "description": "<style=\"cIsUtility>移动速度</style>降低30%。"
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "50%减速",
+   "description": "<style=\"cIsUtility>移动速度</style>降低50%。"
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "60%减速",
+   "description": "<style=\"cIsUtility>移动速度</style>降低60%。"
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "80%减速",
+   "description": "<style=\"cIsUtility>移动速度</style>降低80%。"
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "甲壳虫汁",
+   "description": "<style=\"cIsDamage>移动速度</style>、<style=\"cIsHealing>角色伤害</style>和<style=\"cIsDamage>攻击速度</style>降低5%。"
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "致残",
+   "description": "<style=\"cIsUtility>护甲</style>降低20。<style=\"cIsUtility>移动速度</style>降低50%。"
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "已失效",
+   "description": "禁用<style=\"cIsUtility>移动</style>。"
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "失效累积",
+   "description": "达到3层时，重置所有层数并施加已失效减益。"
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "过热",
+   "description": "延长元祖太阳攻击造成的灼烧伤害的持续时间。"
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "焦油",
+   "description": "<style=\"cIsUtility>移动速度</style>降低50%。"
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "虚空迷雾",
+   "description": "每秒多次造成少量<style=\"cIsDamage>伤害</style>，<style=\"cIsHealth>每次触发递增</style>。"
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "虚空迷雾",
+   "description": "每秒多次造成中等量<style=\"cIsDamage>伤害</style>，<style=\"cIsHealth>每次触发递增</style>。"
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "虚空腐化",
+   "description": "+100护甲，你的技能被<style=\"cIsVoid>腐化。</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "蛋白石护甲",
+   "description": "获得<style=\"cShrine>+100护甲</style>。受到攻击时移除。"
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "鱼叉击败",
+   "description": "获得<style=\"cIsUtility>+25%移动速度</style>。"
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "手里剑",
+   "description": "你的下一次主要攻击会发射一枚高伤害的手里剑。"
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "蝎子护甲削减",
+   "description": "每层使<style=\"cIsUtility>护甲</style>降低2，持续到本关结束或被击败为止。"
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "减益免疫",
+   "description": "将<style=\"cIsUtility>阻止</style>下一个减益，并添加10%的屏障。"
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "减益免疫冷却",
+   "description": "本的雨衣正在冷却。"
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "崩塌",
+   "description": "施加第一层后3秒，每层造成400%的<style=\"cIsDamage>伤害</style>并移除所有层数。"
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "哭泣真菌恢复",
+   "description": "冲刺时<style=\"cIsHealing>治疗</style>。"
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "更安全的空间就绪",
+   "description": "抵消下一次伤害来源，然后进入冷却。"
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "更安全的空间冷却",
+   "description": "伤害抵消正在冷却。"
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "奇点手环就绪",
+   "description": "奇点手环可以激活。"
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "奇点手环冷却",
+   "description": "奇点手环正在冷却。"
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "正在修补",
+   "description": "<style=\"cIsHealing>治疗</style>附近非修补状态的盟友。死亡时产生一个<style=\"cIsHealing>治疗核心</style>，核心会引爆并治疗附近所有盟友。"
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "虚空触碰",
+   "description": "命中时<style=\"cIsDamage>崩塌</style>，并每15秒<style=\"cIsUtility>格挡一次攻击</style>。"
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "虚灵迷雾",
+   "description": "每秒多次造成少量<style=\"cIsDamage>伤害</style>，<style=\"cIsHealth>每次触发递增</style>。直到你回到虚灵身边。"
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "宁静",
+   "description": "以多种方式强化探寻者的技能。"
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "救赎赐福",
+   "description": "属性提升7%。探寻者可以使用冥想复活你。"
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "已消耗的赐福",
+   "description": "你已被探寻者复活，在下一关之前她无法再次复活你。"
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "是的，大厨！",
+   "description": "大厨的下一次攻击将得到强化。"
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "沾油",
+   "description": "你受到的灼烧伤害+300%。"
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "冰霜",
+   "description": "按层数叠加减速。达到6层或处于沾油状态时冻结。"
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "烹饪",
+   "description": "拥有2个烹饪增益的敌人会掉落食物。每有一种不同的烹饪增益，食物就恢复2点生命加4%最大生命。"
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "烹饪",
+   "description": "拥有2个烹饪增益的敌人会掉落食物。每有一种不同的烹饪增益，食物就恢复2点生命加4%最大生命。"
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "烹饪",
+   "description": "拥有2个烹饪增益的敌人会掉落食物。每有一种不同的烹饪增益，食物就恢复2点生命加4%最大生命。"
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "烹饪",
+   "description": "拥有2个烹饪增益的敌人会掉落食物。每有一种不同的烹饪增益，食物就恢复2点生命加4%最大生命。"
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "烹饪",
+   "description": "拥有2个烹饪增益的敌人会掉落食物。每有一种不同的烹饪增益，食物就恢复2点生命加4%最大生命。"
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "充能核心",
+   "description": "月之淬炼的属性变化效果提高至三倍。"
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "月之毁灭",
+   "description": "每个增益使受到的伤害提高10%。治疗效果降低20%。"
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "技能已禁用",
+   "description": "你的技能和装备已被禁用。"
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "额外生命",
+   "description": "如果你在本关死亡，将会复活。"
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "灵魂代价",
+   "description": "生命降低10%。"
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "强化提灯",
+   "description": "因为附近有盟友，获得攻击速度加成。"
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "扭曲回音",
+   "description": "扭曲回音已准备好分摊伤害。"
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "伤害回音",
+   "description": "带有回音的伤害会被分摊。"
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "难以捉摸的鹿角",
+   "description": "在12秒内临时提高12%速度。再次施加时刷新层数持续时间。"
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "慢性膨胀",
+   "description": "提高你的伤害。"
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "盈溢鱼鳍就绪",
+   "description": "盈溢鱼鳍已就绪。"
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "盈溢鱼鳍冷却",
+   "description": "盈溢鱼鳍正在冷却，持续15秒。"
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "祈祷念珠经验",
+   "description": "储存的经验，移除一枚祈祷念珠时将给予相当于0.2（每枚祈祷念珠+0.05）级的属性。"
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "璀璨充能",
+   "description": "为你的下一次主要攻击储存的闪电。只有在3层或以上时才能使用。"
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "维度光环",
+   "description": "不稳定传输器激活了一个维度光环。接触光环后死亡的敌人会使持续时间延长1秒。"
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "成长花蜜",
+   "description": "所有属性提高4%。"
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "战争债券导弹",
+   "description": "为下一次首领或清道夫遭遇储存的导弹，造成相当于最大生命2.5%的伤害。"
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "免费购买",
+   "description": "你的下一次购买是免费的。"
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "黄金",
+   "description": "每10-15秒发射一根黄金尖刺。造成伤害有几率产生额外金币。"
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "扭曲",
+   "description": "为附近的盟友提供300护甲。附近盟友受到伤害10次后释放一根扭曲尖刺。该能力有10秒冷却时间。"
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "扭曲护甲",
+   "description": "获得300护甲。"
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "兴奋剂",
+   "description": "使<style=cIsDamage>攻击速度</style>和<style=cIsDamage>移动速度</style>提高<style=cIsDamage>25%</style>。"
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "纳米虫",
+   "description": "纳米虫"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "集体",
+   "description": "生成一个30米的穹顶，保护你免受外部攻击。穹顶内所有盟友获得25%的冷却缩减。"
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "集体的一部分",
+   "description": "获得25%的冷却缩减。"
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "物品已禁用",
+   "description": "你的所有物品被暂时禁用。"
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "涂油",
+   "description": "被点燃或被火焰类攻击击中时会引发爆炸。"
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "监狱矩阵",
+   "description": "基础护甲提高50%。"
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "哨兵密钥",
+   "description": "移动速度提高15%。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "普通变废为宝",
+   "description": "移动速度提高6%。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "罕见变废为宝",
+   "description": "基础生命恢复提高3点/秒。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "传奇变废为宝",
+   "description": "攻击速度提高30%。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "首领变废为宝",
+   "description": "技能冷却时间缩短15%。"
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "法拉第充能",
+   "description": "移动速度提高1.6%，跳跃高度提高2%。"
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "收藏者的冲动",
+   "description": "所有属性提高3%。"
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "联网之苦",
+   "description": "你的痛苦已联网。"
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "联网之苦容量",
+   "description": "你的痛苦网络已达最大容量。"
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "联网之苦已满",
+   "description": "你的痛苦网络已达最大容量。"
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "导体充能",
+   "description": "攻击速度和移动速度提高30%。所有电击攻击都会造成暴击伤害。"
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "冷却完毕",
+   "description": "立即移除所有过热和灼烧效果。"
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "终极大餐",
+   "description": "每份终极大餐+2幸运值。"
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "登山靴",
+   "description": "+1%暴击几率和伤害。"
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "招架",
+   "description": "格挡一次受到的伤害，并将其转化为祝福。"
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "机械降神的祝福",
+   "description": "你的下一次攻击会触发所有基于几率的命中和击败效果。"
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "10%减速",
+   "description": "移动速度降低10%。"
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "紧急新星恢复",
+   "description": "获得相当于你2.5%<style=\"cIsHealing>最大生命</style>的<style=\"cIsHealing>生命恢复</style>。"
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "中子素重物",
+   "description": "中子素重物正在降低你的所有属性。"
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "被囚禁",
+   "description": "无法行动。"
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "沼泽减速",
+   "description": "站在此地面上时，移动速度降低50%。"
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "冥河",
+   "description": "在60米半径内被击败的盟友会作为无敌幽灵复活，拥有+45移动速度和70%的技能冷却缩减。幽灵持续15秒。最多3个幽灵。"
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "低语碎片计数",
+   "description": "达到5时，从低语碎片获得一个环绕的灵魂。"
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "梦境熔炉就绪",
+   "description": "梦境熔炉可以阻止一件物品进入冷却。"
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "梦境熔炉冷却",
+   "description": "梦境熔炉正在充能。"
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "地上船跳跃",
+   "description": "额外一次跳跃。使用后到落地前，被动提高5点护甲。"
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "灵魂烙印累积",
+   "description": "达到10层时，你会被烙上灵魂烙印。"
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "灵魂烙印",
+   "description": "同队成员可以伤害你，并会以你为目标。"
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "炼狱烙印冷却",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "贪婪图腾冷却",
+   "description": "贪婪图腾正在冷却。"
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "贪婪图腾就绪",
+   "description": "贪婪图腾可以使用。"
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "迈达斯",
+   "description": "无法行动。"
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "仪式头盔冷却",
+   "description": "仪式头盔需要通过冲刺来充能。"
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "仪式头盔就绪",
+   "description": "仪式头盔可以使用。"
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "仪式头盔速度",
+   "description": "移动速度提高+5%。"
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "复仇之灵",
+   "description": "攻击速度提高+40%，技能冷却时间缩短20%。"
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "耐心诅咒",
+   "description": "受到伤害。伤害量每10秒增加一次。"
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "跳跃诅咒",
+   "description": "跳跃高度降低0.5%。"
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "明晰",
+   "description": "技能和装备的冷却时间缩短75%。"
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "牺牲",
+   "description": "受到伤害。"
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "集结据点",
+   "description": "击败时获得相当于你10%最大生命的屏障。"
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "嘲讽",
+   "description": "护甲降低10。由AI控制的角色会更具攻击性地行动。"
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "恩库哈娜的恩典",
+   "description": "攻击速度提高1%。"
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "恩库哈娜的青睐",
+   "description": "攻击速度提高1%。"
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "附身",
+   "description": "每秒受到50%的伤害，死亡时释放一个追踪的幽魂。"
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "猞猁之毒",
+   "description": "每秒受到45%的伤害。"
+  }
+ }
+}

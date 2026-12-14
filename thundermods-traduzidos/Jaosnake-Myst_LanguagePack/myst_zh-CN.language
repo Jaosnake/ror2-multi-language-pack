@@ -49,7 +49,7 @@
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_KEYWORD": "[ <style=cIsDamage>终结技：</style>挑战怒吼 ]\n发出极具威慑力的怒吼，弱化敌人并将其拽向自己。\n[ <style=cIsDamage>终结技：</style>剑舞 ]\n行云流水般的连环斩击，推动自身突进并迅速造成伤害。\n[ <style=cIsDamage>终结技：</style>次元斩 ]\n化为无形并在范围内连续斩击，攻击速度越高，斩击次数越多。\n[ <style=cIsHealing>魔法：</style>加速 ]\n短暂引导后：为自身与一名友方目标提供移动速度与攻击速度加成。\n[ <style=cIsHealing>魔法：</style>坚壁术 ]\n短暂引导后：为自身与一名友方目标提供强力的护甲增益。\n[ <style=cIsUtility>支援：</style>极限汲取 ]\n根据消耗的魔力值获得极限值。<style=cSub>（已链接至坚壁术）</style>\n[ <style=cIsHealth>极限技：</style>次元斩·绝 ]\n挥出快如闪电的斩击风暴，在短暂延迟后造成惊人伤害。\n[ <style=cIsHealth>极限技：</style>狂暴形态 ]\nMyst进入狂暴状态，提高移动速度与跳跃高度，并切换为专注进攻的招式。",
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_NAME": "职业：战士",
         "JAVANGLE_MYST_BODY_LORE": "我被创造出来的理由是什么？我究竟该做什么？为何要造出我？\n\n『存?在】「创?造?』【??灵??魂?」\n\n灵魂……？为什么？灵魂有什么意义？\n\n【质?疑??』『??价?值」「?!!!??!】\n\n若冒犯了您，我深感抱歉，我只是无法理解。\n\n「收?集??】「?经?验???』\n『??成?长】【变?强?」\n\n那么等我变强之后，又该做什么？\n\n【击?败??】『兄?弟」\n「?证?明』『??灵??魂??】\n\n我明白我的使命了。\n\n",
-        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "作为Myst，在季风难度下通关游戏或抹除自己。",
+        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "作为Myst，在Monsoon难度下通关游戏或抹除自己。",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Myst：精通",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Myst：精通",
         "JAVANGLE_MYST_BODY_MASTERY_SKIN_NAME": "异色",

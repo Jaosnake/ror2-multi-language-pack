@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>COUP DE POING</color>",
     "SETT_SPECIAL_DESC": "Sett accumule passivement les dégâts subis sous forme de <color=#ffffff>Courage</color>. À l'activation, Sett dépense tout le <color=#ffffff>Courage</color> accumulé pour obtenir un <color=#ffffff>Bouclier</color> et frapper une zone, infligeant <color=#f68835>2700%</color> <color=#d62d20>(+75% du Courage dépensé +5% tous les 4 niveaux)</color> de dégâts <color=#ffffff>BRUTS</color>.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett : Maîtrise",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "En tant que Sett, terminez le jeu ou oblitérez-vous en difficulté Mousson.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "En tant que Sett, terminez le jeu ou oblitérez-vous en difficulté Monsoon.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett : Maîtrise"
   }
 }

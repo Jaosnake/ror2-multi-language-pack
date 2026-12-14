@@ -808,7 +808,7 @@
     "SS2_MULE_KEYWORD_PUNCH_CALIBRATED": "<style=cKeywordName>कैलिब्रेटेड</style><style=cSub>अपने सामने ज़मीन पर ज़ोर से प्रहार करें, जिससे अधिक क्षति पहुँचती है और एक आघात तरंग निकलती है। (%s तय होना बाकी)</style>",
     "SS2_MULE_UPHEAVAL_NAME": "भू-उत्थान",
     "SS2_MULE_UPHEAVAL_DESC": "<style=cIsDamage>स्तब्धकारी</style>। अपने सामने ज़मीन पर घूँसा मारकर <style=cIsDamage>450% क्षति</style> के लिए एक <style=cIsUtility>शिलाखंड</style> उठाएँ। <style=cIsDamage>शिलाखंडों को घूँसा मारकर लुढ़काया जा सकता है।</style>",
-    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>कैलिब्रेटेड</style><style=cSub>अपने सामने ज़मीन पर घूँसा मारकर एक साथ 3 शिलाखंड तक उठाएँ।</style>",
+    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>कैलिब्रेटेड</style>अपने सामने ज़मीन पर घूँसा मारकर एक साथ 3 शिलाखंड तक उठाएँ।",
     "SS2_MULE_OLDPUNCH_NAME": "अपकेंद्री प्रहार",
     "SS2_MULE_OLDPUNCH_DESC": "<style=cIsUtility>ओवरक्लॉकिंग</style>। <style=cIsUtility>स्तब्धकारी</style>। ताक़त जुटाएँ और <style=cIsDamage>280% क्षति</style> के लिए आगे एक ज़ोरदार घूँसा मारें। <style=cIsDamage>चार्ज स्तर के अनुसार क्षति 4x तक गुना होती है</style>।",
     "SS2_MULE_JUMP_NAME": "स्थानांतरण",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>पाषाणीकरण</style><style=cSub>दुश्मनों की क्रिया रोककर उन्हें स्तब्ध कर देता है। <style=cIsDamage>400% से अधिक क्षति</style> पहुँचाने वाले प्रहार दुश्मन को चकनाचूर कर देते हैं, जिससे एक क्षेत्र में <style=cIsDamage>50%</style> कुल क्षति पहुँचती है।</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "भूकंपीय भाला",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>पाषाणीकरण।</style> ज़मीन से एक <style=cIsDamage>भेदने वाला</style> भाला बुलाएँ जो दुश्मनों को <style=cIsDamage>300% क्षति</style> पहुँचाता है, फिर फटकर <style=cIsDamage>900% क्षति</style> पहुँचाता है।",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "मॉड्यूल आरंभीकरण के दौरान अपवाद",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "MSU की मॉड्यूल आरंभीकरण प्रक्रिया के दौरान कुल \"{0}\" मॉड में अपवाद उत्पन्न हुए। गेम अस्थिर स्थिति में हो सकता है; हम समाधान के लिए मॉड डेवलपर्स से संपर्क करने की अनुशंसा करते हैं।\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "खेलना जारी रखें",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "गेम से बाहर निकलें",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "अपवाद",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "अपवाद"
   }
 }

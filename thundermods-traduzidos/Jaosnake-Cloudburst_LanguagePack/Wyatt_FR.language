@@ -21,6 +21,6 @@
         "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Envoyez votre unité <style=cIsUtility>MAID</style> foncer à travers les ennemis en infligeant <style=cIsDamage>300 % de dégâts</style> avant de s'arrêter brièvement et de revenir vers vous. Réactivez pour vous tracter vers <style=cIsUtility>MAID</style> et exploser en infligeant <style=cIsDamage>500 % de dégâts</style>, appliquant <style=cIsUtility>Apesanteur</style>.",
         "CLOUDBURST_WYATT_CLASSIC_SKIN": "Classique",
         "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian : Maîtrise",
-        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "En tant que Custodian, terminez le jeu ou oblitérez-vous sur Mousson."
+        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "En tant que Custodian, terminez le jeu ou oblitérez-vous sur Monsoon."
     }
 }

@@ -39,6 +39,7 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Pasif Cooldown ]\nMemiliki cooldown 10 detik.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Pasif Energi ]\nMenahan tombol mengaktifkan skill alih-alih durasi tetap. Membutuhkan 20 Energi per serangan yang ditangkis.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Pasif Cooldown ]\nMemiliki cooldown 125 detik.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasif Energi ]\nMembutuhkan bilah energi penuh. Saat diaktifkan, berlangsung hingga energimu habis. Menghapus semua biaya energi."
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasif Energi ]\nMembutuhkan bilah energi penuh. Saat diaktifkan, berlangsung hingga energimu habis. Menghapus semua biaya energi.",
+    "POPCORN_DARTHVADER_BODY_LORE": "Rasa takut adalah jalan menuju sisi gelap. Rasa takut menimbulkan amarah. Amarah menimbulkan kebencian. Kebencian menimbulkan penderitaan.\n\nDahulu seorang Jedi berbakat yang diramalkan membawa keseimbangan bagi Force, Anakin Skywalker jatuh ke dalam kegelapan, dilahap oleh duka dan godaan kekuasaan. Terlahir kembali dalam baju zirah sibernetika sebagai Sith Lord Darth Vader, ia menjadi penegak tertinggi Kekaisaran Galaksi.\n\nKini terdampar di dunia asing ini, sang penguasa kegelapan hanya menginginkan penaklukan mutlak."
   }
 }

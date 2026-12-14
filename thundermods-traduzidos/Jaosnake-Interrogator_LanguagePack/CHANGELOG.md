@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Restored the colored scepter line used by the original mod.
+- Fixed the mastery achievement name and description, which showed in English in every language: the text keys did not match the ones the game asks for.
+
 ## 1.0.3
 - Updated compatibility from `0.8.1` to `tsuyoikenko-Interrogator 0.8.2` (`InterrogatorMod.dll`) and rebuilt all 21 canonical tokens directly from the official DLL.
 - Corrected subtitle (`Unhinged Tormentor`), character description tips, outro lines, and exact default damage values (`320%`, `450%`, `390%`).

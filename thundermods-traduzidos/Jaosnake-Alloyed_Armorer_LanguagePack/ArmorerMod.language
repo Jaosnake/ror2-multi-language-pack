@@ -24,7 +24,7 @@
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "As Armorer, beat the game or obliterate on Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Grand Mastery",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "As Armorer, beat the game or obliterate on Typhoon",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Especialista em Reparos",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "As Armorer, use Alloyed Bulwark's damage absorption to heal at least 200% of your health."
     },
     "en": {
@@ -77,10 +77,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maschinenfluch",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Sende eine Welle Nanobots aus, die nahen Verbündeten Barriere und erhöhten Schaden gewährt. Lässt Schwermetall auf nahen Feinden detonieren, verursacht Schaden pro Stapel und blockiert Heilung bei geschwächten Zielen.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Meisterschaft",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Schließe als Armorer das Spiel ab oder vernichte dich selbst auf dem Schwierigkeitsgrad Monsun.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Schließe als Armorer das Spiel ab oder vernichte dich selbst auf dem Schwierigkeitsgrad Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Große Meisterschaft",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Schließe als Armorer das Spiel ab oder vernichte dich selbst auf dem Schwierigkeitsgrad Typhoon.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Reparaturexperte",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Nutze als Armorer die Schadensabsorption von Legierter Wall, um mindestens 200% deiner Gesundheit zu heilen."
     },
     "es-419": {
@@ -105,10 +105,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maldición mecánica",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Envía una ola de nanobots que otorga barrera y aumento de daño a aliados cercanos. Detona Metal pesado en enemigos cercanos, causando daño por acumulación y aplicando Anticuración a objetivos debilitados.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Maestría",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Monzón.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Gran Maestría",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Tifón.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Experto en reparaciones",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Como Armorer, usa la absorción de daño de Baluarte aleado para curar al menos un 200% de tu salud."
     },
     "es-ES": {
@@ -133,10 +133,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maldición mecánica",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Envía una ola de nanobots que otorga barrera y aumento de daño a aliados cercanos. Detona Metal pesado en enemigos cercanos, causando daño por acumulación y aplicando Anticuración a objetivos debilitados.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Maestría",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Monzón.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Gran Maestría",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Tifón.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, completa el juego o destrúyete en Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Experto en reparaciones",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Como Armorer, usa la absorción de daño de Baluarte aleado para curar al menos un 200% de tu salud."
     },
     "FR": {
@@ -161,10 +161,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Malédiction mécanique",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Envoyez une vague de nanorobots qui confère une barrière et un bonus de dégâts aux alliés proches. Fait exploser Métal lourd sur les ennemis proches, infligeant des dégâts par charge et appliquant Anti-soin aux cibles affaiblies.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer : Maîtrise",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "En tant qu'Armorer, terminez le jeu ou oblitérez votre existence sur Mousson.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "En tant qu'Armorer, terminez le jeu ou oblitérez votre existence sur Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer : Grande maîtrise",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "En tant qu'Armorer, terminez le jeu ou oblitérez votre existence sur Typhon.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "En tant qu'Armorer, terminez le jeu ou oblitérez votre existence sur Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Expert en réparation",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "En tant qu’Armorer, utilisez l’absorption des dégâts de Rempart allié pour soigner au moins 200% de votre santé."
     },
     "IT": {
@@ -189,10 +189,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maledizione meccanica",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Invia un’ondata di nanobot che conferisce barriera e bonus ai danni agli alleati vicini. Fa detonare Metallo pesante sui nemici vicini, infliggendo danni per accumulo e applicando Anti-cura ai bersagli indeboliti.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Maestria",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, finisci il gioco o oblitera a difficoltà Monsone.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, finisci il gioco o oblitera a difficoltà Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Gran Maestria",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, finisci il gioco o oblitera a difficoltà Tifone.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Con Armorer, finisci il gioco o oblitera a difficoltà Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Esperto di riparazioni",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Come Armorer, usa l’assorbimento danni di Baluardo legato per curare almeno il 200% della tua salute."
     },
     "ja": {
@@ -217,10 +217,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "マシンカース",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "ナノボットの波を放ち、近くの味方にバリアとダメージ上昇を与えます。近くの敵のヘビーメタルを爆発させ、スタックごとにダメージを与え、弱った対象に回復阻害を付与します。",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer：熟達",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorerとして難易度「暴風雨」でゲームをクリアまたは自分自身を消す。",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorerとして難易度「Monsoon」でゲームをクリアまたは自分自身を消す。",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer：グランドマスタリー",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorerとして難易度「台風」でゲームをクリアまたは自分自身を消す。",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorerとして難易度「Typhoon」でゲームをクリアまたは自分自身を消す。",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: 修理の達人",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Armorerで、アロイドブルワークのダメージ吸収を使い、体力の200%以上を回復する。"
     },
     "ko": {
@@ -245,10 +245,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "기계의 저주",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "나노봇의 파동을 내보내 근처 아군에게 보호막과 피해 증가를 부여합니다. 근처 적의 헤비 메탈을 폭발시켜 중첩마다 피해를 주고, 약화된 대상에게 치유 차단을 적용합니다.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: 마스터",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorer로 몬순에서 게임을 깨거나 없애버리십시오.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorer로 Monsoon에서 게임을 깨거나 없애버리십시오.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: 대가",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorer로 타이푼에서 게임을 깨거나 없애버리십시오.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorer로 Typhoon에서 게임을 깨거나 없애버리십시오.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: 수리 전문가",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Armorer로 합금 방벽의 피해 흡수를 사용해 체력의 최소 200%를 회복하십시오."
     },
     "pt-BR": {
@@ -273,10 +273,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maldição Mecânica",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Envia uma onda de nanorrobôs, concedendo barreira e aumento de dano aos aliados próximos. Detona Metal Pesado nos inimigos próximos, causando dano por acúmulo e aplicando Anti-cura a alvos enfraquecidos.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Domínio",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Como Armorer, vença o jogo ou aniquile em Monção.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Como Armorer, vença o jogo ou oblitere-se no Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Grande Maestria",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Como Armorer, vença o jogo ou aniquile em Typhoon.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Como Armorer, vença o jogo ou oblitere-se no Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Especialista em Reparos",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Como Armorer, use a absorção de dano do Baluarte de Liga para curar pelo menos 200% da sua vida."
     },
     "RU": {
@@ -301,10 +301,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Проклятие машины",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Выпустите волну наноботов, дающую ближайшим союзникам барьер и усиление урона. Детонирует Тяжёлый металл на ближайших врагах, нанося урон за каждый заряд и блокируя лечение ослабленных целей.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: мастерство",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Играя за Armorer, пройдите игру или уничтожьтесь на уровне сложности «Сезон дождей».",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Играя за Armorer, пройдите игру или уничтожьтесь на уровне сложности Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Великое Мастерство",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Играя за Armorer, пройдите игру или уничтожьтесь на уровне сложности «Тайфун».",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Играя за Armorer, пройдите игру или уничтожьтесь на уровне сложности Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Эксперт по ремонту",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Играя за Armorer, используйте поглощение урона Легированного бастиона, чтобы исцелить не менее 200% своего здоровья."
     },
     "tr": {
@@ -329,10 +329,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Makine Laneti",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Yakındaki müttefiklere bariyer ve hasar artışı veren bir nanobot dalgası gönder. Yakındaki düşmanların üzerindeki Ağır Metal’i patlatır, her birikim için hasar verir ve zayıflamış hedeflere İyileşme Engeli uygular.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Ustalık",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorer olarak oyunu Muson zorluğunda bitir veya kendini yok et.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Armorer olarak oyunu Monsoon zorluğunda bitir veya kendini yok et.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Büyük Ustalık",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorer olarak oyunu Tayfun zorluğunda bitir veya kendini yok et.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Armorer olarak oyunu Typhoon zorluğunda bitir veya kendini yok et.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Onarım Uzmanı",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Armorer olarak Alaşımlı Siper'in hasar emilimini kullanarak canının en az %200'ü kadar iyileş."
     },
     "UA": {
@@ -357,10 +357,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Прокляття машини",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Надішліть хвилю наноботів, що дає союзникам поруч бар’єр і посилення шкоди. Детонує Важкий метал на ворогах поруч, завдаючи шкоди за кожен заряд і накладаючи Антизцілення на ослаблені цілі.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer: Майстерність",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Armorer, пройдіть гру або знищте себе на складності «Мусон».",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Armorer, пройдіть гру або знищте себе на складності Monsoon.",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer: Велика Майстерність",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Armorer, пройдіть гру або знищте себе на складності «Тайфун».",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Armorer, пройдіть гру або знищте себе на складності Typhoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Експерт із ремонту",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Граючи за Armorer, використайте поглинання шкоди Сплавного бастіону, щоб зцілити щонайменше 200% свого здоров’я."
     },
     "zh-CN": {
@@ -385,10 +385,10 @@
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "机械诅咒",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "释放一波纳米机器人，给予附近盟友屏障和伤害提升。引爆附近敌人身上的重金属，每层造成伤害，并对虚弱目标施加反治疗。",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_NAME": "Armorer：精通",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "作为Armorer，在季风难度下通关游戏或抹除自己。",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "作为Armorer，在Monsoon难度下通关游戏或抹除自己。",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_NAME": "Armorer：完全精通",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "作为Armorer，在台风难度下通关游戏或抹除自己。",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_GRANDMASTERYACHIEVEMENT_DESCRIPTION": "作为Armorer，在Typhoon难度下通关游戏或抹除自己。",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: 维修专家",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "使用Armorer，利用合金壁垒的伤害吸收治疗至少相当于你200%生命值的血量。"
     },
     "eo": {
@@ -415,8 +415,8 @@
         "Tatertotticus_Armorer_PASSIVE_NAME": "Peza Metalo",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Kiel Armorer, uzu damagxsorbadon de Aloja Bastiono por resanigi almenaux 200% de via sano.",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Masxin-Malbeno",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Armorer, venku la ludon aux forigu sur Musono.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Armorer, venku la ludon aux forigu sur Monsoon.",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Ripara Fakulo",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Sendu ondon de nanorobotoj, kiu donas barilon kaj pliigitan damagxon al proksimaj aliancanoj. Detonigu Pezan Metalon sur proksimaj malamikoj, infliktante damagxon por cxiu stako kaj aplikante Kontrauxresanigon al malfortigitaj celoj."
     },
     "la": {
@@ -444,7 +444,7 @@
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_DESCRIPTION": "Ut Armorer, absorptione damni Propugnaculi Alliati utere ad sanandum saltem 200% salutis tuae.",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_NAME": "Maledictum Machinae",
         "ACHIEVEMENT_TATERTOTTICUS_ARMORER_MASTERYACHIEVEMENT_DESCRIPTION": "Ut Armorer, perage ludum vel oblittera in Monsoon.",
-        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Repair Expert",
+        "ACHIEVEMENT_TATERTOTTICUS_ARMORER_HEALINGACHIEVEMENT_NAME": "Armorer: Peritus Reparationis",
         "Tatertotticus_Armorer_SPECIAL_VIRUS_DESCRIPTION": "Emitte undam nanorobotorum quae sociis propinquis obicem et augmentum damni dat. Detona Metallum Grave in hostibus propinquis, damnum pro singulo acervo inferens et Anticurationem hostibus debilitatis applicans."
     }
 }

@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Çevik</style>. <style=cIsDamage>32x150% hasar</style> veren ağır bir saçma yaylımı ateşle.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Yankı Dronları",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Yakındaki düşmanları arayıp <style=cIsDamage>2x370% hasar</style> veren <style=cIsDamage>iki dron</style> üret.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Ustalık",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Cadet olarak oyunu bitir veya Monsoon zorluğunda kendini yok et."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Ustalık",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Cadet olarak oyunu bitir veya Monsoon zorluğunda kendini yok et."
   }
 }

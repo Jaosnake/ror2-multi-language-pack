@@ -1,0 +1,694 @@
+{
+ "language": "tr",
+ "panel": {
+  "Stats": "İstatistikler",
+  "Damage": "Hasar",
+  "Attack Speed": "Saldırı Hızı",
+  "Crit Chance": "Kritik Şansı",
+  "Crit Stats": "Kritik",
+  "Bleed Chance": "Kanama Şansı",
+  "Regen": "Yenilenme",
+  "Armor": "Zırh",
+  "Speed": "Hız",
+  "Jumps": "Zıplama",
+  "Kills": "Öldürme",
+  "Total Kills": "Toplam Öldürme",
+  "DPS": "DPS",
+  "Combo": "Kombo",
+  "Combo Timer": "Kombo Süresi",
+  "Max Combo": "Maks. Kombo",
+  "Mountain Shrines": "Dağ Mabetleri",
+  "Portals": "Portallar",
+  "Portal": "Portal",
+  "Luck": "Şans",
+  "Max Hp": "Maks. Can",
+  "Ehp": "Etkin Can",
+  "Ping": "Ping",
+  "Gold": "Altın",
+  "Shop": "Mağaza",
+  "Celestial": "Kutsal",
+  "Void": "Boşluk",
+  "Curse": "Lanet"
+ },
+ "portals": {
+  "Bazaar": "Pazar",
+  "Gold": "Altın",
+  "Node": "Düğüm",
+  "Encrypted": "Şifreli",
+  "Storm": "Fırtına",
+  "Void": "Boşluk",
+  "Celestial": "Kutsal",
+  "Artifact": "Eser",
+  "None": "Yok"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Alevli",
+   "description": "Düşmanlara zarar veren bir ateş izi bırakır ve vuruşta toplam hasarın %50'si kadar <style=\"cIsDamage>yanık</style> uygular."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Elektrik Yüklü",
+   "description": "Saldırılar, kısa bir gecikmeden sonra 3m yarıçapında TOPLAM hasarın %50'si kadar patlayan elektrik yüklü küreler bırakır. <style=\"cIsHealing>Canın</style> %50'si <style=\"cIsUtility>kalkanla</style> değiştirilir."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Buzlu",
+   "description": "Ölünce buz patlaması bırakır ve vuruşta %80 <style=\"cIsUtility>yavaşlatma</style> uygular."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malakit",
+   "description": "Ara sıra kirpi dikenleri fırlatır ve vuruşta <style=\"cIsHealth>8sn iyileşmeyi engeller</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Selestin",
+   "description": "Yakındaki müttefikleri <style=\"cIsUtility>görünmez</style> yapar ve vuruşta %80 <style=\"cIsUtility>yavaşlatma</style> uygular."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Kusursuz",
+   "description": "Vuruşta <style=\"cIsUtility>sakat bırakır</style>. Ara sıra düşmanlara 4 bomba mermisi atar. %30 daha fazla <style=\"cIsUtility>hareket hızı</style> ve %25 daha fazla <style=\"cIsHealth>maksimum can</style> kazanır. Tüm can <style=\"cIsUtility>kalkanlarla</style> değiştirilir."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Malakit Zehirlenmesi",
+   "description": "Can yenilenmesi dahil tüm iyileşmeyi devre dışı bırakır."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Selestin Gizlenmesi",
+   "description": "Bir Selestin müttefiki sayesinde <style=\"cIsUtility>görünmezsin</style>."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Haydut Kafatası",
+   "description": "Desperado, yığın başına <style=\"cIsDamage>%10 hasar</style> kazanır."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Güçlü Zırh Artışı",
+   "description": "<style=\"cIsUtility>+200 zırh</style> kazan."
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Küçük Zırh Artışı",
+   "description": "<style=\"cIsUtility>+100 zırh</style> kazan."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Yenilenen",
+   "description": "<style=\"cIsHealing>Maksimum canının</style> %5'ine eşit <style=\"cIsHealing>can yenilenmesi</style> kazan."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Zayıflık",
+   "description": "<style=\"cIsUtility>Zırhı</style> %30, <style=\"cIsUtility>hareket hızını ve hasarı</style> %40 azaltır."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Dolanmış",
+   "description": "<style=\"cIsUtility>Hareketi</style> devre dışı bırakır."
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Meyve Veren",
+   "description": "Ölünce 2-8 <style=\"cIsHealing>iyileştirici</style> meyve bırakır."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Açıkta",
+   "description": "Bir sonraki saldırıdan <style=\"cIsDamage>%350 hasar</style> alır."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "İlk Yardım Çantası İyileşmesi",
+   "description": "2 saniyelik gecikmeden sonra <style=\"cIsHealing>can</style> kazan."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Savaş Sancağı",
+   "description": "<style=\"cIsUtility>+%30 saldırı</style> ve <style=\"cIsUtility>hareket hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Element Kayışları Hazır",
+   "description": "Element kayışları etkinleştirilebilir."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Element Kayışları Bekleme Süresi",
+   "description": "Element Kayışları bekleme süresinde."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Kamçı Artışı",
+   "description": "Her Kırmızı Kamçı için <style=\"cIsUtility>+%30 hareket hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Kritikte Saldırı Hızı",
+   "description": "Yığın başına <style=\"cIsUtility>+%12 saldırı hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Gizlenme",
+   "description": "<style=\"cIsUtility>Kaybolur</style>. Düşmanlar görünmez müttefikleri hedef alamaz."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Gizlenme Hızı",
+   "description": "Görünmezken <style=\"cIsUtility>+%40 hareket hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Enerji Yüklü",
+   "description": "<style=\"cIsUtility>+%70 saldırı hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Ölüm İşareti",
+   "description": "<style=\"cIsHealth>Tüm kaynaklardan</style> alınan <style=\"cIsDamage>hasarı</style> 7 (+yığın başına 7) saniye boyunca %50 artırır."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Bekleme Süresi Yok",
+   "description": "Yeteneklerin bekleme süreleri 0,5sn'ye düşer."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Titreşim Diski Öldürme Şarjı",
+   "description": "Her öldürme için 7 saniye süren bir yığın kazan. 4 yığında Titreşim Diski ateşlenir ve tüm yığınlar sıfırlanır."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Tesla Alanı",
+   "description": "Yakındaki düşmanlara 0,5sn'de bir <style=\"cIsDamage>%200 hasar</style> verecek şekilde şok uygular."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Ezilmiş",
+   "description": "<style=\"cIsUtility>Zırhı</style> 60 azaltır."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Ezilme Birikimi",
+   "description": "5 yığına ulaşınca tüm yığınları sıfırlar ve Ezilmiş zayıflatmasını uygular."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Merkür Ekseni",
+   "description": "<style=\"cIsDamage>+%50 hasar</style> kazan."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Ay Kökü",
+   "description": "<style=\"cIsUtility>Hareketi</style> devre dışı bırakır."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Mahvet",
+   "description": "Mahvet yığınlarını tüketerek %300 <style=\"cIsDamage>hasar</style> ve Mahvet yığını başına ek %120 <style=\"cIsDamage>hasar</style> verir."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Fil Zırh Artışı",
+   "description": "Çoğu saldırıyı geçersiz kılan <style=\"cShrine>+500 zırh</style> kazan."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Tam Kritik",
+   "description": "<style=\"cIsDamage>%100 kritik vuruş</style> şansı kazan."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Can Çalma",
+   "description": "Verilen <style=\"cIsDamage>hasarın</style> %20'si kadar <style=\"cIsHealing>iyileşir</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Takım Savaş Narası",
+   "description": "<style=\"cIsUtility>+%50 hareket hızı</style> ve <style=\"cIsUtility>+%100 saldırı hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Savaş Narası",
+   "description": "<style=\"cIsUtility>+%50 hareket hızı</style> ve <style=\"cIsUtility>+%100 saldırı hızı</style> kazan."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinel Tonik",
+   "description": "Aşağıdaki güçlendirmeleri kazan:\n<style=\"cIsHealing>+%150 maksimum can</style>\n<style=\"cIsHealing>+%400 can yenilenmesi</style>\n<style=\"cIsUtility>+%170 saldırı hızı</style>\n<style=\"cIsUtility>+%130 hareket hızı</style>\n<style=\"cIsUtility>+20 zırh</style>\n<style=\"cIsDamage>+%200 temel hasar</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Bağışık",
+   "description": "Tüm saldırılara karşı bağışık olur."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Gizli Ölümsüzlük",
+   "description": "Tüm saldırılara karşı bağışık olur."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Kalıcı Lanet",
+   "description": "Maksimum can azalır."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Kanama",
+   "description": "Zamanla <style=\"cIsDamage>%240 hasar</style> verir. Tekrar uygulandığında süreyi yeniler."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Kanama Krizi",
+   "description": "15sn boyunca <style=\"cIsDamage>%2000 temel hasar</style>. Tekrar uygulandığında süreyi yeniler."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Zehirlenmiş",
+   "description": "Kurbanın <style=\"cIsDamage>maksimum canının</style> saniyede %1'ini verir."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Kara Bela",
+   "description": "Her vuruşta <style=\"cIsDamage>temel hasar değerinin %20'sini</style> verir."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Tutuşmuş",
+   "description": "Zamanla belirli bir yüzde <style=\"cIsDamage>hasar</style> uygular ve <style=\"cIsHealth>can yenilenmesini devre dışı bırakır.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Güçlü Yanık",
+   "description": "Normal Tutuşturmanın en az 4 katı etkili bir yanık. Can yenilenmesi devre dışıdır."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "%30 Yavaşlatma",
+   "description": "<style=\"cIsUtility>Hareket hızını</style> %30 azaltır."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "%50 Yavaşlatma",
+   "description": "<style=\"cIsUtility>Hareket hızını</style> %50 azaltır."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "%60 Yavaşlatma",
+   "description": "<style=\"cIsUtility>Hareket hızını</style> %60 azaltır."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "%80 Yavaşlatma",
+   "description": "<style=\"cIsUtility>Hareket hızını</style> %80 azaltır."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Böcek Suyu",
+   "description": "<style=\"cIsDamage>Hareket hızını</style>, <style=\"cIsHealing>karakter hasarını</style> ve <style=\"cIsDamage>saldırı hızını</style> %5 azaltır."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Sakatlanmış",
+   "description": "<style=\"cIsUtility>Zırhı</style> 20 azaltır. <style=\"cIsUtility>Hareket hızını</style> %50 azaltır."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Geçersiz Kılınmış",
+   "description": "<style=\"cIsUtility>Hareketi</style> devre dışı bırakır."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Geçersiz Kılma Birikimi",
+   "description": "3 yığına ulaşınca tüm yığınları sıfırlar ve Geçersiz Kılınmış zayıflatmasını uygular."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Aşırı Isınma",
+   "description": "Büyük Ebeveyn'in güneş saldırısından gelen yanık hasarının süresini artırır."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Katran",
+   "description": "<style=\"cIsUtility>Hareket hızını</style> %50 azaltır."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Boşluk Sisi",
+   "description": "Saniyede birkaç kez az miktarda <style=\"cIsDamage>hasar</style> verir, <style=\"cIsHealth>hasar her vuruşta artar</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Boşluk Sisi",
+   "description": "Saniyede birkaç kez orta miktarda <style=\"cIsDamage>hasar</style> verir, <style=\"cIsHealth>hasar her vuruşta artar</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Boşluk Bozulması",
+   "description": "+100 zırh ve yeteneklerin <style=\"cIsVoid>Bozulmuş.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opal Zırh",
+   "description": "<style=\"cShrine>+100 zırh</style> kazan. Vurulunca kaybolur."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Zıpkın Öldürmesi",
+   "description": "<style=\"cIsUtility>+%25 hareket hızı</style> kazan."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Ninja Yıldızı",
+   "description": "Bir sonraki birincil saldırın yüksek hasarlı bir Ninja Yıldızı fırlatır."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Akrep Zırh Azaltması",
+   "description": "Aşamanın geri kalanı boyunca veya öldürülene kadar yığın başına <style=\"cIsUtility>zırhı</style> 2 azaltır."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Zayıflatma Bağışıklığı",
+   "description": "Bir sonraki zayıflatmayı <style=\"cIsUtility>engeller</style> ve %10 Bariyer ekler."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Zayıflatma Bağışıklığı Bekleme Süresi",
+   "description": "Ben'in Yağmurluğu bekleme süresinde."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Çöküş",
+   "description": "İlk yığın uygulandıktan 3 saniye sonra yığın başına %400 <style=\"cIsDamage>hasar</style> verir ve tüm yığınları kaldırır."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Ağlayan Mantar Yenilenmesi",
+   "description": "Koşarken <style=\"cIsHealing>iyileşir</style>."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Daha Güvenli Ortamlar Hazır",
+   "description": "Bir sonraki hasar kaynağını geçersiz kılar, ardından bekleme süresine girer."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Daha Güvenli Ortamlar Bekleme Süresi",
+   "description": "Hasar geçersiz kılma bekleme süresinde."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Tekillik Kayışı Hazır",
+   "description": "Tekillik Kayışı etkinleştirilebilir."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Tekillik Kayışı Bekleme Süresi",
+   "description": "Tekillik Kayışı bekleme süresinde."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Düzelen",
+   "description": "Yakındaki düzelen olmayan müttefikleri <style=\"cIsHealing>iyileştirir</style>. Ölünce bir <style=\"cIsHealing>iyileştirici çekirdek</style> bırakır; çekirdek patlayarak yakındaki tüm müttefikleri iyileştirir."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Boşluğa Dokunan",
+   "description": "Vuruşta <style=\"cIsDamage>çöker</style> ve her 15 saniyede bir <style=\"cIsUtility>tek vuruşu engeller</style>."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Boşluksu Sisi",
+   "description": "Saniyede birkaç kez az miktarda <style=\"cIsDamage>hasar</style> verir, <style=\"cIsHealth>hasar her vuruşta artar</style>. Boşluksu'ya dönene kadar."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Dinginlik",
+   "description": "Arayıcı'nın yeteneklerini çeşitli şekillerde geliştirir."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Kurtarıcı Özellik",
+   "description": "İstatistiklerini %7 artırır. Arayıcı, Meditasyon ile seni diriltebilir."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Tükenmiş Özellik",
+   "description": "Arayıcı tarafından diriltildin ve bir sonraki aşamaya kadar tekrar diriltilemezsin."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Evet, ŞEF!",
+   "description": "ŞEF'in bir sonraki saldırısı geliştirilecek."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Yağlı",
+   "description": "+%300 yanık hasarı alırsın."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Donmuş",
+   "description": "Seni artan miktarlarda yavaşlatır. 6 yığına ulaşınca ya da yağlıysan dondurur."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Pişirme",
+   "description": "2 Pişirme güçlendirmesi olan düşmanlar Yemek bırakır. Yemek, her farklı Pişirme güçlendirmesi için 2 can + maksimum canın %4'ü kadar iyileştirir."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Pişirme",
+   "description": "2 Pişirme güçlendirmesi olan düşmanlar Yemek bırakır. Yemek, her farklı Pişirme güçlendirmesi için 2 can + maksimum canın %4'ü kadar iyileştirir."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Pişirme",
+   "description": "2 Pişirme güçlendirmesi olan düşmanlar Yemek bırakır. Yemek, her farklı Pişirme güçlendirmesi için 2 can + maksimum canın %4'ü kadar iyileştirir."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Pişirme",
+   "description": "2 Pişirme güçlendirmesi olan düşmanlar Yemek bırakır. Yemek, her farklı Pişirme güçlendirmesi için 2 can + maksimum canın %4'ü kadar iyileştirir."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Pişirme",
+   "description": "2 Pişirme güçlendirmesi olan düşmanlar Yemek bırakır. Yemek, her farklı Pişirme güçlendirmesi için 2 can + maksimum canın %4'ü kadar iyileştirir."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Enerji Yüklü Çekirdek",
+   "description": "Ay Müdahalesi'nin istatistik değişiklikleri üç kat daha etkili olur."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Ay Yıkımı",
+   "description": "Güçlendirme başına alınan hasarı %10 artırır. İyileşmeyi %20 azaltır."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Yetenekler Devre Dışı",
+   "description": "Yeteneklerin ve ekipmanın devre dışı."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Ekstra Can",
+   "description": "Bu aşamada ölürsen dirilirsin."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Ruh Bedeli",
+   "description": "Canı %10 azaltır."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Destek Feneri",
+   "description": "Yakında bir müttefik olduğu için saldırı hızı artışı kazan."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Bükülen Yankı",
+   "description": "Bükülen Yankı hasarı bölmeye hazır."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Hasar Yankısı",
+   "description": "Yankılı hasar örnekleri bölünür."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Kaypak Boynuzlar",
+   "description": "12sn boyunca hızı geçici olarak %12 artırır. Tekrar uygulandığında yığın süresini yeniler."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Kronik Genişleme",
+   "description": "Hasarını artırır."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Gedik Açıcı Yüzgeç Hazır",
+   "description": "Gedik Açıcı Yüzgeç hazır."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Gedik Açıcı Yüzgeç Bekleme Süresi",
+   "description": "Gedik Açıcı Yüzgeç 15sn bekleme süresinde."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Tespih XP'si",
+   "description": "Bir Tespih çıkarıldığında 0,2 (+Tespih başına 0,05) seviyenin istatistiklerini verecek depolanmış deneyim."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Parlak Şarj",
+   "description": "Bir sonraki birincil saldırın için depolanmış yıldırım. Yalnızca 3 veya daha fazla yığında kullanılabilir."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Boyutsal Aura",
+   "description": "Dengesiz Verici bir boyutsal Aura etkinleştirdi. Ona dokunup ölen düşmanlar süreyi 1sn artırır."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Büyüme Nektarı",
+   "description": "Tüm istatistikleri %4 artırır."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Savaş Tahvilleri Füzesi",
+   "description": "Bir sonraki patron veya Leşçi karşılaşması için depolanmış, maksimum canın %2,5'i kadar hasar veren füzeler."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Bedava Satın Alma",
+   "description": "Bir sonraki satın alman bedava."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Yaldızlı",
+   "description": "Her 10-15sn'de bir Yaldızlı Diken fırlatır. Hasar vermek fazladan Altın üretme şansı taşır."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Sapmış",
+   "description": "Yakındaki müttefiklere 300 zırh verir. Yakındaki müttefikler 10 kez yaralandıktan sonra bir Sapmış Diken salar. Bu yeteneğin bekleme süresi 10sn'dir."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Sapmış Zırh",
+   "description": "300 zırh kazan."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Uyarıcı Enjeksiyon",
+   "description": "<style=cIsDamage>Saldırı hızını</style> ve <style=cIsDamage>hareket hızını</style> <style=cIsDamage>%25</style> artırır."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Böcek",
+   "description": "Nano Böcek"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Kolektif",
+   "description": "Seni dış saldırılardan koruyan 30m'lik bir kubbe oluşturur. İçindeki tüm müttefikler %25 bekleme süresi azaltması kazanır."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Kolektifin Parçası",
+   "description": "%25 bekleme süresi azaltması kazan."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Eşyalar Devre Dışı",
+   "description": "Tüm eşyaların geçici olarak devre dışı."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Yağlanmış",
+   "description": "Tutuşmak veya ateş benzeri saldırılarla vurulmak patlamana neden olur."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Hapishane Matrisi",
+   "description": "Temel zırhı %50 artırır."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Nöbetçi Anahtarı",
+   "description": "Hareket hızını %15 artırır."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Sıradan Çöpten Hazineye",
+   "description": "Hareket hızını %6 artırır."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Nadir Çöpten Hazineye",
+   "description": "Temel can yenilenmesini saniyede 3 can artırır."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Efsanevi Çöpten Hazineye",
+   "description": "Saldırı hızını %30 artırır."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Patron Çöpten Hazineye",
+   "description": "Yetenek bekleme sürelerini %15 azaltır."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Faraday Şarjı",
+   "description": "Hareket hızını %1,6 ve zıplama yüksekliğini %2 artırır."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Toplayıcının Zorunluluğu",
+   "description": "Tüm istatistikleri %3 artırır."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Ağdaki Acı",
+   "description": "Acın bir ağa bağlı."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Ağdaki Acı Kapasitesi",
+   "description": "Acı ağın maksimum kapasitede."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Ağdaki Acı Dolu",
+   "description": "Acı ağın maksimum kapasitede."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "İletken Enerjili",
+   "description": "Saldırı ve hareket hızını %30 artırır. Tüm elektrik saldırıları kritik hasar verir."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Soğutulmuş",
+   "description": "Tüm aşırı ısınma ve yanık etkilerini anında kaldırır."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "En İyi Yemek",
+   "description": "En İyi Yemek başına +2 Şans."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Yürüyüşçü Ayakkabıları",
+   "description": "+%1 kritik şansı ve hasar."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Savuşturma",
+   "description": "Gelen hasarı bir kez engeller ve bir nimete dönüştürür."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Deus Ex Machina Nimeti",
+   "description": "Bir sonraki saldırın, şansa bağlı tüm vuruş ve öldürme efektlerini tetikler."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "%10 Yavaşlatma",
+   "description": "Hareket hızını %10 azaltır."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Acil Durum Novası Yenilenmesi",
+   "description": "<style=\"cIsHealing>Maksimum canının</style> %2,5'ine eşit <style=\"cIsHealing>can yenilenmesi</style> kazan."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Netronyum Ağırlığı",
+   "description": "Netronyum Ağırlığı tüm istatistiklerini azaltıyor."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Hapsedilmiş",
+   "description": "Hareketsiz."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Bataklık Yavaşlatması",
+   "description": "Bu yüzeyde dururken hareket hızını -%50 azaltır."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Karanlık",
+   "description": "60m yarıçapta öldürülen müttefikler, +45 hareket hızı ve %70 yetenek bekleme süresi azaltmasıyla ölümsüz hayaletler olarak dirilir. Hayaletler 15 saniye sürer. En fazla 3 hayalet."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Fısıldayan Parça Sayacı",
+   "description": "5'e ulaştığında Fısıldayan Parça'dan yörüngede dönen bir ruh kazan."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Rüya Potası Hazır",
+   "description": "Rüya Potası, bir eşyanın bekleme süresine girmesini engelleyebilir."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Rüya Potası Bekleme Süresi",
+   "description": "Rüya Potası şarj oluyor."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Karadaki Gemi Zıplaması",
+   "description": "Fazladan bir zıplama. Kullandıktan sonra yere inene kadar pasif olarak zırhı 5 artırır."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Ruh Damgası Birikimi",
+   "description": "10 yığına ulaşınca Ruh Damgası alırsın."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Ruh Damgası",
+   "description": "Aynı takımın üyeleri sana hasar verebilir ve seni hedef alır."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Cehennem İşareti Bekleme Süresi",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Açgözlülük Totemi Bekleme Süresi",
+   "description": "Açgözlülük Totemi bekleme süresinde."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Açgözlülük Totemi Hazır",
+   "description": "Açgözlülük Totemi kullanılabilir."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Hareketsiz."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Ritüel Kaskı Bekleme Süresi",
+   "description": "Ritüel Kaskı koşarak yeniden şarj edilmelidir."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Ritüel Kaskı Hazır",
+   "description": "Ritüel Kaskı kullanılabilir."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Ritüel Kaskı Hızı",
+   "description": "Hareket hızını +%5 artırır."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "İntikamcı Ruh",
+   "description": "Saldırı hızını +%40 artırır ve yetenek bekleme sürelerini %20 azaltır."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Sabır Büyüsü",
+   "description": "Hasar alır. Hasar miktarı her 10 saniyede bir artar."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Sıçrama Büyüsü",
+   "description": "Zıplama yüksekliğini %0,5 azaltır."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Netlik",
+   "description": "Yetenek ve ekipman bekleme sürelerini %75 azaltır."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Fedakârlık",
+   "description": "Hasar alır."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Toplanma Noktası",
+   "description": "Öldürünce maksimum canının %10'una eşit bariyer kazan."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Kışkırtılmış",
+   "description": "Zırhı 10 azaltır. Yapay zekâ kontrolündeki karakterler daha saldırgan hareket eder."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "N'kuhana'nın Lütfu",
+   "description": "Saldırı hızını %1 artırır."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "N'kuhana'nın İyiliği",
+   "description": "Saldırı hızını %1 artırır."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Perili",
+   "description": "Saniyede %50 hasar alır ve ölünce takip eden bir hayalet salar."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Vaşak Zehri",
+   "description": "Saniyede %45 hasar alır."
+  }
+ }
+}

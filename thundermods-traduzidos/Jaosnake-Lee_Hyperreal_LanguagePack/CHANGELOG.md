@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Fixed texts that did not match the original mod (descriptions, titles and missing lines).
+- Fixed old translation errors found in a full pass: wrong or incomplete descriptions, achievement names left in English and typos.
+- Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.
+
 ## 1.0.4
 
 - Added comprehensive coverage for all 15 languages, including Esperanto and Latin via P.E.L.E.

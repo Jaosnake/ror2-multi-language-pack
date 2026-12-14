@@ -19,7 +19,7 @@
     "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "Телепортуйтеся до вибраного або найближчого <style=cIsUtility>повітряного</style> ворога та швидко атакуйте, завдаючи <style=cIsDamage>2x250% + 800% шкоди</style>. Отримайте бонусне <style=cIsDamage>пробиття броні</style> на 6 секунд.",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "Перший Подих",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Телепортуйтеся до вибраного або найближчого <style=cIsUtility>повітряного</style> ворога та швидко атакуйте, завдаючи <style=cIsDamage>2x250% + 800% шкоди</style>. Отримайте бонусне <style=cIsDamage>пробиття броні</style> на 6 секунд.\n<color=#d299ff>СКІПЕТР: <style=cIsUtility>Скиньте перезарядку вторинної навички</style>. Вороги, вражені <color=#FFBF66>Перший Подих</color>, можуть бути знову ціллю для <color=#FFBF66>Розмашистий Клинок</color>.</color>",
-    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Mastery",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Майстерність",
     "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Wanderer, пройдіть гру або зітріть себе на Monsoon."
   }
 }

@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "閃光弾",
     "BOMBER_SPEC_USE": "閃光弾",
     "BOMBER_SPEC_DESCRIPTION": "目標エリアに向けて大型閃光弾を発射する。着弾から2秒後に爆発し、<style=cIsDamage>800%のダメージ</style> を与えて周囲の敵を <style=cIsDamage>3秒間</style> <style=cIsDamage>スタン</style> させる。",
-    "BOMBER_AA_EQUIP_NAME": "スーパー粘着爆弾",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "目標地点に向けて時限爆弾を発射する。",
     "BOMBER_AA_EQUIP_DESCRIPTION": "目標地点に向けて時限爆弾を発射する。基本ダメージ600%、半径15を持つ。設置中、1秒ごとにダメージが100%、半径が1増加する。再発動で起爆する。起爆は90秒経過後にのみ可能。",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "解体屋",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "1回のランで粘着爆弾を20個拾う。",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "ボンバー：マスタリー",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "ボンバーとして、モンスーン難易度でゲームをクリアするか自身を消滅させる。"
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "ボンバーとして、Monsoon難易度でゲームをクリアするか自身を消滅させる。"
   }
 }

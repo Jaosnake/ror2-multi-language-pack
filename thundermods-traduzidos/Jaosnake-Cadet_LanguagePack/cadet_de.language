@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Agil</style>. Feuere eine schwere Salve aus Projektilen ab und verursache <style=cIsDamage>32x150% Schaden</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Echo-Drohnen",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Erzeuge <style=cIsDamage>zwei Drohnen</style>, die nahe Gegner anvisieren und <style=cIsDamage>2x370% Schaden</style> verursachen.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Meisterschaft",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Schließe das Spiel als Cadet ab oder lösche dich auf Monsoon aus."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Meisterschaft",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Schließe das Spiel als Cadet ab oder lösche dich auf Monsoon aus."
   }
 }

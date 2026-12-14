@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Світлошумова",
     "BOMBER_SPEC_USE": "Світлошумова",
     "BOMBER_SPEC_DESCRIPTION": "Цільтеся в область, щоб запустити величезну світлошумову бомбу, яка детонує через 2 секунди, завдаючи <style=cIsDamage>800% шкоди</style> та <style=cIsDamage>оглушаючи</style> найближчих ворогів на <style=cIsDamage>3 секунди</style>.",
-    "BOMBER_AA_EQUIP_NAME": "НОВ_АА",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Цільтеся в локацію, щоб запустити бомбу з таймером.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Запускає бомбу з таймером. Вона має базову шкоду 600% і радіус 15 метрів. Збільшує шкоду на 100% і радіус на 1 метр за кожну секунду активної бомби. Активуйте знову, щоб вона здетонувала. Активація можлива лише через 90 секунд.",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "Руйнівник",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "Підберіть 20 липких бомб за один забіг.",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "Бомбер: майстерність",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Граючи за Бомбера, пройдіть гру або знищіть себе на складності «Мусон»."
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Граючи за Бомбера, пройдіть гру або знищіть себе на складності Monsoon."
   }
 }

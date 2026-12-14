@@ -1,0 +1,694 @@
+{
+ "language": "pt-PT",
+ "panel": {
+  "Stats": "Estatísticas",
+  "Damage": "Dano",
+  "Attack Speed": "Vel. de ataque",
+  "Crit Chance": "Prob. crítico",
+  "Crit Stats": "Crítico",
+  "Bleed Chance": "Prob. sangr.",
+  "Regen": "Regen.",
+  "Armor": "Armadura",
+  "Speed": "Velocidade",
+  "Jumps": "Saltos",
+  "Kills": "Abates",
+  "Total Kills": "Abates totais",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Tempo do combo",
+  "Max Combo": "Combo máx.",
+  "Mountain Shrines": "Santuários da Montanha",
+  "Portals": "Portais",
+  "Portal": "Portal",
+  "Luck": "Sorte",
+  "Max Hp": "Vida máx.",
+  "Ehp": "Vida efet.",
+  "Ping": "Ping",
+  "Gold": "Dourado",
+  "Shop": "Loja",
+  "Celestial": "Celestial",
+  "Void": "Vazio",
+  "Curse": "Maldição"
+ },
+ "portals": {
+  "Bazaar": "Bazar",
+  "Gold": "Dourado",
+  "Node": "Nó",
+  "Encrypted": "Encriptado",
+  "Storm": "Tempestade",
+  "Void": "Vazio",
+  "Celestial": "Celestial",
+  "Artifact": "Artefacto",
+  "None": "Nenhum"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Ardente",
+   "description": "Deixa um rastro de fogo que fere os inimigos e aplica uma <style=\"cIsDamage>queimadura</style> de 50% do dano total ao acertar."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Sobrecarregado",
+   "description": "Os ataques deixam orbes sobrecarregados que, após um breve atraso, explodem e causam 50% do dano TOTAL num raio de 3m. 50% da <style=\"cIsHealing>vida</style> é substituída por <style=\"cIsUtility>escudo</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Glacial",
+   "description": "Deixa uma explosão de gelo ao morrer e aplica <style=\"cIsUtility>lentidão</style> de 80% ao acertar."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "de Malaquita",
+   "description": "Dispara espinhos de vez em quando e aplica <style=\"cIsHealth>bloqueio de cura por 8s</style> ao acertar."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Celestino",
+   "description": "Torna aliados próximos <style=\"cIsUtility>invisíveis</style> e aplica <style=\"cIsUtility>lentidão</style> de 80% ao acertar."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Aperfeiçoado",
+   "description": "<style=\"cIsUtility>Debilita</style> ao acertar. De vez em quando dispara 4 projéteis explosivos contra os inimigos. Ganha 30% de <style=\"cIsUtility>velocidade de movimento</style> e 25% de <style=\"cIsHealth>vida máxima</style>. Toda a vida é substituída por <style=\"cIsUtility>escudos</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Envenenamento de Malaquita",
+   "description": "Desativa toda a cura, inclusive a regeneração de vida."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Camuflagem Celestina",
+   "description": "Estás <style=\"cIsUtility>invisível</style> graças a um aliado Celestino."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Crânio do Bandido",
+   "description": "Desperado ganha <style=\"cIsDamage>10% de dano</style> por acumulação."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Reforço de Armadura Forte",
+   "description": "Ganha <style=\"cIsUtility>+200 de armadura.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Reforço de Armadura Pequeno",
+   "description": "Ganha <style=\"cIsUtility>+100 de armadura</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerativo",
+   "description": "Ganha <style=\"cIsHealing>regeneração de vida</style> equivalente a 5% da tua <style=\"cIsHealing>vida máxima</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Fraqueza",
+   "description": "Reduz a <style=\"cIsUtility>armadura</style> em 30% e reduz a <style=\"cIsUtility>velocidade de movimento e o dano</style> em 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Enredado",
+   "description": "Desativa o <style=\"cIsUtility>movimento.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Frutífero",
+   "description": "Gera de 2 a 8 frutas <style=\"cIsHealing>curativas</style> ao morrer."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Exposto",
+   "description": "Receberá <style=\"cIsDamage>350% de dano</style> no próximo ataque."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Cura do Kit Médico",
+   "description": "Recupera <style=\"cIsHealing>vida</style> após um atraso de 2 segundos."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Estandarte de Guerra",
+   "description": "Ganha <style=\"cIsUtility>+30% de velocidade de ataque</style> e de <style=\"cIsUtility>movimento</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Anéis Elementais Prontos",
+   "description": "Os anéis elementais podem ser ativados."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Recarga dos Anéis Elementais",
+   "description": "Os Anéis Elementais estão em recarga."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Reforço do Chicote",
+   "description": "Ganha <style=\"cIsUtility>+30% de velocidade de movimento</style> por cada Chicote Vermelho."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Velocidade de Ataque ao Acertar Crítico",
+   "description": "Ganha <style=\"cIsUtility>+12% de velocidade de ataque</style> por acumulação."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Camuflagem",
+   "description": "<style=\"cIsUtility>Desaparece</style>. Os inimigos não podem apontar a aliados invisíveis."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Velocidade da Camuflagem",
+   "description": "Ganha <style=\"cIsUtility>+40% de velocidade de movimento</style> enquanto estiveres invisível."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Energizado",
+   "description": "Ganha <style=\"cIsUtility>+70% de velocidade de ataque</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Marca da Morte",
+   "description": "Aumenta em 50% o <style=\"cIsDamage>dano recebido</style> de <style=\"cIsHealth>todas as fontes</style> por 7 (+7 por acumulação) segundos."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Sem Recargas",
+   "description": "O tempo de recarga das habilidades é reduzido para 0,5s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Carga de Abates do Disco de Ressonância",
+   "description": "Ganha uma acumulação por abate, que dura 7 segundos. Com 4 acumulações, o Disco de Ressonância dispara e todas as acumulações são repostas a zero."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Campo de Tesla",
+   "description": "Eletrocuta inimigos próximos, causando <style=\"cIsDamage>200% de dano</style> a cada 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Pulverizado",
+   "description": "Reduz a <style=\"cIsUtility>armadura</style> em 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Acumulação de Pulverização",
+   "description": "Ao atingir 5 acumulações, repõe a zero todas as acumulações e aplica o debuff Pulverizado."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Ráquis Mercurial",
+   "description": "Ganha <style=\"cIsDamage>+50% de dano</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Raiz Lunar",
+   "description": "Desativa o <style=\"cIsUtility>movimento</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Ruína",
+   "description": "Consome as acumulações de Ruína para causar 300% de <style=\"cIsDamage>dano</style> mais 120% de <style=\"cIsDamage>dano</style> por acumulação de Ruína."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Reforço de Armadura do Elefante",
+   "description": "Ganha <style=\"cShrine>+500 de armadura</style>, a anular a maioria dos ataques."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Crítico Total",
+   "description": "Ganha <style=\"cIsDamage>100% de probabilidade de acerto crítico</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Roubo de Vida",
+   "description": "<style=\"cIsHealing>Cura</style> 20% do <style=\"cIsDamage>dano</style> causado."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Grito de Guerra da Equipa",
+   "description": "Ganha <style=\"cIsUtility>+50% de velocidade de movimento</style> e <style=\"cIsUtility>+100% de velocidade de ataque</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Grito de Guerra",
+   "description": "Ganha <style=\"cIsUtility>+50% de velocidade de movimento</style> e <style=\"cIsUtility>+100% de velocidade de ataque</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Tónico de Espinela",
+   "description": "Ganha os seguintes reforços:\n<style=\"cIsHealing>+150% de vida máxima</style>\n<style=\"cIsHealing>+400% de regeneração de vida</style>\n<style=\"cIsUtility>+170% de velocidade de ataque</style>\n<style=\"cIsUtility>+130% de velocidade de movimento</style>\n<style=\"cIsUtility>+20 de armadura</style>\n<style=\"cIsDamage>+200% de dano base</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Imune",
+   "description": "Fica imune a todos os ataques."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Invencibilidade Oculta",
+   "description": "Fica imune a todos os ataques."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Maldição Permanente",
+   "description": "Vida máxima reduzida."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Sangramento",
+   "description": "Causa <style=\"cIsDamage>240% de dano</style> ao longo do tempo. Renova a duração quando aplicado novamente."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Hemorragia",
+   "description": "<style=\"cIsDamage>2000% de dano base</style> em 15s. Renova a duração quando aplicado novamente."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Envenenado",
+   "description": "Causa 1% da <style=\"cIsDamage>vida máxima</style> da vítima por segundo."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Praga",
+   "description": "Causa <style=\"cIsDamage>20% do atributo de dano base</style> por tique."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Incendiado",
+   "description": "Aplica uma percentagem de <style=\"cIsDamage>dano</style> ao longo do tempo e <style=\"cIsHealth>desativa a regeneração de vida.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Queimadura Intensa",
+   "description": "Uma queimadura com pelo menos 4x a eficácia de uma Ignição comum. A regeneração de vida é desativada."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Lentidão de 30%",
+   "description": "Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Lentidão de 50%",
+   "description": "Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Lentidão de 60%",
+   "description": "Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Lentidão de 80%",
+   "description": "Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Suco de Besouro",
+   "description": "Reduz em 5% a <style=\"cIsDamage>velocidade de movimento</style>, o <style=\"cIsHealing>dano do personagem</style> e a <style=\"cIsDamage>velocidade de ataque</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Debilitado",
+   "description": "Reduz a <style=\"cIsUtility>armadura</style> em 20. Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Anulado",
+   "description": "Desativa o <style=\"cIsUtility>movimento</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Acumulação de Anulação",
+   "description": "Ao atingir 3 acumulações, repõe a zero todas as acumulações e aplica o debuff Anulado."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Superaquecimento",
+   "description": "Aumenta a duração do dano de queimadura do ataque solar do Avô."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Piche",
+   "description": "Reduz a <style=\"cIsUtility>velocidade de movimento</style> em 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Névoa do Vazio",
+   "description": "Causa uma pequena quantidade de <style=\"cIsDamage>dano</style> várias vezes por segundo, <style=\"cIsHealth>a aumentar a cada tique</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Névoa do Vazio",
+   "description": "Causa uma quantidade média de <style=\"cIsDamage>dano</style> várias vezes por segundo, <style=\"cIsHealth>a aumentar a cada tique</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Corrupção do Vazio",
+   "description": "+100 de armadura e as tuas habilidades ficam <style=\"cIsVoid>Corrompidas.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Armadura de Opala",
+   "description": "Ganha <style=\"cShrine>+100 de armadura</style>. Removida ao ser atingido."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Abate com Arpão",
+   "description": "Ganha <style=\"cIsUtility>+25% de velocidade de movimento</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Teu próximo ataque primário lança um Shuriken de alto dano."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Redução de Armadura do Escorpião",
+   "description": "Reduz a <style=\"cIsUtility>armadura</style> em 2 por acumulação pelo resto da fase ou até ser derrotado."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Imunidade a Debuffs",
+   "description": "<style=\"cIsUtility>Impedirá</style> o próximo debuff e adicionará 10% de Barreira."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Recarga da Imunidade a Debuffs",
+   "description": "O Impermeável do Ben está em recarga."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Colapso",
+   "description": "3 segundos após a aplicação do primeiro acumulação, causa 400% de <style=\"cIsDamage>dano</style> por acumulação e remove todos os acumulações."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regeneração do Fungo Chorão",
+   "description": "<style=\"cIsHealing>Cura</style> ao correr."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Espaços Mais Seguros Pronto",
+   "description": "Anula a próxima fonte de dano e depois entra em recarga."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Recarga dos Espaços Mais Seguros",
+   "description": "A anulação de dano está em recarga."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Anel da Singularidade Pronto",
+   "description": "O Anel da Singularidade pode ser ativado."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Recarga do Anel da Singularidade",
+   "description": "O Anel da Singularidade está em recarga."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Restaurador",
+   "description": "<style=\"cIsHealing>Cura</style> aliados próximos que não sejam Restauradors. Gera um <style=\"cIsHealing>núcleo de cura</style> ao morrer, que detona e cura todos os aliados próximos."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Tocado pelo Vazio",
+   "description": "<style=\"cIsDamage>Colapsa</style> ao acertar e <style=\"cIsUtility>bloqueia um golpe</style> a cada 15 segundos."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Névoa do Voidling",
+   "description": "Causa uma pequena quantidade de <style=\"cIsDamage>dano</style> várias vezes por segundo, <style=\"cIsHealth>a aumentar a cada tique</style>. Até regressares ao Voidling."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Tranquilidade",
+   "description": "Melhora as habilidades do Seeker de várias formas."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Saving Grace",
+   "description": "Aumenta os teus atributos em 7%. O Seeker pode reviver-te com Meditar."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Saving Grace Consumido",
+   "description": "Foste revivido pelo Seeker, que não o poderá fazer de novo até à próxima fase."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Sim, CHEF!",
+   "description": "O próximo ataque do CHEF será aprimorado."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Oleoso",
+   "description": "Recebes +300% de dano de queimadura."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Gelo",
+   "description": "Reduz a tua velocidade de forma acumulativa. Congela ao atingir 6 acumulações ou se estiveres com Óleo."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Cozinhar",
+   "description": "Inimigos com 2 buffs de Cozinhar soltam Comida. A Comida cura 2 de vida + 4% da vida máxima por cada buff de Cozinhar diferente."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Cozinhar",
+   "description": "Inimigos com 2 buffs de Cozinhar soltam Comida. A Comida cura 2 de vida + 4% da vida máxima por cada buff de Cozinhar diferente."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Cozinhar",
+   "description": "Inimigos com 2 buffs de Cozinhar soltam Comida. A Comida cura 2 de vida + 4% da vida máxima por cada buff de Cozinhar diferente."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Cozinhar",
+   "description": "Inimigos com 2 buffs de Cozinhar soltam Comida. A Comida cura 2 de vida + 4% da vida máxima por cada buff de Cozinhar diferente."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Cozinhar",
+   "description": "Inimigos com 2 buffs de Cozinhar soltam Comida. A Comida cura 2 de vida + 4% da vida máxima por cada buff de Cozinhar diferente."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Núcleo Energizado",
+   "description": "As alterações de atributos da Adulteração Lunar serão três vezes mais eficazes."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Ruína Lunar",
+   "description": "Aumenta em 10% o dano recebido por buff. Reduz a cura em 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Habilidades Desativadas",
+   "description": "Tuas habilidades e equipamento estão desativados."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Vida Extra",
+   "description": "Revives se morreres nesta fase."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Custo de Alma",
+   "description": "Reduz a vida em 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Lanterna Revigorante",
+   "description": "Ganha um bónus de velocidade de ataque porque há um aliado por perto."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Eco Distorcido",
+   "description": "O Eco Distorcido está pronto para dividir o dano."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Eco de Dano",
+   "description": "Instâncias de dano com Eco são divididas."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Hastes Esquivas",
+   "description": "Aumenta temporariamente a velocidade em 12% por 12s. Renova a duração da acumulação quando aplicado novamente."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Expansão Crónica",
+   "description": "Aumenta o teu dano."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Barbatana Rompedora Pronta",
+   "description": "A Barbatana Rompedora está pronta."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Recarga da Barbatana Rompedora",
+   "description": "A Barbatana Rompedora está em recarga por 15s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "XP do Contas de Oração",
+   "description": "Experiência armazenada que concederá os atributos de 0,2 (+0,05 por Contas de Oração) níveis ao remover um Contas de Oração."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Carga Luminosa",
+   "description": "Raio armazenado para o teu próximo ataque primário. Só pode ser usado com 3 acumulações ou mais."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Aura Dimensional",
+   "description": "O Transmissor Instável ativou uma Aura dimensional. Inimigos que lhe tocarem e morrerem aumentam a duração em 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Néctar de Crescimento",
+   "description": "Aumenta todos os atributos em 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Míssil dos Obrigações de Guerra",
+   "description": "Mísseis armazenados que causam 2,5% de dano da vida máxima, para o próximo encontro com chefe ou Scavenger."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Compra Grátis",
+   "description": "A tua próxima compra é gratuita."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Dourado",
+   "description": "Dispara um Espinho Dourado a cada 10-15s. Causar dano tem probabilidade de gerar Ouro extra."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Retorcido",
+   "description": "Concede 300 de armadura aos aliados próximos. Liberta um Espinho Retorcido depois de os aliados próximos serem feridos 10 vezes. Esta habilidade tem 10s de recarga."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Armadura Retorcida",
+   "description": "Ganha 300 de armadura."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Injeção Estimulante",
+   "description": "Aumenta a <style=cIsDamage>velocidade de ataque</style> e a <style=cIsDamage>velocidade de movimento</style> em <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Inseto",
+   "description": "Nano Inseto"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Coletivo",
+   "description": "Cria uma cúpula de 30m que te protege de ataques externos. Todos os aliados dentro dela ganham 25% de redução de recarga."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Parte do Coletivo",
+   "description": "Ganha 25% de redução de recarga."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Itens Desativados",
+   "description": "Todos os teus itens estão temporariamente desativados."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Engraxado",
+   "description": "Ser incendiado ou atingido por ataques de fogo faz-te explodir."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Matriz-Prisão",
+   "description": "Aumenta a armadura base em 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Chave Sentinela",
+   "description": "Aumenta a velocidade de movimento em 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Do Lixo ao Tesouro Comum",
+   "description": "Aumenta a velocidade de movimento em 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Do Lixo ao Tesouro Incomum",
+   "description": "Aumenta a regeneração de vida base em 3 de vida/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Do Lixo ao Tesouro Lendário",
+   "description": "Aumenta a velocidade de ataque em 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Do Lixo ao Tesouro de Chefe",
+   "description": "Reduz o tempo de recarga das habilidades em 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Carga de Faraday",
+   "description": "Aumenta a velocidade de movimento em 1,6% e a altura do salto em 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Compulsão do Colecionador",
+   "description": "Aumenta todos os atributos em 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Sofrimento em Rede",
+   "description": "Teu sofrimento está em rede."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Capacidade do Sofrimento em Rede",
+   "description": "Tua rede de sofrimento está na capacidade máxima."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Sofrimento em Rede Cheio",
+   "description": "Tua rede de sofrimento está na capacidade máxima."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Condutor Energizado",
+   "description": "Aumenta a velocidade de ataque e de movimento em 30%. Todos os ataques elétricos causam dano crítico."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Arrefecido",
+   "description": "Remove instantaneamente todos os efeitos de superaquecimento e queimadura."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Refeição Suprema",
+   "description": "+2 de Sorte por Refeição Suprema."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Botas de Caminhante",
+   "description": "+1% de probabilidade de crítico e de dano."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Aparando",
+   "description": "Bloqueia o dano recebido uma vez e o transforma em uma bênção."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Bênção do Deus Ex Machina",
+   "description": "O teu próximo ataque ativa todos os efeitos baseados em probabilidade ao acertar e ao abater."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Lentidão de 10%",
+   "description": "Reduz a velocidade de movimento em 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regeneração da Nova de Emergência",
+   "description": "Ganha <style=\"cIsHealing>regeneração de vida</style> equivalente a 2,5% da tua <style=\"cIsHealing>vida máxima</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Peso de Neutrónio",
+   "description": "O Peso de Neutrónio está a reduzir todos os teus atributos."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Preso",
+   "description": "Imobilizado."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Lentidão do Pântano",
+   "description": "Reduz a velocidade de movimento em -50% enquanto estiveres sobre esta superfície."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Estígio",
+   "description": "Aliados mortos num raio de 60m revivem como fantasmas invulneráveis com +45 de velocidade de movimento e 70% de redução de recarga das habilidades. Os fantasmas duram 15 segundos. Máximo de 3 fantasmas."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Contador do Fragmento Sussurrante",
+   "description": "Ao atingir 5, ganha um espírito orbitante do Fragmento Sussurrante."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Crisol dos Sonhos Pronto",
+   "description": "O Crisol dos Sonhos pode impedir que um item entre em recarga."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Recarga do Crisol dos Sonhos",
+   "description": "O Crisol dos Sonhos está a recarregar."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Salto do Vaso Terrestre",
+   "description": "Um salto extra. Aumenta a armadura em 5 passivamente até aterrar após usá-lo."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Acumulação de Marca de Alma",
+   "description": "Ao atingir 10 acumulações, recebes a Marca de Alma."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Marca de Alma",
+   "description": "Membros da mesma equipa podem causar-te dano e vão apontar para ti."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Recarga da Marca Infernal",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Recarga do Totem da Avareza",
+   "description": "O Totem da Avareza está em recarga."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem da Avareza Pronto",
+   "description": "O Totem da Avareza pode ser usado."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Imobilizado."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Recarga do Elmo Ritual",
+   "description": "O Elmo Ritual tem de ser recarregado a correr."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Elmo Ritual Pronto",
+   "description": "O Elmo Ritual pode ser usado."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Velocidade do Elmo Ritual",
+   "description": "Aumenta a velocidade de movimento em +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Espírito Vingativo",
+   "description": "Aumenta a velocidade de ataque em +40% e reduz o tempo de recarga das habilidades em 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Maldição da Paciência",
+   "description": "Recebe dano. O valor do dano aumenta a cada 10 segundos."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Maldição do Salto",
+   "description": "Reduz a altura do salto em 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Clareza",
+   "description": "Reduz o tempo de recarga das habilidades e do equipamento em 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Sacrifício",
+   "description": "Recebe dano."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Ponto de Reunião",
+   "description": "Ganha barreira equivalente a 10% da tua vida máxima ao abater."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Provocado",
+   "description": "Reduz a armadura em 10. Personagens controlados por IA passam a mover-se de forma mais agressiva."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Graça de N'kuhana",
+   "description": "Aumenta a velocidade de ataque em 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Favor de N'kuhana",
+   "description": "Aumenta a velocidade de ataque em 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Assombrado",
+   "description": "Recebe 50% de dano por segundo e liberta um espectro perseguidor ao morrer."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Veneno do Lince",
+   "description": "Recebe 45% de dano por segundo."
+  }
+ }
+}

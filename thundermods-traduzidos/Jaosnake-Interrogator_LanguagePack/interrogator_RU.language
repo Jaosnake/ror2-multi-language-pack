@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Приговор",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Вызовите на дуэль врага со статусом <color=#FFBF66>Виновен</color> на 10 секунд. Ваша основная атака больше не ранит вас и при попадании даёт заряд статуса <color=#FFBF66>Виновен</color>. Во время дуэли сторонний <style=cIsDamage>урон</style> по вам сводится на нет, но и <style=cIsDamage>урон</style>, наносимый вами другим врагам помимо цели, <style=cIsUtility>сводится на нет</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Кара",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Вызовите на дуэль врага со статусом <color=#FFBF66>Виновен</color> на 10 секунд. Ваша основная атака больше не ранит вас и при попадании даёт заряд статуса <color=#FFBF66>Виновен</color>. Во время дуэли сторонний <style=cIsDamage>урон</style> по вам сводится на нет, но и <style=cIsDamage>урон</style>, наносимый вами другим врагам помимо цели, <style=cIsUtility>сводится на нет</style>. Приговор может выбирать целью врагов без статуса Виновен, а наносимый вами урон больше не сводится на нет, а снижается на 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Мастерство",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Пройдите игру или уничтожьте себя на сложности Monsoon за Interrogator."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Вызовите на дуэль врага со статусом <color=#FFBF66>Виновен</color> на 10 секунд. Ваша основная атака больше не ранит вас и при попадании даёт заряд статуса <color=#FFBF66>Виновен</color>. Во время дуэли сторонний <style=cIsDamage>урон</style> по вам сводится на нет, но и <style=cIsDamage>урон</style>, наносимый вами другим врагам помимо цели, <style=cIsUtility>сводится на нет</style>.\n<color=#d299ff>СКИПЕТР: Приговор может выбирать целью врагов без статуса Виновен, а наносимый вами урон больше не сводится на нет, а снижается на 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Мастерство",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Пройдите игру или уничтожьте себя на сложности Monsoon за Interrogator."
   }
 }

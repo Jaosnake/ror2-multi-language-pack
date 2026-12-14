@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Она на моём ботинке, пока я не взорвусь.",
         "ITEM_SLOWRADIUS_NAME": "Пузырь разлома",
         "ITEM_SLOWRADIUS_PICKUP": "Уменьшает получаемое отбрасывание и замедляет ближайших врагов.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Враги в радиусе <style=cIsUtility>5 м</style> <style=cStack>(+5 м за шт.)</style> теряют <style=cIsUtility>50%</style> <style=cIsUtility>скорости атаки</style> и <style=cIsUtility>33%</style> <style=cIsUtility>скорости передвижения</style>. Уменьшает получаемое <style=cIsUtility>отбрасывание</style> на <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Враги в радиусе <style=cIsUtility>5 м</style> <style=cStack>(+5 м за шт.)</style> теряют <style=cIsUtility>50%</style> <style=cIsUtility>скорости атаки</style> и <style=cIsUtility>33%</style> <style=cIsUtility>скорости передвижения</style>. Уменьшает получаемое <style=cIsUtility>отбрасывание</style> на <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Стеклянный жнец (сломан)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Урожай собран. Стоило ли оно того опыта?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Израсходованный предмет, утративший всю свою силу."
     }
 }

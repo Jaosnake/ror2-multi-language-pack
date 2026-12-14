@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bomba Błyskowa",
     "BOMBER_SPEC_USE": "Bomba Błyskowa",
     "BOMBER_SPEC_DESCRIPTION": "Wyznacz obszar, aby wystrzelić potężną Bombę Błyskową, która detonuje 2 sekundy po uderzeniu, zadając <style=cIsDamage>800% obrażeń</style> i <style=cIsDamage>ogłuszając</style> pobliskich wrogów na <style=cIsDamage>3 sekundy</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Superbomba Przylepna",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Wyznacz miejsce, aby wystrzelić bombę czasową.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Wyznacz miejsce, aby wystrzelić bombę czasową. Ma bazowe obrażenia 600% i promień 15. Zwiększa obrażenia o 100% oraz promień o 1 za każdą sekundę aktywności bomby. Aktywuj ponownie, aby zdetonować. Można ją aktywować dopiero po 90s.",
     "BOMBER_AA_EQUIP_LORE": "aa",

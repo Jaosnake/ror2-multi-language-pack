@@ -1,0 +1,694 @@
+{
+ "language": "ko",
+ "panel": {
+  "Stats": "통계",
+  "Damage": "공격력",
+  "Attack Speed": "공격 속도",
+  "Crit Chance": "치명타 확률",
+  "Crit Stats": "치명타",
+  "Bleed Chance": "출혈 확률",
+  "Regen": "재생",
+  "Armor": "방어구",
+  "Speed": "속도",
+  "Jumps": "점프",
+  "Kills": "처치",
+  "Total Kills": "총 처치",
+  "DPS": "DPS",
+  "Combo": "콤보",
+  "Combo Timer": "콤보 시간",
+  "Max Combo": "최대 콤보",
+  "Mountain Shrines": "산의 성소",
+  "Portals": "포탈",
+  "Portal": "포탈",
+  "Luck": "행운",
+  "Max Hp": "최대 체력",
+  "Ehp": "유효 체력",
+  "Ping": "핑",
+  "Gold": "골드",
+  "Shop": "상점",
+  "Celestial": "천상",
+  "Void": "공허",
+  "Curse": "저주"
+ },
+ "portals": {
+  "Bazaar": "시장",
+  "Gold": "골드",
+  "Node": "노드",
+  "Encrypted": "암호화",
+  "Storm": "폭풍",
+  "Void": "공허",
+  "Celestial": "천상",
+  "Artifact": "유물",
+  "None": "없음"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "불타는",
+   "description": "적을 해치는 불꽃 흔적을 남기고, 적중 시 총 피해의 50%에 해당하는 <style=\"cIsDamage>화상</style>을 입힙니다."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "과전하",
+   "description": "공격이 과전하 구체를 남기며, 잠시 후 반경 3m 안에 총 피해의 50%로 폭발합니다. <style=\"cIsHealing>체력</style>의 50%가 <style=\"cIsUtility>보호막</style>으로 대체됩니다."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "빙하의",
+   "description": "죽을 때 얼음 폭발을 남기고, 적중 시 80%의 <style=\"cIsUtility>둔화</style>를 입힙니다."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "공작석",
+   "description": "가끔 가시를 발사하며, 적중 시 <style=\"cIsHealth>8초 동안 회복을 차단</style>합니다."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "천청석",
+   "description": "근처 아군을 <style=\"cIsUtility>투명</style>하게 만들고, 적중 시 80%의 <style=\"cIsUtility>둔화</style>를 입힙니다."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "완성된",
+   "description": "적중 시 <style=\"cIsUtility>무력화</style>합니다. 가끔 적에게 폭탄 투사체 4개를 발사합니다. <style=\"cIsUtility>이동 속도</style>가 30%, <style=\"cIsHealth>최대 체력</style>이 25% 증가합니다. 모든 체력이 <style=\"cIsUtility>보호막</style>으로 대체됩니다."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "공작석 중독",
+   "description": "체력 재생을 포함한 모든 회복을 비활성화합니다."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "천청석 은신",
+   "description": "천청석 아군 덕분에 <style=\"cIsUtility>은신</style> 상태입니다."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "도적의 두개골",
+   "description": "Desperado가 중첩당 <style=\"cIsDamage>피해가 10%</style> 증가합니다."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "강력한 방어구 증가",
+   "description": "<style=\"cIsUtility>방어구 +200</style>을 얻습니다."
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "작은 방어구 증가",
+   "description": "<style=\"cIsUtility>방어구 +100</style>을 얻습니다."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "재생력",
+   "description": "<style=\"cIsHealing>최대 체력</style>의 5%에 해당하는 <style=\"cIsHealing>체력 재생</style>을 얻습니다."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "약화",
+   "description": "<style=\"cIsUtility>방어구</style>가 30% 감소하고 <style=\"cIsUtility>이동 속도와 피해</style>가 40% 감소합니다."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "속박",
+   "description": "<style=\"cIsUtility>이동</style>을 비활성화합니다."
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "결실",
+   "description": "죽을 때 <style=\"cIsHealing>회복</style> 열매를 2~8개 생성합니다."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "노출",
+   "description": "다음 공격에서 <style=\"cIsDamage>피해를 350%</style> 받습니다."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "의료 키트 회복",
+   "description": "2초 지연 후 <style=\"cIsHealing>체력</style>을 얻습니다."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "전쟁깃발",
+   "description": "<style=\"cIsUtility>공격 속도</style>와 <style=\"cIsUtility>이동 속도</style>가 30% 증가합니다."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "원소 반지 준비 완료",
+   "description": "원소 반지를 활성화할 수 있습니다."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "원소 반지 재사용 대기시간",
+   "description": "원소 반지가 재사용 대기 중입니다."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "채찍 강화",
+   "description": "빨간 채찍 하나당 <style=\"cIsUtility>이동 속도 +30%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "치명타 시 공격 속도",
+   "description": "중첩당 <style=\"cIsUtility>공격 속도 +12%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "은신",
+   "description": "<style=\"cIsUtility>사라집니다</style>. 적은 투명한 아군을 대상으로 지정할 수 없습니다."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "은신 속도",
+   "description": "투명한 동안 <style=\"cIsUtility>이동 속도 +40%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "충전됨",
+   "description": "<style=\"cIsUtility>공격 속도 +70%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "죽음의 표식",
+   "description": "<style=\"cIsHealth>모든 원인</style>으로 받는 <style=\"cIsDamage>피해</style>가 7초(중첩당 +7초) 동안 50% 증가합니다."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "재사용 대기시간 없음",
+   "description": "기술 재사용 대기시간이 0.5초로 감소합니다."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "공명 원반 처치 충전",
+   "description": "처치할 때마다 7초 동안 지속되는 중첩을 얻습니다. 4중첩이 되면 공명 원반이 발사되고 모든 중첩이 초기화됩니다."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "테슬라 필드",
+   "description": "0.5초마다 근처 적을 감전시켜 <style=\"cIsDamage>피해 200%</style>를 입힙니다."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "분쇄됨",
+   "description": "<style=\"cIsUtility>방어구</style>가 60 감소합니다."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "분쇄 누적",
+   "description": "5중첩이 되면 모든 중첩을 초기화하고 분쇄 약화 효과를 적용합니다."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "변덕스러운 등뼈",
+   "description": "<style=\"cIsDamage>피해 +50%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "달의 뿌리",
+   "description": "<style=\"cIsUtility>이동</style>을 비활성화합니다."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "붕괴",
+   "description": "붕괴 중첩을 소모하여 300% <style=\"cIsDamage>피해</style>에 더해 붕괴 중첩당 120% <style=\"cIsDamage>피해</style>를 입힙니다."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "코끼리 방어구 증가",
+   "description": "대부분의 공격을 무효화하는 <style=\"cShrine>방어구 +500</style>을 얻습니다."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "완전 치명타",
+   "description": "<style=\"cIsDamage>치명타 확률 100%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "생명력 흡수",
+   "description": "입힌 <style=\"cIsDamage>피해</style>의 20%만큼 <style=\"cIsHealing>회복</style>합니다."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "팀 함성",
+   "description": "<style=\"cIsUtility>이동 속도 +50%</style>와 <style=\"cIsUtility>공격 속도 +100%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "함성",
+   "description": "<style=\"cIsUtility>이동 속도 +50%</style>와 <style=\"cIsUtility>공격 속도 +100%</style>를 얻습니다."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "첨정석 토닉",
+   "description": "다음 강화 효과를 얻습니다:\n<style=\"cIsHealing>최대 체력 +150%</style>\n<style=\"cIsHealing>체력 재생 +400%</style>\n<style=\"cIsUtility>공격 속도 +170%</style>\n<style=\"cIsUtility>이동 속도 +130%</style>\n<style=\"cIsUtility>방어구 +20</style>\n<style=\"cIsDamage>기본 피해 +200%</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "면역",
+   "description": "모든 공격에 면역이 됩니다."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "숨겨진 무적",
+   "description": "모든 공격에 면역이 됩니다."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "영구 저주",
+   "description": "최대 체력이 감소합니다."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "출혈",
+   "description": "시간에 걸쳐 <style=\"cIsDamage>피해 240%</style>를 입힙니다. 다시 적용되면 지속 시간이 갱신됩니다."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "대출혈",
+   "description": "15초에 걸쳐 <style=\"cIsDamage>기본 피해 2000%</style>. 다시 적용되면 지속 시간이 갱신됩니다."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "중독",
+   "description": "초당 피해자의 <style=\"cIsDamage>최대 체력</style>의 1%를 입힙니다."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "역병",
+   "description": "틱당 <style=\"cIsDamage>기본 피해 수치의 20%</style>를 입힙니다."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "점화",
+   "description": "시간에 걸쳐 <style=\"cIsDamage>피해</style>의 일정 비율을 입히며 <style=\"cIsHealth>체력 재생을 비활성화합니다.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "강력한 화상",
+   "description": "일반 점화보다 효과가 최소 4배인 화상. 체력 재생이 비활성화됩니다."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "30% 둔화",
+   "description": "<style=\"cIsUtility>이동 속도</style>가 30% 감소합니다."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "50% 둔화",
+   "description": "<style=\"cIsUtility>이동 속도</style>가 50% 감소합니다."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "60% 둔화",
+   "description": "<style=\"cIsUtility>이동 속도</style>가 60% 감소합니다."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "80% 둔화",
+   "description": "<style=\"cIsUtility>이동 속도</style>가 80% 감소합니다."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "딱정벌레 즙",
+   "description": "<style=\"cIsDamage>이동 속도</style>, <style=\"cIsHealing>캐릭터 피해</style>, <style=\"cIsDamage>공격 속도</style>가 5% 감소합니다."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "불구",
+   "description": "<style=\"cIsUtility>방어구</style>가 20 감소합니다. <style=\"cIsUtility>이동 속도</style>가 50% 감소합니다."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "무효화됨",
+   "description": "<style=\"cIsUtility>이동</style>을 비활성화합니다."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "무효화 누적",
+   "description": "3중첩이 되면 모든 중첩을 초기화하고 무효화됨 약화 효과를 적용합니다."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "과열",
+   "description": "조부모의 태양 공격으로 인한 화상 피해의 지속 시간이 증가합니다."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "타르",
+   "description": "<style=\"cIsUtility>이동 속도</style>가 50% 감소합니다."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "공허 안개",
+   "description": "초당 여러 번 소량의 <style=\"cIsDamage>피해</style>를 입히며, <style=\"cIsHealth>틱마다 증가합니다</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "공허 안개",
+   "description": "초당 여러 번 중간 정도의 <style=\"cIsDamage>피해</style>를 입히며, <style=\"cIsHealth>틱마다 증가합니다</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "공허 타락",
+   "description": "방어구 +100, 기술이 <style=\"cIsVoid>타락</style>합니다."
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "오팔 방어구",
+   "description": "<style=\"cShrine>방어구 +100</style>을 얻습니다. 피격 시 사라집니다."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "작살 처치",
+   "description": "<style=\"cIsUtility>이동 속도 +25%</style>를 얻습니다."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "슈리켄",
+   "description": "다음 기본 공격이 높은 피해를 주는 슈리켄을 던집니다."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "전갈 방어구 감소",
+   "description": "스테이지가 끝나거나 죽을 때까지 중첩당 <style=\"cIsUtility>방어구</style>가 2 감소합니다."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "약화 효과 면역",
+   "description": "다음 약화 효과를 <style=\"cIsUtility>막고</style> 10% 보호막을 추가합니다."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "약화 효과 면역 재사용 대기시간",
+   "description": "벤의 레인코트가 재사용 대기 중입니다."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "붕괴",
+   "description": "첫 중첩이 적용되고 3초 후, 중첩당 <style=\"cIsDamage>피해</style> 400%를 입히고 모든 중첩을 제거합니다."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "눈물 버섯 재생",
+   "description": "달리는 동안 <style=\"cIsHealing>회복</style>합니다."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "더 안전한 공간 준비 완료",
+   "description": "다음 피해 원인을 무효화한 뒤 재사용 대기에 들어갑니다."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "더 안전한 공간 재사용 대기시간",
+   "description": "피해 무효화가 재사용 대기 중입니다."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "특이점 반지 준비 완료",
+   "description": "특이점 반지를 활성화할 수 있습니다."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "특이점 반지 재사용 대기시간",
+   "description": "특이점 반지가 재사용 대기 중입니다."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "수리 중인",
+   "description": "근처의 수리 중이 아닌 아군을 <style=\"cIsHealing>회복</style>시킵니다. 죽을 때 <style=\"cIsHealing>회복 핵</style>을 생성하며, 이 핵은 폭발하여 근처 모든 아군을 회복시킵니다."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "공허에 닿은",
+   "description": "적중 시 <style=\"cIsDamage>붕괴</style>시키며 15초마다 <style=\"cIsUtility>공격 한 번을 막습니다</style>."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "작은 공허의 안개",
+   "description": "초당 여러 번 소량의 <style=\"cIsDamage>피해</style>를 입히며, <style=\"cIsHealth>틱마다 증가합니다</style>. 작은 공허에게 돌아갈 때까지 지속됩니다."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "평온",
+   "description": "시커의 기술을 여러 방식으로 강화합니다."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "가호",
+   "description": "능력치가 7% 증가합니다. 시커가 명상으로 당신을 부활시킬 수 있습니다."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "소모된 가호",
+   "description": "시커에게 부활했으므로 다음 스테이지까지 다시 부활할 수 없습니다."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "네, 셰프!",
+   "description": "셰프의 다음 공격이 강화됩니다."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "기름투성이",
+   "description": "화상 피해를 +300% 받습니다."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "서리",
+   "description": "중첩될수록 더 느려집니다. 6중첩이 되거나 기름투성이 상태이면 빙결됩니다."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "요리",
+   "description": "요리 버프가 2개인 적은 음식을 떨어뜨립니다. 음식은 서로 다른 요리 버프 하나당 체력 2 + 최대 체력의 4%를 회복시킵니다."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "요리",
+   "description": "요리 버프가 2개인 적은 음식을 떨어뜨립니다. 음식은 서로 다른 요리 버프 하나당 체력 2 + 최대 체력의 4%를 회복시킵니다."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "요리",
+   "description": "요리 버프가 2개인 적은 음식을 떨어뜨립니다. 음식은 서로 다른 요리 버프 하나당 체력 2 + 최대 체력의 4%를 회복시킵니다."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "요리",
+   "description": "요리 버프가 2개인 적은 음식을 떨어뜨립니다. 음식은 서로 다른 요리 버프 하나당 체력 2 + 최대 체력의 4%를 회복시킵니다."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "요리",
+   "description": "요리 버프가 2개인 적은 음식을 떨어뜨립니다. 음식은 서로 다른 요리 버프 하나당 체력 2 + 최대 체력의 4%를 회복시킵니다."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "충전된 핵",
+   "description": "달의 간섭의 능력치 변화가 3배 효과적이 됩니다."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "달의 폐허",
+   "description": "버프당 받는 피해가 10% 증가합니다. 회복량이 20% 감소합니다."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "기술 비활성화",
+   "description": "기술과 장비가 비활성화되었습니다."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "추가 생명",
+   "description": "이 스테이지에서 죽으면 부활합니다."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "영혼 대가",
+   "description": "체력이 10% 감소합니다."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "강화의 등불",
+   "description": "근처에 아군이 있어 공격 속도 보너스를 얻습니다."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "뒤틀린 메아리",
+   "description": "뒤틀린 메아리가 피해를 분할할 준비가 되었습니다."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "피해 메아리",
+   "description": "메아리가 걸린 피해는 분할됩니다."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "교묘한 가지뿔",
+   "description": "12초 동안 속도가 일시적으로 12% 증가합니다. 다시 적용되면 중첩 지속 시간이 갱신됩니다."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "만성 팽창",
+   "description": "피해가 증가합니다."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "돌파 지느러미 준비 완료",
+   "description": "돌파 지느러미를 사용할 수 있습니다."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "돌파 지느러미 재사용 대기시간",
+   "description": "돌파 지느러미가 15초 동안 재사용 대기 중입니다."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "묵주 경험치",
+   "description": "저장된 경험치로, 묵주를 하나 제거하면 0.2(묵주당 +0.05)레벨의 능력치를 부여합니다."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "빛나는 충전",
+   "description": "다음 기본 공격을 위해 저장된 번개. 3중첩 이상일 때만 사용할 수 있습니다."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "차원 오라",
+   "description": "불안정한 방출기가 차원 오라를 활성화했습니다. 오라에 닿고 죽는 적은 지속 시간을 1초 늘립니다."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "성장의 감로",
+   "description": "모든 능력치가 4% 증가합니다."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "전쟁 채권 미사일",
+   "description": "다음 보스 또는 스캐빈저와의 조우를 위해 저장된, 최대 체력의 2.5%만큼 피해를 주는 미사일."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "무료 구매",
+   "description": "다음 구매가 무료입니다."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "금빛",
+   "description": "10~15초마다 금빛 가시를 발사합니다. 피해를 입히면 확률적으로 추가 골드가 생성됩니다."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "뒤틀린",
+   "description": "근처 아군에게 방어구 300을 줍니다. 근처 아군이 10번 피해를 입으면 뒤틀린 가시를 방출합니다. 이 능력의 재사용 대기시간은 10초입니다."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "뒤틀린 방어구",
+   "description": "방어구 300을 얻습니다."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "자극제",
+   "description": "<style=cIsDamage>공격 속도</style>와 <style=cIsDamage>이동 속도</style>가 <style=cIsDamage>25%</style> 증가합니다."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "나노 벌레",
+   "description": "나노 벌레"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "집합체",
+   "description": "외부 공격으로부터 보호하는 30m 돔을 생성합니다. 돔 안의 모든 아군이 재사용 대기시간 25% 감소를 얻습니다."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "집합체의 일부",
+   "description": "재사용 대기시간 25% 감소를 얻습니다."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "아이템 비활성화",
+   "description": "모든 아이템이 일시적으로 비활성화됩니다."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "기름칠됨",
+   "description": "점화되거나 불 계열 공격에 맞으면 폭발합니다."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "감옥 매트릭스",
+   "description": "기본 방어구가 50% 증가합니다."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "파수병 열쇠",
+   "description": "이동 속도가 15% 증가합니다."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "일반 고물에서 보물로",
+   "description": "이동 속도가 6% 증가합니다."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "고급 고물에서 보물로",
+   "description": "기본 체력 재생이 초당 3 증가합니다."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "전설 고물에서 보물로",
+   "description": "공격 속도가 30% 증가합니다."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "보스 고물에서 보물로",
+   "description": "기술 재사용 대기시간이 15% 감소합니다."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "패러데이 충전",
+   "description": "이동 속도가 1.6%, 점프 높이가 2% 증가합니다."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "수집가의 충동",
+   "description": "모든 능력치가 3% 증가합니다."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "연결된 고통",
+   "description": "당신의 고통이 네트워크로 연결되어 있습니다."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "연결된 고통 용량",
+   "description": "당신의 고통 네트워크가 최대 용량입니다."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "연결된 고통 가득 참",
+   "description": "당신의 고통 네트워크가 최대 용량입니다."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "전도체 충전됨",
+   "description": "공격 속도와 이동 속도가 30% 증가합니다. 모든 전기 공격이 치명타 피해를 줍니다."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "냉각됨",
+   "description": "모든 과열 및 화상 효과를 즉시 제거합니다."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "궁극의 요리",
+   "description": "궁극의 요리당 행운 +2."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "하이커 장화",
+   "description": "치명타 확률과 피해 +1%."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "튕겨내기",
+   "description": "받는 피해를 한 번 막고 축복으로 바꿉니다."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "데우스 엑스 마키나의 축복",
+   "description": "다음 공격이 확률 기반의 모든 적중 시, 처치 시 효과를 발동시킵니다."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "10% 둔화",
+   "description": "이동 속도가 10% 감소합니다."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "비상 노바 재생",
+   "description": "<style=\"cIsHealing>최대 체력</style>의 2.5%에 해당하는 <style=\"cIsHealing>체력 재생</style>을 얻습니다."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "네트로늄 추",
+   "description": "네트로늄 추가 모든 능력치를 감소시키고 있습니다."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "감금됨",
+   "description": "움직일 수 없습니다."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "늪 둔화",
+   "description": "이 표면 위에 서 있는 동안 이동 속도가 -50% 감소합니다."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "저승의",
+   "description": "반경 60m 안에서 죽은 아군이 이동 속도 +45, 기술 재사용 대기시간 70% 감소를 가진 무적 유령으로 부활합니다. 유령은 15초 동안 지속됩니다. 유령은 최대 3명입니다."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "속삭이는 파편 카운터",
+   "description": "5가 되면 속삭이는 파편에서 공전하는 영혼을 얻습니다."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "꿈의 도가니 준비 완료",
+   "description": "꿈의 도가니는 아이템이 재사용 대기에 들어가는 것을 막을 수 있습니다."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "꿈의 도가니 재사용 대기시간",
+   "description": "꿈의 도가니가 재충전 중입니다."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "대지속박 그릇 점프",
+   "description": "추가 점프. 사용 후 착지할 때까지 방어구가 5 상시 증가합니다."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "영혼 낙인 누적",
+   "description": "10중첩이 되면 영혼 낙인이 찍힙니다."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "영혼 낙인",
+   "description": "같은 팀 구성원이 당신에게 피해를 줄 수 있으며 당신을 대상으로 삼습니다."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "지옥의 표식 재사용 대기시간",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "탐욕의 토템 재사용 대기시간",
+   "description": "탐욕의 토템이 재사용 대기 중입니다."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "탐욕의 토템 준비 완료",
+   "description": "탐욕의 토템을 사용할 수 있습니다."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "미다스",
+   "description": "움직일 수 없습니다."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "의식 헬멧 재사용 대기시간",
+   "description": "의식 헬멧은 달려서 재충전해야 합니다."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "의식 헬멧 준비 완료",
+   "description": "의식 헬멧을 사용할 수 있습니다."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "의식 헬멧 속도",
+   "description": "이동 속도가 +5% 증가합니다."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "복수의 영혼",
+   "description": "공격 속도가 +40% 증가하고 기술 재사용 대기시간이 20% 감소합니다."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "인내심의 사술",
+   "description": "피해를 입습니다. 피해량은 10초마다 증가합니다."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "도약의 사술",
+   "description": "점프 높이가 0.5% 감소합니다."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "청명",
+   "description": "기술과 장비의 재사용 대기시간이 75% 감소합니다."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "희생",
+   "description": "피해를 입습니다."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "집결 지점",
+   "description": "처치 시 최대 체력의 10%에 해당하는 보호막을 얻습니다."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "도발됨",
+   "description": "방어구가 10 감소합니다. AI가 조종하는 캐릭터가 더 공격적으로 움직입니다."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "은쿠하나의 은총",
+   "description": "공격 속도가 1% 증가합니다."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "은쿠하나의 호의",
+   "description": "공격 속도가 1% 증가합니다."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "빙의",
+   "description": "초당 50%의 피해를 입고 죽을 때 추적하는 망령을 방출합니다."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "링스의 독",
+   "description": "초당 45%의 피해를 입습니다."
+  }
+ }
+}

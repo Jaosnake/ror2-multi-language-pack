@@ -39,6 +39,7 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Pasivka dobíjení ]\nMá 10 sekund dobíjení.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Pasivka energie ]\nPodržení tlačítka schopnost přepíná místo pevné doby trvání. Stojí 20 energie za každý zablokovaný zásah.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Pasivka dobíjení ]\nMá 125 sekund dobíjení.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasivka energie ]\nVyžaduje plný ukazatel energie. Po aktivaci trvá, dokud ti nedojde energie. Odstraňuje všechny náklady na energii."
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasivka energie ]\nVyžaduje plný ukazatel energie. Po aktivaci trvá, dokud ti nedojde energie. Odstraňuje všechny náklady na energii.",
+    "POPCORN_DARTHVADER_BODY_LORE": "Strach je cesta k temné straně. Strach vede ke hněvu. Hněv vede k nenávisti. Nenávist vede k utrpení.\n\nKdysi nadějný Jedi, o němž proroctví říkalo, že nastolí rovnováhu Síly, Anakin Skywalker podlehl temnotě, pohlcen žalem a svodem moci. Znovuzrozen v kybernetické zbroji jako Sithský lord Darth Vader se stal nejvyšším vykonavatelem vůle Galaktického impéria.\n\nNyní, uvězněný na tomto cizím světě, touží temný pán jen po absolutním podrobení."
   }
 }

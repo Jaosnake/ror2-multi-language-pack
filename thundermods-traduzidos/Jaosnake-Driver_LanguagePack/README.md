@@ -1,6 +1,6 @@
 # Driver — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.7-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/), by public_ParticleSystem: weapons, special ammo, upgrades, syringes, skins and achievements. Install it and play in your language.
 
@@ -13,6 +13,8 @@ Translates [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSyste
 ![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
 These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
 ## Requirements
 

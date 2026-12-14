@@ -1,8 +1,16 @@
 # Hivekeeper — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Hivekeeper](https://thunderstore.io/c/riskofrain2/p/TheFriendlyMinersInc/Hivekeeper/), by TheFriendlyMinersInc: survivor overview, skills, keywords, bees, Honey Vagrant and Logbook story. Install it and play in your language.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Hivekeeper.jpg)
 
 ## Game languages
 

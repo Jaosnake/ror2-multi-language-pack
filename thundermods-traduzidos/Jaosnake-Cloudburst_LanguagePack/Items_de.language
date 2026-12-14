@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Sie auf meinem Stiefel, bis ich explodiere.",
         "ITEM_SLOWRADIUS_NAME": "Rissblase",
         "ITEM_SLOWRADIUS_PICKUP": "Verringert erlittenen Rückstoß und verlangsamt Gegner in der Nähe.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Gegner innerhalb von <style=cIsUtility>5m</style> <style=cStack>(+5m pro Stapel)</style> erhalten <style=cIsUtility>50 %</style> weniger <style=cIsUtility>Angriffsgeschwindigkeit</style> und <style=cIsUtility>33 %</style> weniger <style=cIsUtility>Bewegungsgeschwindigkeit</style>. Verringert erlittenen <style=cIsUtility>Rückstoß</style> um <style=cIsUtility>50 %</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Gegner innerhalb von <style=cIsUtility>5m</style> <style=cStack>(+5m pro Stapel)</style> erhalten <style=cIsUtility>50 %</style> weniger <style=cIsUtility>Angriffsgeschwindigkeit</style> und <style=cIsUtility>33 %</style> weniger <style=cIsUtility>Bewegungsgeschwindigkeit</style>. Verringert erlittenen <style=cIsUtility>Rückstoß</style> um <style=cIsUtility>50 %</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Glaserntemaschine (Zerbrochen)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Ernte eingefahren. War es die Erfahrung wert?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Ein verbrauchter Gegenstand ohne verbleibende Kraft."
     }
 }

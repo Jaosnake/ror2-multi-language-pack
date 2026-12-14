@@ -30,9 +30,9 @@
         "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>15% PV</style>. Lancez un ciseau <color=#9B3737>Symbiotique</color> infligeant <style=cIsDamage>400% de dégâts</style>. Les lancers en l'air vous propulsent <style=cIsUtility>à l’opposé du lancer</style>. Ramassez les ciseaux <color=#9B3737>Symbiotiques</color> pour trancher à <style=cIsDamage>200% de dégâts</style>.",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Saccage",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>15% PV</style>. Lancez un ciseau <color=#9B3737>Symbiotique</color> infligeant <style=cIsDamage>400% de dégâts</style>. Les lancers en l'air vous propulsent <style=cIsUtility>à l’opposé du lancer</style>. Ramassez les ciseaux <color=#9B3737>Symbiotiques</color> pour trancher à <style=cIsDamage>200% de dégâts</style>.\n<color=#d299ff>SCEPTER : Votre arme <color=#9B3737>Symbiotique</color> n'a qu'un <style=cIsUtility>temps de ramassage de 1,5 seconde</style>.</color>",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Maîtrise",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Avec Seamstress, terminez le jeu ou obliterez-vous en Monsoon.",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Débloqué",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Avec Seamstress, terminez le jeu ou obliterez-vous en Eclipse ou à une difficulté supérieure.",
         "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Lien planaire</style><style=cSub>Gagnez <style=cIsDamage>0,05 de dégâts de base</style> par <style=cIsHealth>1 de santé manquante</style>. Soignez jusqu'à <style=cIsHealing>10%</style> de votre <style=cIsHealth>santé manquante</style> à l'impact.</style>"
     }

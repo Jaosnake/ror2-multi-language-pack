@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bombe Flash",
     "BOMBER_SPEC_USE": "Bombe Flash",
     "BOMBER_SPEC_DESCRIPTION": "Ciblez une zone pour lancer une imposante Bombe Flash qui détonne 2 secondes après l'impact, infligeant <style=cIsDamage>800% de dégâts</style> et <style=cIsDamage>étourdit</style> les ennemis proches pendant <style=cIsDamage>3 secondes</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Super Bombe Collante",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Ciblez un emplacement pour lancer une bombe à retardement.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Ciblez un emplacement pour lancer une bombe à retardement. Inflige 600% de dégâts de base sur un rayon de 15. Augmente les dégâts de 100% et le rayon de 1 par seconde d'activité. Réactivez pour faire détoner. L'activation n'est possible qu'après 90 secondes.",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "Le Démolisseur",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "Ramassez 20 Bombes Collantes au cours d'une seule partie.",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "Bomber : Maîtrise",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "En tant que Bomber, terminez le jeu ou oblitérez-vous en difficulté Mousson."
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "En tant que Bomber, terminez le jeu ou oblitérez-vous en difficulté Monsoon."
   }
 }

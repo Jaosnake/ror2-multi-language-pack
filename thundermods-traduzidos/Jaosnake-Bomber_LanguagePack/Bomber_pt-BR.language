@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bomba de Luz",
     "BOMBER_SPEC_USE": "Bomba de Luz",
     "BOMBER_SPEC_DESCRIPTION": "Mire em uma área para lançar uma enorme Bomba de Luz que detona 2 segundos após o impacto, causando <style=cIsDamage>800% de dano</style> e <style=cIsDamage>atordoa</style> inimigos próximos por <style=cIsDamage>3 segundos</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Superbomba Adesiva",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Mire em um local para lançar uma bomba com temporizador.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Mire em um local para lançar uma bomba com temporizador. Possui um dano base de 600% e 15 de raio. Aumenta o dano em 100% e o raio em 1 por segundo ativa. Ative novamente para detonar. A ativação só é possível após 90 segundos.",
     "BOMBER_AA_EQUIP_LORE": "aa",

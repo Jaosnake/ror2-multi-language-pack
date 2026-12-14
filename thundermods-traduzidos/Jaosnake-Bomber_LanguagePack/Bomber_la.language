@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bomba Fulguris",
     "BOMBER_SPEC_USE": "Bomba Fulguris",
     "BOMBER_SPEC_DESCRIPTION": "Designa aream ut ingentem Bombam Fulguris emittas quae 2 secundis post ictum detonat, <style=cIsDamage>800% damni</style> infligens et hostes propinquos per <style=cIsDamage>3 secundos</style> <style=cIsDamage>obstupefacit</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Super Bomba Haerens",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Designa locum ut bombam temporariam emittas.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Designa locum ut bombam temporariam emittas. Damnum primarium 600% et radium 15 habet. Damnum per 100% et radium per 1 pro secundo activa auget. Rursus activa ad detonandum. Activatio solum post 90 secundos fieri potest.",
     "BOMBER_AA_EQUIP_LORE": "aa",

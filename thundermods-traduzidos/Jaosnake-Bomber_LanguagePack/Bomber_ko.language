@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "섬광 폭탄",
     "BOMBER_SPEC_USE": "섬광 폭탄",
     "BOMBER_SPEC_DESCRIPTION": "목표 구역에 거대한 섬광 폭탄을 발사합니다. 충돌 2초 후 기폭하여 <style=cIsDamage>800%의 피해</style>를 입히고 주변 적들을 <style=cIsDamage>3초</style> 동안 <style=cIsDamage>기절</style>시킵니다.",
-    "BOMBER_AA_EQUIP_NAME": "슈퍼 점착 폭탄",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "목표 위치에 시한폭탄을 발사합니다.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "목표 위치에 시한폭탄을 발사합니다. 기본 피해량 600%, 반경 15를 가집니다. 활성화된 동안 초당 피해량이 100%, 반경이 1씩 증가합니다. 다시 활성화하면 폭발합니다. 폭파는 90초가 지난 후에만 가능합니다.",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "폭파 전문가",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "단일 런에서 점착 폭탄 20개를 획득하세요.",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "폭격수: 숙련",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "폭격수로 몬순 난이도에서 게임을 클리어하거나 자신을 소멸시키세요."
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "폭격수로 Monsoon 난이도에서 게임을 클리어하거나 자신을 소멸시키세요."
   }
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- README now shows in-game screenshots in different languages. No text changes.
+
 ## 1.0.3
 
 - Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7
+
+- Fixed texts that did not match the original mod (descriptions, titles and missing lines).
+- Fixed old translation errors found in a full pass: wrong or incomplete descriptions, achievement names left in English and typos.
+- Fixed the achievement texts: "obliterate" was mistranslated, Monsoon and the character name Driver are now kept in English, and Mastery / Grand Mastery names are translated.
+- Reworded the first line of the Brazilian Portuguese character description.
+
 ## 1.0.6
 
 - Works with Driver 2.4.5, which fixes the startup error on the current game version. No text changed.

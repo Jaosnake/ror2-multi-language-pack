@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "قنبلة ضوئية",
     "BOMBER_SPEC_USE": "قنبلة ضوئية",
     "BOMBER_SPEC_DESCRIPTION": "استهدف منطقة لإطلاق قنبلة ضوئية ضخمة تنفجر بعد 2 ثانية من الاصطدام، ملحقة <style=cIsDamage>800% ضررًا</style> و<style=cIsDamage>تصيب بالذهول</style> الأعداء القريبين لمدة <style=cIsDamage>3 ثوانٍ</style>.",
-    "BOMBER_AA_EQUIP_NAME": "قنبلة لاصقة خارقة",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "استهدف موقعًا لإطلاق قنبلة موقوتة.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "استهدف موقعًا لإطلاق قنبلة موقوتة. يبلغ ضررها الأساسي 600% ونصف قطرها 15. يزداد الضرر بمقدار 100% ونصف القطر بمقدار 1 عن كل ثانية تظل فيها القنبلة نشطة. فعّلها مجددًا للتفجير. لا يمكن تفعيلها إلا بعد 90 ثانية.",
     "BOMBER_AA_EQUIP_LORE": "aa",

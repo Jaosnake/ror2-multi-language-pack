@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Mahkûm Et",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "<color=#FFBF66>Suçlu</color> bir düşmanla 10 saniye boyunca düello yap. Birincil saldırın artık sana vurmaz ve isabet ettiğinde bir <color=#FFBF66>Suçlu</color> yükü kazandırır. Düello sırasında sana dışarıdan gelen <style=cIsDamage>hasar</style> engellenir, ancak hedef dışındaki düşmanlara verdiğin <style=cIsDamage>hasar</style> da <style=cIsUtility>engellenir</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Cezalandır",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>Suçlu</color> bir düşmanla 10 saniye boyunca düello yap. Birincil saldırın artık sana vurmaz ve isabet ettiğinde bir <color=#FFBF66>Suçlu</color> yükü kazandırır. Düello sırasında sana dışarıdan gelen <style=cIsDamage>hasar</style> engellenir, ancak hedef dışındaki düşmanlara verdiğin <style=cIsDamage>hasar</style> da <style=cIsUtility>engellenir</style>. Mahkûm Et artık Suçlu olmayan düşmanları da hedef alabilir ve verdiğin hasar artık engellenmez, bunun yerine %75 azaltılır.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Ustalık",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Interrogator olarak Monsoon zorluğunda oyunu bitir veya kendini yok et."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>Suçlu</color> bir düşmanla 10 saniye boyunca düello yap. Birincil saldırın artık sana vurmaz ve isabet ettiğinde bir <color=#FFBF66>Suçlu</color> yükü kazandırır. Düello sırasında sana dışarıdan gelen <style=cIsDamage>hasar</style> engellenir, ancak hedef dışındaki düşmanlara verdiğin <style=cIsDamage>hasar</style> da <style=cIsUtility>engellenir</style>.\n<color=#d299ff>ASA: Mahkûm Et artık Suçlu olmayan düşmanları da hedef alabilir ve verdiğin hasar artık engellenmez, bunun yerine %75 azaltılır.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Ustalık",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Interrogator olarak Monsoon zorluğunda oyunu bitir veya kendini yok et."
   }
 }

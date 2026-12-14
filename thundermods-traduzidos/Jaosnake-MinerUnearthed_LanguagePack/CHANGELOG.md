@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Fixed old translation errors found in a full pass: wrong or incomplete descriptions, achievement names left in English and typos.
+- Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.
+- Translated the Miner achievement names, which were still in English, and kept the name Miner in the descriptions.
+
 ## 1.0.4
 
 - Ukrainian: fixed the Break damage (2x240%).

@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>Hóa Đá</style><style=cSub>Ngắt hành động và gây choáng kẻ địch. Các đòn đánh gây <style=cIsDamage>trên 400% sát thương</style> sẽ làm vỡ vụn kẻ địch, gây <style=cIsDamage>50%</style> TỔNG sát thương trong một khu vực.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "Ngọn Giáo Địa Chấn",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>Hóa Đá.</style> Triệu hồi một ngọn giáo <style=cIsDamage>xuyên thấu</style> từ mặt đất gây <style=cIsDamage>300% sát thương</style> lên kẻ địch, sau đó phát nổ gây <style=cIsDamage>900% sát thương</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "Ngoại lệ trong quá trình khởi tạo mô-đun",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "Tổng cộng \"{0}\" mod đã phát sinh ngoại lệ trong quy trình khởi tạo mô-đun của MSU. Trò chơi có thể đang ở trạng thái không ổn định; chúng tôi khuyên bạn nên liên hệ với nhà phát triển mod để khắc phục.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "Tiếp tục chơi",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "Thoát trò chơi",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "Ngoại lệ",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "Ngoại lệ"
   }
 }

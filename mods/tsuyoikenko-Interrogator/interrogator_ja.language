@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "有罪判決",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "<color=#FFBF66>有罪</color>状態の敵と10秒間決闘する。メインスキルが自分に当たらなくなり、命中時に<color=#FFBF66>有罪</color>のスタックを付与する。決闘中、外部から自分への<style=cIsDamage>ダメージ</style>は無効化されるが、標的以外の敵に与える<style=cIsDamage>ダメージ</style>も<style=cIsUtility>無効化</style>される。",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "断罪",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>有罪</color>状態の敵と10秒間決闘する。メインスキルが自分に当たらなくなり、命中時に<color=#FFBF66>有罪</color>のスタックを付与する。決闘中、外部から自分への<style=cIsDamage>ダメージ</style>は無効化されるが、標的以外の敵に与える<style=cIsDamage>ダメージ</style>も<style=cIsUtility>無効化</style>される。有罪判決は有罪状態でない敵も標的にできるようになり、自分が与えるダメージは無効化されず75%軽減される。",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator：マスタリー",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "InterrogatorでMonsoonのゲームをクリアするか、抹消される。"
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>有罪</color>状態の敵と10秒間決闘する。メインスキルが自分に当たらなくなり、命中時に<color=#FFBF66>有罪</color>のスタックを付与する。決闘中、外部から自分への<style=cIsDamage>ダメージ</style>は無効化されるが、標的以外の敵に与える<style=cIsDamage>ダメージ</style>も<style=cIsUtility>無効化</style>される。\n<color=#d299ff>セプター: 有罪判決は有罪状態でない敵も標的にできるようになり、自分が与えるダメージは無効化されず75%軽減される。</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator：マスタリー",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "InterrogatorでMonsoonのゲームをクリアするか、抹消される。"
   }
 }

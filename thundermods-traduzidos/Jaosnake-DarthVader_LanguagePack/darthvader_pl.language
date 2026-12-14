@@ -39,6 +39,7 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Pasywka Czasu Odnowienia ]\nMa 10 sekund czasu odnowienia.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Pasywka Energii ]\nPrzytrzymanie przycisku utrzymuje umiejętność włączoną zamiast stałego czasu trwania. Kosztuje 20 Energii za każdy zablokowany cios.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Pasywka Czasu Odnowienia ]\nMa 125 sekund czasu odnowienia.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasywka Energii ]\nWymaga pełnego paska energii. Po aktywacji trwa, dopóki nie skończy ci się energia. Usuwa wszystkie koszty energii."
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasywka Energii ]\nWymaga pełnego paska energii. Po aktywacji trwa, dopóki nie skończy ci się energia. Usuwa wszystkie koszty energii.",
+    "POPCORN_DARTHVADER_BODY_LORE": "Strach jest ścieżką ku ciemnej stronie. Strach prowadzi do gniewu. Gniew prowadzi do nienawiści. Nienawiść prowadzi do cierpienia.\n\nNiegdyś obiecujący Jedi, o którym przepowiedziano, że przywróci równowagę Mocy, Anakin Skywalker uległ ciemności, pochłonięty przez żal i pokusę władzy. Odrodzony w cybernetycznej zbroi jako Lord Sithów Darth Vader, stał się bezwzględnym egzekutorem Imperium Galaktycznego.\n\nTeraz, uwięziony na tym obcym świecie, mroczny lord pragnie jedynie absolutnego podporządkowania."
   }
 }

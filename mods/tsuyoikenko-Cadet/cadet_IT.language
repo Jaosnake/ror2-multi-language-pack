@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Agile</style>. Spara una pesante scarica di pallini, infliggendo <style=cIsDamage>32x150% di danni</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Droni Eco",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Fabbrica <style=cIsDamage>due droni</style> che inseguono i nemici vicini infliggendo <style=cIsDamage>2x370% di danni</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Maestria",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Come Cadet, completa il gioco o obliterati in Monsoon."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Maestria",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Come Cadet, completa il gioco o obliterati in Monsoon."
   }
 }

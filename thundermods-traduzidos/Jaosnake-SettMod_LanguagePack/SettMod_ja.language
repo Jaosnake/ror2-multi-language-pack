@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>ヘイメイカー</color>",
     "SETT_SPECIAL_DESC": "セトは受けたダメージを受動的に<color=#ffffff>闘気</color>として蓄積する。発動時、セトは蓄積したすべての<color=#ffffff>闘気</color>を消費して<color=#ffffff>シールド</color>を獲得し、前方エリアを強打して<color=#f68835>2700%</color> <color=#d62d20>(+消費した闘気の75% 4レベルごとに+5%)</color>の<color=#ffffff>確定</color>ダメージを与える。",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "セト：マスタリー",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "セトとして、モンスーン難易度でゲームをクリアするか自身を消滅させる。",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "セトとして、Monsoon難易度でゲームをクリアするか自身を消滅させる。",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "セト：マスタリー"
   }
 }

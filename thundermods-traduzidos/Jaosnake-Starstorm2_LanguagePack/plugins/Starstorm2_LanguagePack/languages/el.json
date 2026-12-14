@@ -1171,7 +1171,7 @@
     "SS2_ACHIEVEMENT_NEMMANDO_MASTERY_DESC": "Ως Nemesis Commando, ολοκληρώστε το παιχνίδι ή εξαυλωθείτε στη δυσκολία Monsoon ή δυσκολότερα.",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_NAME": "Nemesis Commando: Μεγάλη Εξειδίκευση",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_DESC": "Ως Nemesis Commando, ολοκληρώστε το παιχνίδι ή εξαυλωθείτε στη δυσκολία Typhoon ή δυσκολότερα.",
-    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Nemesis Nemesis",
+    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Νέμεσις της Νέμεσης",
     "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_DESC": "Ως Nemesis Commando, νικήστε το απομεινάρι του Commando.",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_NAME": "Nemesis Commando: Ζαντάτσου",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_DESC": "Ως Nemesis Commando, σκοτώστε έναν εχθρό με 10 στοίβες ξεσκίσματος ή περισσότερες.",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>Απολίθωση</style><style=cSub>Διακόπτει τους εχθρούς και τους ζαλίζει. Χτυπήματα που προκαλούν <style=cIsDamage>πάνω από 400% ζημιά</style> θρυμματίζουν τον εχθρό, προκαλώντας <style=cIsDamage>50%</style> ΣΥΝΟΛΙΚΗ ζημιά σε μια περιοχή.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "Σεισμικό Δόρυ",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>Απολίθωση.</style> Καλέστε ένα <style=cIsDamage>διατρητικό</style> δόρυ από το έδαφος που προκαλεί <style=cIsDamage>300% ζημιά</style> στους εχθρούς και έπειτα εκρήγνυται για <style=cIsDamage>900% ζημιά</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "Εξαίρεση κατά την αρχικοποίηση μονάδων",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "Συνολικά \"{0}\" mod(s) προκάλεσαν εξαιρέσεις κατά τη διαδικασία αρχικοποίησης μονάδων του MSU. Το παιχνίδι ενδέχεται να βρίσκεται σε ασταθή κατάσταση· συνιστούμε να επικοινωνήσετε με τους προγραμματιστές του mod για διόρθωση.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "Συνέχεια παιχνιδιού",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "Έξοδος από το παιχνίδι",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "Εξαίρεση",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "Εξαιρέσεις"
   }
 }

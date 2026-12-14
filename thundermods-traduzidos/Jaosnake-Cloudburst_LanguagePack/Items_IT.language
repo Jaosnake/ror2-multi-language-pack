@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Lei sul mio stivale finché non esplodo.",
         "ITEM_SLOWRADIUS_NAME": "Bolla della fenditura",
         "ITEM_SLOWRADIUS_PICKUP": "Riduce il contraccolpo subito e rallenta i nemici vicini.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "I nemici entro <style=cIsUtility>5m</style> <style=cStack>(+5m per accumulo)</style> subiscono una riduzione della <style=cIsUtility>velocità d'attacco</style> del <style=cIsUtility>50%</style> e della <style=cIsUtility>velocità di movimento</style> del <style=cIsUtility>33%</style>. Riduce il <style=cIsUtility>contraccolpo</style> subito del <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "I nemici entro <style=cIsUtility>5m</style> <style=cStack>(+5m per accumulo)</style> subiscono una riduzione della <style=cIsUtility>velocità d'attacco</style> del <style=cIsUtility>50%</style> e della <style=cIsUtility>velocità di movimento</style> del <style=cIsUtility>33%</style>. Riduce il <style=cIsUtility>contraccolpo</style> subito del <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Mietitrice di vetro (Rotta)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Raccolto mietuto. Ne è valsa l'esperienza?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Un oggetto esaurito senza alcun potere rimanente."
     }
 }

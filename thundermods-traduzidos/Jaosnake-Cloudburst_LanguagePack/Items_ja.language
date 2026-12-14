@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "あの子は俺のブーツに乗ってる、俺が吹っ飛ぶまで。",
         "ITEM_SLOWRADIUS_NAME": "裂け目の泡",
         "ITEM_SLOWRADIUS_PICKUP": "受けるノックバックを軽減し、近くの敵を減速させる。",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(スタックごとに +5m)</style> 以内の敵の<style=cIsUtility>攻撃速度</style>を <style=cIsUtility>50%</style>、<style=cIsUtility>移動速度</style>を <style=cIsUtility>33%</style> 低下させる。受ける<style=cIsUtility>ノックバック</style>を <style=cIsUtility>50%</style> 軽減する。"
+        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(スタックごとに +5m)</style> 以内の敵の<style=cIsUtility>攻撃速度</style>を <style=cIsUtility>50%</style>、<style=cIsUtility>移動速度</style>を <style=cIsUtility>33%</style> 低下させる。受ける<style=cIsUtility>ノックバック</style>を <style=cIsUtility>50%</style> 軽減する。",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "ガラスのハーベスター（破損）",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "収穫は終わった。その経験に見合う価値はあったか？",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "力の残っていない使用済みアイテム。"
     }
 }

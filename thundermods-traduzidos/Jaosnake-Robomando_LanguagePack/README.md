@@ -1,8 +1,16 @@
 # Robomando — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Robomando](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/), by The_Bozos: skills, skins, achievements and lore. Install it and play in your language.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Robomando.jpg)
 
 ## Game languages
 
@@ -14,6 +22,8 @@ Translates [Robomando](https://thunderstore.io/c/riskofrain2/p/The_Bozos/Roboman
 
 These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
 ## Requirements
 
 - [RobomandoMod](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/) `1.0.22`
@@ -22,6 +32,10 @@ These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 ## Found a mistake?
 
 [Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
@@ -32,6 +46,16 @@ Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
+
 ## ☕ Support
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

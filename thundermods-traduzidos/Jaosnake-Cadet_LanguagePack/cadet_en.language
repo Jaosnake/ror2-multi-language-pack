@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Agile</style>. Fire a heavy burst of pellets, dealing <style=cIsDamage>32x150% damage</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Echo Drones",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Fabricate <style=cIsDamage>two drones</style> that seek out nearby enemies dealing <style=cIsDamage>2x370% damage</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Mastery",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "As Cadet, beat the game or obliterate on Monsoon."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Mastery",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "As Cadet, beat the game or obliterate on Monsoon."
   }
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.
+
 ## 1.0.4
 
 - Translated again from the current Myst text in all 15 languages: skills, job classes, Magicites, menus, lines and achievements.

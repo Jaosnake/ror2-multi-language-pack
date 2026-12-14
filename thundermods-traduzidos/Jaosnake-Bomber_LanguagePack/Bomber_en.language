@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Flash Bomb",
     "BOMBER_SPEC_USE": "Flash Bomb",
     "BOMBER_SPEC_DESCRIPTION": "Target an area to launch a massive Flash Bomb that detonates 2 seconds after impact, dealing <style=cIsDamage>800% damage</style> and <style=cIsDamage>stuns</style> nearby enemies for <style=cIsDamage>3 seconds</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Super Sticky Bomb",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Target a location to launch a timed bomb.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Target a location to launch a timed bomb. It has a base damage of 600% and 15 radius. Increases damage by 100% and radius by 1 for every second the bomb is active. Activate again to detonate. It can only be activated after 90s.",
     "BOMBER_AA_EQUIP_LORE": "aa",

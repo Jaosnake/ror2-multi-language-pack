@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 1.0.9
+
+- Compatível com o Starstorm 2 0.6.50.
+- Traduções sem alteração.
+
+## 1.0.8
+
+- Compatível com o Starstorm 2 0.6.49.
+- Traduções sem alteração.
+
 ## 1.0.7
 
 - Seções de créditos e licença nesta página, citando a tradução oficial de Kauzok e Balorfist.

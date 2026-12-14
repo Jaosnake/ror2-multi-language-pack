@@ -30,9 +30,9 @@
     "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>15% HP</style>. Киньте <color=#9B3737>Симбіотичні</color> ножиці, завдаючи <style=cIsDamage>400% шкоди</style>. Кидок у повітрі відштовхує вас <style=cIsUtility>у протилежний бік</style>. Підберіть <color=#9B3737>Симбіотичні</color> ножиці, щоб рубати для <style=cIsDamage>200% шкоди</style>.",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Буйство",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>15% HP</style>. Киньте <color=#9B3737>Симбіотичні</color> ножиці, завдаючи <style=cIsDamage>400% шкоди</style>. Кидок у повітрі відштовхує вас <style=cIsUtility>у протилежний бік</style>. Підберіть <color=#9B3737>Симбіотичні</color> ножиці, щоб рубати для <style=cIsDamage>200% шкоди</style>.\n<color=#d299ff>СКІПЕТР: Ваша <color=#9B3737>Симбіотична</color> зброя має лише <style=cIsUtility>1.5 секунди часу підбору</style>.</color>",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Майстерність",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Seamstress, пройдіть гру або зітріть себе на Monsoon.",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Розблоковано",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Seamstress, пройдіть гру або зітріть себе на Eclipse чи вище.",
     "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Планарний зв'язок</style><style=cSub>Отримуйте <style=cIsDamage>0.05 базової шкоди</style> за кожну <style=cIsHealth>1 од. втраченого здоров'я</style>. Відновлюйте до <style=cIsHealing>10%</style> свого <style=cIsHealth>втраченого здоров'я</style> при влучанні.</style>"
   }

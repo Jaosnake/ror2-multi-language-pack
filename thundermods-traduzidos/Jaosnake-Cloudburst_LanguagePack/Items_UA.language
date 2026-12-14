@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Вона на моєму черевику, поки я не вибухну.",
         "ITEM_SLOWRADIUS_NAME": "Бульбашка розлому",
         "ITEM_SLOWRADIUS_PICKUP": "Зменшує отримане відкидання та уповільнює ворогів поблизу.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Вороги в радіусі <style=cIsUtility>5 м</style> <style=cStack>(+5 м за стек)</style> втрачають <style=cIsUtility>50%</style> <style=cIsUtility>швидкості атаки</style> та <style=cIsUtility>33%</style> <style=cIsUtility>швидкості руху</style>. Зменшує отримане <style=cIsUtility>відкидання</style> на <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Вороги в радіусі <style=cIsUtility>5 м</style> <style=cStack>(+5 м за стек)</style> втрачають <style=cIsUtility>50%</style> <style=cIsUtility>швидкості атаки</style> та <style=cIsUtility>33%</style> <style=cIsUtility>швидкості руху</style>. Зменшує отримане <style=cIsUtility>відкидання</style> на <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Скляний жнець (зламаний)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Урожай зібрано. Чи вартувало це того досвіду?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Витрачений предмет, у якому не залишилося сили."
     }
 }

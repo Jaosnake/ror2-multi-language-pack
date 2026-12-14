@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>Petrificante</style><style=cSub>Interrompe os inimigos e atordoa-os. Golpes que causem <style=cIsDamage>mais de 400% de dano</style> despedaçam o inimigo, causando <style=cIsDamage>50%</style> de dano TOTAL numa área.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "Lança Sísmica",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>Petrificante.</style> Invoca do chão uma lança <style=cIsDamage>perfurante</style> que causa <style=cIsDamage>300% de dano</style> aos inimigos e depois explode, causando <style=cIsDamage>900% de dano</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "Exceção durante a inicialização dos módulos",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "Um total de \"{0}\" mod(s) gerou exceções durante a inicialização dos módulos do MSU. O jogo pode estar instável; recomendamos contactar os programadores do mod para uma correção.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "Continuar a jogar",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "Sair do jogo",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "Exceção",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "Exceções"
   }
 }

@@ -30,9 +30,9 @@
     "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>%15 Can</style>. Bir <color=#9B3737>Symbiotic</color> makas fırlatarak <style=cIsDamage>%400 hasar</style> ver. Havadayken yapılan atışlar seni <style=cIsUtility>atış yönünün tersine</style> iter. <color=#9B3737>Symbiotic</color> makasları alarak <style=cIsDamage>%200 hasar</style> vermek için kes.",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Yıkım",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>%15 Can</style>. Bir <color=#9B3737>Symbiotic</color> makas fırlatarak <style=cIsDamage>%400 hasar</style> ver. Havadayken yapılan atışlar seni <style=cIsUtility>atış yönünün tersine</style> iter. <color=#9B3737>Symbiotic</color> makasları alarak <style=cIsDamage>%200 hasar</style> vermek için kes.\n<color=#d299ff>SCEPTER: <color=#9B3737>Symbiotic</color> silahın sadece <style=cIsUtility>1.5 saniye toplama süresine</style> sahiptir.</color>",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Ustalık",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Seamstress olarak oyunu bitir veya Monsoon zorluğunda kendini yok et.",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Kilidi Açıldı",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Seamstress olarak oyunu bitir veya Eclipse ya da daha yüksek zorlukta kendini yok et.",
     "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Düzleme Bağlı</style><style=cSub>Her <style=cIsHealth>1 eksik can</style> başına <style=cIsDamage>0.05 taban hasar</style> kazan. Vuruşta <style=cIsHealth>eksik canının</style> en fazla <style=cIsHealing>%10</style> kadarını iyileştir.</style>"
   }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Added Darth Vader's story text in Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian; it was empty in those languages.
+- Translated the three achievement names (Star Wars quotes) in the other 14 languages; they were left in English.
+
 ## 1.0.1
 
 - Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).

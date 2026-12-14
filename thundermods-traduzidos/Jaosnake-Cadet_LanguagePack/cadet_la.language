@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Agilis</style>. Emitte gravem nimbum globulorum, infligens <style=cIsDamage>32x150% damni</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Automata Echus",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Fabrica <style=cIsDamage>duo automata</style> quae hostes proximos persequuntur infligentia <style=cIsDamage>2x370% damni</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Magisterium",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Ut Cadet, ludum vince aut te in Monsoon oblitera."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Magisterium",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Ut Cadet, ludum vince aut te in Monsoon oblitera."
   }
 }

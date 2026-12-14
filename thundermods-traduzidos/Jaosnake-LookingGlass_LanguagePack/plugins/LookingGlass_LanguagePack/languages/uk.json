@@ -1,0 +1,694 @@
+{
+ "language": "uk",
+ "panel": {
+  "Stats": "Статистика",
+  "Damage": "Шкода",
+  "Attack Speed": "Швидк. атаки",
+  "Crit Chance": "Шанс крита",
+  "Crit Stats": "Крит",
+  "Bleed Chance": "Шанс кровотечі",
+  "Regen": "Регенер.",
+  "Armor": "Броня",
+  "Speed": "Швидкість",
+  "Jumps": "Стрибки",
+  "Kills": "Вбивства",
+  "Total Kills": "Усього вбивств",
+  "DPS": "DPS",
+  "Combo": "Комбо",
+  "Combo Timer": "Таймер комбо",
+  "Max Combo": "Макс. комбо",
+  "Mountain Shrines": "Святині Гори",
+  "Portals": "Портали",
+  "Portal": "Портал",
+  "Luck": "Удача",
+  "Max Hp": "Макс. здоров'я",
+  "Ehp": "Ефект. здоров'я",
+  "Ping": "Пінг",
+  "Gold": "Золотий",
+  "Shop": "Крамниця",
+  "Celestial": "Небесний",
+  "Void": "Пустота",
+  "Curse": "Прокляття"
+ },
+ "portals": {
+  "Bazaar": "Базар",
+  "Gold": "Золотий",
+  "Node": "Вузол",
+  "Encrypted": "Зашифрований",
+  "Storm": "Буря",
+  "Void": "Пустота",
+  "Celestial": "Небесний",
+  "Artifact": "Артефакт",
+  "None": "Немає"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Палаючий",
+   "description": "Залишає вогняний слід, що завдає шкоди ворогам, і при влучанні накладає <style=\"cIsDamage>опік</style> у розмірі 50% від загальної шкоди."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Перевантажений",
+   "description": "Атаки залишають перевантажені сфери, які після короткої затримки вибухають, завдаючи 50% ЗАГАЛЬНОЇ шкоди в радіусі 3м. 50% <style=\"cIsHealing>здоров'я</style> замінюється <style=\"cIsUtility>щитом</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Льодовиковий",
+   "description": "Залишає крижаний вибух при смерті та при влучанні накладає <style=\"cIsUtility>уповільнення</style> на 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Малахітовий",
+   "description": "Іноді випускає колючки і при влучанні <style=\"cIsHealth>блокує лікування на 8с</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Селестиновий",
+   "description": "Робить союзників поблизу <style=\"cIsUtility>невидимими</style> і при влучанні накладає <style=\"cIsUtility>уповільнення</style> на 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Досконалий",
+   "description": "При влучанні <style=\"cIsUtility>калічить</style>. Час від часу випускає по ворогах 4 вибухові снаряди. Отримує +30% до <style=\"cIsUtility>швидкості пересування</style> та +25% до <style=\"cIsHealth>максимального здоров'я</style>. Усе здоров'я замінюється <style=\"cIsUtility>щитами</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Малахітове отруєння",
+   "description": "Вимикає будь-яке лікування, зокрема регенерацію здоров'я."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Селестинове маскування",
+   "description": "Ви <style=\"cIsUtility>невидимі</style> завдяки селестиновому союзнику."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Череп бандита",
+   "description": "Desperado отримує <style=\"cIsDamage>10% шкоди</style> за кожен стак."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Сильне посилення броні",
+   "description": "Отримайте <style=\"cIsUtility>+200 до броні.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Слабке посилення броні",
+   "description": "Отримайте <style=\"cIsUtility>+100 до броні</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Регенеративний",
+   "description": "Отримайте <style=\"cIsHealing>регенерацію здоров'я</style>, що дорівнює 5% вашого <style=\"cIsHealing>максимального здоров'я</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Слабкість",
+   "description": "Знижує <style=\"cIsUtility>броню</style> на 30% та знижує <style=\"cIsUtility>швидкість пересування і шкоду</style> на 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Обплутування",
+   "description": "Вимикає <style=\"cIsUtility>пересування.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Плодоношення",
+   "description": "При смерті створює 2-8 <style=\"cIsHealing>цілющих</style> плодів."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Вразливість",
+   "description": "Отримає <style=\"cIsDamage>350% шкоди</style> від наступної атаки."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Лікування аптечки",
+   "description": "Відновлює <style=\"cIsHealing>здоров'я</style> після затримки в 2 секунди."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Військовий прапор",
+   "description": "Отримайте <style=\"cIsUtility>+30% до швидкості атаки</style> та <style=\"cIsUtility>пересування</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Елементальні смуги готові",
+   "description": "Елементальні смуги можна активувати."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Перезарядка елементальних смуг",
+   "description": "Елементальні смуги перезаряджаються."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Посилення батога",
+   "description": "Отримайте <style=\"cIsUtility>+30% до швидкості пересування</style> за кожен Червоний батіг."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Швидкість атаки від крита",
+   "description": "Отримайте <style=\"cIsUtility>+12% до швидкості атаки</style> за кожен стак."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Маскування",
+   "description": "<style=\"cIsUtility>Зникає</style>. Вороги не можуть цілитися в невидимих союзників."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Швидкість маскування",
+   "description": "Отримайте <style=\"cIsUtility>+40% до швидкості пересування</style>, поки ви невидимі."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Заряджений",
+   "description": "Отримайте <style=\"cIsUtility>+70% до швидкості атаки</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Марка смерті",
+   "description": "Збільшує <style=\"cIsDamage>отриману шкоду</style> від <style=\"cIsHealth>усіх джерел</style> на 50% на 7 (+7 за кожен стак) секунд."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Без перезарядки",
+   "description": "Перезарядка умінь знижується до 0,5с."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Заряд вбивств Резонансного диска",
+   "description": "Отримуйте стак за кожне вбивство, що триває 7 секунд. На 4 стаках Резонансний диск стріляє, а всі стаки скидаються."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Поле Тесла",
+   "description": "Б'є струмом ворогів поблизу, завдаючи <style=\"cIsDamage>200% шкоди</style> кожні 0,5с."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Роздроблення",
+   "description": "Знижує <style=\"cIsUtility>броню</style> на 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Накопичення роздроблення",
+   "description": "При досягненні 5 стаків скидає всі стаки та накладає дебаф «Роздроблення»."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Мінливий рахіс",
+   "description": "Отримайте <style=\"cIsDamage>+50% до шкоди</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Місячне коріння",
+   "description": "Вимикає <style=\"cIsUtility>пересування</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Руїни",
+   "description": "Споживає стаки Руїн, щоб завдати 300% <style=\"cIsDamage>шкоди</style> плюс 120% <style=\"cIsDamage>шкоди</style> за кожен стак Руїн."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Посилення броні слона",
+   "description": "Отримайте <style=\"cShrine>+500 до броні</style>, що нейтралізує більшість атак."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Повний крит",
+   "description": "Отримайте <style=\"cIsDamage>100% шанс критичного удару</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Викрадення життя",
+   "description": "<style=\"cIsHealing>Лікує</style> на 20% від завданої <style=\"cIsDamage>шкоди</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Бойовий клич команди",
+   "description": "Отримайте <style=\"cIsUtility>+50% до швидкості пересування</style> та <style=\"cIsUtility>+100% до швидкості атаки</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Бойовий клич",
+   "description": "Отримайте <style=\"cIsUtility>+50% до швидкості пересування</style> та <style=\"cIsUtility>+100% до швидкості атаки</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Шпінелевий тонік",
+   "description": "Ви отримуєте такі посилення:\n<style=\"cIsHealing>+150% до максимального здоров'я</style>\n<style=\"cIsHealing>+400% до регенерації здоров'я</style>\n<style=\"cIsUtility>+170% до швидкості атаки</style>\n<style=\"cIsUtility>+130% до швидкості пересування</style>\n<style=\"cIsUtility>+20 до броні</style>\n<style=\"cIsDamage>+200% до базової шкоди</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Імунітет",
+   "description": "Стаєте імунним до всіх атак."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Прихована невразливість",
+   "description": "Стаєте імунним до всіх атак."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Постійне прокляття",
+   "description": "Максимальне здоров'я знижено."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Кровотеча",
+   "description": "Завдає <style=\"cIsDamage>240% шкоди</style> з часом. Оновлює тривалість при повторному накладанні."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Геморагія",
+   "description": "<style=\"cIsDamage>2000% базової шкоди</style> за 15с. Оновлює тривалість при повторному накладанні."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Отруєння",
+   "description": "Завдає 1% <style=\"cIsDamage>максимального здоров'я</style> жертви за секунду."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Порча",
+   "description": "Завдає <style=\"cIsDamage>20% показника базової шкоди</style> за такт."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Підпал",
+   "description": "Накладає відсоток <style=\"cIsDamage>шкоди</style> з часом і <style=\"cIsHealth>вимикає регенерацію здоров'я.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Сильний опік",
+   "description": "Опік з ефективністю щонайменше в 4 рази вищою за звичайний Підпал. Регенерацію здоров'я вимкнено."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Уповільнення 30%",
+   "description": "Знижує <style=\"cIsUtility>швидкість пересування</style> на 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Уповільнення 50%",
+   "description": "Знижує <style=\"cIsUtility>швидкість пересування</style> на 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Уповільнення 60%",
+   "description": "Знижує <style=\"cIsUtility>швидкість пересування</style> на 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Уповільнення 80%",
+   "description": "Знижує <style=\"cIsUtility>швидкість пересування</style> на 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Жуковий сік",
+   "description": "Знижує на 5% <style=\"cIsDamage>швидкість пересування</style>, <style=\"cIsHealing>шкоду персонажа</style> та <style=\"cIsDamage>швидкість атаки</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Каліцтво",
+   "description": "Знижує <style=\"cIsUtility>броню</style> на 20. Знижує <style=\"cIsUtility>швидкість пересування</style> на 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Анулювання",
+   "description": "Вимикає <style=\"cIsUtility>пересування</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Накопичення анулювання",
+   "description": "При досягненні 3 стаків скидає всі стаки та накладає дебаф «Анулювання»."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Перегрів",
+   "description": "Збільшує тривалість шкоди від опіку від сонячної атаки Дідуся і бабусі."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Смола",
+   "description": "Знижує <style=\"cIsUtility>швидкість пересування</style> на 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Туман Пустоти",
+   "description": "Завдає невелику кількість <style=\"cIsDamage>шкоди</style> кілька разів на секунду, <style=\"cIsHealth>яка зростає з кожним тактом</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Туман Пустоти",
+   "description": "Завдає середню кількість <style=\"cIsDamage>шкоди</style> кілька разів на секунду, <style=\"cIsHealth>яка зростає з кожним тактом</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Псування Пустоти",
+   "description": "+100 до броні, а ваші вміння <style=\"cIsVoid>Зіпсовані.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Опалова броня",
+   "description": "Отримайте <style=\"cShrine>+100 до броні</style>. Знімається при отриманні удару."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Вбивство гарпуном",
+   "description": "Отримайте <style=\"cIsUtility>+25% до швидкості пересування</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Сюрікен",
+   "description": "Ваша наступна основна атака запускає Сюрікен із високою шкодою."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Зниження броні від скорпіона",
+   "description": "Знижує <style=\"cIsUtility>броню</style> на 2 за кожен стак до кінця етапу або до смерті."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Імунітет до дебафів",
+   "description": "<style=\"cIsUtility>Запобіжить</style> наступному дебафу та додасть 10% бар'єра."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Перезарядка імунітету до дебафів",
+   "description": "Плащ Бена перезаряджається."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Обвал",
+   "description": "Через 3 секунди після накладання першого стака завдає 400% <style=\"cIsDamage>шкоди</style> за кожен стак і знімає всі стаки."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Регенерація Плакучого гриба",
+   "description": "<style=\"cIsHealing>Лікує</style> під час спринту."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Більш безпечні простори готові",
+   "description": "Нейтралізує наступне джерело шкоди, після чого йде на перезарядку."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Перезарядка Більш безпечних просторів",
+   "description": "Нейтралізація шкоди перезаряджається."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Смуга сингулярності готова",
+   "description": "Смугу сингулярності можна активувати."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Перезарядка Смуги сингулярності",
+   "description": "Смуга сингулярності перезаряджається."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Виправний",
+   "description": "<style=\"cIsHealing>Лікує</style> союзників поблизу, які не є виправними. При смерті створює <style=\"cIsHealing>цілюще ядро</style>, що детонує і лікує всіх союзників поблизу."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Торкнутий Пустотою",
+   "description": "<style=\"cIsDamage>Обвал</style> при влучанні та <style=\"cIsUtility>блокування одного удару</style> кожні 15 секунд."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Туман Пустотника",
+   "description": "Завдає невелику кількість <style=\"cIsDamage>шкоди</style> кілька разів на секунду, <style=\"cIsHealth>яка зростає з кожним тактом</style>. Доки ви не повернетеся до Пустотника."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Спокій",
+   "description": "Різними способами покращує вміння Шукача."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Рятівна благодать",
+   "description": "Збільшує ваші показники на 7%. Шукач може воскресити вас за допомогою Медитації."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Витрачена благодать",
+   "description": "Вас воскресив Шукач, і він не зможе зробити це знову до наступного етапу."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Так, ШЕФ!",
+   "description": "Наступну атаку ШЕФА буде посилено."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Змащений",
+   "description": "Ви отримуєте +300% шкоди від опіку."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Мороз",
+   "description": "Уповільнює вас дедалі сильніше. Заморожує при досягненні 6 стаків або якщо ви змащені."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Готування",
+   "description": "Вороги з 2 ефектами Готування залишають Їжу. Їжа лікує 2 здоров'я + 4% максимального здоров'я за кожен різний ефект Готування."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Готування",
+   "description": "Вороги з 2 ефектами Готування залишають Їжу. Їжа лікує 2 здоров'я + 4% максимального здоров'я за кожен різний ефект Готування."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Готування",
+   "description": "Вороги з 2 ефектами Готування залишають Їжу. Їжа лікує 2 здоров'я + 4% максимального здоров'я за кожен різний ефект Готування."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Готування",
+   "description": "Вороги з 2 ефектами Готування залишають Їжу. Їжа лікує 2 здоров'я + 4% максимального здоров'я за кожен різний ефект Готування."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Готування",
+   "description": "Вороги з 2 ефектами Готування залишають Їжу. Їжа лікує 2 здоров'я + 4% максимального здоров'я за кожен різний ефект Готування."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Заряджене ядро",
+   "description": "Зміни показників від Місячного втручання будуть утричі ефективнішими."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Місячна руїна",
+   "description": "Збільшує отриману шкоду на 10% за кожен ефект. Знижує лікування на 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Вміння вимкнено",
+   "description": "Ваші вміння та спорядження вимкнено."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Додаткове життя",
+   "description": "Ви воскреснете, якщо помрете на цьому етапі."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Ціна душі",
+   "description": "Знижує здоров'я на 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Підтримуючий ліхтар",
+   "description": "Ви отримуєте бонус до швидкості атаки, бо поруч є союзник."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Викривлене відлуння",
+   "description": "Викривлене відлуння готове розділити шкоду."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Відлуння шкоди",
+   "description": "Одиниці шкоди з Відлунням розділяються."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Невловимі панти",
+   "description": "Тимчасово збільшує швидкість на 12% на 12с. Оновлює тривалість стака при повторному накладанні."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Хронічне розширення",
+   "description": "Збільшує вашу шкоду."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Порушення плавника готове",
+   "description": "Порушення плавника готове."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Перезарядка Порушення плавника",
+   "description": "Порушення плавника перезаряджається 15с."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Досвід Намистинок",
+   "description": "Накопичений досвід, який при видаленні однієї Намистинки дасть показники 0,2 (+0,05 за кожну Намистинку) рівня."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Сяючий заряд",
+   "description": "Накопичена блискавка для вашої наступної основної атаки. Можна використати лише при 3 і більше стаках."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Вимірна аура",
+   "description": "Нестабільний передавач активував вимірну ауру. Вороги, які торкнуться її та помруть, збільшать тривалість на 1с."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Нектар росту",
+   "description": "Збільшує всі показники на 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Ракета Військових облігацій",
+   "description": "Накопичені ракети, що завдають шкоди в розмірі 2,5% максимального здоров'я, для наступної зустрічі з босом або Сміттярем."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Безкоштовна покупка",
+   "description": "Ваша наступна покупка безкоштовна."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Позолочений",
+   "description": "Кожні 10-15с випускає Позолочений шип. Завдання шкоди має шанс створити додаткове Золото."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Кручений",
+   "description": "Дає союзникам поблизу 300 броні. Випускає Кручений шип після того, як союзникам поблизу завдано шкоди 10 разів. Перезарядка цієї здібності — 10с."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Кручена броня",
+   "description": "Отримайте 300 броні."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Стимулятор",
+   "description": "Збільшує <style=cIsDamage>швидкість атаки</style> та <style=cIsDamage>швидкість пересування</style> на <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Нанопрослуховувач",
+   "description": "Нанопрослуховувач"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Колективний",
+   "description": "Створює купол на 30м, що захищає вас від зовнішніх атак. Усі союзники всередині отримують зниження перезарядки на 25%."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Частина колективу",
+   "description": "Отримайте зниження перезарядки на 25%."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Предмети вимкнено",
+   "description": "Усі ваші предмети тимчасово вимкнено."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Змащений мастилом",
+   "description": "Підпал або влучання вогняних атак змушує вас вибухнути."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Тюремна матриця",
+   "description": "Збільшує базову броню на 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Вартовий ключ",
+   "description": "Збільшує швидкість пересування на 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Звичайне сміття в скарб",
+   "description": "Збільшує швидкість пересування на 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Незвичайне сміття в скарб",
+   "description": "Збільшує базову регенерацію здоров'я на 3 од./с."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Легендарне сміття в скарб",
+   "description": "Збільшує швидкість атаки на 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Босове сміття в скарб",
+   "description": "Знижує перезарядку умінь на 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Заряд Фарадея",
+   "description": "Збільшує швидкість пересування на 1,6% та висоту стрибка на 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Колекторський примус",
+   "description": "Збільшує всі показники на 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Мережеві страждання",
+   "description": "Ваші страждання об'єднано в мережу."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Місткість мережевих страждань",
+   "description": "Ваша мережа страждань заповнена на повну місткість."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Мережеві страждання заповнені",
+   "description": "Ваша мережа страждань заповнена на повну місткість."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Заряджений провідник",
+   "description": "Збільшує швидкість атаки та пересування на 30%. Усі електричні атаки завдають критичної шкоди."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Охолоджений",
+   "description": "Миттєво знімає всі ефекти перегріву та опіку."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Найкраща страва",
+   "description": "+2 до Удачі за кожну Найкращу страву."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Туристські черевики",
+   "description": "+1% до шансу крита та шкоди."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Парирування",
+   "description": "Один раз блокує вхідну шкоду та перетворює її на благословення."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Благословення Deus Ex Machina",
+   "description": "Ваша наступна атака активує всі ефекти, що залежать від шансу, при влучанні та при вбивстві."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Уповільнення 10%",
+   "description": "Знижує швидкість пересування на 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Регенерація аварійної нови",
+   "description": "Отримайте <style=\"cIsHealing>регенерацію здоров'я</style>, що дорівнює 2,5% вашого <style=\"cIsHealing>максимального здоров'я</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Тягар нейтронію",
+   "description": "Тягар нейтронію знижує всі ваші показники."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Ув'язнення",
+   "description": "Знерухомлено."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Уповільнення болота",
+   "description": "Знижує швидкість пересування на -50%, поки ви стоїте на цій поверхні."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Стигійський",
+   "description": "Союзники, вбиті в радіусі 60м, воскресають як невразливі привиди з +45 до швидкості пересування та зниженням перезарядки умінь на 70%. Привиди тривають 15 секунд. Максимум 3 привиди."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Лічильник Шепітливого фрагмента",
+   "description": "При досягненні 5 ви отримуєте дух, що обертається навколо вас, від Шепітливого фрагмента."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Сонне горнило готове",
+   "description": "Сонне горнило може не дати предмету піти на перезарядку."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Перезарядка Сонного горнила",
+   "description": "Сонне горнило перезаряджається."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Стрибок Земної посудини",
+   "description": "Додатковий стрибок. Пасивно збільшує броню на 5 до приземлення після його використання."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Накопичення Клейма душі",
+   "description": "При досягненні 10 стаків ви отримуєте Клеймо душі."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Клеймо душі",
+   "description": "Члени тієї ж команди можуть завдавати вам шкоди і цілитимуться у вас."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Перезарядка Пекельної мітки",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Перезарядка Тотема жадібності",
+   "description": "Тотем жадібності перезаряджається."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Тотем жадібності готовий",
+   "description": "Тотем жадібності можна використати."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Мідас",
+   "description": "Знерухомлено."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Перезарядка Ритуального шолома",
+   "description": "Ритуальний шолом потрібно перезаряджати спринтом."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Ритуальний шолом готовий",
+   "description": "Ритуальний шолом можна використати."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Швидкість Ритуального шолома",
+   "description": "Збільшує швидкість пересування на +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Месницький дух",
+   "description": "Збільшує швидкість атаки на +40% та знижує перезарядку умінь на 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Прокляття терпіння",
+   "description": "Отримує шкоду. Розмір шкоди збільшується кожні 10 секунд."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Прокляття стрибків",
+   "description": "Знижує висоту стрибка на 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Ясність",
+   "description": "Знижує перезарядку умінь і спорядження на 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Жертвопринесення",
+   "description": "Отримує шкоду."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Пункт збору",
+   "description": "Отримайте бар'єр, що дорівнює 10% вашого максимального здоров'я, при вбивстві."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Спровокований",
+   "description": "Знижує броню на 10. Персонажі під керуванням ШІ рухаються агресивніше."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Милість Н'кухани",
+   "description": "Збільшує швидкість атаки на 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Прихильність Н'кухани",
+   "description": "Збільшує швидкість атаки на 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Одержимість",
+   "description": "Отримує 50% шкоди за секунду і при смерті випускає переслідувального привида."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Отрута рисі",
+   "description": "Отримує 45% шкоди за секунду."
+  }
+ }
+}

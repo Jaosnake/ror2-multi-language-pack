@@ -1,8 +1,33 @@
-# The Helldiver — Translations
+# The Helldiver — Translations + PT-BR Voice Pack
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.1.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Voices](https://img.shields.io/badge/Voices-PT--BR-009c3b)
 
 Translates [The Helldiver](https://thunderstore.io/c/riskofrain2/p/Gobo/The_Helldiver/), by Gobo: survivor overview, weapons, grenades, mobility skills, all 18 stratagems, sentries, SEAF reinforcements, Stratagem Hero minigame, skins, artifact, achievements and Logbook story. Install it and play in your language.
+
+## 🎙️ Agora com vozes em português! ![BR](https://flagcdn.com/20x15/br.png)
+
+**O Helldiver fala a nossa língua.** Este pacote traz uma dublagem exclusiva em português do Brasil: 101 falas do Helldiver, do Controle de Missão e da Águia-1, com som de capacete e de rádio.
+
+- **É só jogar em português.** As vozes entram sozinhas, sem configurar nada.
+- **Nos outros idiomas, as vozes continuam em inglês**, as originais do mod.
+- O volume segue os controles do jogo e do The Helldiver.
+
+## 🎙️ Now with Brazilian Portuguese voices!
+
+This pack includes a voice-over made exclusively for Portuguese: 101 lines for the Helldiver, Mission Control and Eagle-1.
+
+- **Just play the game in Portuguese** and the voices work automatically.
+- **In every other language, the voices stay in English**, as in the original mod.
+
+To turn the dubbing off, set `Enabled = false` in `jaosnake.helldiver.ptbrdub.cfg`.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/The_Helldiver.jpg)
 
 ## Game languages
 
@@ -27,7 +52,7 @@ If the P.E.L.E page is unavailable (site offline, or a new version waiting for m
 
 ## Credits and license
 
-Original mod by Gobo. Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
+Original mod by Gobo. Portuguese voices generated with AI by [ElevenLabs](https://elevenlabs.io). Translations by Jaosnake, AI-assisted, under CC BY 4.0: if you reuse them, credit Jaosnake and link the [source](https://github.com/Jaosnake/ror2-multi-language-pack).
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
@@ -38,6 +63,16 @@ Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
+
 ## ☕ Support
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

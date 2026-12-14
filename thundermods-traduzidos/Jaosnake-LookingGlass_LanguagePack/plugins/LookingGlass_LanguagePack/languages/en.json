@@ -1,0 +1,694 @@
+{
+ "language": "en",
+ "panel": {
+  "Stats": "Stats",
+  "Damage": "Damage",
+  "Attack Speed": "Attack Speed",
+  "Crit Chance": "Crit Chance",
+  "Crit Stats": "Crit Stats",
+  "Bleed Chance": "Bleed Chance",
+  "Regen": "Regen",
+  "Armor": "Armor",
+  "Speed": "Speed",
+  "Jumps": "Jumps",
+  "Kills": "Kills",
+  "Total Kills": "Total Kills",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Combo Timer",
+  "Max Combo": "Max Combo",
+  "Mountain Shrines": "Mountain Shrines",
+  "Portals": "Portals",
+  "Portal": "Portal",
+  "Luck": "Luck",
+  "Max Hp": "Max Hp",
+  "Ehp": "Ehp",
+  "Ping": "Ping",
+  "Gold": "Gold",
+  "Shop": "Shop",
+  "Celestial": "Celestial",
+  "Void": "Void",
+  "Curse": "Curse"
+ },
+ "portals": {
+  "Bazaar": "Bazaar",
+  "Gold": "Gold",
+  "Node": "Node",
+  "Encrypted": "Encrypted",
+  "Storm": "Storm",
+  "Void": "Void",
+  "Celestial": "Celestial",
+  "Artifact": "Artifact",
+  "None": "None"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Blazing",
+   "description": "Leave a fire trail that hurts enemies, and apply a 50% total damage <style=\"cIsDamage>burn</style> on hit."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Overloading",
+   "description": "Attacks leave overloading orbs that explode for 50% TOTAL damage in a 3m radius after a short delay. 50% of <style=\"cIsHealing>health</style> is replaced by <style=\"cIsUtility>shield</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Glacial",
+   "description": "Leave an ice explosion on death, and apply an 80% <style=\"cIsUtility>slow</style> on hit."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachite",
+   "description": "Shoot occassional urchins and apply <style=\"cIsHealth>disable healing for 8s</style> on hit."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Celestine",
+   "description": "<style=\"cIsUtility>Cloak</style> nearby allies, and apply an 80% <style=\"cIsUtility>slow</style> on hit."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Perfected",
+   "description": "<style=\"cIsUtility>Cripple</style> on hit. Occasionally fire 4 bomb projectiles at enemies. Gain 30% increased <style=\"cIsUtility>movement speed</style>, and gain 25% <style=\"cIsHealth>max health</style>. All health will be replaced with <style=\"cIsUtility>shields</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Malachite Poisoning",
+   "description": "Disables all healing, including health regeneration. "
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Celestine Cloak",
+   "description": "You are <style=\"cIsUtility>cloaked</style> due to a Celestine Ally."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Bandit Skull",
+   "description": "Desperado gains <style=\"cIsDamage>10% damage</style> per stack."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Strong Armor Boost",
+   "description": "Gain <style=\"cIsUtility>+200 armor.</style> "
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Small Armor Boost",
+   "description": "Gain <style=\"cIsUtility>+100 armor</style>. "
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerative",
+   "description": "Gain <style=\"cIsHealing>health regeneration</style> equal to 5% of your <style=\"cIsHealing>maximum health</style>. "
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Weak",
+   "description": "Reduces <style=\"cIsUtility>armor</style> by 30%, reduces <style=\"cIsUtility>movement speed and damage</style> by 40%. "
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Entangle",
+   "description": "Disables <style=\"cIsUtility>movement.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Fruiting",
+   "description": "Spawn 2-8 <style=\"cIsHealing>healing</style> fruits on death. "
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Expose",
+   "description": "Will take <style=\"cIsDamage>350% damage</style> from next attack."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Medkit Heal",
+   "description": "Gain <style=\"cIsHealing>health</style> after a 2-second delay. "
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Warbanner",
+   "description": "Gain <style=\"cIsUtility>+30% attack</style> and <style=\"cIsUtility>movement speed</style>. "
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Elemental Bands Ready",
+   "description": "Elemental bands can be activated."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Elemental Bands Cooldown",
+   "description": "Elemental Bands are on cooldown"
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Whip Boost",
+   "description": "Gain <style=\"cIsUtility>+30% movement speed</style> for each Red Whip. "
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Attack Speed On Crit",
+   "description": "Gain <style=\"cIsUtility>+12% attack speed</style> per stack."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Cloak",
+   "description": "<style=\"cIsUtility>Disappear</style>. Enemies cannot target invisible allies."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Cloak Speed",
+   "description": "Gain <style=\"cIsUtility>+40% movement speed</style> while invisible. "
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Energized",
+   "description": "Gain <style=\"cIsUtility>+70% attack speed</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Death Mark",
+   "description": "Increases <style=\"cIsDamage>damage taken</style> from <style=\"cIsHealth>all sources</style> by 50% for 7 (+7 per stack) seconds. "
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "No Cooldowns",
+   "description": "Ability cooldowns reduced to 0.5s. "
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Resonance Disc Kill Charge",
+   "description": "Gain a stack per kill that lasts for 7 seconds. At 4 stacks, the Resonance Disc fires, resetting all stacks. "
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Tesla Field",
+   "description": "Shock nearby enemies for <style=\"cIsDamage>200% damage</style> every 0.5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Pulverized",
+   "description": "Reduces <style=\"cIsUtility>armor</style> by 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Pulverize Buildup",
+   "description": "Upon getting 5 stacks, reset all stacks and apply the Pulverized debuff. "
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Mercurial Rachis",
+   "description": "Gain <style=\"cIsDamage>+50% damage</style>. "
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Lunar Root",
+   "description": "Disables <style=\"cIsUtility>movement</style>. "
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Ruin",
+   "description": "Consumes Ruin stacks to deal 300% <style=\"cIsDamage>damage</style> plus 120% <style=\"cIsDamage>damage</style> per Ruin stack "
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Elephant Armor Boost",
+   "description": "Gain <style=\"cShrine>+500 armor</style>, negating most attacks. "
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Full Crit",
+   "description": "Gain <style=\"cIsDamage>100% critical strike</style> chance. "
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Life Steal",
+   "description": "<style=\"cIsHealing>Heal</style> for 20% of <style=\"cIsDamage>damage</style> dealt."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Team War Cry",
+   "description": "Gain <style=\"cIsUtility>+50% movement speed</style> and <style=\"cIsUtility>+100% attack speed</style>. "
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "War Cry",
+   "description": "Gain <style=\"cIsUtility>+50% movement speed</style> and <style=\"cIsUtility>+100% attack speed</style>. "
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinel Tonic",
+   "description": "Gain the following boosts:\n<style=\"cIsHealing>+150% max health</style>\n<style=\"cIsHealing>+400% health regeneration</style>\n<style=\"cIsUtility>+170% attack speed</style>\n<style=\"cIsUtility>+130% movement speed</style>\n<style=\"cIsUtility>+20 armor</style>\n<style=\"cIsDamage>+200% base damage</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Immune",
+   "description": "Become immune to all attacks."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Hidden Invincibility",
+   "description": "Become immune to all attacks."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Permanent Curse",
+   "description": "Maximum health reduced"
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Bleed",
+   "description": "Deals <style=\"cIsDamage>240% damage</style> over time. Refreshes duration when applied."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Hemorrhage",
+   "description": "<style=\"cIsDamage>2000% base damage</style> over 15s. Refreshes duration when applied."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Poisoned",
+   "description": "Deals 1% of the victim's <style=\"cIsDamage>maximum health</style> per second"
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Blight",
+   "description": "Deals <style=\"cIsDamage>20% base damage stat</style> per tick"
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Ignited",
+   "description": "Applies a percent of <style=\"cIsDamage>damage</style> over time, and <style=\"cIsHealth>disables health regeneration.</style> "
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Stronger Burn",
+   "description": "A burn with at least 4x effectiveness of regular Ignite. Health regeneration is disabled. "
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "30% Slow",
+   "description": "Reduces <style=\"cIsUtility>movement speed</style> by 30% "
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "50% Slow",
+   "description": "Reduces <style=\"cIsUtility>movement speed</style> by 50% "
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "60% Slow",
+   "description": "Reduces <style=\"cIsUtility>movement speed</style> by 60% "
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "80% Slow",
+   "description": "Reduces <style=\"cIsUtility>movement speed</style> by 80% "
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Beetle Juice",
+   "description": "Reduce <style=\"cIsDamage>movement speed</style>, <style=\"cIsHealing>character damage</style>, and <style=\"cIsDamage>attack speed</style> by 5%. "
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Cripple",
+   "description": "Reduces <style=\"cIsUtility>armor</style> by 20. Reduces <style=\"cIsUtility>movement speed</style> by 50%. "
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Nullified ",
+   "description": "Disables <style=\"cIsUtility>movement</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Nullify Buildup",
+   "description": "Upon getting 3 stacks, reset all stacks and apply the Nullified debuff. "
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Overheat",
+   "description": "Increases the duration of burn damage from Grandparent's sun attack. "
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Tar",
+   "description": "Reduces <style=\"cIsUtility>movement speed</style> by 50%. "
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Void Fog",
+   "description": "Deals a small amount of <style=\"cIsDamage>damage</style> multiple times per second, <style=\"cIsHealth>increasing with each tick</style>. "
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Void Fog",
+   "description": "Deals a medium amount of <style=\"cIsDamage>damage</style> multiple times per second, <style=\"cIsHealth>increasing with each tick</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Void Corruption",
+   "description": "+100 Armor and your skills are <style=\"cIsVoid>Corrupted.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opal Armor",
+   "description": "Gain <style=\"cShrine>+100 armor</style>. Removed on hit."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Harpoon Kill",
+   "description": "Gain <style=\"cIsUtility>+25% movement speed</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Your next primary attack launches a high damage Shuriken."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Scorpion Armor Reduction",
+   "description": "Reduces <style=\"cIsUtility>armor</style> by 2 per stack for the remainder of the stage, or until killed. "
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Debuff Immunity",
+   "description": "Will <style=\"cIsUtility>prevent</style> the next debuff and add 10% Barrier."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Debuff Immunity Cooldown",
+   "description": "Ben's Raincoat is on cooldown"
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Collapse",
+   "description": "3 seconds after the first stack is applied, deals 400% <style=\"cIsDamage>damage</style> per stack and removes all stacks. "
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Weeping Fungus Regeneration",
+   "description": "<style=\"cIsHealing>Heal</style> while sprinting."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Safer Spaces Ready",
+   "description": "Negates the next source of damage, then goes on cooldown."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Safer Spaces Cooldown",
+   "description": "Damage negation is on cooldown."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Singularity Band Ready",
+   "description": "Singularity Band can be activated."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Singularity Band Cooldown",
+   "description": "Singularity Band is on cooldown"
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Mending",
+   "description": "<style=\"cIsHealing>Heal</style> nearby non-mending allies. Produce a <style=\"cIsHealing>healing core</style> on death, which detonates and heals all nearby allies. "
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Voidtouched",
+   "description": "<style=\"cIsDamage>Collapse</style> on hit and <style=\"cIsUtility>block one hit</style> every 15 seconds."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Voidling Fog",
+   "description": "Deals a small amount of <style=\"cIsDamage>damage</style> multiple times per second, <style=\"cIsHealth>increasing with each tick</style>. Until you return to Voidling. "
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Tranquility",
+   "description": "Improves Seekers skills in various ways."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Saving Grace",
+   "description": "Increase your stats by 7%. Seeker can revive you using Meditate."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Consumed Grace",
+   "description": "You were revived by Seeker and cannot be revived by her again until the next stage."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Yes, CHEF!",
+   "description": "CHEFs next attack will be upgraded."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Oily",
+   "description": "You take +300% Burn damage"
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Frost",
+   "description": "Slows you by stacking amounts. Freeze upon getting 6 stacks or if Oiled."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Cooking",
+   "description": "Enemies with 2 Cooking buffs drop Food. Food heals for 2hp + 4% max hp for each unique cooking buff"
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Cooking",
+   "description": "Enemies with 2 Cooking buffs drop Food. Food heals for 2hp + 4% max hp for each unique cooking buff"
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Cooking",
+   "description": "Enemies with 2 Cooking buffs drop Food. Food heals for 2hp + 4% max hp for each unique cooking buff"
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Cooking",
+   "description": "Enemies with 2 Cooking buffs drop Food. Food heals for 2hp + 4% max hp for each unique cooking buff"
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Cooking",
+   "description": "Enemies with 2 Cooking buffs drop Food. Food heals for 2hp + 4% max hp for each unique cooking buff"
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Energized Core",
+   "description": "Lunar Tampering stat changes will be three times as effective."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Lunar Ruin",
+   "description": "Increase damage taken by 10% per buff. Decrease healing by 20%"
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Skills Disabled",
+   "description": "Your skills and equipment are disabled."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Extra Life",
+   "description": "Revive if you die this stage."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Soul Cost",
+   "description": "Reduce health by 10%"
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Bolstering Lantern",
+   "description": "Gain a attack speed boost because a ally is nearby"
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Warped Echo",
+   "description": "Warped Echo is ready to split damage."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Damage Echo",
+   "description": "Instances of Echoed split damage."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Elusive Antler",
+   "description": "Temporarily increase speed by 12% for 12s. Refreshes stack duration when reapplied"
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Chronic Expansion",
+   "description": "Increase your damage."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Breaching Fin Ready",
+   "description": "Breaching Fin is Ready"
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Breaching Fin Cooldown",
+   "description": "Breaching Fin is on cooldown for 15s"
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Prayer Beads XP",
+   "description": "Stored Experience that will grant the stats of 0.2 (+0.05 per Prayer Beads) levels upon removal of a Prayer Bead"
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Luminous Charge",
+   "description": "Stored Lightning for your next primary attack. Can only be used at 3 stacks or higher."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Dimensional Aura",
+   "description": "Unstable Transmitter has activated a dimensional Aura. Enemies that touch it and die will increase duration by 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Growth Nectar",
+   "description": "Increase all stats by 4%"
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "War Bonds Missile",
+   "description": "Stored Missiles dealing 2.5% max Hp damage, for the next boss or Scavenger encounter"
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Free Purchase",
+   "description": "Your next purchase is free"
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Gilded",
+   "description": "Fire out a Gilded Spike every 10-15s. Doing damage has a chance to produce extra Gold."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Twisted",
+   "description": "Give nearby allies 300 armor. Unleash a Twisted Spike after nearby allies are hurt 10 times. This ability has a 10s cooldown."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Twisted Armor",
+   "description": "Gain 300 armor"
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Stim-Shot",
+   "description": "Increase <style=cIsDamage>attack speed</style> and <style=cIsDamage>movement speed</style> by <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Bugged",
+   "description": "Nano Bugged"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Collective",
+   "description": "Gain a 30m dome that protects you from outside attacks. All allies within gain 25% cooldown reduction."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Part Collective",
+   "description": "Gain 25% cooldown reduction."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Items Disabled",
+   "description": "All your items are temporarily disabled."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Greased",
+   "description": "Being ignited or hit by fire-like attacks causes you to explode."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Prison Matrix",
+   "description": "Increase base armor by 50%"
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Sentry Key",
+   "description": "Increase movement speed by 15%"
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Common Trash to Treasure",
+   "description": "Increase movement speed by 6%"
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Uncommon Trash to Treasure",
+   "description": "Increase base health regen speed by 3 hp/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legendary Trash to Treasure",
+   "description": "Increase attack speed by 30%"
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Boss Trash to Treasure",
+   "description": "Reduce skill cooldowns by 15%"
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Faraday Charge",
+   "description": "Increase movement speed by 1.6% and jump height by 2%"
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Collectors Compulsion",
+   "description": "Increases all stats by 3%"
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Networked Suffering",
+   "description": "Your suffering is networked."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Network Suffering Capacity",
+   "description": "Your network of suffering is at max capacity"
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Network Suffering Full",
+   "description": "Your network of suffering is at max capacity"
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Conductor Energized",
+   "description": "Increase attack and movement speed by 30%. All Electrical attacks deal crtical damage."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Cooled",
+   "description": "Instantly remove all overheat and burn effects"
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Ultimate Meal",
+   "description": "+2 Luck per Ultimate Meal"
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Hiker's Boots",
+   "description": "+1% Crit chance and damage"
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Parrying",
+   "description": "Blocks incoming damage once and turns it into a blessing."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Deus Ex Machina Blessing",
+   "description": "Your next attack triggers all chance based on-hit and on-kill effects."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "10% Slow",
+   "description": "Decrease movement speed by 10%"
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Emergency Nova Regeneration",
+   "description": "Gain <style=\"cIsHealing>health regeneration</style> equal to 2.5% of your <style=\"cIsHealing>maximum health</style>. "
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Netronium Weight",
+   "description": "Netronium Weight is decreasing all your stats."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Jailed",
+   "description": "Immobilized."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Bog Slow",
+   "description": "Reduces movement speed by -50% while standing on this surface."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stygian",
+   "description": "Allies killed in a 60m radius revive as invulnerable ghosts with +45 movement speed and 70% skill cooldown reduction. Ghosts last 15 seconds. Limit of 3 ghosts."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Whispering Fragment Counter",
+   "description": "When this reaches 5, gain a orbiting spirit from Whispering Fragment."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Dream Crucible Ready",
+   "description": "Dream Crucible can prevent an item from going on cooldown."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Dream Crucible Cooldown",
+   "description": "Dream Crucible is recharging."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Earthbound Vessel Jump",
+   "description": "An extra jump. Increases armor by 5 passively until landing after using it."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Soul-Branded Buildup",
+   "description": "Upon getting 10 stacks, become Soul-Branded."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Soul-Branded",
+   "description": "Members of the same team can damage you and will target you."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Infernal Mark Cooldown",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Totem of Averice Cooldown",
+   "description": "Totem of Averice is on cooldown."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem of Averice Ready",
+   "description": "Totem of Averice can be used."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Immobilized."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Ritual Helmet Cooldown",
+   "description": "Ritual Helmet needs to be recharged by sprinting."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Ritual Helmet Ready",
+   "description": "Ritual Helmet can be used."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Ritual Helmet Speed",
+   "description": "Increases movement speed by +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Vengeful Spirit",
+   "description": "Increases attack speed by +40% and reduces skill cooldowns by 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Hex of Patience",
+   "description": "Take damage. Damage amount increases after every 10 seconds."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Hex of Leaping",
+   "description": "Reduced jump height by 0.5%"
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Clarity",
+   "description": "Reduces skill and equipment cooldowns by 75%"
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Sacrifice",
+   "description": "Take damage"
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Rally Point",
+   "description": "Gain barrier equal to 10% of your max health on kill."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Taunted",
+   "description": "Reduces armor by 10. AI-controlled characters are made to move more aggressively."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "N'kuhana's Grace",
+   "description": "Increases attack speed by 1%"
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "N'kuhana's Favor",
+   "description": "Increases attack speed by 1%"
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Haunted",
+   "description": "Take 50% damage per second and release a seeking wight on death."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Lynx Poison",
+   "description": "Take 45% damage per second."
+  }
+ }
+}

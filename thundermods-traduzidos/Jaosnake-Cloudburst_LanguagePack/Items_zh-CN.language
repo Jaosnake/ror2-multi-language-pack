@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "她在我的靴子上，直到我爆炸。",
         "ITEM_SLOWRADIUS_NAME": "裂隙泡泡",
         "ITEM_SLOWRADIUS_PICKUP": "减少受到的击退并减缓附近敌人的速度。",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5 米</style><style=cStack>（每层 +5 米）</style>内的敌人<style=cIsUtility>攻击速度</style>降低 <style=cIsUtility>50%</style>，<style=cIsUtility>移动速度</style>降低 <style=cIsUtility>33%</style>。受到的<style=cIsUtility>击退</style>减少 <style=cIsUtility>50%</style>。"
+        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5 米</style><style=cStack>（每层 +5 米）</style>内的敌人<style=cIsUtility>攻击速度</style>降低 <style=cIsUtility>50%</style>，<style=cIsUtility>移动速度</style>降低 <style=cIsUtility>33%</style>。受到的<style=cIsUtility>击退</style>减少 <style=cIsUtility>50%</style>。",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "玻璃收割者（已损坏）",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "收获已尽。换来的经验值得吗？",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "一件已耗尽、不剩任何力量的物品。"
     }
 }

@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "그녀는 내 부츠 위에, 내가 터질 때까지.",
         "ITEM_SLOWRADIUS_NAME": "균열 방울",
         "ITEM_SLOWRADIUS_PICKUP": "받는 넉백을 줄이고 주변 적을 둔화합니다.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(중첩당 +5m)</style> 이내의 적은 <style=cIsUtility>공격 속도</style>가 <style=cIsUtility>50%</style>, <style=cIsUtility>이동 속도</style>가 <style=cIsUtility>33%</style> 감소합니다. 받는 <style=cIsUtility>넉백</style>이 <style=cIsUtility>50%</style> 감소합니다."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "<style=cIsUtility>5m</style> <style=cStack>(중첩당 +5m)</style> 이내의 적은 <style=cIsUtility>공격 속도</style>가 <style=cIsUtility>50%</style>, <style=cIsUtility>이동 속도</style>가 <style=cIsUtility>33%</style> 감소합니다. 받는 <style=cIsUtility>넉백</style>이 <style=cIsUtility>50%</style> 감소합니다.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "유리 수확기 (파손됨)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "수확이 끝났습니다. 그만한 경험의 가치가 있었나요?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "남은 힘이 없는 소모된 아이템입니다."
     }
 }

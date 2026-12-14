@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Blendgranate",
     "BOMBER_SPEC_USE": "Blendgranate",
     "BOMBER_SPEC_DESCRIPTION": "Ziele auf ein Gebiet, um eine gewaltige Blendgranate abzufeuern, die 2 Sekunden nach dem Aufprall detoniert, <style=cIsDamage>800% Schaden</style> verursacht und nahe Gegner für <style=cIsDamage>3 Sekunden</style> <style=cIsDamage>betäubt</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Super-Haftbombe",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Ziele auf einen Ort, um eine zeitgesteuerte Bombe abzufeuern.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Ziele auf einen Ort, um eine zeitgesteuerte Bombe abzufeuern. Sie verfügt über einen Basisschaden von 600% und einen Radius von 15. Erhöht den Schaden um 100% und den Radius um 1 pro aktiver Sekunde. Erneut aktivieren zur Zündung. Aktivierung ist erst nach 90 Sekunden möglich.",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "Der Zerstörer",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "Sammle in einem einzigen Durchlauf 20 Haftbomben ein.",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "Bomber: Meisterschaft",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Gewinne als Bomber das Spiel oder lösche dich auf Monsun aus."
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Gewinne als Bomber das Spiel oder lösche dich auf Monsoon aus."
   }
 }

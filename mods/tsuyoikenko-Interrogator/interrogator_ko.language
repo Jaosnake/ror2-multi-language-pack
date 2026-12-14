@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "유죄 선고",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "<color=#FFBF66>유죄</color> 상태인 적과 10초 동안 결투합니다. 기본 공격이 더 이상 자신을 때리지 않으며 적중 시 <color=#FFBF66>유죄</color> 중첩을 부여합니다. 결투 중 외부에서 들어오는 <style=cIsDamage>피해</style>는 무효화되지만, 대상 외의 적에게 입히는 <style=cIsDamage>피해</style> 또한 <style=cIsUtility>무효화</style>됩니다.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "처벌",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>유죄</color> 상태인 적과 10초 동안 결투합니다. 기본 공격이 더 이상 자신을 때리지 않으며 적중 시 <color=#FFBF66>유죄</color> 중첩을 부여합니다. 결투 중 외부에서 들어오는 <style=cIsDamage>피해</style>는 무효화되지만, 대상 외의 적에게 입히는 <style=cIsDamage>피해</style> 또한 <style=cIsUtility>무효화</style>됩니다. 유죄 선고는 유죄가 없는 적도 대상으로 지정할 수 있으며, 자신이 입히는 피해는 더 이상 무효화되지 않고 75% 감소합니다.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: 숙련",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Interrogator로 Monsoon 난이도에서 게임을 클리어하거나 소멸하십시오."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "<color=#FFBF66>유죄</color> 상태인 적과 10초 동안 결투합니다. 기본 공격이 더 이상 자신을 때리지 않으며 적중 시 <color=#FFBF66>유죄</color> 중첩을 부여합니다. 결투 중 외부에서 들어오는 <style=cIsDamage>피해</style>는 무효화되지만, 대상 외의 적에게 입히는 <style=cIsDamage>피해</style> 또한 <style=cIsUtility>무효화</style>됩니다.\n<color=#d299ff>SCEPTER: 유죄 선고는 유죄가 없는 적도 대상으로 지정할 수 있으며, 자신이 입히는 피해는 더 이상 무효화되지 않고 75% 감소합니다.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: 숙련",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Interrogator로 Monsoon 난이도에서 게임을 클리어하거나 소멸하십시오."
   }
 }

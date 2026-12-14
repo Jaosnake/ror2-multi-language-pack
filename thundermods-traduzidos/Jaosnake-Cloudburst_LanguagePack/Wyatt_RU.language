@@ -21,6 +21,6 @@
         "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Отправьте модуль <style=cIsUtility>ГОРНИЧНАЯ</style> напролом сквозь врагов, нанося <style=cIsDamage>300% урона</style>, после чего он ненадолго остановится и вернётся к вам. Активируйте повторно, чтобы притянуться к <style=cIsUtility>ГОРНИЧНОЙ</style> и устроить взрыв на <style=cIsDamage>500% урона</style>, накладывающий <style=cIsUtility>Невесомость</style>.",
         "CLOUDBURST_WYATT_CLASSIC_SKIN": "Классический",
         "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Мастерство",
-        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Играя за Custodian, пройдите игру или сотрите себя из реальности на уровне сложности «Сезон дождей»."
+        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Играя за Custodian, пройдите игру или сотрите себя из реальности на уровне сложности Monsoon."
     }
 }

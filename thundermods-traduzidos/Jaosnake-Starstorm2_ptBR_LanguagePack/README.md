@@ -1,6 +1,6 @@
 # Starstorm 2 — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.7-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.9-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-obrigat%C3%B3rio-ff69b4)
 
 Traduz [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), de TeamMoonstorm, para o português: itens, equipamentos, sobreviventes, inimigos, interativos, conquistas e histórias.
 
@@ -12,7 +12,7 @@ Primeira tradução pt-BR: Kauzok e Balorfist. O P.E.L.E não é necessário.
 
 ## Requisitos
 
-- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.48`
+- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.50`
 - [MoonstormSharedUtils](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/) `2.6.3`
 
 ## Créditos
@@ -25,7 +25,7 @@ Primeira tradução pt-BR: Kauzok e Balorfist. O P.E.L.E não é necessário.
 
 O Starstorm 2 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os créditos ao **Jaosnake** e coloque o link da fonte: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## Achou um erro?
 
@@ -33,8 +33,6 @@ O Starstorm 2 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os 
 
 ## 🐍 Mais mods do Jaosnake
 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
-
-🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 ## ☕ Apoie
 

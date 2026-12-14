@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "定罪",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "与一名<color=#FFBF66>有罪</color>的敌人决斗10秒。你的主要技能不再击中自己，且命中时附加一层<color=#FFBF66>有罪</color>。决斗期间，外部对你造成的<style=cIsDamage>伤害</style>会被无效化，但你对目标以外敌人造成的<style=cIsDamage>伤害</style>也会被<style=cIsUtility>无效化</style>。",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "惩戒",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "与一名<color=#FFBF66>有罪</color>的敌人决斗10秒。你的主要技能不再击中自己，且命中时附加一层<color=#FFBF66>有罪</color>。决斗期间，外部对你造成的<style=cIsDamage>伤害</style>会被无效化，但你对目标以外敌人造成的<style=cIsDamage>伤害</style>也会被<style=cIsUtility>无效化</style>。定罪可以指定没有有罪状态的敌人，且你造成的伤害不再被无效化，而是降低75%。",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator：精通",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "使用Interrogator在Monsoon难度下通关或抹除自己。"
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "与一名<color=#FFBF66>有罪</color>的敌人决斗10秒。你的主要技能不再击中自己，且命中时附加一层<color=#FFBF66>有罪</color>。决斗期间，外部对你造成的<style=cIsDamage>伤害</style>会被无效化，但你对目标以外敌人造成的<style=cIsDamage>伤害</style>也会被<style=cIsUtility>无效化</style>。\n<color=#d299ff>权杖： 定罪可以指定没有有罪状态的敌人，且你造成的伤害不再被无效化，而是降低75%。</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator：精通",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "使用Interrogator在Monsoon难度下通关或抹除自己。"
   }
 }

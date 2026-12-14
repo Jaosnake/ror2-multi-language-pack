@@ -1171,7 +1171,7 @@
     "SS2_ACHIEVEMENT_NEMMANDO_MASTERY_DESC": "Jako Nemesis Commando dohraj hru nebo se obliteruj na obtížnosti Monsoon nebo těžší.",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_NAME": "Nemesis Commando: Velmistrovství",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_DESC": "Jako Nemesis Commando dohraj hru nebo se obliteruj na obtížnosti Typhoon nebo těžší.",
-    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Nemesis Nemesis",
+    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Nepřítel nepřítele",
     "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_DESC": "Jako Nemesis Commando poraz Commandův pozůstatek.",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_NAME": "Nemesis Commando: Zandatsu",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_DESC": "Jako Nemesis Commando zabij nepřítele s 10 nebo více navýšeními Goivaru.",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>Zkameňující</style><style=cSub>Přeruší nepřátele a omráčí je. Zásahy, které způsobí <style=cIsDamage>více než 400% poškození</style>, nepřítele roztříští a způsobí <style=cIsDamage>50%</style> CELKOVÉHO poškození v oblasti.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "Seismické kopí",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>Zkameňující.</style> Vyvoláš ze země <style=cIsDamage>průrazné</style> kopí, které nepřátelům způsobí <style=cIsDamage>300% poškození</style> a pak vybuchne za <style=cIsDamage>900% poškození</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "Výjimka při inicializaci modulů",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "Celkem \"{0}\" mod(ů) vyvolalo výjimky během inicializace modulů MSU. Hra může být v nestabilním stavu; doporučujeme kontaktovat vývojáře modu kvůli opravě.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "Pokračovat ve hře",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "Ukončit hru",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "Výjimka",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "Výjimky"
   }
 }

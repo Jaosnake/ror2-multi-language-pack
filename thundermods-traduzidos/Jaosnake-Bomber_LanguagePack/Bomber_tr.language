@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Flaş Bombası",
     "BOMBER_SPEC_USE": "Flaş Bombası",
     "BOMBER_SPEC_DESCRIPTION": "Çarpmadan 2 saniye sonra patlayarak <style=cIsDamage>%800 hasar</style> veren ve yakındaki düşmanları <style=cIsDamage>3 saniye</style> boyunca <style=cIsDamage>sersemleten</style> devasa bir Flaş Bombası fırlatmak için bir alanı hedefleyin.",
-    "BOMBER_AA_EQUIP_NAME": "Süper Yapışkan Bomba",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Zaman ayarlı bir bomba fırlatmak için bir konumu hedefleyin.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Zaman ayarlı bir bomba fırlatmak için bir konumu hedefleyin. 600% taban hasara ve 15 yarıçapa sahiptir. Aktif kaldığı her saniye hasarı %100 ve yarıçapı 1 artar. Patlatmak için tekrar etkinleştirin. Etkinleştirme yalnızca 90 saniye sonra mümkündür.",
     "BOMBER_AA_EQUIP_LORE": "aa",

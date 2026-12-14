@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bomba Flash",
     "BOMBER_SPEC_USE": "Bomba Flash",
     "BOMBER_SPEC_DESCRIPTION": "Mira a un'area per lanciare un'enorme Bomba Flash che esplode 2 secondi dopo l'impatto, infliggendo <style=cIsDamage>l'800% di danno</style> e <style=cIsDamage>stordisce</style> i nemici vicini per <style=cIsDamage>3 secondi</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Super Bomba Adesiva",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Mira a una posizione per lanciare una bomba a tempo.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Mira a una posizione per lanciare una bomba a tempo. Ha un danno base del 600% e un raggio di 15. Aumenta il danno del 100% e il raggio di 1 per ogni secondo attiva. Attiva di nuovo per farla esplodere. L'attivazione è possibile solo dopo 90 secondi.",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "Il Demolitore",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "Raccogli 20 Bombe Adesive in una singola partita.",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "Bomber: Maestria",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Nei panni di Bomber, completa il gioco o annientati a difficoltà Monsone."
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "Nei panni di Bomber, completa il gioco o annientati a difficoltà Monsoon."
   }
 }

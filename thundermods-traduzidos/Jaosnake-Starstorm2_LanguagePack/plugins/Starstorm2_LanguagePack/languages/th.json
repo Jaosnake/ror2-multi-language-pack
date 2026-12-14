@@ -808,7 +808,7 @@
     "SS2_MULE_KEYWORD_PUNCH_CALIBRATED": "<style=cKeywordName>ปรับเทียบแล้ว</style><style=cSub>ทุบพื้นด้านหน้าคุณ สร้างความเสียหายสูงขึ้นและปล่อยคลื่นกระแทกออกไป (%s รอกำหนด)</style>",
     "SS2_MULE_UPHEAVAL_NAME": "พสุธาสะเทือน",
     "SS2_MULE_UPHEAVAL_DESC": "<style=cIsDamage>ทำให้มึนงง</style> ชกพื้นด้านหน้าคุณเพื่อยกลูก<style=cIsUtility>หินยักษ์</style>ขึ้นมาสร้าง<style=cIsDamage>ความเสียหาย 450%</style> <style=cIsDamage>สามารถชกหินยักษ์ให้กลิ้งออกไปได้</style>",
-    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>ปรับเทียบแล้ว</style><style=cSub>ชกพื้นด้านหน้าคุณ ยกหินยักษ์ขึ้นมาได้สูงสุด 3 ก้อนพร้อมกัน</style>",
+    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>ปรับเทียบแล้ว</style>ชกพื้นด้านหน้าคุณ ยกหินยักษ์ขึ้นมาได้สูงสุด 3 ก้อนพร้อมกัน",
     "SS2_MULE_OLDPUNCH_NAME": "หมัดเหวี่ยงหนีศูนย์",
     "SS2_MULE_OLDPUNCH_DESC": "<style=cIsUtility>โอเวอร์คล็อก</style> <style=cIsUtility>ทำให้มึนงง</style> เงื้อหมัดแล้วซัดหมัดอันทรงพลังไปด้านหน้าสร้าง<style=cIsDamage>ความเสียหาย 280%</style> <style=cIsDamage>ความเสียหายจะทวีคูณตามระดับการชาร์จ สูงสุด 4 เท่า</style>",
     "SS2_MULE_JUMP_NAME": "ย้ายตำแหน่ง",
@@ -871,7 +871,7 @@
     "SS2_NEMCAPTAIN_ORDERRECOVER_NAME": "คำสั่ง: รีเซ็ตทั้งหมด",
     "SS2_NEMCAPTAIN_ORDERRECOVER_DESCRIPTION": "ลดระดับความเครียดปัจจุบันของคุณลงอย่างมหาศาล พร้อมกับ<style=cIsUtility>ทิ้งคำสั่งอื่นทั้งหมด</style> ปริมาณความเครียดที่ลดลงจะเพิ่มขึ้นตามจำนวนคำสั่งที่เสียไป",
     "SS2_NEMCAPTAIN_ORDERHEAL_NAME": "คำสั่ง: สนามพลังปลุกใจ",
-    "SS2_NEMCAPTAIN_ORDERHEAL_DESCRIPTION": "<style=cIsHealing>ฟื้นฟู</style>พันธมิตรใกล้เคียง <style=cIsHealing>6%</style> ของ<style=cIsHealth>พลังชีวิตสูงสุด</style>ทุกวินาที พร้อมมอบ<style=cIsUtility>เกราะ 50 หน่วย</style>และ<style=cIsDamage>ความเร็วโจมตี +20%</style> เป็นเวลา <style=cIsUtility>12 วินาที</style>",
+    "SS2_NEMCAPTAIN_ORDERHEAL_DESCRIPTION": "<style=cIsHealing>ฟื้นฟู</style>พันธมิตรใกล้เคียง 6% ของ<style=cIsHealth>พลังชีวิตสูงสุด</style>ทุกวินาที พร้อมมอบ<style=cIsUtility>เกราะ 50 หน่วย</style>และ<style=cIsDamage>ความเร็วโจมตี +20%</style> เป็นเวลา <style=cIsUtility>12 วินาที</style>",
     "SS2_NEMCAPTAIN_ORDERGRAVITY_NAME": "คำสั่ง: บ่อแรงโน้มถ่วง",
     "SS2_NEMCAPTAIN_ORDERGRAVITY_DESCRIPTION": "<style=cIsUtility>ดึง</style>ศัตรูใกล้เคียงเข้ามาเป็นเวลา <style=cIsUtility>8 วินาที</style>",
     "SS2_NEMCOMMANDO_NAME": "Nemesis Commando",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>ทำให้กลายเป็นหิน</style><style=cSub>ขัดจังหวะศัตรูและทำให้มึนงง การโจมตีที่สร้าง<style=cIsDamage>ความเสียหายมากกว่า 400%</style> จะทำให้ศัตรูแตกสลาย สร้างความเสียหายรวม <style=cIsDamage>50%</style> เป็นวงกว้าง</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "หอกธรณีไหว",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>ทำให้กลายเป็นหิน</style> อัญเชิญหอก<style=cIsDamage>เจาะทะลุ</style>ขึ้นมาจากพื้นสร้าง<style=cIsDamage>ความเสียหาย 300%</style> แก่ศัตรู แล้วระเบิดสร้าง<style=cIsDamage>ความเสียหาย 900%</style>",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "เกิดข้อยกเว้นระหว่างการเริ่มต้นโมดูล",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "มีม็อดทั้งหมด \"{0}\" รายการที่เกิดข้อยกเว้นระหว่างกระบวนการเริ่มต้นโมดูลของ MSU เกมอาจอยู่ในสถานะไม่เสถียร เราขอแนะนำให้ติดต่อผู้พัฒนาม็อดเพื่อรับการแก้ไข\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "เล่นต่อ",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "ออกจากเกม",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "ข้อยกเว้น",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "ข้อยกเว้น"
   }
 }

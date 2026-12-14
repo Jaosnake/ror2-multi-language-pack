@@ -39,6 +39,7 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Passiva de Recarga ]\nTem um tempo de recarga de 10 segundos.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Passiva de Energia ]\nManter o botão premido ativa a habilidade em vez de usar uma duração fixa. Custa 20 de Energia por golpe bloqueado.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Passiva de Recarga ]\nTem um tempo de recarga de 125 segundos.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Passiva de Energia ]\nRequer a barra de energia cheia. Quando ativada, dura até ficares sem energia. Remove todos os custos de energia."
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Passiva de Energia ]\nRequer a barra de energia cheia. Quando ativada, dura até ficares sem energia. Remove todos os custos de energia.",
+    "POPCORN_DARTHVADER_BODY_LORE": "O medo é o caminho para o lado negro. O medo leva à raiva. A raiva leva ao ódio. O ódio leva ao sofrimento.\n\nOutrora um promissor Jedi profetizado para trazer equilíbrio à Força, Anakin Skywalker caiu na escuridão, consumido pelo luto e pela sedução do poder. Renascido numa armadura cibernética como o Lorde Sith Darth Vader, tornou-se o executor supremo do Império Galáctico.\n\nAgora preso neste mundo alienígena, o lorde negro procura apenas a subjugação absoluta."
   }
 }

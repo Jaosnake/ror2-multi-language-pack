@@ -1,6 +1,6 @@
 # Belmont — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/), by rob: skills, sub-weapons, skins, achievements and lore. Install it and play in your language.
 
@@ -14,6 +14,8 @@ Translates [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/), by r
 
 These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
 ## Requirements
 
 - [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/) `1.0.10`
@@ -22,6 +24,10 @@ These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 ## Found a mistake?
 
 [Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 

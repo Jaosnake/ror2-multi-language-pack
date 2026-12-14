@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>НИЩІВНИЙ УДАР</color>",
     "SETT_SPECIAL_DESC": "Сетт пасивно зберігає отриману шкоду у вигляді <color=#ffffff>Стійкості</color>. При застосуванні Сетт витрачає всю накопичену <color=#ffffff>Стійкість</color>, щоб отримати <color=#ffffff>Щит</color> та завдати удару по площі, завдаючи <color=#f68835>2700%</color> <color=#d62d20>(+75% від витраченої Стійкості +5% кожні 4 рівні)</color> <color=#ffffff>ЧИСТОЇ</color> шкоди.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Сетт: Майстерність",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Граючи за Сетта, пройдіть гру або знищіть себе на складності «Мусон».",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Граючи за Сетта, пройдіть гру або знищіть себе на складності Monsoon.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Сетт: Майстерність"
   }
 }

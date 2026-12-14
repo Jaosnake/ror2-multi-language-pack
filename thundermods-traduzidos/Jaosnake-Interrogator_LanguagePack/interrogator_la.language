@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Condemnare",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Cum hoste <color=#FFBF66>Reo</color> per 10 secundas singulari certamine pugna. Impetus tuus primarius te non amplius percutit et cumulum <color=#FFBF66>Reus</color> ictu dat. Per certamen, <style=cIsDamage>damnum</style> externum tibi illatum irritum fit, sed <style=cIsDamage>damnum</style> hostibus praeter scopum illatum <style=cIsUtility>irritum fit</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Punire",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Cum hoste <color=#FFBF66>Reo</color> per 10 secundas singulari certamine pugna. Impetus tuus primarius te non amplius percutit et cumulum <color=#FFBF66>Reus</color> ictu dat. Per certamen, <style=cIsDamage>damnum</style> externum tibi illatum irritum fit, sed <style=cIsDamage>damnum</style> hostibus praeter scopum illatum <style=cIsUtility>irritum fit</style>. Condemnare hostes sine Reo petere potest et damnum quod infers non amplius irritum fit, sed 75% minuitur.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Peritia",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Ut Interrogator, ludum vince aut te in Monsoon oblitera."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Cum hoste <color=#FFBF66>Reo</color> per 10 secundas singulari certamine pugna. Impetus tuus primarius te non amplius percutit et cumulum <color=#FFBF66>Reus</color> ictu dat. Per certamen, <style=cIsDamage>damnum</style> externum tibi illatum irritum fit, sed <style=cIsDamage>damnum</style> hostibus praeter scopum illatum <style=cIsUtility>irritum fit</style>.\n<color=#d299ff>SCEPTRUM: Condemnare hostes sine Reo petere potest et damnum quod infers non amplius irritum fit, sed 75% minuitur.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Peritia",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Ut Interrogator, ludum vince aut te in Monsoon oblitera."
   }
 }

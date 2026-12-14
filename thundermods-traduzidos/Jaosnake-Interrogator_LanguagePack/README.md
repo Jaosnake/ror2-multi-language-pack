@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Interrogator_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.3-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Interrogator** (`tsuyoikenko-Interrogator`) by **tsuyoikenko**.
@@ -12,6 +12,8 @@ Multi-language translation pack for **Interrogator** (`tsuyoikenko-Interrogator`
 
 ### 🇺🇸 P.E.L.E Recommendation
 [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
 ---
 
@@ -47,6 +49,10 @@ Multi-language translation pack for **Interrogator** (`tsuyoikenko-Interrogator`
 |------|------|
 | Original Mod | [tsuyoikenko](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/) |
 | Translations | Jaosnake |
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 

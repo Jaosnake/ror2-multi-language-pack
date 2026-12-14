@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Záblesková bomba",
     "BOMBER_SPEC_USE": "Záblesková bomba",
     "BOMBER_SPEC_DESCRIPTION": "Zamiř na oblast a vystřel obří Zábleskovou bombu, která vybuchne 2 sekundy po dopadu, způsobí <style=cIsDamage>800% poškození</style> a <style=cIsDamage>omráčí</style> okolní nepřátele na <style=cIsDamage>3 sekundy</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Superpřilnavá bomba",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Zamiř na místo a vystřel časovanou bombu.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Zamiř na místo a vystřel časovanou bombu. Má základní poškození 600% a dosah 15. Zvyšuje poškození o 100% a dosah o 1 za každou sekundu, kdy je bomba aktivní. Opětovnou aktivací ji odpálíš. Lze ji aktivovat až po 90s.",
     "BOMBER_AA_EQUIP_LORE": "aa",

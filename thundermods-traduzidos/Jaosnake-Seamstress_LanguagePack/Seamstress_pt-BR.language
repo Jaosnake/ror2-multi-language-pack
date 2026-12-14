@@ -19,7 +19,7 @@
         "KENKO_SEAMSTRESS_PRIMARY_FLURRY_NAME": "Rajada",
         "KENKO_SEAMSTRESS_PRIMARY_FLURRY_DESCRIPTION": "<color=#9B3737>Implacável</color>. Corta à frente causando <style=cIsDamage>140% + 200% de dano</style>.",
         "KENKO_SEAMSTRESS_SECONDARY_CLIP_NAME": "Corte",
-        "KENKO_SEAMSTRESS_SECONDARY_CLIP_DESCRIPTION": "Corta para <style=cIsDamage>2x70% de dano</style>. Corta uma vez adicional por <color=#9B3737>Agulha</color>.",
+        "KENKO_SEAMSTRESS_SECONDARY_CLIP_DESCRIPTION": "Corta, causando <style=cIsDamage>2x70% de dano</style>. Corta uma vez adicional por <color=#9B3737>Agulha</color>.",
         "KENKO_SEAMSTRESS_SECONDARY_PLANMAN_NAME": "Manipulação Planar",
         "KENKO_SEAMSTRESS_SECONDARY_PLANMAN_DESCRIPTION": "<color=#9B3737>Esmagar</color>. Segure para agarrar inimigos. Arremessar o inimigo causa <style=cIsDamage>200% - 1200% de dano</style> em área baseado na contagem de <color=#9B3737>Agulhas</color>. <style=cIsUtility>6 segundos de recarga</style> no mesmo alvo.",
         "KENKO_SEAMSTRESS_UTILITY_HEARTDASH_NAME": "Brutalizar",
@@ -30,9 +30,9 @@
         "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>15% de Vida</style>. Dispara uma tesoura <color=#9B3737>Simbiótica</color> causando <style=cIsDamage>400% de dano</style>. Arremessos no ar empurram você <style=cIsUtility>na direção oposta ao arremesso</style>. Pegue as tesouras <color=#9B3737>Simbióticas</color> para cortar causando <style=cIsDamage>200% de dano</style>.",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Devastação",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>15% de Vida</style>. Dispara uma tesoura <color=#9B3737>Simbiótica</color> causando <style=cIsDamage>400% de dano</style>. Arremessos no ar empurram você <style=cIsUtility>na direção oposta ao arremesso</style>. Pegue as tesouras <color=#9B3737>Simbióticas</color> para cortar causando <style=cIsDamage>200% de dano</style>.\n<color=#d299ff>CETRO: Sua arma <color=#9B3737>Simbiótica</color> tem apenas <style=cIsUtility>1,5 segundo de tempo de coleta</style>.</color>",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Maestria",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Como Seamstress, vença o jogo ou oblitere-se no Monsoon.",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Desbloqueado",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Como Seamstress, vença o jogo ou oblitere-se no Eclipse ou superior.",
         "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Vínculo Planar</style><style=cSub>Ganha <style=cIsDamage>0,05 de dano base</style> por <style=cIsHealth>1 de vida perdida</style>. Cura até <style=cIsHealing>10%</style> da sua <style=cIsHealth>vida perdida</style> ao acertar.</style>"
     }

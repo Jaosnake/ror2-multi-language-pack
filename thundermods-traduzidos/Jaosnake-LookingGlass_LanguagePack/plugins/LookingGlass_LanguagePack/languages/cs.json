@@ -1,0 +1,694 @@
+{
+ "language": "cs",
+ "panel": {
+  "Stats": "Statistiky",
+  "Damage": "Poškození",
+  "Attack Speed": "Rychl. útoku",
+  "Crit Chance": "Šance na krit.",
+  "Crit Stats": "Kritický",
+  "Bleed Chance": "Šance krvácení",
+  "Regen": "Regen.",
+  "Armor": "Brnění",
+  "Speed": "Rychlost",
+  "Jumps": "Skoky",
+  "Kills": "Zabití",
+  "Total Kills": "Zabití celkem",
+  "DPS": "DPS",
+  "Combo": "Kombo",
+  "Combo Timer": "Čas komba",
+  "Max Combo": "Max. kombo",
+  "Mountain Shrines": "Svatyně hory",
+  "Portals": "Portály",
+  "Portal": "Portál",
+  "Luck": "Štěstí",
+  "Max Hp": "Max. zdraví",
+  "Ehp": "Efekt. zdraví",
+  "Ping": "Ping",
+  "Gold": "Zlatý",
+  "Shop": "Obchod",
+  "Celestial": "Nebeský",
+  "Void": "Prázdnota",
+  "Curse": "Kletba"
+ },
+ "portals": {
+  "Bazaar": "Bazar",
+  "Gold": "Zlatý",
+  "Node": "Uzel",
+  "Encrypted": "Šifrovaný",
+  "Storm": "Bouře",
+  "Void": "Prázdnota",
+  "Celestial": "Nebeský",
+  "Artifact": "Artefakt",
+  "None": "Žádný"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Planoucí",
+   "description": "Zanechává ohnivou stopu, která zraňuje nepřátele, a při zásahu způsobí <style=\"cIsDamage>popálení</style> ve výši 50 % celkového poškození."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Přetěžující",
+   "description": "Útoky zanechávají přetížené koule, které po krátké prodlevě explodují a způsobí 50 % CELKOVÉHO poškození v okruhu 3 m. 50 % <style=\"cIsHealing>zdraví</style> je nahrazeno <style=\"cIsUtility>štítem</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Ledový",
+   "description": "Po smrti zanechá ledový výbuch a při zásahu způsobí <style=\"cIsUtility>zpomalení</style> o 80 %."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachitový",
+   "description": "Občas vystřelí ostny a při zásahu <style=\"cIsHealth>zablokuje léčení na 8 s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Celestinový",
+   "description": "Učiní blízké spojence <style=\"cIsUtility>neviditelnými</style> a při zásahu způsobí <style=\"cIsUtility>zpomalení</style> o 80 %."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Zdokonalený",
+   "description": "Při zásahu <style=\"cIsUtility>ochromí</style>. Občas vystřelí na nepřátele 4 bombové projektily. Získává o 30 % vyšší <style=\"cIsUtility>rychlost pohybu</style> a o 25 % vyšší <style=\"cIsHealth>maximální zdraví</style>. Veškeré zdraví je nahrazeno <style=\"cIsUtility>štíty</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Malachitová otrava",
+   "description": "Zakáže veškeré léčení, včetně regenerace zdraví."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Celestinové maskování",
+   "description": "Jste <style=\"cIsUtility>neviditelní</style> díky celestinovému spojenci."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Banditova lebka",
+   "description": "Desperado získává <style=\"cIsDamage>10 % poškození</style> za každý stack."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Silné zvýšení brnění",
+   "description": "Získejte <style=\"cIsUtility>+200 brnění.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Malé zvýšení brnění",
+   "description": "Získejte <style=\"cIsUtility>+100 brnění</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerující",
+   "description": "Získejte <style=\"cIsHealing>regeneraci zdraví</style> rovnou 5 % vašeho <style=\"cIsHealing>maximálního zdraví</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Slabost",
+   "description": "Snižuje <style=\"cIsUtility>brnění</style> o 30 % a snižuje <style=\"cIsUtility>rychlost pohybu a poškození</style> o 40 %."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Zapletení",
+   "description": "Zakáže <style=\"cIsUtility>pohyb.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Plodící",
+   "description": "Po smrti vytvoří 2-8 <style=\"cIsHealing>léčivých</style> plodů."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Odhalení",
+   "description": "Z příštího útoku utrpí <style=\"cIsDamage>350 % poškození</style>."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Léčení lékárničky",
+   "description": "Obnoví <style=\"cIsHealing>zdraví</style> po 2sekundové prodlevě."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Válečný prapor",
+   "description": "Získejte <style=\"cIsUtility>+30 % rychlosti útoku</style> a <style=\"cIsUtility>pohybu</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Elementální pásky připraveny",
+   "description": "Elementální pásky lze aktivovat."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Obnova elementálních pásek",
+   "description": "Elementální pásky se obnovují."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Zvýšení biče",
+   "description": "Získejte <style=\"cIsUtility>+30 % rychlosti pohybu</style> za každý Rudý bič."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Rychlost útoku z kritu",
+   "description": "Získejte <style=\"cIsUtility>+12 % rychlosti útoku</style> za každý stack."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Maskování",
+   "description": "<style=\"cIsUtility>Zmizí</style>. Nepřátelé nemohou zaměřit neviditelné spojence."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Rychlost maskování",
+   "description": "Získejte <style=\"cIsUtility>+40 % rychlosti pohybu</style>, dokud jste neviditelní."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Nabití",
+   "description": "Získejte <style=\"cIsUtility>+70 % rychlosti útoku</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Znamení smrti",
+   "description": "Zvyšuje <style=\"cIsDamage>utržené poškození</style> z <style=\"cIsHealth>všech zdrojů</style> o 50 % na 7 (+7 za každý stack) sekund."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Bez obnov",
+   "description": "Obnovy schopností jsou sníženy na 0,5 s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Nabití zabitími Rezonančního disku",
+   "description": "Za každé zabití získáte stack, který trvá 7 sekund. Při 4 stacích Rezonanční disk vystřelí a všechny stacky se vynulují."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Teslovo pole",
+   "description": "Každých 0,5 s zasáhne blízké nepřátele elektrickým šokem za <style=\"cIsDamage>200 % poškození</style>."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Rozdrcení",
+   "description": "Snižuje <style=\"cIsUtility>brnění</style> o 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Hromadění rozdrcení",
+   "description": "Po dosažení 5 stacků vynuluje všechny stacky a uvalí debuff Rozdrcení."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Rtuťový hřbet",
+   "description": "Získejte <style=\"cIsDamage>+50 % poškození</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Měsíční kořen",
+   "description": "Zakáže <style=\"cIsUtility>pohyb</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Zkáza",
+   "description": "Spotřebuje stacky Zkázy a způsobí 300 % <style=\"cIsDamage>poškození</style> plus 120 % <style=\"cIsDamage>poškození</style> za každý stack Zkázy."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Zvýšení brnění slona",
+   "description": "Získejte <style=\"cShrine>+500 brnění</style>, které neguje většinu útoků."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Plný krit",
+   "description": "Získejte <style=\"cIsDamage>100% šanci na kritický zásah</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Krádež života",
+   "description": "<style=\"cIsHealing>Vyléčí</style> 20 % způsobeného <style=\"cIsDamage>poškození</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Válečný pokřik týmu",
+   "description": "Získejte <style=\"cIsUtility>+50 % rychlosti pohybu</style> a <style=\"cIsUtility>+100 % rychlosti útoku</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Válečný pokřik",
+   "description": "Získejte <style=\"cIsUtility>+50 % rychlosti pohybu</style> a <style=\"cIsUtility>+100 % rychlosti útoku</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinelové tonikum",
+   "description": "Získejte následující posílení:\n<style=\"cIsHealing>+150 % maximálního zdraví</style>\n<style=\"cIsHealing>+400 % regenerace zdraví</style>\n<style=\"cIsUtility>+170 % rychlosti útoku</style>\n<style=\"cIsUtility>+130 % rychlosti pohybu</style>\n<style=\"cIsUtility>+20 brnění</style>\n<style=\"cIsDamage>+200 % základního poškození</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Imunita",
+   "description": "Staňte se imunními vůči všem útokům."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Skrytá nezranitelnost",
+   "description": "Staňte se imunními vůči všem útokům."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Trvalá kletba",
+   "description": "Maximální zdraví sníženo."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Krvácení",
+   "description": "Způsobuje <style=\"cIsDamage>240 % poškození</style> v průběhu času. Při opětovném uvalení obnoví trvání."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Krvácení z tepny",
+   "description": "<style=\"cIsDamage>2000 % základního poškození</style> během 15 s. Při opětovném uvalení obnoví trvání."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Otrava",
+   "description": "Způsobuje 1 % <style=\"cIsDamage>maximálního zdraví</style> oběti za sekundu."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Mor",
+   "description": "Způsobuje <style=\"cIsDamage>20 % základního poškození</style> za tik."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Zapálení",
+   "description": "Působí procento <style=\"cIsDamage>poškození</style> v průběhu času a <style=\"cIsHealth>zakáže regeneraci zdraví.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Silné popálení",
+   "description": "Popálení s účinností alespoň 4× vyšší než běžné Zapálení. Regenerace zdraví je zakázána."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Zpomalení o 30 %",
+   "description": "Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 30 %."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Zpomalení o 50 %",
+   "description": "Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 50 %."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Zpomalení o 60 %",
+   "description": "Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 60 %."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Zpomalení o 80 %",
+   "description": "Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 80 %."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Brouččí šťáva",
+   "description": "Snižuje o 5 % <style=\"cIsDamage>rychlost pohybu</style>, <style=\"cIsHealing>poškození postavy</style> a <style=\"cIsDamage>rychlost útoku</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Ochromení",
+   "description": "Snižuje <style=\"cIsUtility>brnění</style> o 20. Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 50 %."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Zneplatnění",
+   "description": "Zakáže <style=\"cIsUtility>pohyb</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Hromadění zneplatnění",
+   "description": "Po dosažení 3 stacků vynuluje všechny stacky a uvalí debuff Zneplatnění."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Přehřátí",
+   "description": "Prodlužuje trvání poškození popálením ze sluneční útoku Prarodiče."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Dehet",
+   "description": "Snižuje <style=\"cIsUtility>rychlost pohybu</style> o 50 %."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Mlha Prázdnoty",
+   "description": "Několikrát za sekundu způsobí malé množství <style=\"cIsDamage>poškození</style>, <style=\"cIsHealth>které se s každým tikem zvyšuje</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Mlha Prázdnoty",
+   "description": "Několikrát za sekundu způsobí střední množství <style=\"cIsDamage>poškození</style>, <style=\"cIsHealth>které se s každým tikem zvyšuje</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Zkáza Prázdnoty",
+   "description": "+100 brnění a vaše schopnosti jsou <style=\"cIsVoid>Zkažené.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opálové brnění",
+   "description": "Získejte <style=\"cShrine>+100 brnění</style>. Zmizí při zásahu."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Zabití harpunou",
+   "description": "Získejte <style=\"cIsUtility>+25 % rychlosti pohybu</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Váš příští primární útok vystřelí Shuriken s vysokým poškozením."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Snížení brnění od štíra",
+   "description": "Snižuje <style=\"cIsUtility>brnění</style> o 2 za každý stack do konce úrovně nebo do smrti."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Imunita vůči debuffům",
+   "description": "<style=\"cIsUtility>Zabrání</style> příštímu debuffu a přidá 10 % bariéry."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Obnova imunity vůči debuffům",
+   "description": "Benův plášť do deště se obnovuje."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Zhroucení",
+   "description": "3 sekundy po uvalení prvního stacku způsobí 400 % <style=\"cIsDamage>poškození</style> za každý stack a odstraní všechny stacky."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regenerace Plačící houby",
+   "description": "<style=\"cIsHealing>Léčí</style> při sprintu."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Bezpečnější prostory připraveny",
+   "description": "Zneguje příští zdroj poškození a poté přejde do obnovy."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Obnova Bezpečnějších prostorů",
+   "description": "Negace poškození se obnovuje."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Prsten singularity připraven",
+   "description": "Prsten singularity lze aktivovat."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Obnova Prstenu singularity",
+   "description": "Prsten singularity se obnovuje."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Léčivý",
+   "description": "<style=\"cIsHealing>Léčí</style> blízké spojence, kteří nejsou léčiví. Po smrti vytvoří <style=\"cIsHealing>léčivé jádro</style>, které vybuchne a vyléčí všechny blízké spojence."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Dotčený Prázdnotou",
+   "description": "Při zásahu <style=\"cIsDamage>způsobí zhroucení</style> a každých 15 sekund <style=\"cIsUtility>zablokuje jeden zásah</style>."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Mlha Voidlinga",
+   "description": "Několikrát za sekundu způsobí malé množství <style=\"cIsDamage>poškození</style>, <style=\"cIsHealth>které se s každým tikem zvyšuje</style>. Dokud se nevrátíte k Voidlingovi."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Klid",
+   "description": "Různými způsoby vylepšuje schopnosti Seekera."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Spásná milost",
+   "description": "Zvyšuje vaše statistiky o 7 %. Seeker vás může oživit pomocí Meditace."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Spotřebovaná milost",
+   "description": "Seeker vás oživila a do další úrovně vás nemůže oživit znovu."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Ano, CHEF!",
+   "description": "Další útok CHEFA bude vylepšen."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Naolejování",
+   "description": "Utržíte +300 % poškození popálením."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Mráz",
+   "description": "Zpomaluje vás stále více. Při dosažení 6 stacků nebo pokud jste naolejovaní, zmrazí."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Vaření",
+   "description": "Nepřátelé se 2 posíleními Vaření upustí Jídlo. Jídlo léčí 2 zdraví + 4 % maximálního zdraví za každé různé posílení Vaření."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Vaření",
+   "description": "Nepřátelé se 2 posíleními Vaření upustí Jídlo. Jídlo léčí 2 zdraví + 4 % maximálního zdraví za každé různé posílení Vaření."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Vaření",
+   "description": "Nepřátelé se 2 posíleními Vaření upustí Jídlo. Jídlo léčí 2 zdraví + 4 % maximálního zdraví za každé různé posílení Vaření."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Vaření",
+   "description": "Nepřátelé se 2 posíleními Vaření upustí Jídlo. Jídlo léčí 2 zdraví + 4 % maximálního zdraví za každé různé posílení Vaření."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Vaření",
+   "description": "Nepřátelé se 2 posíleními Vaření upustí Jídlo. Jídlo léčí 2 zdraví + 4 % maximálního zdraví za každé různé posílení Vaření."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Nabité jádro",
+   "description": "Změny statistik z Měsíčního zásahu budou třikrát účinnější."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Měsíční zkáza",
+   "description": "Zvyšuje utržené poškození o 10 % za každé posílení. Snižuje léčení o 20 %."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Schopnosti vypnuty",
+   "description": "Vaše schopnosti a vybavení jsou vypnuty."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Extra život",
+   "description": "Pokud na této úrovni zemřete, budete oživeni."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Cena duše",
+   "description": "Snižuje zdraví o 10 %."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Povzbuzující lucerna",
+   "description": "Získáte bonus k rychlosti útoku, protože je poblíž spojenec."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Pokřivená ozvěna",
+   "description": "Pokřivená ozvěna je připravena rozdělit poškození."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Ozvěna poškození",
+   "description": "Instance poškození s Ozvěnou se rozdělují."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Nezachytitelné paroží",
+   "description": "Dočasně zvýší rychlost o 12 % na 12 s. Při opětovném uvalení obnoví trvání stacku."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Chronická expanze",
+   "description": "Zvyšuje vaše poškození."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Probíjecí ploutev připravena",
+   "description": "Probíjecí ploutev je připravena."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Obnova Probíjecí ploutve",
+   "description": "Probíjecí ploutev se obnovuje 15 s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Zkušenosti Modlitebních korálků",
+   "description": "Uložené zkušenosti, které po odebrání jednoho Modlitebního korálku udělí statistiky za 0,2 (+0,05 za každý Modlitební korálek) úrovně."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Zářivý náboj",
+   "description": "Uložený blesk pro váš příští primární útok. Lze použít až při 3 a více stacích."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Dimenzionální aura",
+   "description": "Nestabilní vysílač aktivoval dimenzionální auru. Nepřátelé, kteří se jí dotknou a zemřou, prodlouží trvání o 1 s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Nektar růstu",
+   "description": "Zvyšuje všechny statistiky o 4 %."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Střela Válečných dluhopisů",
+   "description": "Uložené střely způsobující poškození ve výši 2,5 % maximálního zdraví pro příští setkání s bossem nebo Mrchožroutem."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Nákup zdarma",
+   "description": "Váš příští nákup je zdarma."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Pozlacený",
+   "description": "Každých 10-15 s vystřelí Pozlacený trn. Způsobení poškození má šanci vytvořit extra Zlato."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Zkroucený",
+   "description": "Dává blízkým spojencům 300 brnění. Uvolní Zkroucený trn poté, co byli blízcí spojenci 10krát zraněni. Tato schopnost má 10 s obnovy."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Zkroucené brnění",
+   "description": "Získejte 300 brnění."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Stimulační injekce",
+   "description": "Zvyšuje <style=cIsDamage>rychlost útoku</style> a <style=cIsDamage>rychlost pohybu</style> o <style=cIsDamage>25 %</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Bug",
+   "description": "Nano Bug"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Kolektivní",
+   "description": "Vytvoří kopuli o poloměru 30 m, která vás chrání před útoky zvenčí. Všichni spojenci uvnitř získají 25 % snížení obnovy."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Část kolektivu",
+   "description": "Získejte 25 % snížení obnovy."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Předměty vypnuty",
+   "description": "Všechny vaše předměty jsou dočasně vypnuty."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Namazání",
+   "description": "Zapálení nebo zásah ohnivými útoky způsobí váš výbuch."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Věznicová matice",
+   "description": "Zvyšuje základní brnění o 50 %."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Strážní klíč",
+   "description": "Zvyšuje rychlost pohybu o 15 %."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Obyčejný Z odpadu poklad",
+   "description": "Zvyšuje rychlost pohybu o 6 %."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Neobvyklý Z odpadu poklad",
+   "description": "Zvyšuje základní regeneraci zdraví o 3 zdraví/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legendární Z odpadu poklad",
+   "description": "Zvyšuje rychlost útoku o 30 %."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Bossovský Z odpadu poklad",
+   "description": "Snižuje obnovy schopností o 15 %."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Faradayův náboj",
+   "description": "Zvyšuje rychlost pohybu o 1,6 % a výšku skoku o 2 %."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Sběratelské nutkání",
+   "description": "Zvyšuje všechny statistiky o 3 %."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Síťové utrpení",
+   "description": "Vaše utrpení je propojeno do sítě."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Kapacita síťového utrpení",
+   "description": "Vaše síť utrpení je na maximální kapacitě."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Síťové utrpení plné",
+   "description": "Vaše síť utrpení je na maximální kapacitě."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Nabitý vodič",
+   "description": "Zvyšuje rychlost útoku a pohybu o 30 %. Všechny elektrické útoky způsobují kritické poškození."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Ochlazení",
+   "description": "Okamžitě odstraní všechny efekty přehřátí a popálení."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Dokonalé jídlo",
+   "description": "+2 Štěstí za každé Dokonalé jídlo."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Turistické boty",
+   "description": "+1 % šance na krit a poškození."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Odražení",
+   "description": "Jednou zablokuje příchozí poškození a promění je v požehnání."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Požehnání Deus Ex Machina",
+   "description": "Váš příští útok spustí všechny efekty závislé na šanci při zásahu i při zabití."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Zpomalení o 10 %",
+   "description": "Snižuje rychlost pohybu o 10 %."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regenerace nouzové novy",
+   "description": "Získejte <style=\"cIsHealing>regeneraci zdraví</style> rovnou 2,5 % vašeho <style=\"cIsHealing>maximálního zdraví</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Závaží z netronia",
+   "description": "Závaží z netronia snižuje všechny vaše statistiky."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Uvěznění",
+   "description": "Znehybněn."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Zpomalení bažiny",
+   "description": "Snižuje rychlost pohybu o -50 %, dokud stojíte na tomto povrchu."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stygický",
+   "description": "Spojenci zabití v okruhu 60 m se vrátí jako nezranitelní duchové s +45 rychlosti pohybu a 70% snížením obnovy schopností. Duchové vydrží 15 sekund. Maximálně 3 duchové."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Počítadlo Šeptajícího úlomku",
+   "description": "Při dosažení 5 získáte obíhajícího ducha ze Šeptajícího úlomku."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Kelímek snů připraven",
+   "description": "Kelímek snů může zabránit tomu, aby předmět přešel do obnovy."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Obnova Kelímku snů",
+   "description": "Kelímek snů se nabíjí."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Skok Nádoby spoutané zemí",
+   "description": "Extra skok. Po použití pasivně zvyšuje brnění o 5 do přistání."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Hromadění Znamení duše",
+   "description": "Při dosažení 10 stacků budete označeni Znamením duše."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Znamení duše",
+   "description": "Členové stejného týmu vás mohou zraňovat a budou vás zaměřovat."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Obnova Pekelné značky",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Obnova Totemu chamtivosti",
+   "description": "Totem chamtivosti se obnovuje."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem chamtivosti připraven",
+   "description": "Totem chamtivosti lze použít."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Znehybněn."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Obnova Rituální helmy",
+   "description": "Rituální helmu je třeba dobít sprintem."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Rituální helma připravena",
+   "description": "Rituální helmu lze použít."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Rychlost Rituální helmy",
+   "description": "Zvyšuje rychlost pohybu o +5 %."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Mstivý duch",
+   "description": "Zvyšuje rychlost útoku o +40 % a snižuje obnovy schopností o 20 %."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Kletba trpělivosti",
+   "description": "Utrpí poškození. Výše poškození se zvyšuje každých 10 sekund."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Kletba skoku",
+   "description": "Snižuje výšku skoku o 0,5 %."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Jasnost",
+   "description": "Snižuje obnovy schopností a vybavení o 75 %."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Oběť",
+   "description": "Utrpí poškození."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Shromaždiště",
+   "description": "Při zabití získáte bariéru rovnou 10 % vašeho maximálního zdraví."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Vyprovokování",
+   "description": "Snižuje brnění o 10. Postavy ovládané AI se pohybují agresivněji."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "N'kuhanova milost",
+   "description": "Zvyšuje rychlost útoku o 1 %."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "N'kuhanova přízeň",
+   "description": "Zvyšuje rychlost útoku o 1 %."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Pronásledování",
+   "description": "Utrpí 50 % poškození za sekundu a po smrti vypustí sledujícího přízraka."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Rysí jed",
+   "description": "Utrpí 45 % poškození za sekundu."
+  }
+ }
+}

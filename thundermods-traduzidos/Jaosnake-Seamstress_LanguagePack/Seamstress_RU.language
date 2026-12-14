@@ -30,9 +30,9 @@
     "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>15% HP</style>. Бросок <color=#9B3737>Симбиотических</color> ножниц, наносящих <style=cIsDamage>400% урона</style>. Бросок в воздухе отталкивает вас <style=cIsUtility>в противоположную сторону</style>. Подберите <color=#9B3737>Симбиотические</color> ножницы, чтобы нанести рубящий удар на <style=cIsDamage>200% урона</style>.",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Неистовство",
     "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>15% HP</style>. Бросок <color=#9B3737>Симбиотических</color> ножниц, наносящих <style=cIsDamage>400% урона</style>. Бросок в воздухе отталкивает вас <style=cIsUtility>в противоположную сторону</style>. Подберите <color=#9B3737>Симбиотические</color> ножницы, чтобы нанести рубящий удар на <style=cIsDamage>200% урона</style>.\n<color=#d299ff>СКИПЕТР: Ваше <color=#9B3737>Симбиотическое</color> оружие имеет <style=cIsUtility>всего 1.5 сек. на подбор</style>.</color>",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Мастерство",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Играя за Seamstress, пройдите игру или сотрите себя на Monsoon.",
-    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+    "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Разблокировано",
     "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Играя за Seamstress, пройдите игру или сотрите себя на Eclipse или выше.",
     "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Планарная связь</style><style=cSub>Даёт <style=cIsDamage>0.05 базового урона</style> за каждую <style=cIsHealth>1 ед. недостающего здоровья</style>. Восстанавливает до <style=cIsHealing>10%</style> вашего <style=cIsHealth>недостающего здоровья</style> при попадании.</style>"
   }

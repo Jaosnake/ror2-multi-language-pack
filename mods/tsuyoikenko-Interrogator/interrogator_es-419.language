@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Condenar",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Reta a duelo a un enemigo <color=#FFBF66>Culpable</color> durante 10 segundos. Tu habilidad primaria ya no te golpea y otorga una acumulación de <color=#FFBF66>Culpable</color> al impactar. Durante el duelo, el <style=cIsDamage>daño</style> externo hacia ti queda anulado, pero el <style=cIsDamage>daño</style> infligido a enemigos distintos del objetivo queda <style=cIsUtility>anulado</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Castigar",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Reta a duelo a un enemigo <color=#FFBF66>Culpable</color> durante 10 segundos. Tu habilidad primaria ya no te golpea y otorga una acumulación de <color=#FFBF66>Culpable</color> al impactar. Durante el duelo, el <style=cIsDamage>daño</style> externo hacia ti queda anulado, pero el <style=cIsDamage>daño</style> infligido a enemigos distintos del objetivo queda <style=cIsUtility>anulado</style>. Condenar puede apuntar a enemigos sin Culpable y el daño que infliges ya no se anula, sino que se reduce en un 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Maestría",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Como Interrogator, completa el juego u oblitérate en Monsoon."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Reta a duelo a un enemigo <color=#FFBF66>Culpable</color> durante 10 segundos. Tu habilidad primaria ya no te golpea y otorga una acumulación de <color=#FFBF66>Culpable</color> al impactar. Durante el duelo, el <style=cIsDamage>daño</style> externo hacia ti queda anulado, pero el <style=cIsDamage>daño</style> infligido a enemigos distintos del objetivo queda <style=cIsUtility>anulado</style>.\n<color=#d299ff>CETRO: Condenar puede apuntar a enemigos sin Culpable y el daño que infliges ya no se anula, sino que se reduce en un 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Maestría",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Como Interrogator, completa el juego u oblitérate en Monsoon."
   }
 }

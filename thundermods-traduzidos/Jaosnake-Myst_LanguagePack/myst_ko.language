@@ -49,7 +49,7 @@
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_KEYWORD": "[ <style=cIsDamage>피니셔:</style> 도전의 외침 ]\n위압적인 외침을 내지르며 적을 약화시키고 자신 쪽으로 끌어당깁니다.\n[ <style=cIsDamage>피니셔:</style> 칼춤 ]\n화려한 연속 베기로 전진하며 빠르게 피해를 입힙니다.\n[ <style=cIsDamage>피니셔:</style> 차원참 ]\n무형 상태가 되어 범위 안을 여러 차례 베어냅니다. 공격 속도가 높을수록 타격 횟수가 늘어납니다.\n[ <style=cIsHealing>마법:</style> 헤이스트 ]\n짧은 시전 후: 자신과 아군 대상의 이동 속도와 공격 속도를 높여 줍니다.\n[ <style=cIsHealing>마법:</style> 방어 강화 ]\n짧은 시전 후: 자신과 아군 대상에게 강력한 방어력 강화 효과를 부여합니다.\n[ <style=cIsUtility>지원:</style> 리미트 흡수 ]\n소모한 마력에 비례해 리미트를 얻습니다. <style=cSub>(방어 강화에 연결됨)</style>\n[ <style=cIsHealth>리미트:</style> 차원참 · 절 ]\n번개처럼 빠른 참격의 폭풍을 쏟아내어 잠시 뒤 어마어마한 피해를 입힙니다.\n[ <style=cIsHealth>리미트:</style> 버서크 폼 ]\nMyst가 광폭화하여 이동 속도와 점프력이 증가하고 공격 위주의 기술 세트로 전환됩니다.",
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_NAME": "잡 클래스: 워리어",
         "JAVANGLE_MYST_BODY_LORE": "내가 창조된 이유는 무엇인가? 나는 무엇을 해야 하는가? 왜 만들어진 것인가?\n\n『존?재】「창?조?』【??영??혼?」\n\n영혼..? 어째서? 영혼에 무슨 의미가 있지?\n\n【의?문??』『??가?치」「?!!!??!】\n\n불쾌하게 했다면 미안하다. 그저 이해할 수 없을 뿐이다.\n\n「수?집??】「?경?험???』\n『??성?장】【강?해?져라」\n\n그리고 강해진 뒤에는 무엇을 해야 하지?\n\n【타?도??】『형?제」\n「?증?명』『??영??혼??】\n\n내 임무를 이해했다.\n\n",
-        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Myst로 몬순에서 게임을 깨거나 없애버리십시오.",
+        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Myst로 Monsoon에서 게임을 깨거나 없애버리십시오.",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Myst: 마스터",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Myst: 마스터",
         "JAVANGLE_MYST_BODY_MASTERY_SKIN_NAME": "어나더",

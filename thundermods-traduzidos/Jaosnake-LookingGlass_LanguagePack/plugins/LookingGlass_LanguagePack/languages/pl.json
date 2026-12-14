@@ -1,0 +1,694 @@
+{
+ "language": "pl",
+ "panel": {
+  "Stats": "Statystyki",
+  "Damage": "Obrażenia",
+  "Attack Speed": "Szyb. ataku",
+  "Crit Chance": "Szansa na krytyk",
+  "Crit Stats": "Krytyk",
+  "Bleed Chance": "Szansa krwawienia",
+  "Regen": "Regen.",
+  "Armor": "Pancerz",
+  "Speed": "Szybkość",
+  "Jumps": "Skoki",
+  "Kills": "Zabójstwa",
+  "Total Kills": "Zabójstwa łącznie",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Czas combo",
+  "Max Combo": "Maks. combo",
+  "Mountain Shrines": "Kapliczki Góry",
+  "Portals": "Portale",
+  "Portal": "Portal",
+  "Luck": "Szczęście",
+  "Max Hp": "Maks. zdrowie",
+  "Ehp": "Efekt. zdrowie",
+  "Ping": "Ping",
+  "Gold": "Złoty",
+  "Shop": "Sklep",
+  "Celestial": "Niebiański",
+  "Void": "Pustka",
+  "Curse": "Klątwa"
+ },
+ "portals": {
+  "Bazaar": "Bazar",
+  "Gold": "Złoty",
+  "Node": "Węzeł",
+  "Encrypted": "Zaszyfrowany",
+  "Storm": "Burza",
+  "Void": "Pustka",
+  "Celestial": "Niebiański",
+  "Artifact": "Artefakt",
+  "None": "Brak"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Płonący",
+   "description": "Zostawia ognisty ślad raniący wrogów i przy trafieniu nakłada <style=\"cIsDamage>podpalenie</style> o wartości 50% całkowitych obrażeń."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Przeciążający",
+   "description": "Ataki zostawiają przeciążone kule, które po krótkim opóźnieniu wybuchają, zadając 50% CAŁKOWITYCH obrażeń w promieniu 3m. 50% <style=\"cIsHealing>zdrowia</style> zostaje zastąpione <style=\"cIsUtility>tarczą</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Lodowcowy",
+   "description": "Po śmierci zostawia lodowy wybuch, a przy trafieniu nakłada <style=\"cIsUtility>spowolnienie</style> o 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachitowy",
+   "description": "Od czasu do czasu wystrzeliwuje kolce i przy trafieniu <style=\"cIsHealth>blokuje leczenie na 8s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Celestyński",
+   "description": "Czyni pobliskich sojuszników <style=\"cIsUtility>niewidzialnymi</style> i przy trafieniu nakłada <style=\"cIsUtility>spowolnienie</style> o 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Udoskonalony",
+   "description": "Przy trafieniu <style=\"cIsUtility>okalecza</style>. Od czasu do czasu wystrzeliwuje w wrogów 4 pociski-bomby. Zyskuje o 30% większą <style=\"cIsUtility>szybkość ruchu</style> i o 25% większe <style=\"cIsHealth>maksymalne zdrowie</style>. Całe zdrowie zostaje zastąpione <style=\"cIsUtility>tarczami</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Zatrucie malachitem",
+   "description": "Wyłącza całe leczenie, w tym regenerację zdrowia."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Maskowanie celestyńskie",
+   "description": "Jesteś <style=\"cIsUtility>niewidzialny</style> dzięki celestyńskiemu sojusznikowi."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Czaszka Bandyty",
+   "description": "Desperado zyskuje <style=\"cIsDamage>10% obrażeń</style> za każdy stos."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Silne wzmocnienie pancerza",
+   "description": "Zyskaj <style=\"cIsUtility>+200 pancerza.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Małe wzmocnienie pancerza",
+   "description": "Zyskaj <style=\"cIsUtility>+100 pancerza</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerujący",
+   "description": "Zyskaj <style=\"cIsHealing>regenerację zdrowia</style> równą 5% twojego <style=\"cIsHealing>maksymalnego zdrowia</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Osłabienie",
+   "description": "Zmniejsza <style=\"cIsUtility>pancerz</style> o 30% oraz <style=\"cIsUtility>szybkość ruchu i obrażenia</style> o 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Oplątanie",
+   "description": "Wyłącza <style=\"cIsUtility>ruch.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Owocowanie",
+   "description": "Po śmierci tworzy 2-8 <style=\"cIsHealing>leczących</style> owoców."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Odsłonięcie",
+   "description": "Otrzyma <style=\"cIsDamage>350% obrażeń</style> od następnego ataku."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Leczenie apteczki",
+   "description": "Przywraca <style=\"cIsHealing>zdrowie</style> po 2 sekundach opóźnienia."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Sztandar Wojenny",
+   "description": "Zyskaj <style=\"cIsUtility>+30% szybkości ataku</style> i <style=\"cIsUtility>ruchu</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Opaski Żywiołów gotowe",
+   "description": "Opaski Żywiołów można aktywować."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Odnowienie Opasek Żywiołów",
+   "description": "Opaski Żywiołów są w trakcie odnawiania."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Wzmocnienie bicza",
+   "description": "Zyskaj <style=\"cIsUtility>+30% szybkości ruchu</style> za każdy Czerwony Bicz."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Szybkość ataku po krytyku",
+   "description": "Zyskaj <style=\"cIsUtility>+12% szybkości ataku</style> za każdy stos."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Maskowanie",
+   "description": "<style=\"cIsUtility>Znika</style>. Wrogowie nie mogą celować w niewidzialnych sojuszników."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Szybkość maskowania",
+   "description": "Zyskaj <style=\"cIsUtility>+40% szybkości ruchu</style>, gdy jesteś niewidzialny."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Naładowanie",
+   "description": "Zyskaj <style=\"cIsUtility>+70% szybkości ataku</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Znak Śmierci",
+   "description": "Zwiększa <style=\"cIsDamage>otrzymywane obrażenia</style> z <style=\"cIsHealth>wszystkich źródeł</style> o 50% na 7 (+7 za każdy stos) sekund."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Brak odnowień",
+   "description": "Odnowienia umiejętności skrócone do 0,5s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Ładunek zabójstw Dysku Rezonansowego",
+   "description": "Zyskuj stos za każde zabójstwo, trwający 7 sekund. Przy 4 stosach Dysk Rezonansowy strzela, a wszystkie stosy są zerowane."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Pole Tesli",
+   "description": "Razi pobliskich wrogów prądem, zadając <style=\"cIsDamage>200% obrażeń</style> co 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Zmiażdżenie",
+   "description": "Zmniejsza <style=\"cIsUtility>pancerz</style> o 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Narastanie zmiażdżenia",
+   "description": "Po osiągnięciu 5 stosów zeruje wszystkie stosy i nakłada debuff Zmiażdżenie."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Zmienny Kręgosłup",
+   "description": "Zyskaj <style=\"cIsDamage>+50% obrażeń</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Księżycowy korzeń",
+   "description": "Wyłącza <style=\"cIsUtility>ruch</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Zagłada",
+   "description": "Zużywa stosy Zagłady, by zadać 300% <style=\"cIsDamage>obrażeń</style> plus 120% <style=\"cIsDamage>obrażeń</style> za każdy stos Zagłady."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Wzmocnienie pancerza słonia",
+   "description": "Zyskaj <style=\"cShrine>+500 pancerza</style>, który neguje większość ataków."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Pełny krytyk",
+   "description": "Zyskaj <style=\"cIsDamage>100% szansy na trafienie krytyczne</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Kradzież życia",
+   "description": "<style=\"cIsHealing>Leczy</style> 20% zadanych <style=\"cIsDamage>obrażeń</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Okrzyk bojowy drużyny",
+   "description": "Zyskaj <style=\"cIsUtility>+50% szybkości ruchu</style> i <style=\"cIsUtility>+100% szybkości ataku</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Okrzyk bojowy",
+   "description": "Zyskaj <style=\"cIsUtility>+50% szybkości ruchu</style> i <style=\"cIsUtility>+100% szybkości ataku</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Tonik ze Spinelu",
+   "description": "Zyskaj następujące wzmocnienia:\n<style=\"cIsHealing>+150% maksymalnego zdrowia</style>\n<style=\"cIsHealing>+400% regeneracji zdrowia</style>\n<style=\"cIsUtility>+170% szybkości ataku</style>\n<style=\"cIsUtility>+130% szybkości ruchu</style>\n<style=\"cIsUtility>+20 pancerza</style>\n<style=\"cIsDamage>+200% obrażeń podstawowych</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Odporność",
+   "description": "Stajesz się odporny na wszystkie ataki."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Ukryta niezniszczalność",
+   "description": "Stajesz się odporny na wszystkie ataki."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Trwała klątwa",
+   "description": "Maksymalne zdrowie zmniejszone."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Krwawienie",
+   "description": "Zadaje <style=\"cIsDamage>240% obrażeń</style> w czasie. Odświeża czas trwania po ponownym nałożeniu."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Krwotok",
+   "description": "<style=\"cIsDamage>2000% obrażeń podstawowych</style> w ciągu 15s. Odświeża czas trwania po ponownym nałożeniu."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Zatrucie",
+   "description": "Zadaje 1% <style=\"cIsDamage>maksymalnego zdrowia</style> ofiary na sekundę."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Zaraza",
+   "description": "Zadaje <style=\"cIsDamage>20% podstawowych obrażeń</style> na tyknięcie."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Podpalenie",
+   "description": "Zadaje procent <style=\"cIsDamage>obrażeń</style> w czasie i <style=\"cIsHealth>wyłącza regenerację zdrowia.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Silne podpalenie",
+   "description": "Podpalenie o skuteczności co najmniej 4 razy większej niż zwykły Zapłon. Regeneracja zdrowia jest wyłączona."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Spowolnienie 30%",
+   "description": "Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Spowolnienie 50%",
+   "description": "Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Spowolnienie 60%",
+   "description": "Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Spowolnienie 80%",
+   "description": "Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Sok żuka",
+   "description": "Zmniejsza o 5% <style=\"cIsDamage>szybkość ruchu</style>, <style=\"cIsHealing>obrażenia postaci</style> i <style=\"cIsDamage>szybkość ataku</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Okaleczenie",
+   "description": "Zmniejsza <style=\"cIsUtility>pancerz</style> o 20. Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Unieważnienie",
+   "description": "Wyłącza <style=\"cIsUtility>ruch</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Narastanie unieważnienia",
+   "description": "Po osiągnięciu 3 stosów zeruje wszystkie stosy i nakłada debuff Unieważnienie."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Przegrzanie",
+   "description": "Wydłuża czas trwania obrażeń od podpalenia ze słonecznego ataku Dziadka."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Smoła",
+   "description": "Zmniejsza <style=\"cIsUtility>szybkość ruchu</style> o 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Mgła Pustki",
+   "description": "Zadaje niewielką ilość <style=\"cIsDamage>obrażeń</style> kilka razy na sekundę, <style=\"cIsHealth>rosnącą z każdym tyknięciem</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Mgła Pustki",
+   "description": "Zadaje średnią ilość <style=\"cIsDamage>obrażeń</style> kilka razy na sekundę, <style=\"cIsHealth>rosnącą z każdym tyknięciem</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Skażenie Pustki",
+   "description": "+100 pancerza, a twoje umiejętności są <style=\"cIsVoid>Skażone.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opalowy pancerz",
+   "description": "Zyskaj <style=\"cShrine>+100 pancerza</style>. Znika po otrzymaniu trafienia."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Zabójstwo harpunem",
+   "description": "Zyskaj <style=\"cIsUtility>+25% szybkości ruchu</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Twój następny atak podstawowy wystrzeliwuje Shuriken o dużych obrażeniach."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Redukcja pancerza skorpiona",
+   "description": "Zmniejsza <style=\"cIsUtility>pancerz</style> o 2 za każdy stos do końca etapu lub do śmierci."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Odporność na debuffy",
+   "description": "<style=\"cIsUtility>Zapobiegnie</style> następnemu debuffowi i doda 10% bariery."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Odnowienie odporności na debuffy",
+   "description": "Płaszcz przeciwdeszczowy Bena jest w trakcie odnawiania."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Zawalenie",
+   "description": "3 sekundy po nałożeniu pierwszego stosu zadaje 400% <style=\"cIsDamage>obrażeń</style> za każdy stos i usuwa wszystkie stosy."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regeneracja Płaczącego grzyba",
+   "description": "<style=\"cIsHealing>Leczy</style> podczas sprintu."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Bezpieczniejsze przestrzenie gotowe",
+   "description": "Neguje następne źródło obrażeń, po czym przechodzi w odnowienie."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Odnowienie Bezpieczniejszych przestrzeni",
+   "description": "Negowanie obrażeń jest w trakcie odnawiania."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Opaska Osobliwości gotowa",
+   "description": "Opaskę Osobliwości można aktywować."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Odnowienie Opaski Osobliwości",
+   "description": "Opaska Osobliwości jest w trakcie odnawiania."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Leczący",
+   "description": "<style=\"cIsHealing>Leczy</style> pobliskich sojuszników, którzy nie są leczący. Po śmierci tworzy <style=\"cIsHealing>rdzeń leczący</style>, który detonuje i leczy wszystkich pobliskich sojuszników."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Dotknięty Pustką",
+   "description": "<style=\"cIsDamage>Zawala</style> przy trafieniu i <style=\"cIsUtility>blokuje jedno trafienie</style> co 15 sekund."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Mgła Voidlinga",
+   "description": "Zadaje niewielką ilość <style=\"cIsDamage>obrażeń</style> kilka razy na sekundę, <style=\"cIsHealth>rosnącą z każdym tyknięciem</style>. Dopóki nie wrócisz do Voidlinga."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Spokój",
+   "description": "Na różne sposoby ulepsza umiejętności Seeker."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Łaska ocalenia",
+   "description": "Zwiększa twoje statystyki o 7%. Seeker może wskrzesić cię za pomocą Medytacji."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Zużyta łaska",
+   "description": "Zostałeś wskrzeszony przez Seeker i nie może ona zrobić tego ponownie do następnego etapu."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Tak, CHEF!",
+   "description": "Następny atak CHEF zostanie ulepszony."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Naoliwienie",
+   "description": "Otrzymujesz +300% obrażeń od podpalenia."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Mróz",
+   "description": "Spowalnia cię coraz mocniej. Zamraża po osiągnięciu 6 stosów lub jeśli jesteś naoliwiony."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Gotowanie",
+   "description": "Wrogowie z 2 wzmocnieniami Gotowania upuszczają Jedzenie. Jedzenie leczy 2 zdrowia + 4% maksymalnego zdrowia za każde różne wzmocnienie Gotowania."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Gotowanie",
+   "description": "Wrogowie z 2 wzmocnieniami Gotowania upuszczają Jedzenie. Jedzenie leczy 2 zdrowia + 4% maksymalnego zdrowia za każde różne wzmocnienie Gotowania."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Gotowanie",
+   "description": "Wrogowie z 2 wzmocnieniami Gotowania upuszczają Jedzenie. Jedzenie leczy 2 zdrowia + 4% maksymalnego zdrowia za każde różne wzmocnienie Gotowania."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Gotowanie",
+   "description": "Wrogowie z 2 wzmocnieniami Gotowania upuszczają Jedzenie. Jedzenie leczy 2 zdrowia + 4% maksymalnego zdrowia za każde różne wzmocnienie Gotowania."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Gotowanie",
+   "description": "Wrogowie z 2 wzmocnieniami Gotowania upuszczają Jedzenie. Jedzenie leczy 2 zdrowia + 4% maksymalnego zdrowia za każde różne wzmocnienie Gotowania."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Naładowany rdzeń",
+   "description": "Zmiany statystyk z Księżycowego majstrowania będą trzykrotnie skuteczniejsze."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Księżycowa Zagłada",
+   "description": "Zwiększa otrzymywane obrażenia o 10% za każde wzmocnienie. Zmniejsza leczenie o 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Umiejętności wyłączone",
+   "description": "Twoje umiejętności i ekwipunek są wyłączone."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Dodatkowe życie",
+   "description": "Zostaniesz wskrzeszony, jeśli zginiesz na tym etapie."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Koszt duszy",
+   "description": "Zmniejsza zdrowie o 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Dodająca Otuchy Latarnia",
+   "description": "Zyskujesz premię do szybkości ataku, ponieważ w pobliżu jest sojusznik."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Zniekształcone Echo",
+   "description": "Zniekształcone Echo jest gotowe do podziału obrażeń."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Echo obrażeń",
+   "description": "Obrażenia z Echem są dzielone."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Nieuchwytne Poroże",
+   "description": "Tymczasowo zwiększa szybkość o 12% na 12s. Odświeża czas trwania stosu po ponownym nałożeniu."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Przewlekła ekspansja",
+   "description": "Zwiększa twoje obrażenia."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Płetwa Przełamująca gotowa",
+   "description": "Płetwa Przełamująca jest gotowa."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Odnowienie Płetwy Przełamującej",
+   "description": "Płetwa Przełamująca jest w trakcie odnawiania przez 15s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Doświadczenie Paciorków Modlitewnych",
+   "description": "Zgromadzone doświadczenie, które po usunięciu jednego Paciorka Modlitewnego da statystyki 0,2 (+0,05 za każdy Paciorek Modlitewny) poziomu."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Świetlisty ładunek",
+   "description": "Zmagazynowana błyskawica na twój następny atak podstawowy. Można jej użyć dopiero przy 3 lub więcej stosach."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Aura wymiarowa",
+   "description": "Niestabilny Nadajnik aktywował aurę wymiarową. Wrogowie, którzy ją dotkną i zginą, wydłużą czas trwania o 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Nektar Wzrostu",
+   "description": "Zwiększa wszystkie statystyki o 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Pocisk Obligacji Wojennych",
+   "description": "Zmagazynowane pociski zadające obrażenia równe 2,5% maksymalnego zdrowia, na następne spotkanie z bossem lub Padlinożercą."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Darmowy zakup",
+   "description": "Twój następny zakup jest darmowy."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Złocony",
+   "description": "Co 10-15s wystrzeliwuje Złocony Kolec. Zadawanie obrażeń daje szansę na dodatkowe Złoto."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Skręcony",
+   "description": "Daje pobliskim sojusznikom 300 pancerza. Uwalnia Skręcony Kolec, gdy pobliscy sojusznicy zostaną zranieni 10 razy. Ta zdolność ma 10s odnowienia."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Skręcony pancerz",
+   "description": "Zyskaj 300 pancerza."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Zastrzyk stymulujący",
+   "description": "Zwiększa <style=cIsDamage>szybkość ataku</style> i <style=cIsDamage>szybkość ruchu</style> o <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nanowirus",
+   "description": "Nanowirus"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Zbiorowy",
+   "description": "Tworzy kopułę o promieniu 30m chroniącą cię przed atakami z zewnątrz. Wszyscy sojusznicy w środku zyskują 25% skrócenia odnowienia."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Część zbiorowości",
+   "description": "Zyskaj 25% skrócenia odnowienia."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Przedmioty wyłączone",
+   "description": "Wszystkie twoje przedmioty są tymczasowo wyłączone."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Natłuszczenie",
+   "description": "Podpalenie lub trafienie atakami podobnymi do ognia powoduje twój wybuch."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Matryca więzienna",
+   "description": "Zwiększa podstawowy pancerz o 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Klucz Strażnika",
+   "description": "Zwiększa szybkość ruchu o 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Zwykłe Ze śmieci w skarby",
+   "description": "Zwiększa szybkość ruchu o 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Niezwykłe Ze śmieci w skarby",
+   "description": "Zwiększa podstawową regenerację zdrowia o 3 zdrowia/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legendarne Ze śmieci w skarby",
+   "description": "Zwiększa szybkość ataku o 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Bossowe Ze śmieci w skarby",
+   "description": "Skraca odnowienia umiejętności o 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Ładunek Faradaya",
+   "description": "Zwiększa szybkość ruchu o 1,6% i wysokość skoku o 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Przymus kolekcjonera",
+   "description": "Zwiększa wszystkie statystyki o 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Cierpienie w sieci",
+   "description": "Twoje cierpienie jest połączone w sieć."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Pojemność cierpienia w sieci",
+   "description": "Twoja sieć cierpienia jest wypełniona do maksymalnej pojemności."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Cierpienie w sieci pełne",
+   "description": "Twoja sieć cierpienia jest wypełniona do maksymalnej pojemności."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Naładowany przewodnik",
+   "description": "Zwiększa szybkość ataku i ruchu o 30%. Wszystkie ataki elektryczne zadają obrażenia krytyczne."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Ochłodzenie",
+   "description": "Natychmiast usuwa wszystkie efekty przegrzania i podpalenia."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Posiłek ostateczny",
+   "description": "+2 Szczęścia za każdy Posiłek ostateczny."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Buty wędrowca",
+   "description": "+1% szansy na krytyk i obrażeń."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Parowanie",
+   "description": "Raz blokuje nadchodzące obrażenia i zamienia je w błogosławieństwo."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Błogosławieństwo Deus Ex Machina",
+   "description": "Twój następny atak uruchamia wszystkie efekty zależne od szansy przy trafieniu i przy zabójstwie."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Spowolnienie 10%",
+   "description": "Zmniejsza szybkość ruchu o 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regeneracja awaryjnej novy",
+   "description": "Zyskaj <style=\"cIsHealing>regenerację zdrowia</style> równą 2,5% twojego <style=\"cIsHealing>maksymalnego zdrowia</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Ciężar Netronu",
+   "description": "Ciężar Netronu zmniejsza wszystkie twoje statystyki."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Uwięzienie",
+   "description": "Unieruchomiony."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Spowolnienie bagna",
+   "description": "Zmniejsza szybkość ruchu o -50%, gdy stoisz na tej powierzchni."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Styksowy",
+   "description": "Sojusznicy zabici w promieniu 60m wracają jako niezniszczalne duchy z +45 szybkości ruchu i 70% skrócenia odnowienia umiejętności. Duchy trwają 15 sekund. Maksymalnie 3 duchy."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Licznik Szepczącego fragmentu",
+   "description": "Po osiągnięciu 5 zyskasz krążącego ducha z Szepczącego fragmentu."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Tygiel snów gotowy",
+   "description": "Tygiel snów może zapobiec przejściu przedmiotu w odnowienie."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Odnowienie Tygla snów",
+   "description": "Tygiel snów się ładuje."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Skok Naczynia Przyziemnego",
+   "description": "Dodatkowy skok. Pasywnie zwiększa pancerz o 5 do momentu lądowania po jego użyciu."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Narastanie Piętna duszy",
+   "description": "Po osiągnięciu 10 stosów zostajesz naznaczony Piętnem duszy."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Piętno duszy",
+   "description": "Członkowie tej samej drużyny mogą cię ranić i będą w ciebie celować."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Odnowienie Piekielnego piętna",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Odnowienie Totemu chciwości",
+   "description": "Totem chciwości jest w trakcie odnawiania."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem chciwości gotowy",
+   "description": "Totem chciwości można użyć."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Unieruchomiony."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Odnowienie Rytualnego hełmu",
+   "description": "Rytualny hełm trzeba naładować sprintem."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Rytualny hełm gotowy",
+   "description": "Rytualny hełm można użyć."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Szybkość Rytualnego hełmu",
+   "description": "Zwiększa szybkość ruchu o +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Mściwy duch",
+   "description": "Zwiększa szybkość ataku o +40% i skraca odnowienia umiejętności o 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Klątwa Cierpliwości",
+   "description": "Otrzymuje obrażenia. Wysokość obrażeń rośnie co 10 sekund."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Klątwa Skoku",
+   "description": "Zmniejsza wysokość skoku o 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Jasność",
+   "description": "Skraca odnowienia umiejętności i ekwipunku o 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Ofiara",
+   "description": "Otrzymuje obrażenia."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Punkt Zbiórki",
+   "description": "Zyskaj barierę równą 10% twojego maksymalnego zdrowia po zabójstwie."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Sprowokowanie",
+   "description": "Zmniejsza pancerz o 10. Postacie sterowane przez SI poruszają się bardziej agresywnie."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Łaska N'kuhany",
+   "description": "Zwiększa szybkość ataku o 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Przychylność N'kuhany",
+   "description": "Zwiększa szybkość ataku o 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Nawiedzenie",
+   "description": "Otrzymuje 50% obrażeń na sekundę i po śmierci uwalnia ścigającego upiora."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Jad rysia",
+   "description": "Otrzymuje 45% obrażeń na sekundę."
+  }
+ }
+}

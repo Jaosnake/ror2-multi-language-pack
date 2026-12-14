@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>HAYMAKER</color>",
     "SETT_SPECIAL_DESC": "Sett speichert erlittenen Schaden passiv als <color=#ffffff>Kampfgeist</color>. Beim Wirken verbraucht Sett den gesamten gespeicherten <color=#ffffff>Kampfgeist</color>, um einen <color=#ffffff>Schild</color> zu erhalten und in einen Bereich zu schlagen, der <color=#f68835>2700%</color> <color=#d62d20>(+75% des verbrauchten Kampfgeists +5% alle 4 Stufen)</color> <color=#ffffff>ECHTEN</color> Schaden verursacht.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Meisterschaft",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Gewinne als Sett das Spiel oder lösche dich auf Monsun aus.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Gewinne als Sett das Spiel oder lösche dich auf Monsoon aus.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Meisterschaft"
   }
 }

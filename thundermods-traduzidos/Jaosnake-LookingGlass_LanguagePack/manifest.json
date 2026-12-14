@@ -1,0 +1,9 @@
+{
+  "name": "LookingGlass_LanguagePack",
+  "description": "Translates the LookingGlass Stats panel and buff descriptions into many languages.",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "DropPod-LookingGlass-1.16.4"
+  ],
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+}

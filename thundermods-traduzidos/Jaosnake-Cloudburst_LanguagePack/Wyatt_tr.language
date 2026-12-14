@@ -21,6 +21,6 @@
         "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "<style=cIsUtility>MAID</style> birimini düşmanların arasından hızla geçirerek <style=cIsDamage>%300 hasar</style> vermesini sağla; birim kısa bir süre durduktan sonra sana geri döner. Kendini <style=cIsUtility>MAID</style>'e doğru çekmek ve patlayarak <style=cIsDamage>%500 hasar</style> verip <style=cIsUtility>Ağırlıksız</style> uygulamak için tekrar etkinleştir.",
         "CLOUDBURST_WYATT_CLASSIC_SKIN": "Klasik",
         "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Ustalık",
-        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Custodian olarak Muson zorluğunda oyunu bitir veya kendini yok et."
+        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Custodian olarak Monsoon zorluğunda oyunu bitir veya kendini yok et."
     }
 }

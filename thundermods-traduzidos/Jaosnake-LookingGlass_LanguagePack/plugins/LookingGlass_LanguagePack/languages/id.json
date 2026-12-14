@@ -1,0 +1,694 @@
+{
+ "language": "id",
+ "panel": {
+  "Stats": "Statistik",
+  "Damage": "Damage",
+  "Attack Speed": "Kec. Serang",
+  "Crit Chance": "Peluang Kritis",
+  "Crit Stats": "Kritis",
+  "Bleed Chance": "Peluang Pendarahan",
+  "Regen": "Regen",
+  "Armor": "Armor",
+  "Speed": "Kecepatan",
+  "Jumps": "Lompatan",
+  "Kills": "Pembunuhan",
+  "Total Kills": "Total Pembunuhan",
+  "DPS": "DPS",
+  "Combo": "Kombo",
+  "Combo Timer": "Waktu Kombo",
+  "Max Combo": "Kombo Maks",
+  "Mountain Shrines": "Kuil Gunung",
+  "Portals": "Portal",
+  "Portal": "Portal",
+  "Luck": "Keberuntungan",
+  "Max Hp": "HP Maks",
+  "Ehp": "HP Efektif",
+  "Ping": "Ping",
+  "Gold": "Emas",
+  "Shop": "Toko",
+  "Celestial": "Surgawi",
+  "Void": "Void",
+  "Curse": "Kutukan"
+ },
+ "portals": {
+  "Bazaar": "Bazar",
+  "Gold": "Emas",
+  "Node": "Node",
+  "Encrypted": "Terenkripsi",
+  "Storm": "Badai",
+  "Void": "Void",
+  "Celestial": "Surgawi",
+  "Artifact": "Artefak",
+  "None": "Tidak ada"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Membara",
+   "description": "Meninggalkan jejak api yang melukai musuh dan saat mengenai target memberikan <style=\"cIsDamage>pembakaran</style> sebesar 50% dari total damage."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Kelebihan Muatan",
+   "description": "Serangan meninggalkan bola kelebihan muatan yang meledak setelah jeda singkat, memberikan 50% dari damage TOTAL dalam radius 3m. 50% <style=\"cIsHealing>kesehatan</style> diganti dengan <style=\"cIsUtility>perisai</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Glasial",
+   "description": "Meninggalkan ledakan es saat mati dan saat mengenai target memberikan <style=\"cIsUtility>perlambatan</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malasit",
+   "description": "Sesekali menembakkan duri dan saat mengenai target <style=\"cIsHealth>menonaktifkan penyembuhan selama 8d</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Selestin",
+   "description": "Membuat sekutu di sekitar <style=\"cIsUtility>tak terlihat</style> dan saat mengenai target memberikan <style=\"cIsUtility>perlambatan</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Sempurna",
+   "description": "<style=\"cIsUtility>Melumpuhkan</style> saat mengenai target. Sesekali menembakkan 4 proyektil bom ke musuh. Mendapat <style=\"cIsUtility>kecepatan gerak</style> 30% lebih tinggi dan <style=\"cIsHealth>kesehatan maksimum</style> 25% lebih tinggi. Semua kesehatan diganti dengan <style=\"cIsUtility>perisai</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Keracunan Malasit",
+   "description": "Menonaktifkan semua penyembuhan, termasuk regenerasi kesehatan."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Penyamaran Selestin",
+   "description": "Kamu <style=\"cIsUtility>tak terlihat</style> berkat sekutu Selestin."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Tengkorak Bandit",
+   "description": "Desperado mendapat <style=\"cIsDamage>10% damage</style> per tumpukan."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Peningkatan Armor Kuat",
+   "description": "Dapatkan <style=\"cIsUtility>+200 armor.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Peningkatan Armor Kecil",
+   "description": "Dapatkan <style=\"cIsUtility>+100 armor</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regeneratif",
+   "description": "Dapatkan <style=\"cIsHealing>regenerasi kesehatan</style> sebesar 5% dari <style=\"cIsHealing>kesehatan maksimum</style> kamu."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Lemah",
+   "description": "Mengurangi <style=\"cIsUtility>armor</style> sebesar 30% dan mengurangi <style=\"cIsUtility>kecepatan gerak dan damage</style> sebesar 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Terjerat",
+   "description": "Menonaktifkan <style=\"cIsUtility>pergerakan.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Berbuah",
+   "description": "Menghasilkan 2-8 buah <style=\"cIsHealing>penyembuh</style> saat mati."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Terbuka",
+   "description": "Akan menerima <style=\"cIsDamage>350% damage</style> dari serangan berikutnya."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Penyembuhan Kotak P3K",
+   "description": "Mendapat <style=\"cIsHealing>kesehatan</style> setelah jeda 2 detik."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Panji Perang",
+   "description": "Dapatkan <style=\"cIsUtility>+30% kecepatan serang</style> dan <style=\"cIsUtility>gerak</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Cincin Elemental Siap",
+   "description": "Cincin elemental dapat diaktifkan."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Cincin Elemental Cooldown",
+   "description": "Cincin Elemental sedang cooldown."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Peningkatan Cambuk",
+   "description": "Dapatkan <style=\"cIsUtility>+30% kecepatan gerak</style> untuk setiap Cambuk Merah."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Kecepatan Serang saat Kritis",
+   "description": "Dapatkan <style=\"cIsUtility>+12% kecepatan serang</style> per tumpukan."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Penyamaran",
+   "description": "<style=\"cIsUtility>Menghilang</style>. Musuh tidak dapat membidik sekutu yang tak terlihat."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Kecepatan Penyamaran",
+   "description": "Dapatkan <style=\"cIsUtility>+40% kecepatan gerak</style> selama tak terlihat."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Berenergi",
+   "description": "Dapatkan <style=\"cIsUtility>+70% kecepatan serang</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Tanda Kematian",
+   "description": "Meningkatkan <style=\"cIsDamage>damage yang diterima</style> dari <style=\"cIsHealth>semua sumber</style> sebesar 50% selama 7 (+7 per tumpukan) detik."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Tanpa Cooldown",
+   "description": "Cooldown skill dikurangi menjadi 0,5d."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Muatan Pembunuhan Cakram Resonansi",
+   "description": "Dapatkan satu tumpukan per pembunuhan, bertahan 7 detik. Pada 4 tumpukan, Cakram Resonansi menembak dan semua tumpukan direset."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Medan Tesla",
+   "description": "Menyetrum musuh di sekitar dengan <style=\"cIsDamage>200% damage</style> setiap 0,5d."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Hancur Lebur",
+   "description": "Mengurangi <style=\"cIsUtility>armor</style> sebesar 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Penumpukan Hancur Lebur",
+   "description": "Saat mencapai 5 tumpukan, reset semua tumpukan dan berikan debuff Hancur Lebur."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Tulang Belakang Berubah-ubah",
+   "description": "Dapatkan <style=\"cIsDamage>+50% damage</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Akar Lunar",
+   "description": "Menonaktifkan <style=\"cIsUtility>pergerakan</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Kehancuran",
+   "description": "Menghabiskan tumpukan Kehancuran untuk memberikan 300% <style=\"cIsDamage>damage</style> ditambah 120% <style=\"cIsDamage>damage</style> per tumpukan Kehancuran."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Peningkatan Armor Gajah",
+   "description": "Dapatkan <style=\"cShrine>+500 armor</style>, menetralkan sebagian besar serangan."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Kritis Penuh",
+   "description": "Dapatkan <style=\"cIsDamage>100% peluang serangan kritis</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Curi Nyawa",
+   "description": "<style=\"cIsHealing>Menyembuhkan</style> 20% dari <style=\"cIsDamage>damage</style> yang diberikan."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Teriakan Perang Tim",
+   "description": "Dapatkan <style=\"cIsUtility>+50% kecepatan gerak</style> dan <style=\"cIsUtility>+100% kecepatan serang</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Teriakan Perang",
+   "description": "Dapatkan <style=\"cIsUtility>+50% kecepatan gerak</style> dan <style=\"cIsUtility>+100% kecepatan serang</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Tonik Spinel",
+   "description": "Dapatkan peningkatan berikut:\n<style=\"cIsHealing>+150% kesehatan maksimum</style>\n<style=\"cIsHealing>+400% regenerasi kesehatan</style>\n<style=\"cIsUtility>+170% kecepatan serang</style>\n<style=\"cIsUtility>+130% kecepatan gerak</style>\n<style=\"cIsUtility>+20 armor</style>\n<style=\"cIsDamage>+200% damage dasar</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Kebal",
+   "description": "Menjadi kebal terhadap semua serangan."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Kekebalan Tersembunyi",
+   "description": "Menjadi kebal terhadap semua serangan."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Kutukan Permanen",
+   "description": "Kesehatan maksimum dikurangi."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Pendarahan",
+   "description": "Memberikan <style=\"cIsDamage>240% damage</style> seiring waktu. Menyegarkan durasi saat diberikan lagi."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Pendarahan Hebat",
+   "description": "<style=\"cIsDamage>2000% damage dasar</style> dalam 15d. Menyegarkan durasi saat diberikan lagi."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Keracunan",
+   "description": "Memberikan 1% dari <style=\"cIsDamage>kesehatan maksimum</style> korban per detik."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Wabah",
+   "description": "Memberikan <style=\"cIsDamage>20% statistik damage dasar</style> per tik."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Terbakar",
+   "description": "Memberikan persentase <style=\"cIsDamage>damage</style> seiring waktu dan <style=\"cIsHealth>menonaktifkan regenerasi kesehatan.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Luka Bakar Kuat",
+   "description": "Luka bakar dengan efektivitas minimal 4 kali lipat Membakar biasa. Regenerasi kesehatan dinonaktifkan."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Perlambatan 30%",
+   "description": "Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Perlambatan 50%",
+   "description": "Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Perlambatan 60%",
+   "description": "Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Perlambatan 80%",
+   "description": "Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Sari Kumbang",
+   "description": "Mengurangi 5% <style=\"cIsDamage>kecepatan gerak</style>, <style=\"cIsHealing>damage karakter</style>, dan <style=\"cIsDamage>kecepatan serang</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Lumpuh",
+   "description": "Mengurangi <style=\"cIsUtility>armor</style> sebesar 20. Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Dibatalkan",
+   "description": "Menonaktifkan <style=\"cIsUtility>pergerakan</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Penumpukan Pembatalan",
+   "description": "Saat mencapai 3 tumpukan, reset semua tumpukan dan berikan debuff Dibatalkan."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Panas Berlebih",
+   "description": "Memperpanjang durasi damage luka bakar dari serangan matahari Tetua."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Ter",
+   "description": "Mengurangi <style=\"cIsUtility>kecepatan gerak</style> sebesar 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Kabut Void",
+   "description": "Memberikan sedikit <style=\"cIsDamage>damage</style> beberapa kali per detik, <style=\"cIsHealth>meningkat di setiap tik</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Kabut Void",
+   "description": "Memberikan <style=\"cIsDamage>damage</style> sedang beberapa kali per detik, <style=\"cIsHealth>meningkat di setiap tik</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Korupsi Void",
+   "description": "+100 armor dan skill kamu <style=\"cIsVoid>Terkorupsi.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Armor Opal",
+   "description": "Dapatkan <style=\"cShrine>+100 armor</style>. Hilang saat terkena serangan."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Pembunuhan Harpun",
+   "description": "Dapatkan <style=\"cIsUtility>+25% kecepatan gerak</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Serangan utama berikutnya menembakkan Shuriken ber-damage tinggi."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Pengurangan Armor Kalajengking",
+   "description": "Mengurangi <style=\"cIsUtility>armor</style> sebesar 2 per tumpukan hingga akhir stage atau sampai mati."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Kebal Debuff",
+   "description": "Akan <style=\"cIsUtility>mencegah</style> debuff berikutnya dan menambah 10% Penghalang."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Kebal Debuff Cooldown",
+   "description": "Jas Hujan Ben sedang cooldown."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Retakan",
+   "description": "3 detik setelah tumpukan pertama diberikan, memberikan 400% <style=\"cIsDamage>damage</style> per tumpukan dan menghapus semua tumpukan."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regenerasi Jamur Menangis",
+   "description": "<style=\"cIsHealing>Menyembuhkan</style> saat berlari."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Ruang Lebih Aman Siap",
+   "description": "Menetralkan sumber damage berikutnya, lalu masuk cooldown."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Ruang Lebih Aman Cooldown",
+   "description": "Penetralan damage sedang cooldown."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Cincin Singularitas Siap",
+   "description": "Cincin Singularitas dapat diaktifkan."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Cincin Singularitas Cooldown",
+   "description": "Cincin Singularitas sedang cooldown."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Penyembuh",
+   "description": "<style=\"cIsHealing>Menyembuhkan</style> sekutu di sekitar yang bukan Penyembuh. Menghasilkan <style=\"cIsHealing>inti penyembuh</style> saat mati yang meledak dan menyembuhkan semua sekutu di sekitar."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Tersentuh Void",
+   "description": "<style=\"cIsDamage>Meretakkan</style> saat mengenai target dan <style=\"cIsUtility>memblokir satu serangan</style> setiap 15 detik."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Kabut Voidling",
+   "description": "Memberikan sedikit <style=\"cIsDamage>damage</style> beberapa kali per detik, <style=\"cIsHealth>meningkat di setiap tik</style>. Sampai kamu kembali ke Voidling."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Ketenangan",
+   "description": "Meningkatkan skill Seeker dengan berbagai cara."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Saving Grace",
+   "description": "Meningkatkan statistik kamu sebesar 7%. Seeker dapat menghidupkan kamu kembali dengan Meditasi."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Anugerah Terpakai",
+   "description": "Kamu telah dihidupkan kembali oleh Seeker dan dia tidak dapat melakukannya lagi hingga stage berikutnya."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Ya, CHEF!",
+   "description": "Serangan CHEF berikutnya akan ditingkatkan."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Berminyak",
+   "description": "Kamu menerima +300% damage luka bakar."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Es",
+   "description": "Memperlambat kamu secara bertahap. Membeku saat mencapai 6 tumpukan atau jika kamu berminyak."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Memasak",
+   "description": "Musuh dengan 2 buff Memasak menjatuhkan Makanan. Makanan menyembuhkan 2 kesehatan + 4% kesehatan maksimum untuk setiap buff Memasak yang berbeda."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Memasak",
+   "description": "Musuh dengan 2 buff Memasak menjatuhkan Makanan. Makanan menyembuhkan 2 kesehatan + 4% kesehatan maksimum untuk setiap buff Memasak yang berbeda."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Memasak",
+   "description": "Musuh dengan 2 buff Memasak menjatuhkan Makanan. Makanan menyembuhkan 2 kesehatan + 4% kesehatan maksimum untuk setiap buff Memasak yang berbeda."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Memasak",
+   "description": "Musuh dengan 2 buff Memasak menjatuhkan Makanan. Makanan menyembuhkan 2 kesehatan + 4% kesehatan maksimum untuk setiap buff Memasak yang berbeda."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Memasak",
+   "description": "Musuh dengan 2 buff Memasak menjatuhkan Makanan. Makanan menyembuhkan 2 kesehatan + 4% kesehatan maksimum untuk setiap buff Memasak yang berbeda."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Inti Berenergi",
+   "description": "Perubahan statistik dari Campur Tangan Lunar akan tiga kali lebih efektif."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Kehancuran Lunar",
+   "description": "Meningkatkan damage yang diterima sebesar 10% per buff. Mengurangi penyembuhan sebesar 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Skill Dinonaktifkan",
+   "description": "Skill dan equipment kamu dinonaktifkan."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Nyawa Tambahan",
+   "description": "Dihidupkan kembali jika kamu mati di stage ini."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Harga Jiwa",
+   "description": "Mengurangi kesehatan sebesar 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Lentera Penyemangat",
+   "description": "Mendapat bonus kecepatan serang karena ada sekutu di dekatmu."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Gema Terdistorsi",
+   "description": "Gema Terdistorsi siap membagi damage."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Gema Damage",
+   "description": "Instansi damage dengan Gema dibagi."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Tanduk Licin",
+   "description": "Meningkatkan kecepatan sementara sebesar 12% selama 12d. Menyegarkan durasi tumpukan saat diberikan lagi."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Ekspansi Kronis",
+   "description": "Meningkatkan damage kamu."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Sirip Penerobos Siap",
+   "description": "Sirip Penerobos sudah siap."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Sirip Penerobos Cooldown",
+   "description": "Sirip Penerobos sedang cooldown selama 15d."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "XP Tasbih Doa",
+   "description": "Pengalaman tersimpan yang akan memberikan statistik 0,2 (+0,05 per Tasbih Doa) level saat satu Tasbih Doa dihapus."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Muatan Berkilau",
+   "description": "Petir tersimpan untuk serangan utama berikutnya. Hanya bisa digunakan pada 3 tumpukan atau lebih."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Aura Dimensional",
+   "description": "Pemancar Tidak Stabil telah mengaktifkan Aura dimensional. Musuh yang menyentuhnya dan mati akan menambah durasi sebesar 1d."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Nektar Pertumbuhan",
+   "description": "Meningkatkan semua statistik sebesar 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Rudal Obligasi Perang",
+   "description": "Rudal tersimpan yang memberikan damage sebesar 2,5% kesehatan maksimum, untuk pertemuan berikutnya dengan boss atau Pemulung."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Pembelian Gratis",
+   "description": "Pembelian berikutnya gratis."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Berlapis Emas",
+   "description": "Menembakkan Duri Berlapis Emas setiap 10-15d. Memberikan damage memiliki peluang menghasilkan Emas tambahan."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Terpelintir",
+   "description": "Memberi sekutu di sekitar 300 armor. Melepaskan Duri Terpelintir setelah sekutu di sekitar terluka 10 kali. Kemampuan ini memiliki cooldown 10d."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Armor Terpelintir",
+   "description": "Dapatkan 300 armor."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Suntikan Stimulan",
+   "description": "Meningkatkan <style=cIsDamage>kecepatan serang</style> dan <style=cIsDamage>kecepatan gerak</style> sebesar <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Bug",
+   "description": "Nano Bug"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Kolektif",
+   "description": "Membuat kubah 30m yang melindungi kamu dari serangan luar. Semua sekutu di dalamnya mendapat pengurangan cooldown 25%."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Bagian dari Kolektif",
+   "description": "Dapatkan pengurangan cooldown 25%."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Item Dinonaktifkan",
+   "description": "Semua item kamu dinonaktifkan sementara."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Berminyak Pelumas",
+   "description": "Terbakar atau terkena serangan bertipe api membuat kamu meledak."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Matriks Penjara",
+   "description": "Meningkatkan armor dasar sebesar 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Kunci Penjaga",
+   "description": "Meningkatkan kecepatan gerak sebesar 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Sampah Jadi Harta Biasa",
+   "description": "Meningkatkan kecepatan gerak sebesar 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Sampah Jadi Harta Tidak Biasa",
+   "description": "Meningkatkan regenerasi kesehatan dasar sebesar 3 kesehatan/d."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Sampah Jadi Harta Legendaris",
+   "description": "Meningkatkan kecepatan serang sebesar 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Sampah Jadi Harta Boss",
+   "description": "Mengurangi cooldown skill sebesar 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Muatan Faraday",
+   "description": "Meningkatkan kecepatan gerak sebesar 1,6% dan tinggi lompatan sebesar 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Dorongan Kolektor",
+   "description": "Meningkatkan semua statistik sebesar 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Penderitaan Jaringan",
+   "description": "Penderitaan kamu terhubung dalam jaringan."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Kapasitas Penderitaan Jaringan",
+   "description": "Jaringan penderitaan kamu telah mencapai kapasitas maksimum."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Penderitaan Jaringan Penuh",
+   "description": "Jaringan penderitaan kamu telah mencapai kapasitas maksimum."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Konduktor Berenergi",
+   "description": "Meningkatkan kecepatan serang dan gerak sebesar 30%. Semua serangan listrik memberikan damage kritis."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Pendinginan",
+   "description": "Langsung menghapus semua efek panas berlebih dan luka bakar."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Hidangan Pamungkas",
+   "description": "+2 Keberuntungan per Hidangan Pamungkas."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Sepatu Pendaki",
+   "description": "+1% peluang kritis dan damage."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Menangkis",
+   "description": "Memblokir damage yang masuk satu kali dan mengubahnya menjadi berkah."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Berkah Deus Ex Machina",
+   "description": "Serangan berikutnya memicu semua efek berbasis peluang saat mengenai dan saat membunuh."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Perlambatan 10%",
+   "description": "Mengurangi kecepatan gerak sebesar 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regenerasi Nova Darurat",
+   "description": "Dapatkan <style=\"cIsHealing>regenerasi kesehatan</style> sebesar 2,5% dari <style=\"cIsHealing>kesehatan maksimum</style> kamu."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Pemberat Netronium",
+   "description": "Pemberat Netronium mengurangi semua statistik kamu."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Dipenjara",
+   "description": "Tidak bisa bergerak."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Perlambatan Rawa",
+   "description": "Mengurangi kecepatan gerak sebesar -50% saat berdiri di permukaan ini."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stigian",
+   "description": "Sekutu yang terbunuh dalam radius 60m kembali sebagai hantu kebal dengan +45 kecepatan gerak dan pengurangan cooldown skill 70%. Hantu bertahan 15 detik. Maksimal 3 hantu."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Penghitung Fragmen Berbisik",
+   "description": "Saat mencapai 5, dapatkan roh yang mengorbit dari Fragmen Berbisik."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Wadah Mimpi Siap",
+   "description": "Wadah Mimpi dapat mencegah sebuah item masuk cooldown."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Wadah Mimpi Cooldown",
+   "description": "Wadah Mimpi sedang mengisi ulang."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Lompatan Bejana Terikat Bumi",
+   "description": "Satu lompatan tambahan. Secara pasif meningkatkan armor sebesar 5 hingga mendarat setelah digunakan."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Penumpukan Tanda Jiwa",
+   "description": "Saat mencapai 10 tumpukan, kamu ditandai dengan Tanda Jiwa."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Tanda Jiwa",
+   "description": "Anggota tim yang sama dapat melukai kamu dan akan membidik kamu."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Tanda Neraka Cooldown",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Totem Keserakahan Cooldown",
+   "description": "Totem Keserakahan sedang cooldown."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem Keserakahan Siap",
+   "description": "Totem Keserakahan dapat digunakan."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Tidak bisa bergerak."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Helm Ritual Cooldown",
+   "description": "Helm Ritual perlu diisi ulang dengan berlari."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Helm Ritual Siap",
+   "description": "Helm Ritual dapat digunakan."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Kecepatan Helm Ritual",
+   "description": "Meningkatkan kecepatan gerak sebesar +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Roh Pendendam",
+   "description": "Meningkatkan kecepatan serang sebesar +40% dan mengurangi cooldown skill sebesar 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Kutukan Kesabaran",
+   "description": "Menerima damage. Jumlah damage meningkat setiap 10 detik."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Kutukan Lompatan",
+   "description": "Mengurangi tinggi lompatan sebesar 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Kejernihan",
+   "description": "Mengurangi cooldown skill dan equipment sebesar 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Pengorbanan",
+   "description": "Menerima damage."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Titik Kumpul",
+   "description": "Dapatkan penghalang sebesar 10% kesehatan maksimum kamu saat membunuh."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Terprovokasi",
+   "description": "Mengurangi armor sebesar 10. Karakter yang dikendalikan AI bergerak lebih agresif."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Anugerah N'kuhana",
+   "description": "Meningkatkan kecepatan serang sebesar 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Restu N'kuhana",
+   "description": "Meningkatkan kecepatan serang sebesar 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Dihantui",
+   "description": "Menerima 50% damage per detik dan melepaskan hantu pengejar saat mati."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Racun Lynx",
+   "description": "Menerima 45% damage per detik."
+  }
+ }
+}

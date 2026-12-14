@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bomba Cegadora",
     "BOMBER_SPEC_USE": "Bomba Cegadora",
     "BOMBER_SPEC_DESCRIPTION": "Apunta a un área para lanzar una enorme Bomba Cegadora que detona 2 segundos tras el impacto, infligiendo un <style=cIsDamage>800% de daño</style> y <style=cIsDamage>aturde</style> a los enemigos cercanos durante <style=cIsDamage>3 segundos</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Superbomba Pegajosa",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Apunta a una ubicación para lanzar una bomba temporizada.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Apunta a una ubicación para lanzar una bomba temporizada. Tiene un daño base de 600% y radio de 15. Aumenta el daño en un 100% y el radio en 1 por segundo activa. Activa de nuevo para detonar. La activación solo es posible después de 90 segundos.",
     "BOMBER_AA_EQUIP_LORE": "aa",

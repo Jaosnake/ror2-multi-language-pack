@@ -1,8 +1,16 @@
 # UltronSurvivor — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [UltronSurvivor](https://thunderstore.io/c/riskofrain2/p/Kimchi/UltronSurvivor/), by Kimchi: survivor skills, passive, story, ending lines and skin names. Install it and play in your language.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Ultron.jpg)
 
 ## Game languages
 

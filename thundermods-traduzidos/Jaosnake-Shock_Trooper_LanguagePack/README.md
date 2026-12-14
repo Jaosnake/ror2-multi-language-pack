@@ -1,6 +1,6 @@
 # Shock Trooper — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Shock Trooper](https://thunderstore.io/c/riskofrain2/p/The_Constellate/Shock_Trooper/), by The_Constellate: survivor overview, passive, skills, Hunter Drone, achievements and Logbook story. Install it and play in your language.
 
@@ -28,7 +28,7 @@ If the P.E.L.E page is unavailable (site offline, or a new version waiting for m
 
 ## Requirements
 
-- [Shock Trooper](https://thunderstore.io/c/riskofrain2/p/The_Constellate/Shock_Trooper/) `1.2.7`
+- [Shock Trooper](https://thunderstore.io/c/riskofrain2/p/The_Constellate/Shock_Trooper/) `1.2.8`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Found a mistake?

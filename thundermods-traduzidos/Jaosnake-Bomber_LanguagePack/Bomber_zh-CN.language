@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "闪光炸弹",
     "BOMBER_SPEC_USE": "闪光炸弹",
     "BOMBER_SPEC_DESCRIPTION": "瞄准一个区域发射一枚巨型闪光炸弹，在落地 2 秒后引爆，造成 <style=cIsDamage>800% 伤害</style> 并使附近的敌人 <style=cIsDamage>眩晕</style> <style=cIsDamage>3 秒</style>。",
-    "BOMBER_AA_EQUIP_NAME": "超级黏性炸弹",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "瞄准一个位置发射一枚定时炸弹。",
     "BOMBER_AA_EQUIP_DESCRIPTION": "瞄准一个位置发射一枚定时炸弹。基础伤害为 600%，半径为 15。激活期间每秒增加 100% 伤害与 1 点半径。再次激活进行引爆。仅在部署 90 秒后方可激活。",
     "BOMBER_AA_EQUIP_LORE": "aa",
@@ -27,6 +27,6 @@
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_NAME": "爆破专家",
     "ACHIEVEMENT_BOMBER_SURVIVORUNLOCKABLE_DESCRIPTION": "在单次游戏中拾取 20 个黏性炸弹。",
     "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_NAME": "投弹手：精通",
-    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "扮演投弹手，在季风难度下通关或湮灭自身。"
+    "ACHIEVEMENT_BOMBER_MASTERYUNLOCKABLE_DESCRIPTION": "扮演投弹手，在Monsoon难度下通关或湮灭自身。"
   }
 }

@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Lee_Hyperreal_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Lee Hyperreal** by **PopcornFactory**.
@@ -12,6 +12,8 @@ Para compatibilidade completa com todos os recursos e suporte a idiomas adiciona
 
 ### 🇺🇸 P.E.L.E Recommendation
 For complete compatibility with all language features and support for Ukrainian (UA/uk), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
 ---
 
@@ -47,6 +49,10 @@ For complete compatibility with all language features and support for Ukrainian 
 |------|------|
 | Original Mod | [PopcornFactory](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Lee_Hyperreal/) |
 | Translations | Jaosnake |
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 

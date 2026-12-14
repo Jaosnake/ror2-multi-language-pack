@@ -20,6 +20,6 @@
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "Unua Spiro",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Teleportigxu al elektita aux plej proksima <style=cIsUtility>aera</style> malamiko kaj rapide ataku, infliktante <style=cIsDamage>2x250% + 800% damagxon</style>. Gajnu bonusan <style=cIsDamage>kiraspenetron</style> dum 6 sekundoj.\n<color=#d299ff>SCEPTER: <style=cIsUtility>Restauxras malvarmigon de duagrada kapablo</style>. Malamikoj frapitaj de <color=#FFBF66>Unua Spiro</color> povas denove esti celitaj por <color=#FFBF66>Svinga Klingo</color>.</color>",
     "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Majstreco",
-    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Wanderer, finu la ludon aux detruu en Monsoon."
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Wanderer, finu la ludon aux forvisxu vin en Monsoon."
   }
 }

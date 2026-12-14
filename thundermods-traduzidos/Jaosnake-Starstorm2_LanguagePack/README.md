@@ -1,8 +1,16 @@
 # Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/Version-2.0.8-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.11-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
 Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Starstorm2.jpg)
 
 ## Game languages
 
@@ -16,9 +24,11 @@ Brazilian Portuguese is in a separate pack: [Starstorm2_ptBR_LanguagePack](https
 
 These twelve need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above. For Greek and Vietnamese, P.E.L.E has only a sample of the base game texts.
 
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
 ## Requirements
 
-- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.48`
+- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.50`
 - [MoonstormSharedUtils](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/) `2.6.3`
 
 ## Credits
@@ -44,6 +54,16 @@ Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
+
 ## ☕ Support
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

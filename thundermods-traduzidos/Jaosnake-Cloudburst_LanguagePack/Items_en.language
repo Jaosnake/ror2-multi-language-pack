@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "she on my boot til I blast",
         "ITEM_SLOWRADIUS_NAME": "Rift Bubble",
         "ITEM_SLOWRADIUS_PICKUP": "Reduce incoming knockback and slow nearby enemies.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Enemies within <style=cIsUtility>5m</style> <style=cStack>(+5m per stack)</style> have their <style=cIsUtility>attack speed</style> reduced by <style=cIsUtility>50%</style> and <style=cIsUtility>movement speed</style> reduced by <style=cIsUtility>33%</style>. Reduce incoming <style=cIsUtility>knockback</style> by <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Enemies within <style=cIsUtility>5m</style> <style=cStack>(+5m per stack)</style> have their <style=cIsUtility>attack speed</style> reduced by <style=cIsUtility>50%</style> and <style=cIsUtility>movement speed</style> reduced by <style=cIsUtility>33%</style>. Reduce incoming <style=cIsUtility>knockback</style> by <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Glass Harvester (Broken)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Harvest Reaped. Was it worth the experience?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "A spent item with no remaining power."
     }
 }

@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Convict",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Duel a <color=#FFBF66>Guilty</color> enemy for 10 seconds. Your primary no longer hits you and grants a <color=#FFBF66>Guilty</color> stack on hit. During the duel, external <style=cIsDamage>damage</style> to you is negated but <style=cIsDamage>damage</style> dealt to enemies other than the target is <style=cIsUtility>negated</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Punish",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duel a <color=#FFBF66>Guilty</color> enemy for 10 seconds. Your primary no longer hits you and grants a <color=#FFBF66>Guilty</color> stack on hit. During the duel, external <style=cIsDamage>damage</style> to you is negated but <style=cIsDamage>damage</style> dealt to enemies other than the target is <style=cIsUtility>negated</style>. Convict can target enemies without Guilty and damage you deal is no longer negated but is reduced by 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Mastery",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "As Interrogator, beat the game or obliterate on Monsoon."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duel a <color=#FFBF66>Guilty</color> enemy for 10 seconds. Your primary no longer hits you and grants a <color=#FFBF66>Guilty</color> stack on hit. During the duel, external <style=cIsDamage>damage</style> to you is negated but <style=cIsDamage>damage</style> dealt to enemies other than the target is <style=cIsUtility>negated</style>.\n<color=#d299ff>SCEPTER: Convict can target enemies without Guilty and damage you deal is no longer negated but is reduced by 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Mastery",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "As Interrogator, beat the game or obliterate on Monsoon."
   }
 }

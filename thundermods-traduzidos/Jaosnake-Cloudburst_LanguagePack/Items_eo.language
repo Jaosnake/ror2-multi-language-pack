@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Sxi sur mia boto gxis mi eksplodas.",
         "ITEM_SLOWRADIUS_NAME": "Fendveziko",
         "ITEM_SLOWRADIUS_PICKUP": "Reduktas ricevatan repusxon kaj malrapidigas proksimajn malamikojn.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Malamikoj ene de <style=cIsUtility>5m</style> <style=cStack>(+5m po stako)</style> havas sian <style=cIsUtility>atakrapidecon</style> reduktitan je <style=cIsUtility>50%</style> kaj sian <style=cIsUtility>movrapidecon</style> reduktitan je <style=cIsUtility>33%</style>. Reduktas ricevatan <style=cIsUtility>repusxon</style> je <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Malamikoj ene de <style=cIsUtility>5m</style> <style=cStack>(+5m po stako)</style> havas sian <style=cIsUtility>atakrapidecon</style> reduktitan je <style=cIsUtility>50%</style> kaj sian <style=cIsUtility>movrapidecon</style> reduktitan je <style=cIsUtility>33%</style>. Reduktas ricevatan <style=cIsUtility>repusxon</style> je <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Vitrorikoltilo (Rompita)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Rikolto kolektita. Cxu gxi valoris la sperton?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Eluzita objekto sen restanta potenco."
     }
 }

@@ -1,0 +1,694 @@
+{
+ "language": "eo",
+ "panel": {
+  "Stats": "Statoj",
+  "Damage": "Damagxo",
+  "Attack Speed": "Ataka Rapido",
+  "Crit Chance": "Kritika Sxanco",
+  "Crit Stats": "Kritikaj",
+  "Bleed Chance": "Sangado-sxanco",
+  "Regen": "Regenero",
+  "Armor": "Kiraso",
+  "Speed": "Rapido",
+  "Jumps": "Saltoj",
+  "Kills": "Mortigoj",
+  "Total Kills": "Cxiuj Mortigoj",
+  "DPS": "DPS",
+  "Combo": "Kombo",
+  "Combo Timer": "Kombo-tempo",
+  "Max Combo": "Maks. Kombo",
+  "Mountain Shrines": "Sanktejoj de la Monto",
+  "Portals": "Portaloj",
+  "Portal": "Portalo",
+  "Luck": "Sxanco",
+  "Max Hp": "Maks. Sano",
+  "Ehp": "Efika Sano",
+  "Ping": "Ping",
+  "Gold": "Ora",
+  "Shop": "Vendejo",
+  "Celestial": "Cxiela",
+  "Void": "Void",
+  "Curse": "Malbeno"
+ },
+ "portals": {
+  "Bazaar": "Bazaro",
+  "Gold": "Ora",
+  "Node": "Nodo",
+  "Encrypted": "Cxifrita",
+  "Storm": "Ventego",
+  "Void": "Void",
+  "Celestial": "Cxiela",
+  "Artifact": "Artefakta",
+  "None": "Nenio"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Blazanta",
+   "description": "Lasas fajran spuron kiu vundas malamikojn kaj, trafante, aplikas <style=\"cIsDamage>brulvundon</style> de 50% de la tuta damagxo."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Trosxargita",
+   "description": "Atakoj lasas trosxargitajn sferojn kiuj post mallonga prokrasto eksplodas kaj kauxzas 50% de la TUTA damagxo en radiuso de 3m. 50% de la <style=\"cIsHealing>sano</style> estas anstatauxigita per <style=\"cIsUtility>sxildo</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Glacia",
+   "description": "Lasas glacian eksplodon post la morto kaj, trafante, aplikas <style=\"cIsUtility>malrapidigon</style> de 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malakita",
+   "description": "Foje pafas pikilojn kaj, trafante, aplikas <style=\"cIsHealth>malebligon de resanigxo dum 8s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Cxiela",
+   "description": "Igas proksimajn aliancanojn <style=\"cIsUtility>nevideblaj</style> kaj, trafante, aplikas <style=\"cIsUtility>malrapidigon</style> de 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Perfektigita",
+   "description": "<style=\"cIsUtility>Kriplas</style> trafante. Foje pafas 4 bombajn pafajxojn al malamikoj. Ricevas 30% pli da <style=\"cIsUtility>movrapido</style> kaj 25% pli da <style=\"cIsHealth>maksimuma sano</style>. Cxiu sano estas anstatauxigita per <style=\"cIsUtility>sxildoj</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Malakita Veneniggxo",
+   "description": "Malebligas cxian resanigxon, inkluzive de sana regenero."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Cxiela Kasxado",
+   "description": "Vi estas <style=\"cIsUtility>neviebla</style> dank' al Cxiela aliancano."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Kranio de Bandito",
+   "description": "Desperado ricevas <style=\"cIsDamage>10% damagxon</style> po stako."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Forta Kiraso-plifortigo",
+   "description": "Ricevu <style=\"cIsUtility>+200 kirason.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Malgranda Kiraso-plifortigo",
+   "description": "Ricevu <style=\"cIsUtility>+100 kirason</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenera",
+   "description": "Ricevu <style=\"cIsHealing>sanan regeneron</style> egalan al 5% de via <style=\"cIsHealing>maksimuma sano</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Malforto",
+   "description": "Reduktas <style=\"cIsUtility>kirason</style> je 30% kaj reduktas <style=\"cIsUtility>movrapidon kaj damagxon</style> je 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Enkaptigxo",
+   "description": "Malebligas <style=\"cIsUtility>movadon.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Frukto-donado",
+   "description": "Kreas 2-8 <style=\"cIsHealing>resanigajn</style> fruktojn post la morto."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Elmontrigxo",
+   "description": "Ricevos <style=\"cIsDamage>350% damagxon</style> de la sekva atako."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Medkit-resanigxo",
+   "description": "Ricevu <style=\"cIsHealing>sanon</style> post prokrasto de 2 sekundoj."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Militstango",
+   "description": "Ricevu <style=\"cIsUtility>+30% atakan rapidon</style> kaj <style=\"cIsUtility>movrapidon</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Elementaj Bandoj Pretaj",
+   "description": "La elementaj bandoj povas esti aktivigitaj."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Elementaj Bandoj Malvarmigxas",
+   "description": "La Elementaj Bandoj malvarmigxas."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Vipo-plifortigo",
+   "description": "Ricevu <style=\"cIsUtility>+30% movrapidon</style> por cxiu Rugxa Vipo."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Ataka Rapido pro Kritiko",
+   "description": "Ricevu <style=\"cIsUtility>+12% atakan rapidon</style> po stako."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Kasxado",
+   "description": "<style=\"cIsUtility>Malaperas</style>. Malamikoj ne povas celi nevideblajn aliancanojn."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Rapido de Kasxado",
+   "description": "Ricevu <style=\"cIsUtility>+40% movrapidon</style> dum vi estas neviebla."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Energiigita",
+   "description": "Ricevu <style=\"cIsUtility>+70% atakan rapidon</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Marko de Morto",
+   "description": "Pliigas la <style=\"cIsDamage>ricevatan damagxon</style> de <style=\"cIsHealth>cxiuj fontoj</style> je 50% dum 7 (+7 po stako) sekundoj."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Sen Malvarmigxoj",
+   "description": "Malvarmigxoj de kapabloj reduktitaj al 0,5s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Mortigo-sxargo de Resonanca Disko",
+   "description": "Ricevu stakon po mortigo, cxe daurado de 7 sekundoj. Je 4 stakoj la Resonanca Disko pafas kaj cxiuj stakoj restarigxas."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Tesla-kampo",
+   "description": "Sxokas proksimajn malamikojn kaj kauxzas <style=\"cIsDamage>200% damagxon</style> cxiujn 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Pulvorigita",
+   "description": "Reduktas <style=\"cIsUtility>kirason</style> je 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Amasigxo de Pulvorigo",
+   "description": "Kiam atingas 5 stakojn, restarigas cxiujn stakojn kaj aplikas la malfortigon Pulvorigita."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Mercurial Rachis",
+   "description": "Ricevu <style=\"cIsDamage>+50% damagxon</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Luna Radiko",
+   "description": "Malebligas <style=\"cIsUtility>movadon</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Ruino",
+   "description": "Konsumas stakojn de Ruino por kauxzi 300% <style=\"cIsDamage>damagxon</style> plus 120% <style=\"cIsDamage>damagxon</style> po stako de Ruino."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Elefanta Kiraso-plifortigo",
+   "description": "Ricevu <style=\"cShrine>+500 kirason</style>, nuligante la plejparton de atakoj."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Plena Kritiko",
+   "description": "Ricevu <style=\"cIsDamage>100% sxancon por kritika frapo</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Vivosxtelo",
+   "description": "<style=\"cIsHealing>Resanigas</style> 20% de la kauxzita <style=\"cIsDamage>damagxo</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Teama Batalkrio",
+   "description": "Ricevu <style=\"cIsUtility>+50% movrapidon</style> kaj <style=\"cIsUtility>+100% atakan rapidon</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Batalkrio",
+   "description": "Ricevu <style=\"cIsUtility>+50% movrapidon</style> kaj <style=\"cIsUtility>+100% atakan rapidon</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinel Toniko",
+   "description": "Ricevu la jenajn plifortigojn:\n<style=\"cIsHealing>+150% maksimuman sanon</style>\n<style=\"cIsHealing>+400% sanan regeneron</style>\n<style=\"cIsUtility>+170% atakan rapidon</style>\n<style=\"cIsUtility>+130% movrapidon</style>\n<style=\"cIsUtility>+20 kirason</style>\n<style=\"cIsDamage>+200% bazan damagxon</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Imuna",
+   "description": "Vi igxas imuna kontraux cxiuj atakoj."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Kasxita Nevundebleco",
+   "description": "Vi igxas imuna kontraux cxiuj atakoj."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Cxiama Malbeno",
+   "description": "Maksimuma sano reduktita."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Sangado",
+   "description": "Kauxzas <style=\"cIsDamage>240% damagxon</style> dum tempo. Refrasxigas la daurecon kiam aplikita denove."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Hemoragio",
+   "description": "<style=\"cIsDamage>2000% bazan damagxon</style> dum 15s. Refrasxigas la daurecon kiam aplikita denove."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Veneniggxo",
+   "description": "Kauxzas 1% de la <style=\"cIsDamage>maksimuma sano</style> de la viktimo sekunde."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Pesto",
+   "description": "Kauxzas <style=\"cIsDamage>20% de la baza damagxo-statistiko</style> po tiko."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Brulanta",
+   "description": "Aplikas procenton de <style=\"cIsDamage>damagxo</style> dum tempo kaj <style=\"cIsHealth>malebligas sanan regeneron.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Pli Forta Brulvundo",
+   "description": "Brulvundo kun efikeco almenaux 4-oble pli granda ol normala Ignite. Sana regenero estas malebligita."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Malrapidigo 30%",
+   "description": "Reduktas <style=\"cIsUtility>movrapidon</style> je 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Malrapidigo 50%",
+   "description": "Reduktas <style=\"cIsUtility>movrapidon</style> je 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Malrapidigo 60%",
+   "description": "Reduktas <style=\"cIsUtility>movrapidon</style> je 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Malrapidigo 80%",
+   "description": "Reduktas <style=\"cIsUtility>movrapidon</style> je 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Skarabo-suko",
+   "description": "Reduktas je 5% la <style=\"cIsDamage>movrapidon</style>, la <style=\"cIsHealing>damagxon de la rolulo</style> kaj la <style=\"cIsDamage>atakan rapidon</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Kriplo",
+   "description": "Reduktas <style=\"cIsUtility>kirason</style> je 20. Reduktas <style=\"cIsUtility>movrapidon</style> je 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Nuligita",
+   "description": "Malebligas <style=\"cIsUtility>movadon</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Amasigxo de Nuligo",
+   "description": "Kiam atingas 3 stakojn, restarigas cxiujn stakojn kaj aplikas la malfortigon Nuligita."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Trovarmigxo",
+   "description": "Plilongigas la daurecon de brulvunda damagxo de la suna atako de Geavo."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Gudro",
+   "description": "Reduktas <style=\"cIsUtility>movrapidon</style> je 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Void-nebulo",
+   "description": "Kauxzas malgrandan kvanton de <style=\"cIsDamage>damagxo</style> plurfoje sekunde, <style=\"cIsHealth>kreskante je cxiu tiko</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Void-nebulo",
+   "description": "Kauxzas mezan kvanton de <style=\"cIsDamage>damagxo</style> plurfoje sekunde, <style=\"cIsHealth>kreskante je cxiu tiko</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Void-korupto",
+   "description": "+100 kiraso kaj viaj kapabloj estas <style=\"cIsVoid>Koruptitaj.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opala Kiraso",
+   "description": "Ricevu <style=\"cShrine>+100 kirason</style>. Forigxas kiam vi estas trafita."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Harpuna Mortigo",
+   "description": "Ricevu <style=\"cIsUtility>+25% movrapidon</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Sxuriken",
+   "description": "Via sekva cxefa atako pafas Sxurikenon kun alta damagxo."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Skorpia Kiraso-redukto",
+   "description": "Reduktas <style=\"cIsUtility>kirason</style> je 2 po stako gxis la fino de la nivelo aux gxis morto."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Imuneco al Malfortigoj",
+   "description": "<style=\"cIsUtility>Malhelpos</style> la sekvan malfortigon kaj aldonos 10% da Bariero."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Imuneco al Malfortigoj Malvarmigxas",
+   "description": "La Pluvmantelo de Ben malvarmigxas."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Frakaso",
+   "description": "3 sekundojn post kiam la unua stako estas aplikita, kauxzas 400% <style=\"cIsDamage>damagxon</style> po stako kaj forigas cxiujn stakojn."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regenero de Ploranta Fungo",
+   "description": "<style=\"cIsHealing>Resanigas</style> dum kurado."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Pli Sekuraj Spacoj Pretaj",
+   "description": "Nuligas la sekvan fonton de damagxo, poste eniras malvarmigxon."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Pli Sekuraj Spacoj Malvarmigxas",
+   "description": "La nuligo de damagxo malvarmigxas."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Singulareco Bando Preta",
+   "description": "La Singulareco Bando povas esti aktivigita."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Singulareco Bando Malvarmigxas",
+   "description": "La Singulareco Bando malvarmigxas."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Riparanta",
+   "description": "<style=\"cIsHealing>Resanigas</style> proksimajn aliancanojn kiuj ne estas Riparantaj. Kreas <style=\"cIsHealing>resanigan kernon</style> post la morto, kiu eksplodas kaj resanigas cxiujn proksimajn aliancanojn."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Voidtusxita",
+   "description": "<style=\"cIsDamage>Frakasas</style> trafante kaj <style=\"cIsUtility>blokas unu frapon</style> cxiujn 15 sekundojn."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Nebulo de Voidling",
+   "description": "Kauxzas malgrandan kvanton de <style=\"cIsDamage>damagxo</style> plurfoje sekunde, <style=\"cIsHealth>kreskante je cxiu tiko</style>. Gxis vi revenos al la Voidling."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Trankvilo",
+   "description": "Plibonigas la kapablojn de Seeker diversmaniere."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Savanta Graco",
+   "description": "Pliigas viajn statojn je 7%. Seeker povas revivigi vin per Meditado."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Eluzita Graco",
+   "description": "Seeker revivigis vin kaj sxi ne povas fari tion denove gxis la sekva nivelo."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Jes, CHEF!",
+   "description": "La sekva atako de CHEF estos plibonigita."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Oleita",
+   "description": "Vi ricevas +300% brulvundan damagxon."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Frosto",
+   "description": "Malrapidigas vin pli kaj pli. Frostigxas je 6 stakoj aux se vi estas oleita."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Kuirado",
+   "description": "Malamikoj kun 2 plifortigoj de Kuirado faligas Mangxajxon. Mangxajxo resanigas 2 sanon + 4% de maksimuma sano por cxiu malsama plifortigo de Kuirado."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Kuirado",
+   "description": "Malamikoj kun 2 plifortigoj de Kuirado faligas Mangxajxon. Mangxajxo resanigas 2 sanon + 4% de maksimuma sano por cxiu malsama plifortigo de Kuirado."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Kuirado",
+   "description": "Malamikoj kun 2 plifortigoj de Kuirado faligas Mangxajxon. Mangxajxo resanigas 2 sanon + 4% de maksimuma sano por cxiu malsama plifortigo de Kuirado."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Kuirado",
+   "description": "Malamikoj kun 2 plifortigoj de Kuirado faligas Mangxajxon. Mangxajxo resanigas 2 sanon + 4% de maksimuma sano por cxiu malsama plifortigo de Kuirado."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Kuirado",
+   "description": "Malamikoj kun 2 plifortigoj de Kuirado faligas Mangxajxon. Mangxajxo resanigas 2 sanon + 4% de maksimuma sano por cxiu malsama plifortigo de Kuirado."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Energiigita Kerno",
+   "description": "La statoj-sxangxoj de Luna Migrumado estos trioble pli efikaj."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Luna Ruino",
+   "description": "Pliigas la ricevatan damagxon je 10% po plifortigo. Reduktas resanigxon je 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Kapabloj Malebligitaj",
+   "description": "Viaj kapabloj kaj ekipajxo estas malebligitaj."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Plia Vivo",
+   "description": "Revivigxu se vi mortos en cxi tiu nivelo."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Kosto de Animo",
+   "description": "Reduktas sanon je 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Plifortiga Lanterno",
+   "description": "Ricevu bonuson al atakrapido cxar aliancano estas proksime."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Deforma Ehxo",
+   "description": "Deforma Ehxo estas preta dividi damagxon."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Damagxa Ehxo",
+   "description": "Damagxaj okazoj kun Ehxo estas dividitaj."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Eluzemaj Kornaroj",
+   "description": "Provizore pliigas rapidon je 12% dum 12s. Refrasxigas la daurecon de la stako kiam aplikita denove."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Kronika Pligrandigxo",
+   "description": "Pliigas vian damagxon."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Breccxa Nagxilo Preta",
+   "description": "La Breccxa Nagxilo estas preta."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Breccxa Nagxilo Malvarmigxas",
+   "description": "La Breccxa Nagxilo malvarmigxas dum 15s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Sperto de Pregxaj Bidoj",
+   "description": "Konservita sperto kiu donos la statojn de 0,2 (+0,05 po Pregxa Bido) niveloj kiam unu Pregxa Bido estas forigita."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Brila Sxargo",
+   "description": "Konservita fulmo por via sekva cxefa atako. Uzeblas nur je 3 aux pli da stakoj."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Dimensia Aurao",
+   "description": "La Malstabila Dissendilo aktivigis dimensian Auraon. Malamikoj kiuj tusxas gxin kaj mortas plilongigas la daurecon je 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Kreska Nektaro",
+   "description": "Pliigas cxiujn statojn je 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Raketo de Militaj Obligacioj",
+   "description": "Konservitaj raketoj kauxzantaj damagxon egalan al 2,5% de maksimuma sano, por la sekva renkonto kun cxefo aux Kasxkaptisto."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Senpaga Acxeto",
+   "description": "Via sekva acxeto estas senpaga."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Orumita",
+   "description": "Pafas Orumitan Pikilon cxiujn 10-15s. Kauxzi damagxon havas sxancon krei plian Oron."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Tordita",
+   "description": "Donas 300 kirason al proksimaj aliancanoj. Liberigas Torditan Pikilon kiam proksimaj aliancanoj estas vunditaj 10-foje. Cxi tiu kapablo havas malvarmigxon de 10s."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Tordita Kiraso",
+   "description": "Ricevu 300 kirason."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Stimula Injekto",
+   "description": "Pliigas <style=cIsDamage>atakan rapidon</style> kaj <style=cIsDamage>movrapidon</style> je <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nanocimo",
+   "description": "Nanocimo"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Kolektiva",
+   "description": "Kreas kupolon de 30m kiu protektas vin kontraux atakoj de ekstere. Cxiuj aliancanoj interne ricevas 25% reduktadon de malvarmigxo."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Parto de la Kolektivo",
+   "description": "Ricevu 25% reduktadon de malvarmigxo."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Objektoj Malebligitaj",
+   "description": "Cxiuj viaj objektoj estas provizore malebligitaj."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Gresxita",
+   "description": "Bruli aux esti trafita de fajro-similaj atakoj igas vin eksplodi."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Prizona Matrico",
+   "description": "Pliigas bazan kirason je 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Gardostara Sxlosilo",
+   "description": "Pliigas movrapidon je 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Komuna Rubujo al Trezoro",
+   "description": "Pliigas movrapidon je 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Nekomuna Rubujo al Trezoro",
+   "description": "Pliigas bazan sanan regeneron je 3 sano/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legenda Rubujo al Trezoro",
+   "description": "Pliigas atakan rapidon je 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Cxefa Rubujo al Trezoro",
+   "description": "Reduktas malvarmigxojn de kapabloj je 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Faraday-sxargo",
+   "description": "Pliigas movrapidon je 1,6% kaj salthauxton je 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Devigo de kolektanto",
+   "description": "Pliigas cxiujn statojn je 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Reta Suferado",
+   "description": "Via suferado estas ligita en reto."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Kapacito de Reta Suferado",
+   "description": "Via reto de suferado atingis la maksimuman kapaciton."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Reta Suferado Plena",
+   "description": "Via reto de suferado atingis la maksimuman kapaciton."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Energiigita Konduktilo",
+   "description": "Pliigas atakan rapidon kaj movrapidon je 30%. Cxiuj elektraj atakoj kauxzas kritikan damagxon."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Malvarmigo",
+   "description": "Tuj forigas cxiujn efikojn de trovarmigxo kaj brulvundo."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Finfina Mangxo",
+   "description": "+2 Sxanco po Finfina Mangxo."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Botoj de ekskursisto",
+   "description": "+1% kritika sxanco kaj damagxo."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Parado",
+   "description": "Blokas unufoje envenantan damagxon kaj igas gxin benon."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Beno de Deus Ex Machina",
+   "description": "Via sekva atako ekagigas cxiujn sxancajn efikojn je frapo kaj je mortigo."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Malrapidigo 10%",
+   "description": "Reduktas movrapidon je 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regenero de Krizo-novao",
+   "description": "Ricevu <style=\"cIsHealing>sanan regeneron</style> egalan al 2,5% de via <style=\"cIsHealing>maksimuma sano</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Neutronia Pezo",
+   "description": "La Neutronia Pezo reduktas cxiujn viajn statojn."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Malliberigita",
+   "description": "Senmovigita."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Marcxa Malrapidigo",
+   "description": "Reduktas movrapidon je -50% dum vi staras sur cxi tiu surfaco."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stigia",
+   "description": "Aliancanoj mortigitaj en radiuso de 60m revenas kiel nevundeblaj fantomoj kun +45 movrapido kaj 70% reduktado de malvarmigxo de kapabloj. Fantomoj daurigxas 15 sekundojn. Maksimume 3 fantomoj."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Nombrilo de Flustra Fragmento",
+   "description": "Je 5, ricevu orbitantan spiriton de Flustra Fragmento."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Songxa Krisolo Preta",
+   "description": "La Songxa Krisolo povas malhelpi objekton eniri malvarmigxon."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Songxa Krisolo Malvarmigxas",
+   "description": "La Songxa Krisolo recxargxigxas."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Salto de Terligita Ujo",
+   "description": "Unu plia salto. Pasive pliigas kirason je 5 gxis surteriro post uzo."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Amasigxo de Animmarko",
+   "description": "Je 10 stakoj, vi estas markita per Animmarko."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Animmarko",
+   "description": "Samteamanoj povas vundi vin kaj celos vin."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Infera Marko Malvarmigxas",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Totemo de Avideco Malvarmigxas",
+   "description": "La Totemo de Avideco malvarmigxas."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totemo de Avideco Preta",
+   "description": "La Totemo de Avideco povas esti uzata."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midaso",
+   "description": "Senmovigita."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Rituala Kasko Malvarmigxas",
+   "description": "La Rituala Kasko devas esti recxargxita per kurado."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Rituala Kasko Preta",
+   "description": "La Rituala Kasko povas esti uzata."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Rapido de Rituala Kasko",
+   "description": "Pliigas movrapidon je +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Venghema Spirito",
+   "description": "Pliigas atakan rapidon je +40% kaj reduktas malvarmigxojn de kapabloj je 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Hekso de Pacienco",
+   "description": "Ricevas damagxon. La kvanto de damagxo kreskas cxiujn 10 sekundojn."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Hekso de Salto",
+   "description": "Reduktas salthauxton je 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Klareco",
+   "description": "Reduktas malvarmigxojn de kapabloj kaj ekipajxo je 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Ofero",
+   "description": "Ricevas damagxon."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Kunvenejo",
+   "description": "Ricevu barieron egalan al 10% de via maksimuma sano post mortigo."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Provokita",
+   "description": "Reduktas kirason je 10. Karakteroj regataj de AI movigxas pli agreseme."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Graco de N'kuhana",
+   "description": "Pliigas atakan rapidon je 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Favoro de N'kuhana",
+   "description": "Pliigas atakan rapidon je 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Hantita",
+   "description": "Ricevas 50% damagxon sekunde kaj liberigas persekutantan fantomon post la morto."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Linka Veneno",
+   "description": "Ricevas 45% damagxon sekunde."
+  }
+ }
+}

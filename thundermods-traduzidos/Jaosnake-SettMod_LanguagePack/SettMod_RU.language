@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>ГОЛОВОРЕЗ</color>",
     "SETT_SPECIAL_DESC": "Сетт пассивно накапливает получаемый урон в виде <color=#ffffff>Стойкости</color>. При активации Сетт расходует всю накопленную <color=#ffffff>Стойкость</color>, получая <color=#ffffff>Щит</color> и нанося удар по области, причиняющий <color=#f68835>2700%</color> <color=#d62d20>(+75% от израсходованной Стойкости +5% каждые 4 уровня)</color> <color=#ffffff>ЧИСТОГО</color> урона.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Сетт: мастерство",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Сетта, пройдите игру или уничтожьте себя на сложности Муссон.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Сетта, пройдите игру или уничтожьте себя на сложности Monsoon.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Сетт: мастерство"
   }
 }

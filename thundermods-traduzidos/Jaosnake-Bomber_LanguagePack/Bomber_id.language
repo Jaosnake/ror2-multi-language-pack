@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bom Kilat",
     "BOMBER_SPEC_USE": "Bom Kilat",
     "BOMBER_SPEC_DESCRIPTION": "Bidik suatu area untuk meluncurkan Bom Kilat raksasa yang meledak 2 detik setelah tumbukan, memberikan <style=cIsDamage>800% damage</style> dan <style=cIsDamage>memingsankan</style> musuh di sekitar selama <style=cIsDamage>3 detik</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Bom Lengket Super",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Bidik suatu lokasi untuk meluncurkan bom waktu.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Bidik suatu lokasi untuk meluncurkan bom waktu. Bom ini memiliki damage dasar 600% dan radius 15. Meningkatkan damage sebesar 100% dan radius sebesar 1 untuk setiap detik bom aktif. Aktifkan lagi untuk meledakkan. Hanya dapat diaktifkan setelah 90s.",
     "BOMBER_AA_EQUIP_LORE": "aa",

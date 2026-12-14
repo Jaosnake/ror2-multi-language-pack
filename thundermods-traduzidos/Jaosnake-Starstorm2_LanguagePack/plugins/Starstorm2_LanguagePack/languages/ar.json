@@ -808,7 +808,7 @@
     "SS2_MULE_KEYWORD_PUNCH_CALIBRATED": "<style=cKeywordName>مُعايَر</style><style=cSub>اضرب الأرض أمامك بقوة ملحقًا ضررًا أعلى ومطلقًا موجة صدمية. (%s قيد التحديد)</style>",
     "SS2_MULE_UPHEAVAL_NAME": "اقتلاع صخري",
     "SS2_MULE_UPHEAVAL_DESC": "<style=cIsDamage>يصيب بالذهول</style>. الكم الأرض أمامك لرفع <style=cIsUtility>صخرة</style> مقابل <style=cIsDamage>450% ضررًا</style>. <style=cIsDamage>يمكن لكم الصخور لدحرجتها.</style>",
-    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>مُعايَر</style><style=cSub>الكم الأرض أمامك لرفع ما يصل إلى 3 صخور دفعة واحدة.</style>",
+    "SS2_MULE_KEYWORD_UPHEAVAL_CALIBRATED": "<style=cKeywordName>مُعايَر</style>الكم الأرض أمامك لرفع ما يصل إلى 3 صخور دفعة واحدة.",
     "SS2_MULE_OLDPUNCH_NAME": "سحق طارد مركزي",
     "SS2_MULE_OLDPUNCH_DESC": "<style=cIsUtility>رفع التردد</style>. <style=cIsUtility>يصيب بالذهول</style>. استعد ووجّه لكمة جبارة للأمام مقابل <style=cIsDamage>280% ضررًا</style>. <style=cIsDamage>يتضاعف الضرر بحسب مستوى الشحن حتى 4x</style>.",
     "SS2_MULE_JUMP_NAME": "إعادة التموضع",
@@ -871,7 +871,7 @@
     "SS2_NEMCAPTAIN_ORDERRECOVER_NAME": "أمر: إعادة ضبط شاملة",
     "SS2_NEMCAPTAIN_ORDERRECOVER_DESCRIPTION": "يخفض مستوى توترك الحالي بشكل هائل، مع <style=cIsUtility>التخلص من جميع الأوامر الأخرى</style>. يزداد مقدار التوتر المُزال مقابل كل أمر يُفقَد.",
     "SS2_NEMCAPTAIN_ORDERHEAL_NAME": "أمر: مجال الإنعاش",
-    "SS2_NEMCAPTAIN_ORDERHEAL_DESCRIPTION": "<style=cIsHealing>يشفي</style> الحلفاء القريبين بمقدار <style=cIsHealing>6%</style> من <style=cIsHealth>صحتهم القصوى</style> كل ثانية، ويمنح أيضًا <style=cIsUtility>50 درعًا</style> و<style=cIsDamage>+20% سرعة هجوم</style> لمدة <style=cIsUtility>12 ثانية</style>.",
+    "SS2_NEMCAPTAIN_ORDERHEAL_DESCRIPTION": "<style=cIsHealing>يشفي</style> الحلفاء القريبين بمقدار 6% من <style=cIsHealth>صحتهم القصوى</style> كل ثانية، ويمنح أيضًا <style=cIsUtility>50 درعًا</style> و<style=cIsDamage>+20% سرعة هجوم</style> لمدة <style=cIsUtility>12 ثانية</style>.",
     "SS2_NEMCAPTAIN_ORDERGRAVITY_NAME": "أمر: بئر الجاذبية",
     "SS2_NEMCAPTAIN_ORDERGRAVITY_DESCRIPTION": "<style=cIsUtility>يجذب</style> الأعداء القريبين لمدة <style=cIsUtility>8 ثوانٍ</style>.",
     "SS2_NEMCOMMANDO_NAME": "Nemesis Commando",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>تحجير</style><style=cSub>يقاطع الأعداء ويصيبهم بالذهول. الضربات التي تلحق <style=cIsDamage>أكثر من 400% ضررًا</style> تحطّم العدو وتلحق <style=cIsDamage>50%</style> من الضرر الإجمالي في المنطقة.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "رمح زلزالي",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>تحجير.</style> استدعِ رمحًا <style=cIsDamage>خارقًا</style> من الأرض يلحق <style=cIsDamage>300% ضررًا</style> بالأعداء، ثم ينفجر ملحقًا <style=cIsDamage>900% ضررًا</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "استثناء أثناء تهيئة الوحدات",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "تسبب إجمالي \"{0}\" من التعديلات في حدوث استثناءات أثناء إجراء تهيئة وحدات MSU. قد تكون اللعبة في حالة غير مستقرة، ونوصي بالتواصل مع مطوري التعديل للحصول على إصلاح.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "متابعة اللعب",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "الخروج من اللعبة",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "استثناء",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "استثناءات"
   }
 }

@@ -30,9 +30,9 @@
         "KENKO_SEAMSTRESS_SPECIAL_FIRE_DESCRIPTION": "<style=cIsHealth>15% de Vida</style>. Dispara una tijera <color=#9B3737>Simbiótica</color> causando <style=cIsDamage>400% de daño</style>. Los lanzamientos en el aire te impulsan <style=cIsUtility>en dirección opuesta al lanzamiento</style>. Recoge las tijeras <color=#9B3737>Simbióticas</color> para cortar causando <style=cIsDamage>200% de daño</style>.",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_NAME": "Devastación",
         "KENKO_SEAMSTRESS_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsHealth>15% de Vida</style>. Dispara una tijera <color=#9B3737>Simbiótica</color> causando <style=cIsDamage>400% de daño</style>. Los lanzamientos en el aire te impulsan <style=cIsUtility>en dirección opuesta al lanzamiento</style>. Recoge las tijeras <color=#9B3737>Simbióticas</color> para cortar causando <style=cIsDamage>200% de daño</style>.\n<color=#d299ff>CETRO: Tu arma <color=#9B3737>Simbiótica</color> solo tiene <style=cIsUtility>1,5 segundos de tiempo de recogida</style>.</color>",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Mastery",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Maestría",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Como Seamstress, completa el juego o elimínate en Monsoon.",
-        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Unlocked",
+        "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_NAME": "Raven: Desbloqueado",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Como Seamstress, completa el juego o elimínate en Eclipse o una dificultad superior.",
         "KENKO_SEAMSTRESS_KEYWORD_PLANE_BOUND": "<style=cKeywordName>Vínculo planar</style><style=cSub>Gana <style=cIsDamage>0.05 de daño base</style> por cada <style=cIsHealth>1 de vida perdida</style>. Cura hasta un <style=cIsHealing>10%</style> de tu <style=cIsHealth>vida perdida</style> al impactar.</style>"
     }

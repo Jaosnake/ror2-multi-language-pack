@@ -1,0 +1,694 @@
+{
+ "language": "la",
+ "panel": {
+  "Stats": "Statisticae",
+  "Damage": "Damnum",
+  "Attack Speed": "Cel. Impetus",
+  "Crit Chance": "Fors Critica",
+  "Crit Stats": "Critica",
+  "Bleed Chance": "Fors Cruoris",
+  "Regen": "Regen.",
+  "Armor": "Lorica",
+  "Speed": "Celeritas",
+  "Jumps": "Saltus",
+  "Kills": "Caedes",
+  "Total Kills": "Caedes Totae",
+  "DPS": "DPS",
+  "Combo": "Series",
+  "Combo Timer": "Tempus Seriei",
+  "Max Combo": "Series Max.",
+  "Mountain Shrines": "Sacella Montis",
+  "Portals": "Portae",
+  "Portal": "Porta",
+  "Luck": "Fortuna",
+  "Max Hp": "Salus Max.",
+  "Ehp": "Salus Valida",
+  "Ping": "Ping",
+  "Gold": "Aurea",
+  "Shop": "Taberna",
+  "Celestial": "Caelestis",
+  "Void": "Vacuum",
+  "Curse": "Exsecratio"
+ },
+ "portals": {
+  "Bazaar": "Forum",
+  "Gold": "Aurea",
+  "Node": "Nodus",
+  "Encrypted": "Cifrata",
+  "Storm": "Tempestas",
+  "Void": "Vacuum",
+  "Celestial": "Caelestis",
+  "Artifact": "Artefactum",
+  "None": "Nulla"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Furiarum",
+   "description": "Relinquit vestigium ignis hostes laedens et, ictu, <style=\"cIsDamage>ustionem</style> infligit 50% damni totius."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Nocens",
+   "description": "Impetus globos onustos relinquunt qui post brevem moram explodunt et 50% damni TOTIUS in radio 3m infligunt. 50% <style=\"cIsHealing>salutis</style> per <style=\"cIsUtility>scutum</style> mutantur."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Glacialis",
+   "description": "Explosionem glaciei relinquit moriens et, ictu, <style=\"cIsUtility>retardationem</style> 80% infligit."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachias",
+   "description": "Interdum spinas iaculatur et, ictu, <style=\"cIsHealth>sanationem 8s impedit</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Coelestinus",
+   "description": "Socios proximos <style=\"cIsUtility>invisibiles</style> reddit et, ictu, <style=\"cIsUtility>retardationem</style> 80% infligit."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Perfectus",
+   "description": "Ictu <style=\"cIsUtility>debilitat</style>. Interdum 4 missilia bombarum in hostes iaculatur. 30% plus <style=\"cIsUtility>celeritatis motus</style> et 25% plus <style=\"cIsHealth>salutis maximae</style> accipit. Tota salus per <style=\"cIsUtility>scuta</style> mutatur."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Venenum Malachiae",
+   "description": "Omnem sanationem, etiam salutis regenerationem, impedit."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Occultatio Coelestina",
+   "description": "<style=\"cIsUtility>Invisibilis</style> es propter socium Coelestinum."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Calvaria Latronis",
+   "description": "Desperado <style=\"cIsDamage>10% damni</style> accipit per cumulum."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Lorica Valida Aucta",
+   "description": "Accipe <style=\"cIsUtility>+200 loricae.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Lorica Parva Aucta",
+   "description": "Accipe <style=\"cIsUtility>+100 loricae</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerans",
+   "description": "Accipe <style=\"cIsHealing>regenerationem salutis</style> 5% <style=\"cIsHealing>salutis maximae</style> tuae parem."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Debilitas",
+   "description": "<style=\"cIsUtility>Loricam</style> 30% minuit et <style=\"cIsUtility>celeritatem motus et damnum</style> 40% minuit."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Implicatio",
+   "description": "<style=\"cIsUtility>Motum</style> impedit."
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Fructificatio",
+   "description": "Moriens 2-8 fructus <style=\"cIsHealing>sanantes</style> gignit."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Detectio",
+   "description": "<style=\"cIsDamage>350% damni</style> ab impetu proximo accipiet."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Sanatio Medkit",
+   "description": "Accipe <style=\"cIsHealing>salutem</style> post moram 2 secundorum."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Warbanner",
+   "description": "Accipe <style=\"cIsUtility>+30% celeritatis impetus</style> et <style=\"cIsUtility>motus</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Armillae Elementales Paratae",
+   "description": "Armillae elementales activari possunt."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Armillae Elementales Refrigerantur",
+   "description": "Armillae Elementales refrigerantur."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Flagellum Auctum",
+   "description": "Accipe <style=\"cIsUtility>+30% celeritatis motus</style> pro quoque Flagello rubro."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Celeritas Impetus ex Critico",
+   "description": "Accipe <style=\"cIsUtility>+12% celeritatis impetus</style> per cumulum."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Occultatio",
+   "description": "<style=\"cIsUtility>Evanescit</style>. Hostes socios invisibiles petere non possunt."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Celeritas Occultationis",
+   "description": "Accipe <style=\"cIsUtility>+40% celeritatis motus</style> dum invisibilis es."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Vigoratus",
+   "description": "Accipe <style=\"cIsUtility>+70% celeritatis impetus</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Nota Mortis",
+   "description": "<style=\"cIsDamage>Damnum acceptum</style> ex <style=\"cIsHealth>omnibus fontibus</style> 50% auget per 7 (+7 per cumulum) secunda."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Sine Refrigeratione",
+   "description": "Refrigerationes facultatum ad 0,5s minuuntur."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Onus Caedis Disci Resonantis",
+   "description": "Accipe cumulum per caedem, 7 secunda durantem. Ad 4 cumulos Discus Resonans iaculatur et omnes cumuli restituuntur."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Campus Tesla",
+   "description": "Hostes proximos fulminat <style=\"cIsDamage>200% damni</style> infligens quoque 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Pulverizatus",
+   "description": "<style=\"cIsUtility>Loricam</style> 60 minuit."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Cumulatio Pulverizationis",
+   "description": "Ad 5 cumulos omnes cumulos restituit et debuff Pulverizatum imponit."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Rachis Mercurialis",
+   "description": "Accipe <style=\"cIsDamage>+50% damni</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Radix Lunaris",
+   "description": "<style=\"cIsUtility>Motum</style> impedit."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Ruina",
+   "description": "Cumulos Ruinae consumit ut 300% <style=\"cIsDamage>damni</style> plus 120% <style=\"cIsDamage>damni</style> per cumulum Ruinae infligat."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Lorica Elephanti Aucta",
+   "description": "Accipe <style=\"cShrine>+500 loricae</style>, plerosque impetus nullificans."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Criticum Plenum",
+   "description": "Accipe <style=\"cIsDamage>100% fortis ictus critici</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Furtum Vitae",
+   "description": "<style=\"cIsHealing>Sanat</style> 20% <style=\"cIsDamage>damni</style> illati."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Clamor Belli Sociorum",
+   "description": "Accipe <style=\"cIsUtility>+50% celeritatis motus</style> et <style=\"cIsUtility>+100% celeritatis impetus</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Clamor Belli",
+   "description": "Accipe <style=\"cIsUtility>+50% celeritatis motus</style> et <style=\"cIsUtility>+100% celeritatis impetus</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinel Tonic",
+   "description": "Accipe haec augmenta:\n<style=\"cIsHealing>+150% salutis maximae</style>\n<style=\"cIsHealing>+400% regenerationis salutis</style>\n<style=\"cIsUtility>+170% celeritatis impetus</style>\n<style=\"cIsUtility>+130% celeritatis motus</style>\n<style=\"cIsUtility>+20 loricae</style>\n<style=\"cIsDamage>+200% damni basis</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Immunitas",
+   "description": "Contra omnes impetus immunis fis."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Invictitas Occulta",
+   "description": "Contra omnes impetus immunis fis."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Exsecratio Perpetua",
+   "description": "Salus maxima minuta."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Cruor",
+   "description": "<style=\"cIsDamage>240% damni</style> per tempus infligit. Durationem renovat cum iterum imponitur."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Haemorrhagia",
+   "description": "<style=\"cIsDamage>2000% damni basis</style> intra 15s. Durationem renovat cum iterum imponitur."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Venenatus",
+   "description": "1% <style=\"cIsDamage>salutis maximae</style> victimae per secundum infligit."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Pestis",
+   "description": "<style=\"cIsDamage>20% statisticae damni basis</style> per ictum infligit."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Ardens",
+   "description": "Partem centesimam <style=\"cIsDamage>damni</style> per tempus infligit et <style=\"cIsHealth>regenerationem salutis impedit.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Ustio Fortior",
+   "description": "Ustio efficacitate saltem 4 maiore quam Incendere normalis. Regeneratio salutis impeditur."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Retardatio 30%",
+   "description": "<style=\"cIsUtility>Celeritatem motus</style> 30% minuit."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Retardatio 50%",
+   "description": "<style=\"cIsUtility>Celeritatem motus</style> 50% minuit."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Retardatio 60%",
+   "description": "<style=\"cIsUtility>Celeritatem motus</style> 60% minuit."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Retardatio 80%",
+   "description": "<style=\"cIsUtility>Celeritatem motus</style> 80% minuit."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Sucus Scarabaei",
+   "description": "5% minuit <style=\"cIsDamage>celeritatem motus</style>, <style=\"cIsHealing>damnum personae</style> et <style=\"cIsDamage>celeritatem impetus</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Debilitatio",
+   "description": "<style=\"cIsUtility>Loricam</style> 20 minuit. <style=\"cIsUtility>Celeritatem motus</style> 50% minuit."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Nullificatus",
+   "description": "<style=\"cIsUtility>Motum</style> impedit."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Cumulatio Nullificationis",
+   "description": "Ad 3 cumulos omnes cumulos restituit et debuff Nullificatum imponit."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Aestus Nimius",
+   "description": "Durationem damni ustionis ex impetu solari Grandparent auget."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Pix",
+   "description": "<style=\"cIsUtility>Celeritatem motus</style> 50% minuit."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Nebula Vacui",
+   "description": "Parvam copiam <style=\"cIsDamage>damni</style> pluries per secundum infligit, <style=\"cIsHealth>singulis ictibus crescens</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Nebula Vacui",
+   "description": "Mediocrem copiam <style=\"cIsDamage>damni</style> pluries per secundum infligit, <style=\"cIsHealth>singulis ictibus crescens</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Corruptio Vacui",
+   "description": "+100 loricae et facultates tuae <style=\"cIsVoid>Corruptae</style> sunt."
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Lorica Opali",
+   "description": "Accipe <style=\"cShrine>+100 loricae</style>. Tollitur cum ferieris."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Caedes Iaculi",
+   "description": "Accipe <style=\"cIsUtility>+25% celeritatis motus</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Impetus tuus primarius proximus Shuriken magni damni iaculatur."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Minutio Loricae Scorpionis",
+   "description": "<style=\"cIsUtility>Loricam</style> 2 per cumulum minuit usque ad finem gradus aut mortem."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Immunitas contra Debuff",
+   "description": "<style=\"cIsUtility>Prohibebit</style> proximum debuff et 10% Barrierae addet."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Immunitas contra Debuff Refrigeratur",
+   "description": "Ben's Raincoat refrigeratur."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Fractura",
+   "description": "3 secundis postquam primus cumulus impositus est, 400% <style=\"cIsDamage>damni</style> per cumulum infligit et omnes cumulos tollit."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regeneratio Fungi Flentis",
+   "description": "<style=\"cIsHealing>Sanat</style> dum curris."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Tutius Spatia Parata",
+   "description": "Proximum fontem damni nullificat, deinde refrigerationem init."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Tutius Spatia Refrigerantur",
+   "description": "Nullificatio damni refrigeratur."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Armilla Singularitatis Parata",
+   "description": "Armilla Singularitatis activari potest."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Armilla Singularitatis Refrigeratur",
+   "description": "Armilla Singularitatis refrigeratur."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Deficiens",
+   "description": "<style=\"cIsHealing>Sanat</style> socios proximos qui non sunt Deficientes. Moriens <style=\"cIsHealing>nucleum sanantem</style> gignit qui explodit et omnes socios proximos sanat."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Vacuus",
+   "description": "Ictu <style=\"cIsDamage>collabitur</style> et quoque 15s <style=\"cIsUtility>unum ictum arcet</style>."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Nebula Voidling",
+   "description": "Parvam copiam <style=\"cIsDamage>damni</style> pluries per secundum infligit, <style=\"cIsHealth>singulis ictibus crescens</style>. Donec ad Voidling redeas."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Tranquillitas",
+   "description": "Facultates Seeker variis modis meliorat."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Gratia Salutaris",
+   "description": "Statisticas tuas 7% auget. Seeker te Meditatione resuscitare potest."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Gratia Consumpta",
+   "description": "A Seeker resuscitatus es et illa id iterum facere non potest usque ad gradum proximum."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Ita, CHEF!",
+   "description": "Impetus proximus CHEF melior fiet."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Oleo Unctus",
+   "description": "Accipis +300% damni ustionis."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Gelu",
+   "description": "Te magis magisque retardat. Ad 6 cumulos congelatur aut si oleo unctus es."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Coquere",
+   "description": "Hostes cum 2 augmentis Coquendi Cibum demittunt. Cibus 2 salutis + 4% salutis maximae sanat pro quoque augmento Coquendi diverso."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Coquere",
+   "description": "Hostes cum 2 augmentis Coquendi Cibum demittunt. Cibus 2 salutis + 4% salutis maximae sanat pro quoque augmento Coquendi diverso."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Coquere",
+   "description": "Hostes cum 2 augmentis Coquendi Cibum demittunt. Cibus 2 salutis + 4% salutis maximae sanat pro quoque augmento Coquendi diverso."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Coquere",
+   "description": "Hostes cum 2 augmentis Coquendi Cibum demittunt. Cibus 2 salutis + 4% salutis maximae sanat pro quoque augmento Coquendi diverso."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Coquere",
+   "description": "Hostes cum 2 augmentis Coquendi Cibum demittunt. Cibus 2 salutis + 4% salutis maximae sanat pro quoque augmento Coquendi diverso."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Nucleus Vigoratus",
+   "description": "Mutationes statisticarum ex Manipulatione Lunari 3 efficaciores erunt."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Ruina Lunaris",
+   "description": "Damnum acceptum 10% per augmentum auget. Sanationem 20% minuit."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Facultates Impeditae",
+   "description": "Facultates et instrumenta tua impediuntur."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Vita Additicia",
+   "description": "Resuscitaberis si hoc gradu moriaris."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Pretium Animae",
+   "description": "Salutem 10% minuit."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Laterna Corroborans",
+   "description": "Accipis bonum celeritatis impetus quia socius prope est."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Resonantia Distorta",
+   "description": "Resonantia Distorta parata est damnum dividere."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Resonantia Damni",
+   "description": "Instantiae damni cum Resonantia dividuntur."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Fallax Antlers",
+   "description": "Celeritatem ad tempus 12% auget per 12s. Durationem cumuli renovat cum iterum imponitur."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Expansio Chronica",
+   "description": "Damnum tuum auget."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Pinna Perrumpens Parata",
+   "description": "Pinna Perrumpens parata est."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Pinna Perrumpens Refrigeratur",
+   "description": "Pinna Perrumpens per 15s refrigeratur."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Experientia Granorum Precatoriorum",
+   "description": "Experientia reposita quae statisticas 0,2 (+0,05 per Granum Precatorium) graduum dabit cum unum Granum Precatorium removetur."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Onus Radians",
+   "description": "Fulmen repositum pro impetu primario proximo. Tantum ad 3 cumulos aut plures adhiberi potest."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Aura Dimensionalis",
+   "description": "Transmitter instabilis Auram dimensionalem activavit. Hostes qui eam tangunt et moriuntur durationem 1s augent."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Augmentum Nectarii",
+   "description": "Omnes statisticas 4% auget."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Missile Bellum vincula",
+   "description": "Missilia reposita damnum 2,5% salutis maximae inferentia, pro proximo congressu cum duce aut Scavenger."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Emptio Gratuita",
+   "description": "Emptio tua proxima gratuita est."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Auratum",
+   "description": "Quoque 10-15s Spinam Auratam iaculatur. Damnum inferre fortem habet aurum additum gignendi."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Retorta",
+   "description": "Sociis proximis 300 loricae dat. Spinam Retortam solvit postquam socii proximi 10 laesi sunt. Haec facultas refrigerationem 10s habet."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Lorica Retorta",
+   "description": "Accipe 300 loricae."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Iniectio Stimulans",
+   "description": "<style=cIsDamage>Celeritatem impetus</style> et <style=cIsDamage>celeritatem motus</style> <style=cIsDamage>25%</style> auget."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano Insectum",
+   "description": "Nano Insectum"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Collectivus",
+   "description": "Cupolam 30m creat quae te ab impetibus externis protegit. Omnes socii intus 25% refrigerationis minutionem accipiunt."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Pars Collectivi",
+   "description": "Accipe 25% refrigerationis minutionem."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Obiecta Impedita",
+   "description": "Omnia obiecta tua ad tempus impediuntur."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Pinguedine Unctus",
+   "description": "Ardere aut ictus ignei te explodere facit."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Carcere Matrix",
+   "description": "Loricam basim 50% auget."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Clavis excubiarum",
+   "description": "Celeritatem motus 15% auget."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Communis Copiam apud thesaurum",
+   "description": "Celeritatem motus 6% auget."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Non Communis Copiam apud thesaurum",
+   "description": "Regenerationem salutis basim 3 salutis/s auget."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legendaria Copiam apud thesaurum",
+   "description": "Celeritatem impetus 30% auget."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Ducis Copiam apud thesaurum",
+   "description": "Refrigerationes facultatum 15% minuit."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Onus Faraday",
+   "description": "Celeritatem motus 1,6% et altitudinem saltus 2% auget."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Compulsio Collectoris",
+   "description": "Omnes statisticas 3% auget."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Dolor Retiformis",
+   "description": "Dolor tuus in rete coniunctus est."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Capacitas Doloris Retiformis",
+   "description": "Rete doloris tui ad capacitatem maximam pervenit."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Dolor Retiformis Plenus",
+   "description": "Rete doloris tui ad capacitatem maximam pervenit."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Conductor Vigoratus",
+   "description": "Celeritatem impetus et motus 30% auget. Omnes impetus electrici damnum criticum infligunt."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Refrigeratio",
+   "description": "Statim omnes effectus aestus nimii et ustionis tollit."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Ultima Prandium",
+   "description": "+2 Fortunae per Ultimum Prandium."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Hiker 's Tabernus",
+   "description": "+1% fortis criticae et damni."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Parrying",
+   "description": "Damnum ingrediens semel arcet et in benedictionem vertit."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Benedictio Deus Ex Machina",
+   "description": "Impetus tuus proximus omnes effectus fortuitos ictu et caede excitat."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Retardatio 10%",
+   "description": "Celeritatem motus 10% minuit."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Regeneratio Novae Necessitatis",
+   "description": "Accipe <style=\"cIsHealing>regenerationem salutis</style> 2,5% <style=\"cIsHealing>salutis maximae</style> tuae parem."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Pondus Netronii",
+   "description": "Pondus Netronii omnes statisticas tuas minuit."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Incarceratus",
+   "description": "Immobilis."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Retardatio Paludis",
+   "description": "Celeritatem motus -50% minuit dum in hac superficie stas."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stygius",
+   "description": "Socii intra 60m occisi redeunt ut spiritus invicti cum +45 celeritatis motus et 70% minutione refrigerationis facultatum. Spiritus 15s durant. Maximum 3 spiritus."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Numerator Fragmenti Susurrantis",
+   "description": "Ad 5, accipe spiritum orbitantem ex Fragmento Susurranti."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Caminus Somniorum Paratus",
+   "description": "Caminus Somniorum prohibere potest ne obiectum refrigerationem ineat."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Caminus Somniorum Refrigeratur",
+   "description": "Caminus Somniorum recarcatur."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Saltus Vasis Terrestris",
+   "description": "Unus saltus additicius. Loricam passive 5 auget usque ad aterrationem post usum."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Cumulatio Notae Animae",
+   "description": "Ad 10 cumulos Nota Animae signaris."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Nota Animae",
+   "description": "Socii eiusdem manipuli te laedere possunt et te petent."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Nota Infernalis Refrigeratur",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Palus Avaritiae Refrigeratur",
+   "description": "Palus Avaritiae refrigeratur."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Palus Avaritiae Paratus",
+   "description": "Palus Avaritiae adhiberi potest."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Immobilis."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Galea Ritualis Refrigeratur",
+   "description": "Galea Ritualis currendo recarcari debet."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Galea Ritualis Parata",
+   "description": "Galea Ritualis adhiberi potest."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Celeritas Galeae Ritualis",
+   "description": "Celeritatem motus +5% auget."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Spiritus Ultor",
+   "description": "Celeritatem impetus +40% auget et refrigerationes facultatum 20% minuit."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Exsecratio Patientiae",
+   "description": "Damnum accipit. Quantitas damni quoque 10 secunda crescit."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Exsecratio Saltus",
+   "description": "Altitudinem saltus 0,5% minuit."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Claritas",
+   "description": "Refrigerationes facultatum et instrumentorum 75% minuit."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Sacrificium",
+   "description": "Damnum accipit."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Locus Congressionis",
+   "description": "Accipe barrieram 10% salutis maximae tuae parem cum occidis."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Provocatus",
+   "description": "Loricam 10 minuit. Personae ab AI regitae agrestius moventur."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Gratia N'kuhanae",
+   "description": "Celeritatem impetus 1% auget."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Favor N'kuhanae",
+   "description": "Celeritatem impetus 1% auget."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Infestatus",
+   "description": "50% damni per secundum accipit et moriens spectrum persequens emittit."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Venenum Lyncis",
+   "description": "45% damni per secundum accipit."
+  }
+ }
+}

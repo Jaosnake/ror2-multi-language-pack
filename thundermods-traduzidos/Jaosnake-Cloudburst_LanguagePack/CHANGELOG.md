@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Fixed texts that did not match the original mod (descriptions, titles and missing lines).
+- Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.
+
 ## 1.0.4
 
 - Added Blast Boot and Rift Bubble, and the broken Glass Harvester now shows translated, in 15 languages.

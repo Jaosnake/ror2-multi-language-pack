@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Подвижный</style>. Выпустите мощный залп дроби, нанося <style=cIsDamage>32x150% урона</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Эхо-дроны",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Создайте <style=cIsDamage>двух дронов</style>, которые выслеживают ближайших врагов, нанося <style=cIsDamage>2x370% урона</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Мастерство",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Играя за Cadet, пройдите игру или сотрите себя на сложности Monsoon."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Мастерство",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Играя за Cadet, пройдите игру или сотрите себя на сложности Monsoon."
   }
 }

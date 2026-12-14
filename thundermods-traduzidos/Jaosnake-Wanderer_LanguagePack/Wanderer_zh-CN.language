@@ -19,7 +19,7 @@
         "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "闪烁到目标或附近的<style=cIsUtility>浮空</style>敌人并快速攻击造成<style=cIsDamage>2x250% + 800%伤害</style>。获得额外<style=cIsDamage>护甲穿透</style>持续6秒。",
         "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "第一息",
         "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "闪烁到目标或附近的<style=cIsUtility>浮空</style>敌人并快速攻击造成<style=cIsDamage>2x250% + 800%伤害</style>。获得额外<style=cIsDamage>护甲穿透</style>持续6秒。\n<color=#d299ff>权杖: <style=cIsUtility>重置副技能冷却</style>。被<color=#FFBF66>第一息</color>击中的敌人可再次成为<color=#FFBF66>横扫之刃</color>的目标。</color>",
-        "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Mastery",
+        "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: 精通",
         "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "使用Wanderer通关游戏，或在Monsoon难度下抹除自己。"
     }
 }

@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Condenar",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Duela com um inimigo <color=#FFBF66>Culpado</color> por 10 segundos. Seu ataque primário não o atinge mais e concede um acúmulo de <color=#FFBF66>Culpado</color> ao acertar. Durante o duelo, <style=cIsDamage>dano</style> externo contra você é anulado, mas o <style=cIsDamage>dano</style> causado a inimigos que não sejam o alvo é <style=cIsUtility>anulado</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Punir",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duela com um inimigo <color=#FFBF66>Culpado</color> por 10 segundos. Seu ataque primário não o atinge mais e concede um acúmulo de <color=#FFBF66>Culpado</color> ao acertar. Durante o duelo, <style=cIsDamage>dano</style> externo contra você é anulado, mas o <style=cIsDamage>dano</style> causado a inimigos que não sejam o alvo é <style=cIsUtility>anulado</style>. Condenar pode mirar inimigos sem Culpado e o dano que você causa não é mais anulado, mas é reduzido em 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Maestria",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Como Interrogator, vença o jogo ou oblitere-se no Monsoon."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duela com um inimigo <color=#FFBF66>Culpado</color> por 10 segundos. Seu ataque primário não o atinge mais e concede um acúmulo de <color=#FFBF66>Culpado</color> ao acertar. Durante o duelo, <style=cIsDamage>dano</style> externo contra você é anulado, mas o <style=cIsDamage>dano</style> causado a inimigos que não sejam o alvo é <style=cIsUtility>anulado</style>.\n<color=#d299ff>CETRO: Condenar pode mirar inimigos sem Culpado e o dano que você causa não é mais anulado, mas é reduzido em 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Maestria",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Como Interrogator, vença o jogo ou oblitere-se no Monsoon."
   }
 }

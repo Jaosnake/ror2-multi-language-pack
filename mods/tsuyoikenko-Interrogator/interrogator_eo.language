@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Kondamni",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Duelu kontraux <color=#FFBF66>Kulpa</color> malamiko dum 10 sekundoj. Via cxefa atako ne plu trafas vin kaj donas stakon de <color=#FFBF66>Kulpa</color> je trafo. Dum la duelo, ekstera <style=cIsDamage>damagxo</style> al vi estas nuligita, sed <style=cIsDamage>damagxo</style> farita al malamikoj aliaj ol la celo estas <style=cIsUtility>nuligita</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Puni",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duelu kontraux <color=#FFBF66>Kulpa</color> malamiko dum 10 sekundoj. Via cxefa atako ne plu trafas vin kaj donas stakon de <color=#FFBF66>Kulpa</color> je trafo. Dum la duelo, ekstera <style=cIsDamage>damagxo</style> al vi estas nuligita, sed <style=cIsDamage>damagxo</style> farita al malamikoj aliaj ol la celo estas <style=cIsUtility>nuligita</style>. Kondamni povas celi malamikojn sen Kulpa kaj damagxo kiun vi faras ne plu estas nuligita, sed estas reduktita je 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Majstreco",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Kiel Interrogator, venku la ludon aux neniigu vin en Monsoon."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Duelu kontraux <color=#FFBF66>Kulpa</color> malamiko dum 10 sekundoj. Via cxefa atako ne plu trafas vin kaj donas stakon de <color=#FFBF66>Kulpa</color> je trafo. Dum la duelo, ekstera <style=cIsDamage>damagxo</style> al vi estas nuligita, sed <style=cIsDamage>damagxo</style> farita al malamikoj aliaj ol la celo estas <style=cIsUtility>nuligita</style>.\n<color=#d299ff>SCEPTRO: Kondamni povas celi malamikojn sen Kulpa kaj damagxo kiun vi faras ne plu estas nuligita, sed estas reduktita je 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Majstreco",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Interrogator, venku la ludon aux neniigu vin en Monsoon."
   }
 }

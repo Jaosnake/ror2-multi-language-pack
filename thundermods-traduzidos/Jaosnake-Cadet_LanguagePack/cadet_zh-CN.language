@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>敏捷</style>。发射一阵猛烈的霰弹齐射，造成<style=cIsDamage>32x150%伤害</style>。",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "回响无人机",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "制造<style=cIsDamage>两架无人机</style>，搜寻附近的敌人并造成<style=cIsDamage>2x370%伤害</style>。",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet：精通",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "使用Cadet在Monsoon难度下通关或抹消自己。"
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet：精通",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "使用Cadet在Monsoon难度下通关或抹消自己。"
   }
 }

@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>민첩</style>. 대량의 산탄을 쏟아부어 <style=cIsDamage>32x150%의 피해</style>를 입힙니다.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "메아리 드론",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "주변 적을 추적하는 <style=cIsDamage>드론 두 대</style>를 제작하여 <style=cIsDamage>2x370%의 피해</style>를 입힙니다.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: 숙련",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Cadet으로 Monsoon에서 게임을 클리어하거나 소멸하십시오."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: 숙련",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Cadet으로 Monsoon에서 게임을 클리어하거나 소멸하십시오."
   }
 }

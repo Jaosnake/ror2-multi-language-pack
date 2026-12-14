@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>蓄意轰拳</color>",
     "SETT_SPECIAL_DESC": "瑟提被动将所受伤害储存为<color=#ffffff>豪气</color>。施放时，瑟提消耗所有储存的<color=#ffffff>豪气</color>以获得<color=#ffffff>护盾</color>并轰击区域，造成<color=#f68835>2700%</color> <color=#d62d20>(+75%消耗豪气 每4级+5%)</color> <color=#ffffff>真实</color>伤害。",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "瑟提：精通",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "扮演瑟提，在季风难度下通关或湮灭自身。",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "扮演瑟提，在Monsoon难度下通关或湮灭自身。",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "瑟提：精通"
   }
 }

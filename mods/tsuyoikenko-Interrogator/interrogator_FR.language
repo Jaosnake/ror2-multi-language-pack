@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Condamner",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Provoque un ennemi <color=#FFBF66>Coupable</color> en duel pendant 10 secondes. Votre compétence primaire ne vous blesse plus et confère un cumul de <color=#FFBF66>Coupable</color> à l'impact. Pendant le duel, les <style=cIsDamage>dégâts</style> externes contre vous sont annulés, mais les <style=cIsDamage>dégâts</style> infligés aux ennemis autres que la cible sont <style=cIsUtility>annulés</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Punir",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Provoque un ennemi <color=#FFBF66>Coupable</color> en duel pendant 10 secondes. Votre compétence primaire ne vous blesse plus et confère un cumul de <color=#FFBF66>Coupable</color> à l'impact. Pendant le duel, les <style=cIsDamage>dégâts</style> externes contre vous sont annulés, mais les <style=cIsDamage>dégâts</style> infligés aux ennemis autres que la cible sont <style=cIsUtility>annulés</style>. Condamner peut cibler les ennemis sans Coupable et les dégâts que vous infligez ne sont plus annulés, mais réduits de 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator : Maîtrise",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "En tant qu'Interrogator, terminez le jeu ou oblitérez-vous en Monsoon."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Provoque un ennemi <color=#FFBF66>Coupable</color> en duel pendant 10 secondes. Votre compétence primaire ne vous blesse plus et confère un cumul de <color=#FFBF66>Coupable</color> à l'impact. Pendant le duel, les <style=cIsDamage>dégâts</style> externes contre vous sont annulés, mais les <style=cIsDamage>dégâts</style> infligés aux ennemis autres que la cible sont <style=cIsUtility>annulés</style>.\n<color=#d299ff>SCEPTRE : Condamner peut cibler les ennemis sans Coupable et les dégâts que vous infligez ne sont plus annulés, mais réduits de 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator : Maîtrise",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "En tant qu'Interrogator, terminez le jeu ou oblitérez-vous en Monsoon."
   }
 }

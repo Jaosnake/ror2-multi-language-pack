@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Agila</style>. Pafu pezan salvon de grajnoj, kauxzante <style=cIsDamage>32x150% damagxo</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Ehxo-Dronoj",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Fabriku <style=cIsDamage>du dronojn</style>, kiuj sercxas proksimajn malamikojn kauxzante <style=cIsDamage>2x370% damagxo</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Majstreco",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Kiel Cadet, venku la ludon aux neniigu vin en Monsoon."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Majstreco",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Kiel Cadet, venku la ludon aux neniigu vin en Monsoon."
   }
 }

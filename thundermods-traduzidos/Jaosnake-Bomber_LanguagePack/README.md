@@ -1,6 +1,6 @@
 # Bomber — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Bomber](https://thunderstore.io/c/riskofrain2/p/Dragonyck/Bomber/), by Dragonyck: survivor skills, tips, equipment, skins, story and unlock descriptions. Install it and play in your language.
 

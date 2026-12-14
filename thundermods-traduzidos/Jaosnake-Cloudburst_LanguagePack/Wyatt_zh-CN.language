@@ -21,6 +21,6 @@
         "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "派出你的 <style=cIsUtility>MAID</style> 单元横冲直撞穿过敌人，造成 <style=cIsDamage>300% 伤害</style>，短暂停止后返回你身边。再次激活可将自己拉向 <style=cIsUtility>MAID</style> 并引发爆炸，造成 <style=cIsDamage>500% 伤害</style>并施加<style=cIsUtility>失重</style>。",
         "CLOUDBURST_WYATT_CLASSIC_SKIN": "经典",
         "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian：精通",
-        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "作为 Custodian，在 季风难度下通关游戏或抹消自己。"
+        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "作为 Custodian，在 Monsoon难度下通关游戏或抹消自己。"
     }
 }

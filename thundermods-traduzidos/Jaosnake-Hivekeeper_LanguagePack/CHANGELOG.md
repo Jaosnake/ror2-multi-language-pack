@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- README now shows in-game screenshots in different languages. No text changes.
+
 ## 1.0.0
 
 - First release for Hivekeeper 1.0.4, translating the survivor overview, skills, keywords, bees, Honey Vagrant and Logbook story into all 12 game languages and all 12 extra P.E.L.E languages (24 total).

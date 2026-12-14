@@ -1,0 +1,694 @@
+{
+ "language": "el",
+ "panel": {
+  "Stats": "Στατιστικά",
+  "Damage": "Ζημιά",
+  "Attack Speed": "Ταχύτ. Επίθεσης",
+  "Crit Chance": "Πιθαν. Κρίσιμου",
+  "Crit Stats": "Κρίσιμο",
+  "Bleed Chance": "Πιθαν. Αιμορραγίας",
+  "Regen": "Αναγένν.",
+  "Armor": "Θωράκιση",
+  "Speed": "Ταχύτητα",
+  "Jumps": "Άλματα",
+  "Kills": "Φόνοι",
+  "Total Kills": "Σύνολο Φόνων",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Χρόνος Combo",
+  "Max Combo": "Μέγ. Combo",
+  "Mountain Shrines": "Ιερά του Βουνού",
+  "Portals": "Πύλες",
+  "Portal": "Πύλη",
+  "Luck": "Τύχη",
+  "Max Hp": "Μέγ. Υγεία",
+  "Ehp": "Ενεργ. Υγεία",
+  "Ping": "Ping",
+  "Gold": "Χρυσή",
+  "Shop": "Κατάστημα",
+  "Celestial": "Ουράνια",
+  "Void": "Κενό",
+  "Curse": "Κατάρα"
+ },
+ "portals": {
+  "Bazaar": "Παζάρι",
+  "Gold": "Χρυσή",
+  "Node": "Κόμβος",
+  "Encrypted": "Κρυπτογραφημένη",
+  "Storm": "Καταιγίδα",
+  "Void": "Κενού",
+  "Celestial": "Ουράνια",
+  "Artifact": "Τεχνουργήματος",
+  "None": "Καμία"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Φλόγας",
+   "description": "Αφήνει ένα ίχνος φωτιάς που τραυματίζει τους εχθρούς και, κατά το χτύπημα, εφαρμόζει <style=\"cIsDamage>έγκαυμα</style> 50% της συνολικής ζημιάς."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Υπερφόρτισης",
+   "description": "Οι επιθέσεις αφήνουν υπερφορτισμένες σφαίρες που, μετά από μικρή καθυστέρηση, εκρήγνυνται προκαλώντας 50% της ΣΥΝΟΛΙΚΗΣ ζημιάς σε ακτίνα 3m. Το 50% της <style=\"cIsHealing>υγείας</style> αντικαθίσταται από <style=\"cIsUtility>ασπίδα</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Παγετώνα",
+   "description": "Αφήνει μια έκρηξη πάγου όταν πεθάνει και, κατά το χτύπημα, εφαρμόζει <style=\"cIsUtility>επιβράδυνση</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Μαλαχίτη",
+   "description": "Εκτοξεύει περιστασιακά αγκάθια και, κατά το χτύπημα, εφαρμόζει <style=\"cIsHealth>απενεργοποίηση της θεραπείας για 8s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Σελεστίνη",
+   "description": "Κάνει τους κοντινούς συμμάχους <style=\"cIsUtility>αόρατους</style> και, κατά το χτύπημα, εφαρμόζει <style=\"cIsUtility>επιβράδυνση</style> 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Τελειοποίησης",
+   "description": "<style=\"cIsUtility>Σακατεύει</style> κατά το χτύπημα. Περιστασιακά εκτοξεύει 4 βλήματα-βόμβες στους εχθρούς. Κερδίζει 30% περισσότερη <style=\"cIsUtility>ταχύτητα κίνησης</style> και 25% περισσότερη <style=\"cIsHealth>μέγιστη υγεία</style>. Όλη η υγεία αντικαθίσταται από <style=\"cIsUtility>ασπίδες</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Δηλητηρίαση Μαλαχίτη",
+   "description": "Απενεργοποιεί κάθε θεραπεία, συμπεριλαμβανομένης της αναγέννησης υγείας."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Απόκρυψη Σελεστίνη",
+   "description": "Είσαι <style=\"cIsUtility>αόρατος</style> χάρη σε έναν σύμμαχο Σελεστίνη."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Κρανίο Ληστή",
+   "description": "Ο Desperado κερδίζει <style=\"cIsDamage>10% ζημιά</style> ανά στοίβα."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Ισχυρή Ενίσχυση Θωράκισης",
+   "description": "Κέρδισε <style=\"cIsUtility>+200 θωράκιση.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Μικρή Ενίσχυση Θωράκισης",
+   "description": "Κέρδισε <style=\"cIsUtility>+100 θωράκιση</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Αναγεννητικός",
+   "description": "Κέρδισε <style=\"cIsHealing>αναγέννηση υγείας</style> ίση με το 5% της <style=\"cIsHealing>μέγιστης υγείας</style> σου."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Αδυναμία",
+   "description": "Μειώνει τη <style=\"cIsUtility>θωράκιση</style> κατά 30% και μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης και τη ζημιά</style> κατά 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Εμπλοκή",
+   "description": "Απενεργοποιεί την <style=\"cIsUtility>κίνηση.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Καρποφορία",
+   "description": "Δημιουργεί 2-8 <style=\"cIsHealing>θεραπευτικά</style> φρούτα όταν πεθάνει."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Έκθεση",
+   "description": "Θα δεχτεί <style=\"cIsDamage>350% ζημιά</style> από την επόμενη επίθεση."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Θεραπεία Κιτ Πρώτων Βοηθειών",
+   "description": "Κερδίζεις <style=\"cIsHealing>υγεία</style> μετά από καθυστέρηση 2 δευτερολέπτων."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Πολεμικό Λάβαρο",
+   "description": "Κέρδισε <style=\"cIsUtility>+30% ταχύτητα επίθεσης</style> και <style=\"cIsUtility>κίνησης</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Στοιχειακά Δαχτυλίδια Έτοιμα",
+   "description": "Τα στοιχειακά δαχτυλίδια μπορούν να ενεργοποιηθούν."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Επαναφόρτιση Στοιχειακών Δαχτυλιδιών",
+   "description": "Τα Στοιχειακά Δαχτυλίδια βρίσκονται σε επαναφόρτιση."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Ενίσχυση Μαστιγίου",
+   "description": "Κέρδισε <style=\"cIsUtility>+30% ταχύτητα κίνησης</style> για κάθε Κόκκινο Μαστίγιο."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Ταχύτητα Επίθεσης στο Κρίσιμο",
+   "description": "Κέρδισε <style=\"cIsUtility>+12% ταχύτητα επίθεσης</style> ανά στοίβα."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Απόκρυψη",
+   "description": "<style=\"cIsUtility>Εξαφανίζεται</style>. Οι εχθροί δεν μπορούν να στοχεύσουν αόρατους συμμάχους."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Ταχύτητα Απόκρυψης",
+   "description": "Κέρδισε <style=\"cIsUtility>+40% ταχύτητα κίνησης</style> ενώ είσαι αόρατος."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Ενεργοποιημένος",
+   "description": "Κέρδισε <style=\"cIsUtility>+70% ταχύτητα επίθεσης</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Σημάδι Θανάτου",
+   "description": "Αυξάνει τη <style=\"cIsDamage>ζημιά που δέχεσαι</style> από <style=\"cIsHealth>όλες τις πηγές</style> κατά 50% για 7 (+7 ανά στοίβα) δευτερόλεπτα."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Χωρίς Επαναφόρτιση",
+   "description": "Οι επαναφορτίσεις των ικανοτήτων μειώνονται στα 0,5s."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Φορτίο Φόνων Δίσκου Συντονισμού",
+   "description": "Κέρδισε μια στοίβα ανά φόνο, που διαρκεί 7 δευτερόλεπτα. Στις 4 στοίβες ο Δίσκος Συντονισμού εκτοξεύεται και όλες οι στοίβες μηδενίζονται."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Πεδίο Τέσλα",
+   "description": "Χτυπά με ηλεκτρισμό τους κοντινούς εχθρούς προκαλώντας <style=\"cIsDamage>200% ζημιά</style> κάθε 0,5s."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Κονιορτοποίηση",
+   "description": "Μειώνει τη <style=\"cIsUtility>θωράκιση</style> κατά 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Συσσώρευση Κονιορτοποίησης",
+   "description": "Όταν φτάσει τις 5 στοίβες, μηδενίζει όλες τις στοίβες και εφαρμόζει το debuff Κονιορτοποίηση."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Ευμετάβλητη Ράχη",
+   "description": "Κέρδισε <style=\"cIsDamage>+50% ζημιά</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Σεληνιακή Ρίζα",
+   "description": "Απενεργοποιεί την <style=\"cIsUtility>κίνηση</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Καταστροφή",
+   "description": "Καταναλώνει στοίβες Καταστροφής για να προκαλέσει 300% <style=\"cIsDamage>ζημιά</style> συν 120% <style=\"cIsDamage>ζημιά</style> ανά στοίβα Καταστροφής."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Ενίσχυση Θωράκισης Ελέφαντα",
+   "description": "Κέρδισε <style=\"cShrine>+500 θωράκιση</style>, αναιρώντας τις περισσότερες επιθέσεις."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Πλήρες Κρίσιμο",
+   "description": "Κέρδισε <style=\"cIsDamage>100% πιθανότητα κρίσιμου χτυπήματος</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Κλοπή Ζωής",
+   "description": "<style=\"cIsHealing>Θεραπεύει</style> το 20% της <style=\"cIsDamage>ζημιάς</style> που προκαλείται."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Πολεμική Κραυγή Ομάδας",
+   "description": "Κέρδισε <style=\"cIsUtility>+50% ταχύτητα κίνησης</style> και <style=\"cIsUtility>+100% ταχύτητα επίθεσης</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Πολεμική Κραυγή",
+   "description": "Κέρδισε <style=\"cIsUtility>+50% ταχύτητα κίνησης</style> και <style=\"cIsUtility>+100% ταχύτητα επίθεσης</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Τονωτικό Σπινελίου",
+   "description": "Κέρδισε τις ακόλουθες ενισχύσεις:\n<style=\"cIsHealing>+150% μέγιστη υγεία</style>\n<style=\"cIsHealing>+400% αναγέννηση υγείας</style>\n<style=\"cIsUtility>+170% ταχύτητα επίθεσης</style>\n<style=\"cIsUtility>+130% ταχύτητα κίνησης</style>\n<style=\"cIsUtility>+20 θωράκιση</style>\n<style=\"cIsDamage>+200% βασική ζημιά</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Ανοσία",
+   "description": "Γίνεσαι ανεπηρέαστος από όλες τις επιθέσεις."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Κρυφή Ανοσία",
+   "description": "Γίνεσαι ανεπηρέαστος από όλες τις επιθέσεις."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Μόνιμη Κατάρα",
+   "description": "Η μέγιστη υγεία μειώνεται."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Αιμορραγία",
+   "description": "Προκαλεί <style=\"cIsDamage>240% ζημιά</style> με την πάροδο του χρόνου. Ανανεώνει τη διάρκεια όταν εφαρμοστεί ξανά."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Αιμορραγία Μεγάλης Έντασης",
+   "description": "<style=\"cIsDamage>2000% βασική ζημιά</style> σε 15s. Ανανεώνει τη διάρκεια όταν εφαρμοστεί ξανά."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Δηλητηρίαση",
+   "description": "Προκαλεί 1% της <style=\"cIsDamage>μέγιστης υγείας</style> του θύματος ανά δευτερόλεπτο."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Μάστιγα",
+   "description": "Προκαλεί <style=\"cIsDamage>20% της στατιστικής βασικής ζημιάς</style> ανά τικ."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Φλεγόμενος",
+   "description": "Εφαρμόζει ένα ποσοστό <style=\"cIsDamage>ζημιάς</style> με την πάροδο του χρόνου και <style=\"cIsHealth>απενεργοποιεί την αναγέννηση υγείας.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Ισχυρό Έγκαυμα",
+   "description": "Ένα έγκαυμα με τουλάχιστον 4 φορές μεγαλύτερη αποτελεσματικότητα από την κανονική Ανάφλεξη. Η αναγέννηση υγείας απενεργοποιείται."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Επιβράδυνση 30%",
+   "description": "Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Επιβράδυνση 50%",
+   "description": "Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Επιβράδυνση 60%",
+   "description": "Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Επιβράδυνση 80%",
+   "description": "Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Χυμός Σκαθαριού",
+   "description": "Μειώνει κατά 5% την <style=\"cIsDamage>ταχύτητα κίνησης</style>, τη <style=\"cIsHealing>ζημιά του χαρακτήρα</style> και την <style=\"cIsDamage>ταχύτητα επίθεσης</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Σακάτεμα",
+   "description": "Μειώνει τη <style=\"cIsUtility>θωράκιση</style> κατά 20. Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Ακύρωση",
+   "description": "Απενεργοποιεί την <style=\"cIsUtility>κίνηση</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Συσσώρευση Ακύρωσης",
+   "description": "Όταν φτάσει τις 3 στοίβες, μηδενίζει όλες τις στοίβες και εφαρμόζει το debuff Ακύρωση."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Υπερθέρμανση",
+   "description": "Αυξάνει τη διάρκεια της ζημιάς εγκαύματος από την ηλιακή επίθεση του Παππού."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Πίσσα",
+   "description": "Μειώνει την <style=\"cIsUtility>ταχύτητα κίνησης</style> κατά 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Ομίχλη του Κενού",
+   "description": "Προκαλεί μικρή ποσότητα <style=\"cIsDamage>ζημιάς</style> πολλές φορές το δευτερόλεπτο, <style=\"cIsHealth>αυξανόμενη με κάθε τικ</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Ομίχλη του Κενού",
+   "description": "Προκαλεί μέτρια ποσότητα <style=\"cIsDamage>ζημιάς</style> πολλές φορές το δευτερόλεπτο, <style=\"cIsHealth>αυξανόμενη με κάθε τικ</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Διαφθορά του Κενού",
+   "description": "+100 θωράκιση και οι ικανότητές σου είναι <style=\"cIsVoid>Διεφθαρμένες.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Θωράκιση Οπαλίου",
+   "description": "Κέρδισε <style=\"cShrine>+100 θωράκιση</style>. Αφαιρείται όταν δεχτείς χτύπημα."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Φόνος με Καμάκι",
+   "description": "Κέρδισε <style=\"cIsUtility>+25% ταχύτητα κίνησης</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Σιουρικέν",
+   "description": "Η επόμενη κύρια επίθεσή σου εκτοξεύει ένα Σιουρικέν υψηλής ζημιάς."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Μείωση Θωράκισης Σκορπιού",
+   "description": "Μειώνει τη <style=\"cIsUtility>θωράκιση</style> κατά 2 ανά στοίβα για το υπόλοιπο του σταδίου ή μέχρι να πεθάνεις."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Ανοσία σε Debuff",
+   "description": "Θα <style=\"cIsUtility>αποτρέψει</style> το επόμενο debuff και θα προσθέσει 10% Φράγμα."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Επαναφόρτιση Ανοσίας σε Debuff",
+   "description": "Το Αδιάβροχο του Ben βρίσκεται σε επαναφόρτιση."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Κατάρρευση",
+   "description": "3 δευτερόλεπτα μετά την εφαρμογή της πρώτης στοίβας, προκαλεί 400% <style=\"cIsDamage>ζημιά</style> ανά στοίβα και αφαιρεί όλες τις στοίβες."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Αναγέννηση Θρηνώδους Μύκητα",
+   "description": "<style=\"cIsHealing>Θεραπεύει</style> ενώ τρέχεις."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Ασφαλέστεροι Χώροι Έτοιμοι",
+   "description": "Αναιρεί την επόμενη πηγή ζημιάς και στη συνέχεια μπαίνει σε επαναφόρτιση."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Επαναφόρτιση Ασφαλέστερων Χώρων",
+   "description": "Η αναίρεση ζημιάς βρίσκεται σε επαναφόρτιση."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Δαχτυλίδι Singularity Έτοιμο",
+   "description": "Το Δαχτυλίδι Singularity μπορεί να ενεργοποιηθεί."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Επαναφόρτιση Δαχτυλιδιού Singularity",
+   "description": "Το Δαχτυλίδι Singularity βρίσκεται σε επαναφόρτιση."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Επούλωσης",
+   "description": "<style=\"cIsHealing>Θεραπεύει</style> τους κοντινούς συμμάχους που δεν είναι Επούλωσης. Δημιουργεί έναν <style=\"cIsHealing>θεραπευτικό πυρήνα</style> όταν πεθάνει, ο οποίος εκρήγνυται και θεραπεύει όλους τους κοντινούς συμμάχους."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "του Κενού",
+   "description": "<style=\"cIsDamage>Καταρρέει</style> κατά το χτύπημα και <style=\"cIsUtility>μπλοκάρει ένα χτύπημα</style> κάθε 15 δευτερόλεπτα."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Ομίχλη του Κενούλη",
+   "description": "Προκαλεί μικρή ποσότητα <style=\"cIsDamage>ζημιάς</style> πολλές φορές το δευτερόλεπτο, <style=\"cIsHealth>αυξανόμενη με κάθε τικ</style>. Μέχρι να επιστρέψεις στον Κενούλη."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Γαλήνη",
+   "description": "Βελτιώνει τις ικανότητες της Seeker με διάφορους τρόπους."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Σωτήρια Χάρη",
+   "description": "Αυξάνει τα στατιστικά σου κατά 7%. Η Seeker μπορεί να σε αναστήσει χρησιμοποιώντας Διαλογισμό."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Εξαντλημένη Χάρη",
+   "description": "Αναστήθηκες από την Seeker και δεν μπορεί να σε αναστήσει ξανά μέχρι το επόμενο στάδιο."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Ναι, CHEF!",
+   "description": "Η επόμενη επίθεση του CHEF θα αναβαθμιστεί."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Λαδωμένος",
+   "description": "Δέχεσαι +300% ζημιά εγκαύματος."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Παγετός",
+   "description": "Σε επιβραδύνει σε αυξανόμενο βαθμό. Παγώνει όταν φτάσει τις 6 στοίβες ή αν είσαι λαδωμένος."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Μαγείρεμα",
+   "description": "Οι εχθροί με 2 buff Μαγειρέματος αφήνουν Φαγητό. Το Φαγητό θεραπεύει 2 υγεία + 4% της μέγιστης υγείας για κάθε διαφορετικό buff Μαγειρέματος."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Μαγείρεμα",
+   "description": "Οι εχθροί με 2 buff Μαγειρέματος αφήνουν Φαγητό. Το Φαγητό θεραπεύει 2 υγεία + 4% της μέγιστης υγείας για κάθε διαφορετικό buff Μαγειρέματος."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Μαγείρεμα",
+   "description": "Οι εχθροί με 2 buff Μαγειρέματος αφήνουν Φαγητό. Το Φαγητό θεραπεύει 2 υγεία + 4% της μέγιστης υγείας για κάθε διαφορετικό buff Μαγειρέματος."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Μαγείρεμα",
+   "description": "Οι εχθροί με 2 buff Μαγειρέματος αφήνουν Φαγητό. Το Φαγητό θεραπεύει 2 υγεία + 4% της μέγιστης υγείας για κάθε διαφορετικό buff Μαγειρέματος."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Μαγείρεμα",
+   "description": "Οι εχθροί με 2 buff Μαγειρέματος αφήνουν Φαγητό. Το Φαγητό θεραπεύει 2 υγεία + 4% της μέγιστης υγείας για κάθε διαφορετικό buff Μαγειρέματος."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Ενεργοποιημένος Πυρήνας",
+   "description": "Οι αλλαγές στατιστικών της Σεληνιακής Παρέμβασης θα είναι τρεις φορές πιο αποτελεσματικές."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Σεληνιακή Καταστροφή",
+   "description": "Αυξάνει τη ζημιά που δέχεσαι κατά 10% ανά buff. Μειώνει τη θεραπεία κατά 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Ικανότητες Απενεργοποιημένες",
+   "description": "Οι ικανότητες και ο εξοπλισμός σου είναι απενεργοποιημένα."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Επιπλέον Ζωή",
+   "description": "Αναστήσου αν πεθάνεις σε αυτό το στάδιο."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Κόστος Ψυχής",
+   "description": "Μειώνει την υγεία κατά 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Ενισχυτικό Φανάρι",
+   "description": "Κέρδισε μπόνους ταχύτητας επίθεσης επειδή υπάρχει σύμμαχος κοντά."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Παραμορφωμένη Ηχώ",
+   "description": "Η Παραμορφωμένη Ηχώ είναι έτοιμη να μοιράσει τη ζημιά."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Ηχώ Ζημιάς",
+   "description": "Τα στιγμιότυπα ζημιάς με Ηχώ μοιράζονται."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Άπιαστα Κέρατα",
+   "description": "Αυξάνει προσωρινά την ταχύτητα κατά 12% για 12s. Ανανεώνει τη διάρκεια της στοίβας όταν εφαρμοστεί ξανά."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Χρόνια Επέκταση",
+   "description": "Αυξάνει τη ζημιά σου."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Πτερύγιο Διάρρηξης Έτοιμο",
+   "description": "Το Πτερύγιο Διάρρηξης είναι έτοιμο."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Επαναφόρτιση Πτερυγίου Διάρρηξης",
+   "description": "Το Πτερύγιο Διάρρηξης βρίσκεται σε επαναφόρτιση για 15s."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "XP Κομπολογιού Προσευχής",
+   "description": "Αποθηκευμένη εμπειρία που θα δώσει τα στατιστικά 0,2 (+0,05 ανά Κομπολόι Προσευχής) επιπέδων όταν αφαιρεθεί ένα Κομπολόι Προσευχής."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Φωτεινό Φορτίο",
+   "description": "Αποθηκευμένος κεραυνός για την επόμενη κύρια επίθεσή σου. Μπορεί να χρησιμοποιηθεί μόνο με 3 στοίβες ή περισσότερες."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Διαστασιακή Αύρα",
+   "description": "Ο Ασταθής Πομπός ενεργοποίησε μια διαστασιακή Αύρα. Οι εχθροί που την αγγίζουν και πεθαίνουν αυξάνουν τη διάρκεια κατά 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Νέκταρ Ανάπτυξης",
+   "description": "Αυξάνει όλα τα στατιστικά κατά 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Πύραυλος Ομολόγων Πολέμου",
+   "description": "Αποθηκευμένοι πύραυλοι που προκαλούν ζημιά ίση με 2,5% της μέγιστης υγείας, για την επόμενη συνάντηση με αρχηγό ή Σκουπιδοσυλλέκτη."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Δωρεάν Αγορά",
+   "description": "Η επόμενη αγορά σου είναι δωρεάν."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Επίχρυσος",
+   "description": "Εκτοξεύει ένα Επίχρυσο Αγκάθι κάθε 10-15s. Η πρόκληση ζημιάς έχει πιθανότητα να δημιουργήσει επιπλέον Χρυσό."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Διεστραμμένος",
+   "description": "Δίνει 300 θωράκιση στους κοντινούς συμμάχους. Απελευθερώνει ένα Διεστραμμένο Αγκάθι αφού οι κοντινοί σύμμαχοι τραυματιστούν 10 φορές. Αυτή η ικανότητα έχει επαναφόρτιση 10s."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Διεστραμμένη Θωράκιση",
+   "description": "Κέρδισε 300 θωράκιση."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Ένεση Διέγερσης",
+   "description": "Αυξάνει την <style=cIsDamage>ταχύτητα επίθεσης</style> και την <style=cIsDamage>ταχύτητα κίνησης</style> κατά <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Νανο-Βλάβη",
+   "description": "Νανο-Βλάβη"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Συλλογικός",
+   "description": "Δημιουργεί έναν θόλο 30m που σε προστατεύει από επιθέσεις απ' έξω. Όλοι οι σύμμαχοι μέσα σε αυτόν κερδίζουν 25% μείωση επαναφόρτισης."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Μέρος του Συλλογικού",
+   "description": "Κέρδισε 25% μείωση επαναφόρτισης."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Αντικείμενα Απενεργοποιημένα",
+   "description": "Όλα τα αντικείμενά σου είναι προσωρινά απενεργοποιημένα."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Λαδωμένος με Γράσο",
+   "description": "Αν αναφλεγείς ή χτυπηθείς από επιθέσεις τύπου φωτιάς, εκρήγνυσαι."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Μήτρα Φυλακής",
+   "description": "Αυξάνει τη βασική θωράκιση κατά 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Κλειδί Φρουρού",
+   "description": "Αυξάνει την ταχύτητα κίνησης κατά 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Κοινό Από Σκουπίδι σε Θησαυρό",
+   "description": "Αυξάνει την ταχύτητα κίνησης κατά 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Ασυνήθιστο Από Σκουπίδι σε Θησαυρό",
+   "description": "Αυξάνει τη βασική αναγέννηση υγείας κατά 3 υγεία/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Θρυλικό Από Σκουπίδι σε Θησαυρό",
+   "description": "Αυξάνει την ταχύτητα επίθεσης κατά 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Από Σκουπίδι σε Θησαυρό Αρχηγού",
+   "description": "Μειώνει τις επαναφορτίσεις των ικανοτήτων κατά 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Φορτίο Faraday",
+   "description": "Αυξάνει την ταχύτητα κίνησης κατά 1,6% και το ύψος άλματος κατά 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Ψύχωση του Συλλέκτη",
+   "description": "Αυξάνει όλα τα στατιστικά κατά 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Δικτυωμένος Πόνος",
+   "description": "Ο πόνος σου είναι δικτυωμένος."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Χωρητικότητα Δικτυωμένου Πόνου",
+   "description": "Το δίκτυο πόνου σου έχει φτάσει τη μέγιστη χωρητικότητα."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Δικτυωμένος Πόνος Γεμάτος",
+   "description": "Το δίκτυο πόνου σου έχει φτάσει τη μέγιστη χωρητικότητα."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Αγωγός Ενεργοποιημένος",
+   "description": "Αυξάνει την ταχύτητα επίθεσης και κίνησης κατά 30%. Όλες οι ηλεκτρικές επιθέσεις προκαλούν κρίσιμη ζημιά."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Ψύξη",
+   "description": "Αφαιρεί αμέσως όλα τα εφέ υπερθέρμανσης και εγκαύματος."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Το Απόλυτο Γεύμα",
+   "description": "+2 Τύχη ανά Απόλυτο Γεύμα."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Μπότες Ορειβάτη",
+   "description": "+1% πιθανότητα κρίσιμου και ζημιά."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Αποκρούοντας",
+   "description": "Μπλοκάρει μία φορά την εισερχόμενη ζημιά και τη μετατρέπει σε ευλογία."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Ευλογία Deus Ex Machina",
+   "description": "Η επόμενη επίθεσή σου ενεργοποιεί όλα τα εφέ βάσει πιθανότητας κατά το χτύπημα και τον φόνο."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Επιβράδυνση 10%",
+   "description": "Μειώνει την ταχύτητα κίνησης κατά 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Αναγέννηση Νόβα Έκτακτης Ανάγκης",
+   "description": "Κέρδισε <style=\"cIsHealing>αναγέννηση υγείας</style> ίση με το 2,5% της <style=\"cIsHealing>μέγιστης υγείας</style> σου."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Βάρος Νετρόνιου",
+   "description": "Το Βάρος Νετρόνιου μειώνει όλα τα στατιστικά σου."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Φυλακισμένος",
+   "description": "Ακινητοποιημένος."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Επιβράδυνση Βάλτου",
+   "description": "Μειώνει την ταχύτητα κίνησης κατά -50% όσο στέκεσαι σε αυτή την επιφάνεια."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Στύγιος",
+   "description": "Οι σύμμαχοι που σκοτώνονται σε ακτίνα 60m ανασταίνονται ως άτρωτα φαντάσματα με +45 ταχύτητα κίνησης και 70% μείωση επαναφόρτισης ικανοτήτων. Τα φαντάσματα διαρκούν 15 δευτερόλεπτα. Όριο 3 φαντάσματα."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Μετρητής Ψιθυριστού Θραύσματος",
+   "description": "Όταν φτάσει το 5, κέρδισε ένα περιστρεφόμενο πνεύμα από το Ψιθυριστό Θραύσμα."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Χωνευτήρι των Ονείρων Έτοιμο",
+   "description": "Το Χωνευτήρι των Ονείρων μπορεί να εμποδίσει ένα αντικείμενο να μπει σε επαναφόρτιση."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Επαναφόρτιση Χωνευτηριού των Ονείρων",
+   "description": "Το Χωνευτήρι των Ονείρων επαναφορτίζεται."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Άλμα Γήινου Σκεύους",
+   "description": "Ένα επιπλέον άλμα. Αυξάνει παθητικά τη θωράκιση κατά 5 μέχρι την προσγείωση μετά τη χρήση του."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Συσσώρευση Στίγματος Ψυχής",
+   "description": "Όταν φτάσει τις 10 στοίβες, σου επιβάλλεται Στίγμα Ψυχής."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Στίγμα Ψυχής",
+   "description": "Μέλη της ίδιας ομάδας μπορούν να σου προκαλέσουν ζημιά και θα σε στοχεύουν."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Επαναφόρτιση Κολασμένου Στίγματος",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Επαναφόρτιση Τοτέμ της Πλεονεξίας",
+   "description": "Το Τοτέμ της Πλεονεξίας βρίσκεται σε επαναφόρτιση."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Τοτέμ της Πλεονεξίας Έτοιμο",
+   "description": "Το Τοτέμ της Πλεονεξίας μπορεί να χρησιμοποιηθεί."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Μίδας",
+   "description": "Ακινητοποιημένος."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Επαναφόρτιση Τελετουργικού Κράνους",
+   "description": "Το Τελετουργικό Κράνος πρέπει να επαναφορτιστεί τρέχοντας."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Τελετουργικό Κράνος Έτοιμο",
+   "description": "Το Τελετουργικό Κράνος μπορεί να χρησιμοποιηθεί."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Ταχύτητα Τελετουργικού Κράνους",
+   "description": "Αυξάνει την ταχύτητα κίνησης κατά +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Εκδικητικό Πνεύμα",
+   "description": "Αυξάνει την ταχύτητα επίθεσης κατά +40% και μειώνει τις επαναφορτίσεις των ικανοτήτων κατά 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Μάγια της Υπομονής",
+   "description": "Δέχεται ζημιά. Το ποσό της ζημιάς αυξάνεται κάθε 10 δευτερόλεπτα."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Μάγια του Άλματος",
+   "description": "Μειώνει το ύψος άλματος κατά 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Διαύγεια",
+   "description": "Μειώνει τις επαναφορτίσεις ικανοτήτων και εξοπλισμού κατά 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Θυσία",
+   "description": "Δέχεται ζημιά."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Σημείο Συγκέντρωσης",
+   "description": "Κέρδισε φράγμα ίσο με το 10% της μέγιστης υγείας σου όταν σκοτώνεις."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Προκλημένος",
+   "description": "Μειώνει τη θωράκιση κατά 10. Οι χαρακτήρες που ελέγχονται από ΤΝ κινούνται πιο επιθετικά."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Χάρη της N'kuhana",
+   "description": "Αυξάνει την ταχύτητα επίθεσης κατά 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Εύνοια της N'kuhana",
+   "description": "Αυξάνει την ταχύτητα επίθεσης κατά 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Στοιχειωμένος",
+   "description": "Δέχεται 50% ζημιά ανά δευτερόλεπτο και απελευθερώνει ένα καταδιωκτικό φάντασμα όταν πεθάνει."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Δηλητήριο Λύγκα",
+   "description": "Δέχεται 45% ζημιά ανά δευτερόλεπτο."
+  }
+ }
+}

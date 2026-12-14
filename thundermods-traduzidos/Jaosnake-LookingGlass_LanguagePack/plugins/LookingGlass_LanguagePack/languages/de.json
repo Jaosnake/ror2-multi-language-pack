@@ -1,0 +1,694 @@
+{
+ "language": "de",
+ "panel": {
+  "Stats": "Werte",
+  "Damage": "Schaden",
+  "Attack Speed": "Angriffstempo",
+  "Crit Chance": "Krit. Chance",
+  "Crit Stats": "Krit.",
+  "Bleed Chance": "Blutungschance",
+  "Regen": "Regen.",
+  "Armor": "Rüstung",
+  "Speed": "Tempo",
+  "Jumps": "Sprünge",
+  "Kills": "Tötungen",
+  "Total Kills": "Tötungen ges.",
+  "DPS": "DPS",
+  "Combo": "Combo",
+  "Combo Timer": "Combo-Zeit",
+  "Max Combo": "Max. Combo",
+  "Mountain Shrines": "Bergschreine",
+  "Portals": "Portale",
+  "Portal": "Portal",
+  "Luck": "Glück",
+  "Max Hp": "Max. Leben",
+  "Ehp": "Eff. Leben",
+  "Ping": "Ping",
+  "Gold": "Golden",
+  "Shop": "Laden",
+  "Celestial": "Himmlisch",
+  "Void": "Leere",
+  "Curse": "Fluch"
+ },
+ "portals": {
+  "Bazaar": "Basar",
+  "Gold": "Golden",
+  "Node": "Knoten",
+  "Encrypted": "Verschlüsselt",
+  "Storm": "Sturm",
+  "Void": "Leere",
+  "Celestial": "Himmlisch",
+  "Artifact": "Artefakt",
+  "None": "Keine"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Feuer",
+   "description": "Hinterlässt eine Feuerspur, die Gegner verletzt, und fügt beim Treffer eine <style=\"cIsDamage>Verbrennung</style> mit 50% des Gesamtschadens zu."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Blitz",
+   "description": "Angriffe hinterlassen überladene Kugeln, die nach kurzer Verzögerung für 50% des GESAMTSCHADENS in einem Radius von 3m explodieren. 50% des <style=\"cIsHealing>Lebens</style> werden durch <style=\"cIsUtility>Schild</style> ersetzt."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Eis",
+   "description": "Hinterlässt beim Tod eine Eisexplosion und verursacht beim Treffer eine <style=\"cIsUtility>Verlangsamung</style> von 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Malachit",
+   "description": "Schießt gelegentlich Stacheln und verursacht beim Treffer <style=\"cIsHealth>Heilungsblockade für 8s</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Coelestin",
+   "description": "Macht Verbündete in der Nähe <style=\"cIsUtility>unsichtbar</style> und verursacht beim Treffer eine <style=\"cIsUtility>Verlangsamung</style> von 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Perfektioniert",
+   "description": "<style=\"cIsUtility>Verkrüppelt</style> beim Treffer. Feuert gelegentlich 4 Bombenprojektile auf Gegner ab. Erhält 30% mehr <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> und 25% mehr <style=\"cIsHealth>maximales Leben</style>. Das gesamte Leben wird durch <style=\"cIsUtility>Schilde</style> ersetzt."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Malachit-Vergiftung",
+   "description": "Deaktiviert jegliche Heilung, einschließlich der Lebensregeneration."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Coelestin-Tarnung",
+   "description": "Du bist durch einen Coelestin-Verbündeten <style=\"cIsUtility>getarnt</style>."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Banditenschädel",
+   "description": "Desperado erhält <style=\"cIsDamage>10% Schaden</style> pro Stapel."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Starker Rüstungsschub",
+   "description": "Erhalte <style=\"cIsUtility>+200 Rüstung.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Kleiner Rüstungsschub",
+   "description": "Erhalte <style=\"cIsUtility>+100 Rüstung</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Regenerierend",
+   "description": "Erhalte <style=\"cIsHealing>Lebensregeneration</style> in Höhe von 5% deines <style=\"cIsHealing>maximalen Lebens</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Schwäche",
+   "description": "Verringert die <style=\"cIsUtility>Rüstung</style> um 30% und verringert <style=\"cIsUtility>Bewegungsgeschwindigkeit und Schaden</style> um 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Verstrickt",
+   "description": "Deaktiviert die <style=\"cIsUtility>Bewegung.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Fruchtend",
+   "description": "Lässt beim Tod 2-8 <style=\"cIsHealing>Heilfrüchte</style> erscheinen."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Entblößt",
+   "description": "Erleidet beim nächsten Angriff <style=\"cIsDamage>350% Schaden</style>."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Verbandskasten-Heilung",
+   "description": "Stellt nach 2 Sekunden Verzögerung <style=\"cIsHealing>Leben</style> wieder her."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Kriegsbanner",
+   "description": "Erhalte <style=\"cIsUtility>+30% Angriffs-</style> und <style=\"cIsUtility>Bewegungsgeschwindigkeit</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Elementarbänder bereit",
+   "description": "Die Elementarbänder können aktiviert werden."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Abklingzeit der Elementarbänder",
+   "description": "Die Elementarbänder sind in der Abklingzeit."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Peitschenschub",
+   "description": "Erhalte <style=\"cIsUtility>+30% Bewegungsgeschwindigkeit</style> für jede Rote Peitsche."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Angriffstempo bei Krit",
+   "description": "Erhalte <style=\"cIsUtility>+12% Angriffsgeschwindigkeit</style> pro Stapel."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Tarnung",
+   "description": "<style=\"cIsUtility>Verschwinde</style>. Gegner können unsichtbare Verbündete nicht anvisieren."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Tarntempo",
+   "description": "Erhalte <style=\"cIsUtility>+40% Bewegungsgeschwindigkeit</style>, solange du unsichtbar bist."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Energiegeladen",
+   "description": "Erhalte <style=\"cIsUtility>+70% Angriffsgeschwindigkeit</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Todesmarkierung",
+   "description": "Erhöht den <style=\"cIsDamage>erlittenen Schaden</style> aus <style=\"cIsHealth>allen Quellen</style> für 7 (+7 pro Stapel) Sekunden um 50%."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Keine Abklingzeiten",
+   "description": "Die Abklingzeiten von Fähigkeiten sind auf 0,5s verringert."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Tötungsladung des Resonanzdiskus",
+   "description": "Erhalte pro Tötung einen Stapel, der 7 Sekunden anhält. Bei 4 Stapeln feuert der Resonanzdiskus und alle Stapel werden zurückgesetzt."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Tesla-Feld",
+   "description": "Schockt Gegner in der Nähe alle 0,5s für <style=\"cIsDamage>200% Schaden</style>."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Pulverisiert",
+   "description": "Verringert die <style=\"cIsUtility>Rüstung</style> um 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Pulverisierungsaufbau",
+   "description": "Bei 5 Stapeln werden alle Stapel zurückgesetzt und der Debuff Pulverisiert angewendet."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Wechselhafte Rhachis",
+   "description": "Erhalte <style=\"cIsDamage>+50% Schaden</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Mondwurzel",
+   "description": "Deaktiviert die <style=\"cIsUtility>Bewegung</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Verfall",
+   "description": "Verbraucht Verfall-Stapel, um 300% <style=\"cIsDamage>Schaden</style> plus 120% <style=\"cIsDamage>Schaden</style> pro Verfall-Stapel zu verursachen."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Elefanten-Rüstungsschub",
+   "description": "Erhalte <style=\"cShrine>+500 Rüstung</style>, wodurch die meisten Angriffe abgewehrt werden."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Voller Krit",
+   "description": "Erhalte <style=\"cIsDamage>100% Chance auf kritische Treffer</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Lebensraub",
+   "description": "<style=\"cIsHealing>Heilt</style> 20% des verursachten <style=\"cIsDamage>Schadens</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Team-Kriegsschrei",
+   "description": "Erhalte <style=\"cIsUtility>+50% Bewegungsgeschwindigkeit</style> und <style=\"cIsUtility>+100% Angriffsgeschwindigkeit</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Kriegsschrei",
+   "description": "Erhalte <style=\"cIsUtility>+50% Bewegungsgeschwindigkeit</style> und <style=\"cIsUtility>+100% Angriffsgeschwindigkeit</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Spinel-Tonikum",
+   "description": "Erhalte die folgenden Verstärkungen:\n<style=\"cIsHealing>+150% maximales Leben</style>\n<style=\"cIsHealing>+400% Lebensregeneration</style>\n<style=\"cIsUtility>+170% Angriffsgeschwindigkeit</style>\n<style=\"cIsUtility>+130% Bewegungsgeschwindigkeit</style>\n<style=\"cIsUtility>+20 Rüstung</style>\n<style=\"cIsDamage>+200% Basisschaden</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Immun",
+   "description": "Wird immun gegen alle Angriffe."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Verborgene Unverwundbarkeit",
+   "description": "Wird immun gegen alle Angriffe."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Permanenter Fluch",
+   "description": "Maximales Leben verringert."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Blutung",
+   "description": "Verursacht im Zeitverlauf <style=\"cIsDamage>240% Schaden</style>. Erneuert die Dauer bei erneuter Anwendung."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Blutsturz",
+   "description": "<style=\"cIsDamage>2000% Basisschaden</style> über 15s. Erneuert die Dauer bei erneuter Anwendung."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Vergiftet",
+   "description": "Verursacht pro Sekunde 1% des <style=\"cIsDamage>maximalen Lebens</style> des Opfers."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Seuche",
+   "description": "Verursacht pro Tick <style=\"cIsDamage>20% des Basisschadenswerts</style>."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Entzündet",
+   "description": "Verursacht im Zeitverlauf einen Prozentsatz <style=\"cIsDamage>Schaden</style> und <style=\"cIsHealth>deaktiviert die Lebensregeneration.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Starke Verbrennung",
+   "description": "Eine Verbrennung mit mindestens vierfacher Wirkung einer normalen Entzündung. Die Lebensregeneration ist deaktiviert."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "30% Verlangsamung",
+   "description": "Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "50% Verlangsamung",
+   "description": "Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "60% Verlangsamung",
+   "description": "Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "80% Verlangsamung",
+   "description": "Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Käfersaft",
+   "description": "Verringert <style=\"cIsDamage>Bewegungsgeschwindigkeit</style>, <style=\"cIsHealing>Charakterschaden</style> und <style=\"cIsDamage>Angriffsgeschwindigkeit</style> um 5%."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Verkrüppelt",
+   "description": "Verringert die <style=\"cIsUtility>Rüstung</style> um 20. Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Aufgehoben",
+   "description": "Deaktiviert die <style=\"cIsUtility>Bewegung</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Aufhebungsaufbau",
+   "description": "Bei 3 Stapeln werden alle Stapel zurückgesetzt und der Debuff Aufgehoben angewendet."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Überhitzung",
+   "description": "Erhöht die Dauer des Verbrennungsschadens durch den Sonnenangriff des Urahns."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Teer",
+   "description": "Verringert die <style=\"cIsUtility>Bewegungsgeschwindigkeit</style> um 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Leerennebel",
+   "description": "Verursacht mehrmals pro Sekunde eine geringe Menge <style=\"cIsDamage>Schaden</style>, <style=\"cIsHealth>der mit jedem Tick zunimmt</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Leerennebel",
+   "description": "Verursacht mehrmals pro Sekunde eine mittlere Menge <style=\"cIsDamage>Schaden</style>, <style=\"cIsHealth>der mit jedem Tick zunimmt</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Leerenverderbnis",
+   "description": "+100 Rüstung und deine Fähigkeiten sind <style=\"cIsVoid>Verderbt.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Opalrüstung",
+   "description": "Erhalte <style=\"cShrine>+100 Rüstung</style>. Wird bei Treffern entfernt."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Harpunentötung",
+   "description": "Erhalte <style=\"cIsUtility>+25% Bewegungsgeschwindigkeit</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Shuriken",
+   "description": "Dein nächster Primärangriff schleudert einen Shuriken mit hohem Schaden."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Skorpion-Rüstungsverringerung",
+   "description": "Verringert die <style=\"cIsUtility>Rüstung</style> pro Stapel um 2 für den Rest der Stage oder bis zum Tod."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Debuff-Immunität",
+   "description": "<style=\"cIsUtility>Verhindert</style> den nächsten Debuff und fügt 10% Barriere hinzu."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Abklingzeit der Debuff-Immunität",
+   "description": "Bens Regenjacke ist in der Abklingzeit."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Kollaps",
+   "description": "3 Sekunden nachdem der erste Stapel angewendet wurde, verursacht er pro Stapel 400% <style=\"cIsDamage>Schaden</style> und entfernt alle Stapel."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Regeneration des Heulenden Pilzes",
+   "description": "<style=\"cIsHealing>Heilt</style> beim Sprinten."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Sicherere Orte bereit",
+   "description": "Negiert die nächste Schadensquelle und geht dann in die Abklingzeit."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Abklingzeit von Sicherere Orte",
+   "description": "Die Schadensnegierung ist in der Abklingzeit."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Singularitätsring bereit",
+   "description": "Der Singularitätsring kann aktiviert werden."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Abklingzeit des Singularitätsrings",
+   "description": "Der Singularitätsring ist in der Abklingzeit."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Heilend",
+   "description": "<style=\"cIsHealing>Heilt</style> Verbündete in der Nähe, die nicht heilend sind. Erzeugt beim Tod einen <style=\"cIsHealing>Heilkern</style>, der detoniert und alle Verbündeten in der Nähe heilt."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Leerenberührt",
+   "description": "<style=\"cIsDamage>Kollabiert</style> beim Treffer und <style=\"cIsUtility>blockt alle 15 Sekunden einen Treffer</style>."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Leerling-Nebel",
+   "description": "Verursacht mehrmals pro Sekunde eine geringe Menge <style=\"cIsDamage>Schaden</style>, <style=\"cIsHealth>der mit jedem Tick zunimmt</style>. Bis du zum Leerling zurückkehrst."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Ruhe",
+   "description": "Verbessert die Fähigkeiten der Sucherin auf verschiedene Weise."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Rettende Gnade",
+   "description": "Erhöht deine Werte um 7%. Die Sucherin kann dich mit Meditieren wiederbeleben."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Verbrauchte Gnade",
+   "description": "Du wurdest von der Sucherin wiederbelebt und kannst bis zur nächsten Stage nicht erneut von ihr wiederbelebt werden."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Ja, CHEFKOCH!",
+   "description": "Der nächste Angriff des CHEFKOCHS wird verbessert."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Ölig",
+   "description": "Du erleidest +300% Verbrennungsschaden."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Frost",
+   "description": "Verlangsamt dich in steigendem Maße. Friert bei 6 Stapeln oder wenn du eingeölt bist ein."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Kochen",
+   "description": "Gegner mit 2 Kochen-Buffs lassen Essen fallen. Essen heilt 2 Leben + 4% des maximalen Lebens für jeden unterschiedlichen Kochen-Buff."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Kochen",
+   "description": "Gegner mit 2 Kochen-Buffs lassen Essen fallen. Essen heilt 2 Leben + 4% des maximalen Lebens für jeden unterschiedlichen Kochen-Buff."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Kochen",
+   "description": "Gegner mit 2 Kochen-Buffs lassen Essen fallen. Essen heilt 2 Leben + 4% des maximalen Lebens für jeden unterschiedlichen Kochen-Buff."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Kochen",
+   "description": "Gegner mit 2 Kochen-Buffs lassen Essen fallen. Essen heilt 2 Leben + 4% des maximalen Lebens für jeden unterschiedlichen Kochen-Buff."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Kochen",
+   "description": "Gegner mit 2 Kochen-Buffs lassen Essen fallen. Essen heilt 2 Leben + 4% des maximalen Lebens für jeden unterschiedlichen Kochen-Buff."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Energiegeladener Kern",
+   "description": "Die Wertänderungen der Mondmanipulation sind dreimal so wirksam."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Mondverfall",
+   "description": "Erhöht den erlittenen Schaden um 10% pro Buff. Verringert die Heilung um 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Fähigkeiten deaktiviert",
+   "description": "Deine Fähigkeiten und deine Ausrüstung sind deaktiviert."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Extraleben",
+   "description": "Du wirst wiederbelebt, wenn du in dieser Stage stirbst."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Seelenkosten",
+   "description": "Verringert das Leben um 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Stärkungslaterne",
+   "description": "Erhalte einen Bonus auf die Angriffsgeschwindigkeit, weil ein Verbündeter in der Nähe ist."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Verdrehtes Echo",
+   "description": "Das Verdrehte Echo ist bereit, Schaden aufzuteilen."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Schadensecho",
+   "description": "Schadensinstanzen mit Echo werden aufgeteilt."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Flüchtiges Geweih",
+   "description": "Erhöht vorübergehend das Tempo um 12% für 12s. Erneuert die Stapeldauer bei erneuter Anwendung."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Chronische Expansion",
+   "description": "Erhöht deinen Schaden."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Durchbruchfinne bereit",
+   "description": "Die Durchbruchfinne ist bereit."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Abklingzeit der Durchbruchfinne",
+   "description": "Die Durchbruchfinne ist für 15s in der Abklingzeit."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Gebetsperlen-EP",
+   "description": "Gespeicherte Erfahrung, die beim Entfernen einer Gebetsperle die Werte von 0,2 (+0,05 pro Gebetsperle) Stufen gewährt."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Leuchtende Ladung",
+   "description": "Gespeicherter Blitz für deinen nächsten Primärangriff. Kann nur ab 3 Stapeln verwendet werden."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Dimensionsaura",
+   "description": "Der Instabile Sender hat eine Dimensionsaura aktiviert. Gegner, die sie berühren und sterben, verlängern die Dauer um 1s."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Wachstumsnektar",
+   "description": "Erhöht alle Werte um 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Kriegsbande-Rakete",
+   "description": "Gespeicherte Raketen, die 2,5% des maximalen Lebens als Schaden verursachen, für die nächste Boss- oder Plünderer-Begegnung."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Kostenloser Kauf",
+   "description": "Dein nächster Kauf ist kostenlos."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Gülden",
+   "description": "Feuert alle 10-15s einen Güldenen Stachel ab. Schaden zu verursachen hat eine Chance, zusätzliches Gold zu erzeugen."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Verdreht",
+   "description": "Gibt Verbündeten in der Nähe 300 Rüstung. Entfesselt einen Verdrehten Stachel, nachdem Verbündete in der Nähe 10 Mal verletzt wurden. Diese Fähigkeit hat 10s Abklingzeit."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Verdrehte Rüstung",
+   "description": "Erhalte 300 Rüstung."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Stimulationsspritze",
+   "description": "Erhöht <style=cIsDamage>Angriffsgeschwindigkeit</style> und <style=cIsDamage>Bewegungsgeschwindigkeit</style> um <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Nano-Bug",
+   "description": "Nano-Bug"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Kollektiv",
+   "description": "Erzeugt eine 30m große Kuppel, die dich vor Angriffen von außen schützt. Alle Verbündeten darin erhalten 25% Abklingzeitverringerung."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Teil des Kollektivs",
+   "description": "Erhalte 25% Abklingzeitverringerung."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Gegenstände deaktiviert",
+   "description": "Alle deine Gegenstände sind vorübergehend deaktiviert."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Eingefettet",
+   "description": "Wenn du entzündet oder von feuerartigen Angriffen getroffen wirst, explodierst du."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Kerkermatrix",
+   "description": "Erhöht die Basisrüstung um 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Wächterschlüssel",
+   "description": "Erhöht die Bewegungsgeschwindigkeit um 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Gewöhnlicher Müll-zu-Schatz",
+   "description": "Erhöht die Bewegungsgeschwindigkeit um 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Ungewöhnlicher Müll-zu-Schatz",
+   "description": "Erhöht die Basis-Lebensregeneration um 3 Leben/s."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Legendärer Müll-zu-Schatz",
+   "description": "Erhöht die Angriffsgeschwindigkeit um 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Boss-Müll-zu-Schatz",
+   "description": "Verringert die Abklingzeiten von Fähigkeiten um 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Faraday-Ladung",
+   "description": "Erhöht die Bewegungsgeschwindigkeit um 1,6% und die Sprunghöhe um 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Sammlerzwang",
+   "description": "Erhöht alle Werte um 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Vernetztes Leid",
+   "description": "Dein Leid ist vernetzt."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Kapazität des vernetzten Leids",
+   "description": "Dein Leidensnetzwerk ist voll ausgelastet."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Vernetztes Leid voll",
+   "description": "Dein Leidensnetzwerk ist voll ausgelastet."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Leiter energiegeladen",
+   "description": "Erhöht Angriffs- und Bewegungsgeschwindigkeit um 30%. Alle elektrischen Angriffe verursachen kritischen Schaden."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Abgekühlt",
+   "description": "Entfernt sofort alle Überhitzungs- und Verbrennungseffekte."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Ultimative Mahlzeit",
+   "description": "+2 Glück pro Ultimative Mahlzeit."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Wanderstiefel",
+   "description": "+1% kritische Chance und Schaden."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Parieren",
+   "description": "Blockt eingehenden Schaden einmal und verwandelt ihn in einen Segen."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Segen der Deus Ex Machina",
+   "description": "Dein nächster Angriff löst alle chancenbasierten Treffer- und Tötungseffekte aus."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "10% Verlangsamung",
+   "description": "Verringert die Bewegungsgeschwindigkeit um 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Notfall-Nova-Regeneration",
+   "description": "Erhalte <style=\"cIsHealing>Lebensregeneration</style> in Höhe von 2,5% deines <style=\"cIsHealing>maximalen Lebens</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Netronium-Gewicht",
+   "description": "Das Netronium-Gewicht verringert alle deine Werte."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Eingesperrt",
+   "description": "Bewegungsunfähig."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Sumpfverlangsamung",
+   "description": "Verringert die Bewegungsgeschwindigkeit um -50%, solange du auf dieser Oberfläche stehst."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Stygisch",
+   "description": "In einem Radius von 60m getötete Verbündete werden als unverwundbare Geister mit +45 Bewegungsgeschwindigkeit und 70% Abklingzeitverringerung wiederbelebt. Geister halten 15 Sekunden. Maximal 3 Geister."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Zähler des Flüsternden Fragments",
+   "description": "Bei 5 erhältst du einen umkreisenden Geist vom Flüsternden Fragment."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Traumtiegel bereit",
+   "description": "Der Traumtiegel kann verhindern, dass ein Gegenstand in die Abklingzeit geht."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Abklingzeit des Traumtiegels",
+   "description": "Der Traumtiegel lädt sich auf."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Sprung des Bodenbewohnenden Gefäßes",
+   "description": "Ein zusätzlicher Sprung. Erhöht passiv die Rüstung um 5, bis du nach der Nutzung landest."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Seelenbrandmal-Aufbau",
+   "description": "Bei 10 Stapeln wirst du mit dem Seelenbrandmal gezeichnet."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Seelenbrandmal",
+   "description": "Mitglieder desselben Teams können dir Schaden zufügen und werden dich anvisieren."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Abklingzeit der Höllischen Markierung",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Abklingzeit des Totems der Habgier",
+   "description": "Das Totem der Habgier ist in der Abklingzeit."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Totem der Habgier bereit",
+   "description": "Das Totem der Habgier kann verwendet werden."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Midas",
+   "description": "Bewegungsunfähig."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Abklingzeit des Ritualhelms",
+   "description": "Der Ritualhelm muss durch Sprinten aufgeladen werden."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Ritualhelm bereit",
+   "description": "Der Ritualhelm kann verwendet werden."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Tempo des Ritualhelms",
+   "description": "Erhöht die Bewegungsgeschwindigkeit um +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Rachsüchtiger Geist",
+   "description": "Erhöht die Angriffsgeschwindigkeit um +40% und verringert die Abklingzeiten von Fähigkeiten um 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Verhexung der Geduld",
+   "description": "Erleidet Schaden. Die Schadenshöhe steigt alle 10 Sekunden."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Verhexung des Springens",
+   "description": "Verringert die Sprunghöhe um 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Klarheit",
+   "description": "Verringert die Abklingzeiten von Fähigkeiten und Ausrüstung um 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Opferung",
+   "description": "Erleidet Schaden."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Sammelpunkt",
+   "description": "Erhalte bei einer Tötung eine Barriere in Höhe von 10% deines maximalen Lebens."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Provoziert",
+   "description": "Verringert die Rüstung um 10. KI-gesteuerte Charaktere bewegen sich aggressiver."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Gnade von N'kuhana",
+   "description": "Erhöht die Angriffsgeschwindigkeit um 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Gunst von N'kuhana",
+   "description": "Erhöht die Angriffsgeschwindigkeit um 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Heimgesucht",
+   "description": "Erleidet 50% Schaden pro Sekunde und setzt beim Tod einen suchenden Wiedergänger frei."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Luchsgift",
+   "description": "Erleidet 45% Schaden pro Sekunde."
+  }
+ }
+}

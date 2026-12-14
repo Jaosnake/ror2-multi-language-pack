@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Спритний</style>. Випустіть потужний залп шроту, завдаючи <style=cIsDamage>32x150% шкоди</style>.",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "Ехо-дрони",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Створіть <style=cIsDamage>двох дронів</style>, які відшукують найближчих ворогів і завдають <style=cIsDamage>2x370% шкоди</style>.",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: Майстерність",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Граючи за Cadet, пройдіть гру або зітріть себе на складності Monsoon."
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Майстерність",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Граючи за Cadet, пройдіть гру або зітріть себе на складності Monsoon."
   }
 }

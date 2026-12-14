@@ -49,7 +49,7 @@
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_KEYWORD": "[ <style=cIsDamage>フィニッシャー：</style>チャレンジングシャウト ]\n威圧の雄叫びを上げ、敵を弱体化させて自分の方へ引き寄せる。\n[ <style=cIsDamage>フィニッシャー：</style>ブレイドダンス ]\n華麗な連続斬りで前進しながら素早くダメージを叩き込む。\n[ <style=cIsDamage>フィニッシャー：</style>次元斬 ]\n無敵化して範囲内を連続斬撃する。攻撃速度が高いほどヒット数が増える。\n[ <style=cIsHealing>魔法：</style>ヘイスト ]\n短い詠唱の後：自身と味方対象に移動速度と攻撃速度の上昇を付与する。\n[ <style=cIsHealing>魔法：</style>フォーティファイ ]\n短い詠唱の後：自身と味方対象に強力なアーマー強化を付与する。\n[ <style=cIsUtility>サポート：</style>リミット吸収 ]\n消費した魔力に応じてリミットを獲得する。<style=cSub>（フォーティファイに連結）</style>\n[ <style=cIsHealth>リミット：</style>次元斬・絶 ]\n目にも留まらぬ斬撃の嵐を放ち、わずかな間を置いて絶大なダメージを与える。\n[ <style=cIsHealth>リミット：</style>バーサークフォーム ]\nMystが狂暴化し、移動速度とジャンプ力が上昇して攻撃特化のアクションに変化する。",
         "JAVANGLE_MYST_BODY_JOBCLASS_WARRIOR_NAME": "ジョブクラス：ウォーリアー",
         "JAVANGLE_MYST_BODY_LORE": "私が創られた理由は何なのか？何をなすべきなのか？なぜ造られたのか？\n\n『存?在】「創?造?』【??魂??」\n\n魂…？なぜ？魂に何の意味がある？\n\n【疑?問??』『??価?値」「?!!!??!】\n\n気を悪くさせてしまったなら申し訳ない。ただ、私には理解できないのだ。\n\n「集?め?ろ】「?経?験???』\n『??成?長】【強?く?なれ」\n\nそして強くなった暁には、何をすればいい？\n\n【打?倒??】『兄?弟」\n「?証?明』『??魂??】\n\n私の務めを理解した。\n\n",
-        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Mystとして難易度「暴風雨」でゲームをクリアまたは自分自身を消す。",
+        "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Mystとして難易度「Monsoon」でゲームをクリアまたは自分自身を消す。",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Myst：熟達",
         "JAVANGLE_MYST_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Myst：熟達",
         "JAVANGLE_MYST_BODY_MASTERY_SKIN_NAME": "アナザー",

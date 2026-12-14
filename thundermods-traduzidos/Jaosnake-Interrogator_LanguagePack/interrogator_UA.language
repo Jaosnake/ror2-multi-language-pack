@@ -18,8 +18,8 @@
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "Вирок",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_DESCRIPTION": "Викличте на дуель ворога зі статусом <color=#FFBF66>Винен</color> на 10 секунд. Ваша основна атака більше не б'є вас і при влучанні дає стак статусу <color=#FFBF66>Винен</color>. Під час дуелі стороння <style=cIsDamage>шкода</style> по вас зводиться нанівець, але й <style=cIsDamage>шкода</style>, завдана іншим ворогам, окрім цілі, <style=cIsUtility>зводиться нанівець</style>.",
     "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_NAME": "Кара",
-    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Викличте на дуель ворога зі статусом <color=#FFBF66>Винен</color> на 10 секунд. Ваша основна атака більше не б'є вас і при влучанні дає стак статусу <color=#FFBF66>Винен</color>. Під час дуелі стороння <style=cIsDamage>шкода</style> по вас зводиться нанівець, але й <style=cIsDamage>шкода</style>, завдана іншим ворогам, окрім цілі, <style=cIsUtility>зводиться нанівець</style>. Вирок може обирати ціллю ворогів без статусу Винен, а завдана вами шкода більше не зводиться нанівець, натомість зменшується на 75%.",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_NAME": "Interrogator: Майстерність",
-    "ACHIEVEMENT_KENKO_INTERROGATOR_masteryAchievement_DESCRIPTION": "Пройдіть гру або знищте себе на складності Monsoon за Interrogator."
+    "KENKO_INTERROGATOR_SPECIAL_SCEPTER_CONVICT_DESCRIPTION": "Викличте на дуель ворога зі статусом <color=#FFBF66>Винен</color> на 10 секунд. Ваша основна атака більше не б'є вас і при влучанні дає стак статусу <color=#FFBF66>Винен</color>. Під час дуелі стороння <style=cIsDamage>шкода</style> по вас зводиться нанівець, але й <style=cIsDamage>шкода</style>, завдана іншим ворогам, окрім цілі, <style=cIsUtility>зводиться нанівець</style>.\n<color=#d299ff>СКІПЕТР: Вирок може обирати ціллю ворогів без статусу Винен, а завдана вами шкода більше не зводиться нанівець, натомість зменшується на 75%.</color>",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_NAME": "Interrogator: Майстерність",
+    "ACHIEVEMENT_KENKO_INTERROGATOR_MASTERYACHIEVEMENT_DESCRIPTION": "Пройдіть гру або знищте себе на складності Monsoon за Interrogator."
   }
 }

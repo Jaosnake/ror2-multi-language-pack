@@ -23,7 +23,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>COLPO DEL BOIA</color>",
     "SETT_SPECIAL_DESC": "Sett immagazzina passivamente i danni subiti come <color=#ffffff>Grinta</color>. All'attivazione, Sett consuma tutta la <color=#ffffff>Grinta</color> accumulata per ottenere uno <color=#ffffff>Scudo</color> e sferrare un pugno su un'area, infliggendo il <color=#f68835>2700%</color> <color=#d62d20>(+75% della Grinta consumata +5% ogni 4 livelli)</color> di danno <color=#ffffff>VERO</color>.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Maestria",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Nei panni di Sett, completa il gioco o annientati a difficoltà Monsone.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Nei panni di Sett, completa il gioco o annientati a difficoltà Monsoon.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Maestria"
   }
 }

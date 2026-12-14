@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Ela mexe na minha bota até eu explodir.",
         "ITEM_SLOWRADIUS_NAME": "Bolha da Fenda",
         "ITEM_SLOWRADIUS_PICKUP": "Reduz a repulsão recebida e desacelera inimigos próximos.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Inimigos a até <style=cIsUtility>5m</style> <style=cStack>(+5m por acúmulo)</style> têm a <style=cIsUtility>velocidade de ataque</style> reduzida em <style=cIsUtility>50%</style> e a <style=cIsUtility>velocidade de movimento</style> reduzida em <style=cIsUtility>33%</style>. Reduz a <style=cIsUtility>repulsão</style> recebida em <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Inimigos a até <style=cIsUtility>5m</style> <style=cStack>(+5m por acúmulo)</style> têm a <style=cIsUtility>velocidade de ataque</style> reduzida em <style=cIsUtility>50%</style> e a <style=cIsUtility>velocidade de movimento</style> reduzida em <style=cIsUtility>33%</style>. Reduz a <style=cIsUtility>repulsão</style> recebida em <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Colheitadeira de Vidro (Quebrada)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Colheita feita. A experiência valeu a pena?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Um item gasto, sem nenhum poder restante."
     }
 }

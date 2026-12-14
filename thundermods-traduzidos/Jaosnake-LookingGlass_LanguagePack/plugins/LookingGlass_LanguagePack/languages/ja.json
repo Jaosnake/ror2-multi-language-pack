@@ -1,0 +1,694 @@
+{
+ "language": "ja",
+ "panel": {
+  "Stats": "ステータス",
+  "Damage": "ダメージ",
+  "Attack Speed": "攻撃速度",
+  "Crit Chance": "クリ率",
+  "Crit Stats": "クリティカル",
+  "Bleed Chance": "出血率",
+  "Regen": "自然回復",
+  "Armor": "アーマー",
+  "Speed": "速度",
+  "Jumps": "ジャンプ",
+  "Kills": "撃破数",
+  "Total Kills": "総撃破数",
+  "DPS": "DPS",
+  "Combo": "コンボ",
+  "Combo Timer": "コンボ時間",
+  "Max Combo": "最大コンボ",
+  "Mountain Shrines": "山の祭壇",
+  "Portals": "ポータル",
+  "Portal": "ポータル",
+  "Luck": "運",
+  "Max Hp": "最大HP",
+  "Ehp": "実効HP",
+  "Ping": "Ping",
+  "Gold": "黄金",
+  "Shop": "ショップ",
+  "Celestial": "神聖",
+  "Void": "空虚",
+  "Curse": "呪い"
+ },
+ "portals": {
+  "Bazaar": "バザー",
+  "Gold": "黄金",
+  "Node": "ノード",
+  "Encrypted": "暗号化",
+  "Storm": "嵐",
+  "Void": "空虚",
+  "Celestial": "神聖",
+  "Artifact": "アーティファクト",
+  "None": "なし"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "ブレイジング",
+   "description": "敵を傷つける炎の軌跡を残し、命中時に総ダメージの50%の<style=\"cIsDamage>火傷</style>を与える。"
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "過積載",
+   "description": "攻撃が過積載のオーブを残し、短い遅延の後、半径3mの範囲に総ダメージの50%で爆発する。<style=\"cIsHealing>体力</style>の50%が<style=\"cIsUtility>シールド</style>に置き換わる。"
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "氷",
+   "description": "死亡時に氷の爆発を残し、命中時に80%の<style=\"cIsUtility>スロウ</style>を与える。"
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "クジャク石",
+   "description": "時折ウニを発射し、命中時に<style=\"cIsHealth>8秒間の回復無効</style>を与える。"
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "セレステイン",
+   "description": "近くの味方を<style=\"cIsUtility>透明</style>にし、命中時に80%の<style=\"cIsUtility>スロウ</style>を与える。"
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "完成済",
+   "description": "命中時に<style=\"cIsUtility>弱体化</style>させる。時折、敵に向けて爆弾弾を4発発射する。<style=\"cIsUtility>移動速度</style>が30%、<style=\"cIsHealth>最大体力</style>が25%増加する。体力はすべて<style=\"cIsUtility>シールド</style>に置き換わる。"
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "クジャク石の毒",
+   "description": "体力の自然回復を含む、すべての回復を無効にする。"
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "セレステインの隠蔽",
+   "description": "セレステインの味方のおかげで<style=\"cIsUtility>姿が見えなくなっている</style>。"
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "盗賊の頭蓋骨",
+   "description": "Desperadoはスタックごとに<style=\"cIsDamage>ダメージが10%</style>増加する。"
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "強力なアーマー強化",
+   "description": "<style=\"cIsUtility>アーマー+200</style>を得る。"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "小さなアーマー強化",
+   "description": "<style=\"cIsUtility>アーマー+100</style>を得る。"
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "再生",
+   "description": "<style=\"cIsHealing>最大体力</style>の5%に相当する<style=\"cIsHealing>体力の自然回復</style>を得る。"
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "弱体",
+   "description": "<style=\"cIsUtility>アーマー</style>が30%、<style=\"cIsUtility>移動速度とダメージ</style>が40%減少する。"
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "拘束",
+   "description": "<style=\"cIsUtility>移動</style>を無効にする。"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "結実",
+   "description": "死亡時に<style=\"cIsHealing>回復</style>の果実を2～8個生み出す。"
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "露出",
+   "description": "次の攻撃から<style=\"cIsDamage>350%のダメージ</style>を受ける。"
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "救急キットの回復",
+   "description": "2秒の遅延の後、<style=\"cIsHealing>体力</style>を得る。"
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "戦旗",
+   "description": "<style=\"cIsUtility>攻撃速度</style>と<style=\"cIsUtility>移動速度</style>が30%増加する。"
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "エレメンタルバンド準備完了",
+   "description": "エレメンタルバンドを発動できる。"
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "エレメンタルバンドのクールダウン",
+   "description": "エレメンタルバンドはクールダウン中。"
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "ムチの強化",
+   "description": "赤のムチ1つにつき<style=\"cIsUtility>移動速度+30%</style>を得る。"
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "クリティカル時の攻撃速度",
+   "description": "スタックごとに<style=\"cIsUtility>攻撃速度+12%</style>を得る。"
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "隠蔽",
+   "description": "<style=\"cIsUtility>姿を消す</style>。敵は透明な味方を狙えない。"
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "隠蔽の速度",
+   "description": "透明な間、<style=\"cIsUtility>移動速度+40%</style>を得る。"
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "活性化",
+   "description": "<style=\"cIsUtility>攻撃速度+70%</style>を得る。"
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "死の印",
+   "description": "<style=\"cIsHealth>すべての原因</style>から受ける<style=\"cIsDamage>ダメージ</style>が7秒間（スタックごとに+7秒）50%増加する。"
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "クールダウンなし",
+   "description": "スキルのクールダウンが0.5秒に短縮される。"
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "共鳴の円盤の撃破チャージ",
+   "description": "撃破ごとに7秒間持続するスタックを1つ得る。4スタックで共鳴の円盤が発射され、すべてのスタックがリセットされる。"
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "テスラフィールド",
+   "description": "0.5秒ごとに近くの敵を感電させ、<style=\"cIsDamage>200%のダメージ</style>を与える。"
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "粉砕",
+   "description": "<style=\"cIsUtility>アーマー</style>が60減少する。"
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "粉砕の蓄積",
+   "description": "5スタックに達すると、すべてのスタックをリセットして粉砕のデバフを付与する。"
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "気まぐれな脊椎",
+   "description": "<style=\"cIsDamage>ダメージ+50%</style>を得る。"
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "ルナの根",
+   "description": "<style=\"cIsUtility>移動</style>を無効にする。"
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "荒廃",
+   "description": "荒廃のスタックを消費し、<style=\"cIsDamage>ダメージ</style>300%に加えて、荒廃のスタックごとに<style=\"cIsDamage>ダメージ</style>120%を与える。"
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "象のアーマー強化",
+   "description": "ほとんどの攻撃を無効化する<style=\"cShrine>アーマー+500</style>を得る。"
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "フルクリティカル",
+   "description": "<style=\"cIsDamage>クリティカル率100%</style>を得る。"
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "ライフスティール",
+   "description": "与えた<style=\"cIsDamage>ダメージ</style>の20%を<style=\"cIsHealing>回復</style>する。"
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "チームの鬨の声",
+   "description": "<style=\"cIsUtility>移動速度+50%</style>と<style=\"cIsUtility>攻撃速度+100%</style>を得る。"
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "鬨の声",
+   "description": "<style=\"cIsUtility>移動速度+50%</style>と<style=\"cIsUtility>攻撃速度+100%</style>を得る。"
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "尖晶石の強壮剤",
+   "description": "以下の強化を得る：\n<style=\"cIsHealing>最大体力+150%</style>\n<style=\"cIsHealing>体力の自然回復+400%</style>\n<style=\"cIsUtility>攻撃速度+170%</style>\n<style=\"cIsUtility>移動速度+130%</style>\n<style=\"cIsUtility>アーマー+20</style>\n<style=\"cIsDamage>基礎ダメージ+200%</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "無敵",
+   "description": "あらゆる攻撃に対して無敵になる。"
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "隠れた無敵",
+   "description": "あらゆる攻撃に対して無敵になる。"
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "永続の呪い",
+   "description": "最大体力が減少する。"
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "出血",
+   "description": "時間経過で<style=\"cIsDamage>240%のダメージ</style>を与える。再付与で持続時間が更新される。"
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "大出血",
+   "description": "15秒かけて<style=\"cIsDamage>基礎ダメージの2000%</style>。再付与で持続時間が更新される。"
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "毒",
+   "description": "毎秒、対象の<style=\"cIsDamage>最大体力</style>の1%を与える。"
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "疫病",
+   "description": "1ティックごとに<style=\"cIsDamage>基礎ダメージ値の20%</style>を与える。"
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "発火",
+   "description": "時間経過で<style=\"cIsDamage>ダメージ</style>の一定割合を与え、<style=\"cIsHealth>体力の自然回復を無効にする。</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "強力な火傷",
+   "description": "通常の発火の4倍以上の効果を持つ火傷。体力の自然回復が無効になる。"
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "30%スロウ",
+   "description": "<style=\"cIsUtility>移動速度</style>が30%減少する。"
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "50%スロウ",
+   "description": "<style=\"cIsUtility>移動速度</style>が50%減少する。"
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "60%スロウ",
+   "description": "<style=\"cIsUtility>移動速度</style>が60%減少する。"
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "80%スロウ",
+   "description": "<style=\"cIsUtility>移動速度</style>が80%減少する。"
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "ビートルの汁",
+   "description": "<style=\"cIsDamage>移動速度</style>、<style=\"cIsHealing>キャラクターのダメージ</style>、<style=\"cIsDamage>攻撃速度</style>が5%減少する。"
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "障害",
+   "description": "<style=\"cIsUtility>アーマー</style>が20減少する。<style=\"cIsUtility>移動速度</style>が50%減少する。"
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "無効化",
+   "description": "<style=\"cIsUtility>移動</style>を無効にする。"
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "無効化の蓄積",
+   "description": "3スタックに達すると、すべてのスタックをリセットして無効化のデバフを付与する。"
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "オーバーヒート",
+   "description": "グランドペアレントの太陽攻撃による火傷ダメージの持続時間が延長される。"
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "タール",
+   "description": "<style=\"cIsUtility>移動速度</style>が50%減少する。"
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "空虚の霧",
+   "description": "毎秒数回、少量の<style=\"cIsDamage>ダメージ</style>を与え、<style=\"cIsHealth>ティックごとに増加する</style>。"
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "空虚の霧",
+   "description": "毎秒数回、中程度の<style=\"cIsDamage>ダメージ</style>を与え、<style=\"cIsHealth>ティックごとに増加する</style>。"
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "空虚の堕落",
+   "description": "アーマー+100、スキルが<style=\"cIsVoid>堕落</style>する。"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "オパールのアーマー",
+   "description": "<style=\"cShrine>アーマー+100</style>を得る。被弾すると解除される。"
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "ワンショットの撃破",
+   "description": "<style=\"cIsUtility>移動速度+25%</style>を得る。"
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "手裏剣",
+   "description": "次のプライマリ攻撃で高ダメージの手裏剣を放つ。"
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "サソリのアーマー低下",
+   "description": "ステージの残り、または倒されるまで、スタックごとに<style=\"cIsUtility>アーマー</style>が2減少する。"
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "デバフ無効",
+   "description": "次のデバフを<style=\"cIsUtility>防ぎ</style>、10%のバリアを追加する。"
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "デバフ無効のクールダウン",
+   "description": "ベンのレインコートはクールダウン中。"
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "崩壊",
+   "description": "最初のスタックが付与されてから3秒後、スタックごとに<style=\"cIsDamage>ダメージ</style>400%を与え、すべてのスタックを除去する。"
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "涙のキノコの回復",
+   "description": "ダッシュ中に<style=\"cIsHealing>回復</style>する。"
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "安息の空間 準備完了",
+   "description": "次のダメージ源を無効化し、その後クールダウンに入る。"
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "安息の空間のクールダウン",
+   "description": "ダメージ無効化はクールダウン中。"
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "特異点のバンド準備完了",
+   "description": "特異点のバンドを発動できる。"
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "特異点のバンドのクールダウン",
+   "description": "特異点のバンドはクールダウン中。"
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "修理中",
+   "description": "近くの修理中でない味方を<style=\"cIsHealing>回復</style>する。死亡時に<style=\"cIsHealing>回復コア</style>を生成し、爆発して近くのすべての味方を回復する。"
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "空虚に触れた",
+   "description": "命中時に<style=\"cIsDamage>崩壊</style>させ、15秒ごとに<style=\"cIsUtility>1回の攻撃を防ぐ</style>。"
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "空虚の幼生の霧",
+   "description": "毎秒数回、少量の<style=\"cIsDamage>ダメージ</style>を与え、<style=\"cIsHealth>ティックごとに増加する</style>。空虚の幼生のもとへ戻るまで続く。"
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "静穏",
+   "description": "シーカーのスキルをさまざまな形で強化する。"
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "救済",
+   "description": "ステータスが7%増加する。シーカーは瞑想であなたを復活させられる。"
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "消費された救済",
+   "description": "シーカーに復活させられたため、次のステージまで再び復活させてもらえない。"
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "はい、シェフ！",
+   "description": "シェフの次の攻撃が強化される。"
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "油まみれ",
+   "description": "火傷ダメージを+300%受ける。"
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "氷",
+   "description": "重なるほど移動が遅くなる。6スタックに達するか、油まみれの場合は凍結する。"
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "調理",
+   "description": "調理バフを2つ持つ敵は食べ物を落とす。食べ物は、異なる調理バフ1つにつき体力2＋最大体力の4%を回復する。"
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "調理",
+   "description": "調理バフを2つ持つ敵は食べ物を落とす。食べ物は、異なる調理バフ1つにつき体力2＋最大体力の4%を回復する。"
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "調理",
+   "description": "調理バフを2つ持つ敵は食べ物を落とす。食べ物は、異なる調理バフ1つにつき体力2＋最大体力の4%を回復する。"
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "調理",
+   "description": "調理バフを2つ持つ敵は食べ物を落とす。食べ物は、異なる調理バフ1つにつき体力2＋最大体力の4%を回復する。"
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "調理",
+   "description": "調理バフを2つ持つ敵は食べ物を落とす。食べ物は、異なる調理バフ1つにつき体力2＋最大体力の4%を回復する。"
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "エネルギーコア",
+   "description": "ルナの改ざんによるステータス変化の効果が3倍になる。"
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "ルナの荒廃",
+   "description": "バフごとに受けるダメージが10%増加する。回復量が20%減少する。"
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "スキル無効",
+   "description": "スキルと装備が無効になっている。"
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "エクストラライフ",
+   "description": "このステージで死亡すると復活する。"
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "魂の代償",
+   "description": "体力が10%減少する。"
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "強化ランタン",
+   "description": "近くに味方がいるため、攻撃速度ボーナスを得る。"
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "歪んだ反響",
+   "description": "歪んだ反響はダメージを分割する準備ができている。"
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "ダメージの反響",
+   "description": "反響したダメージは分割される。"
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "とらえどころのない枝角",
+   "description": "12秒間、速度が一時的に12%増加する。再付与でスタックの持続時間が更新される。"
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "慢性的な拡大",
+   "description": "ダメージが増加する。"
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "ブリーチングフィン準備完了",
+   "description": "ブリーチングフィンは使用可能。"
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "ブリーチングフィンのクールダウン",
+   "description": "ブリーチングフィンは15秒間クールダウン中。"
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "祈りのビーズの経験値",
+   "description": "蓄えられた経験値。祈りのビーズを1つ外すと、0.2レベル分（祈りのビーズ1つにつき+0.05）のステータスを与える。"
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "輝く充電",
+   "description": "次のプライマリ攻撃のために蓄えられた雷。3スタック以上でのみ使用できる。"
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "次元オーラ",
+   "description": "不安定な送信機が次元オーラを発動した。それに触れて死んだ敵は持続時間を1秒延長する。"
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "成長のネクター",
+   "description": "すべてのステータスが4%増加する。"
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "戦債のミサイル",
+   "description": "次のボスまたはスカベンジャーとの遭遇に備えて蓄えられた、最大体力の2.5%のダメージを与えるミサイル。"
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "無料購入",
+   "description": "次の購入が無料になる。"
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "金の",
+   "description": "10～15秒ごとに金のトゲを放つ。ダメージを与えると、確率で追加のゴールドを生み出す。"
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "ねじれた",
+   "description": "近くの味方にアーマー300を与える。近くの味方が10回傷つけられると、ねじれたトゲを放つ。この能力のクールダウンは10秒。"
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "ねじれたアーマー",
+   "description": "アーマー300を得る。"
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "刺激剤",
+   "description": "<style=cIsDamage>攻撃速度</style>と<style=cIsDamage>移動速度</style>が<style=cIsDamage>25%</style>増加する。"
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "ナノ バグ",
+   "description": "ナノ バグ"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "コレクティブ",
+   "description": "外部からの攻撃から身を守る半径30mのドームを生成する。中にいる味方全員のクールダウンが25%短縮される。"
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "コレクティブの一部",
+   "description": "クールダウンが25%短縮される。"
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "アイテム無効",
+   "description": "所持アイテムがすべて一時的に無効になる。"
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "油塗れ",
+   "description": "発火するか、炎系の攻撃を受けると爆発する。"
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "幽閉マトリックス",
+   "description": "基礎アーマーが50%増加する。"
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "セントリー キー",
+   "description": "移動速度が15%増加する。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "コモンのトラッシュ トゥ トレジャー",
+   "description": "移動速度が6%増加する。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "アンコモンのトラッシュ トゥ トレジャー",
+   "description": "基礎体力の自然回復が毎秒3増加する。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "レジェンダリーのトラッシュ トゥ トレジャー",
+   "description": "攻撃速度が30%増加する。"
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "ボスのトラッシュ トゥ トレジャー",
+   "description": "スキルのクールダウンが15%短縮される。"
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "ファラデーチャージ",
+   "description": "移動速度が1.6%、ジャンプの高さが2%増加する。"
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "コレクターズ コンパルション",
+   "description": "すべてのステータスが3%増加する。"
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "ネットワーク化された苦痛",
+   "description": "あなたの苦痛はネットワーク化されている。"
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "ネットワーク化された苦痛の容量",
+   "description": "あなたの苦痛のネットワークは最大容量に達している。"
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "ネットワーク化された苦痛 満杯",
+   "description": "あなたの苦痛のネットワークは最大容量に達している。"
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "導体の活性化",
+   "description": "攻撃速度と移動速度が30%増加する。すべての電気攻撃がクリティカルダメージを与える。"
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "冷却",
+   "description": "オーバーヒートと火傷の効果をすべて即座に除去する。"
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "究極の食事",
+   "description": "究極の食事1つにつき運+2。"
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "ハイカーのブーツ",
+   "description": "クリティカル率とダメージ+1%。"
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "パリィ",
+   "description": "受けるダメージを1回防ぎ、祝福に変える。"
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "デウス エクス マキナの祝福",
+   "description": "次の攻撃で、確率に基づくすべての命中時・撃破時効果が発動する。"
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "10%スロウ",
+   "description": "移動速度が10%減少する。"
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "緊急ノヴァの自然回復",
+   "description": "<style=\"cIsHealing>最大体力</style>の2.5%に相当する<style=\"cIsHealing>体力の自然回復</style>を得る。"
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "ネトロニウムの重り",
+   "description": "ネトロニウムの重りがすべてのステータスを低下させている。"
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "投獄",
+   "description": "動けない。"
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "沼のスロウ",
+   "description": "この地面の上にいる間、移動速度が-50%減少する。"
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "スティジアン",
+   "description": "半径60m以内で倒された味方が、移動速度+45とスキルクールダウン70%短縮を持つ無敵の亡霊として復活する。亡霊は15秒間持続する。亡霊は最大3体まで。"
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "ささやく破片のカウンター",
+   "description": "5に達すると、ささやく破片から周回する霊を得る。"
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "夢のるつぼ準備完了",
+   "description": "夢のるつぼはアイテムがクールダウンに入るのを防げる。"
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "夢のるつぼのクールダウン",
+   "description": "夢のるつぼは再充電中。"
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "地上の船のジャンプ",
+   "description": "追加のジャンプ。使用後、着地するまでアーマーが常時5増加する。"
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "魂の烙印の蓄積",
+   "description": "10スタックに達すると魂の烙印を押される。"
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "魂の烙印",
+   "description": "同じチームのメンバーがあなたにダメージを与えられ、あなたを狙うようになる。"
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "地獄の印のクールダウン",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "貪欲のトーテムのクールダウン",
+   "description": "貪欲のトーテムはクールダウン中。"
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "貪欲のトーテム準備完了",
+   "description": "貪欲のトーテムを使用できる。"
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "ミダス",
+   "description": "動けない。"
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "儀式の兜のクールダウン",
+   "description": "儀式の兜はダッシュで再充電する必要がある。"
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "儀式の兜準備完了",
+   "description": "儀式の兜を使用できる。"
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "儀式の兜の速度",
+   "description": "移動速度が+5%増加する。"
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "復讐の霊",
+   "description": "攻撃速度が+40%増加し、スキルのクールダウンが20%短縮される。"
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "忍耐のヘックス",
+   "description": "ダメージを受ける。ダメージ量は10秒ごとに増加する。"
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "跳躍のヘックス",
+   "description": "ジャンプの高さが0.5%減少する。"
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "クラリティ",
+   "description": "スキルと装備のクールダウンが75%短縮される。"
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "犠牲",
+   "description": "ダメージを受ける。"
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "ラリー ポイント",
+   "description": "撃破時に最大体力の10%に相当するバリアを得る。"
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "挑発",
+   "description": "アーマーが10減少する。AI制御のキャラクターがより攻撃的に動くようになる。"
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "ン・クハナの恩寵",
+   "description": "攻撃速度が1%増加する。"
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "ン・クハナの加護",
+   "description": "攻撃速度が1%増加する。"
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "憑依",
+   "description": "毎秒50%のダメージを受け、死亡時に追尾する亡霊を放つ。"
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "リンクスの毒",
+   "description": "毎秒45%のダメージを受ける。"
+  }
+ }
+}

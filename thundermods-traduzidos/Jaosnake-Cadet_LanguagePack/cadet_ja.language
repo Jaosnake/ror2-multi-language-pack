@@ -25,7 +25,7 @@
     "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>俊敏</style>。大量の散弾を連射し、<style=cIsDamage>32x150%のダメージ</style>を与える。",
     "KENKO_CADET_SPECIAL_ECHO_NAME": "エコードローン",
     "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "周囲の敵を追尾する<style=cIsDamage>二機のドローン</style>を生成し、<style=cIsDamage>2x370%のダメージ</style>を与える。",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_NAME": "Cadet: マスタリー",
-    "ACHIEVEMENT_KENKO_CADET_masteryAchievement_DESCRIPTION": "Cadetで、Monsoonでゲームをクリアするか消滅する。"
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: マスタリー",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Cadetで、Monsoonでゲームをクリアするか消滅する。"
   }
 }

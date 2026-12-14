@@ -19,7 +19,7 @@
     "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "Hedeflenen veya yakındaki <style=cIsUtility>havadaki</style> bir düşmana ışınlan ve hızla saldırarak <style=cIsDamage>2x%250 + %800 hasar</style> ver. 6 saniyeliğine bonus <style=cIsDamage>zırh delme</style> kazan.",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "İlk Nefes",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Hedeflenen veya yakındaki <style=cIsUtility>havadaki</style> bir düşmana ışınlan ve hızla saldırarak <style=cIsDamage>2x%250 + %800 hasar</style> ver. 6 saniyeliğine bonus <style=cIsDamage>zırh delme</style> kazan.\n<color=#d299ff>SCEPTER: <style=cIsUtility>İkincil becerinin bekleme süresini sıfırla</style>. <color=#FFBF66>İlk Nefes</color> tarafından vurulan düşmanlar <color=#FFBF66>Süpüren Kılıç</color> tarafından tekrar hedeflenebilir.</color>",
-    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Mastery",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Ustalık",
     "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Wanderer olarak oyunu bitir veya Monsoon zorluğunda kendini yok et."
   }
 }

@@ -18,7 +18,7 @@
     "BOMBER_SPEC": "Bom Chớp",
     "BOMBER_SPEC_USE": "Bom Chớp",
     "BOMBER_SPEC_DESCRIPTION": "Nhắm vào một khu vực để phóng một quả Bom Chớp khổng lồ phát nổ sau khi va chạm 2 giây, gây <style=cIsDamage>800% sát thương</style> và <style=cIsDamage>làm choáng</style> kẻ địch xung quanh trong <style=cIsDamage>3 giây</style>.",
-    "BOMBER_AA_EQUIP_NAME": "Siêu Bom Dính",
+    "BOMBER_AA_EQUIP_NAME": "NOV_AA",
     "BOMBER_AA_EQUIP_PICKUP": "Nhắm vào một vị trí để phóng một quả bom hẹn giờ.",
     "BOMBER_AA_EQUIP_DESCRIPTION": "Nhắm vào một vị trí để phóng một quả bom hẹn giờ. Nó có sát thương cơ bản là 600% và bán kính 15. Tăng sát thương thêm 100% và bán kính thêm 1 cho mỗi giây quả bom hoạt động. Kích hoạt lại để kích nổ. Chỉ có thể kích hoạt sau 90s.",
     "BOMBER_AA_EQUIP_LORE": "aa",

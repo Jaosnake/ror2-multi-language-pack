@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Elle sur ma botte jusqu'à ce que j'explose.",
         "ITEM_SLOWRADIUS_NAME": "Bulle de faille",
         "ITEM_SLOWRADIUS_PICKUP": "Réduit le recul subi et ralentit les ennemis proches.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Les ennemis dans un rayon de <style=cIsUtility>5m</style> <style=cStack>(+5m par cumul)</style> voient leur <style=cIsUtility>vitesse d'attaque</style> réduite de <style=cIsUtility>50 %</style> et leur <style=cIsUtility>vitesse de déplacement</style> réduite de <style=cIsUtility>33 %</style>. Réduit le <style=cIsUtility>recul</style> subi de <style=cIsUtility>50 %</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Les ennemis dans un rayon de <style=cIsUtility>5m</style> <style=cStack>(+5m par cumul)</style> voient leur <style=cIsUtility>vitesse d'attaque</style> réduite de <style=cIsUtility>50 %</style> et leur <style=cIsUtility>vitesse de déplacement</style> réduite de <style=cIsUtility>33 %</style>. Réduit le <style=cIsUtility>recul</style> subi de <style=cIsUtility>50 %</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Moissonneuse de verre (Brisée)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Moisson récoltée. Cela valait-il l'expérience ?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Un objet épuisé sans aucun pouvoir restant."
     }
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed texts that did not match the original mod (descriptions, titles and missing lines).
+- Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.
+
 ## 1.0.0
 
 - First release: the twelve survivors and Kizuna from NarutoCollection 1.9.1, in 9 game languages besides English, plus 9 extra languages with P.E.L.E (Ukrainian, Esperanto, Latin, Greek, Vietnamese, Portuguese (Portugal), Polish, Czech and Indonesian).

@@ -1171,7 +1171,7 @@
     "SS2_ACHIEVEMENT_NEMMANDO_MASTERY_DESC": "Sebagai Nemesis Commando, tamatkan game atau musnahkan pada Monsoon atau lebih sulit.",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_NAME": "Nemesis Commando: Penguasaan Agung",
     "SS2_ACHIEVEMENT_NEMMANDO_GRANDMASTERY_DESC": "Sebagai Nemesis Commando, tamatkan game atau musnahkan pada Typhoon atau lebih sulit.",
-    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Nemesis Nemesis",
+    "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_NAME": "Nemesis Commando: Musuh dari Musuh",
     "SS2_ACHIEVEMENT_NEMMANDO_SINGLETAP_DESC": "Sebagai Nemesis Commando, kalahkan Jejak Commando.",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_NAME": "Nemesis Commando: Zandatsu",
     "SS2_ACHIEVEMENT_NEMMANDO_BOSSATTACK_DESC": "Sebagai Nemesis Commando, bunuh musuh dengan 10 tumpukan Koyakan atau lebih.",
@@ -1210,6 +1210,12 @@
     "SS2_KEYWORD_PETRIFY": "<style=cKeywordName>Membatu</style><style=cSub>Menginterupsi musuh dan membuat mereka pingsan. Serangan yang memberikan <style=cIsDamage>lebih dari 400% damage</style> akan menghancurkan musuh, memberikan <style=cIsDamage>50%</style> damage TOTAL di area.</style>",
     "SS2_MAGE_UTILITY_ALT_NAME": "Tombak Seismik",
     "SS2_MAGE_UTILITY_ALT_DESCRIPTION": "<style=cIsDamage>Membatu.</style> Panggil tombak <style=cIsDamage>penembus</style> dari tanah yang memberikan <style=cIsDamage>300% damage</style> ke musuh, lalu meledak, memberikan <style=cIsDamage>900% damage</style>.",
-    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}"
+    "SS2_WIKI_ITEM_FORMAT": "\n[“{0}“] = {{\n\tRarity = “{1}“,\n\tQuote = “{2}“,\n\tDesc = “{3}“,\n\tCategory = {{ “{4}“ }},\n\tUnlock = “{5}“,\n\tCorrupt = “{6}“, \n\tUncorrupt = “{7}“,\n\t ID = ,\n\tStats = {{\n\t\t {{\n\t\t\tStat = ““,\n\t\t\tValue = ““,\n\t\t\tStack = ““,\n\t\t\tAdd = ““\n\t\t}}\n\t}},\n\tLocalizationInternalName = “{8}“\n\t}}",
+    "MSU_INIT_ERROR_DIALOG_BOX_HEADER": "Pengecualian saat Inisialisasi Modul",
+    "MSU_INIT_ERROR_DIALOG_BOX_DESC": "Total \"{0}\" mod memunculkan pengecualian selama prosedur inisialisasi modul MSU. Permainan mungkin berada dalam kondisi tidak stabil; kami menyarankan untuk menghubungi pengembang mod agar diperbaiki.\n{1}",
+    "MSU_INIT_ERROR_DIALOG_BOX_CANCEL": "Lanjutkan bermain",
+    "MSU_INIT_ERROR_DIALOG_BOX_QUIT": "Keluar dari permainan",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTION": "Pengecualian",
+    "MSU_INIT_ERROR_DIALOG_BOX_EXCEPTIONS": "Pengecualian"
   }
 }

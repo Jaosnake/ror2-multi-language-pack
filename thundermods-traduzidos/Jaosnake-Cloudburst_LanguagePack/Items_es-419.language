@@ -53,6 +53,9 @@
         "ITEM_SECONDARYBOOST_LORE": "Ella sobre mi bota hasta que yo explote.",
         "ITEM_SLOWRADIUS_NAME": "Burbuja de la grieta",
         "ITEM_SLOWRADIUS_PICKUP": "Reduce el retroceso recibido y ralentiza a los enemigos cercanos.",
-        "ITEM_SLOWRADIUS_DESCRIPTION": "Los enemigos en un radio de <style=cIsUtility>5m</style> <style=cStack>(+5m por acumulación)</style> ven reducida su <style=cIsUtility>velocidad de ataque</style> un <style=cIsUtility>50%</style> y su <style=cIsUtility>velocidad de movimiento</style> un <style=cIsUtility>33%</style>. Reduce el <style=cIsUtility>retroceso</style> recibido un <style=cIsUtility>50%</style>."
+        "ITEM_SLOWRADIUS_DESCRIPTION": "Los enemigos en un radio de <style=cIsUtility>5m</style> <style=cStack>(+5m por acumulación)</style> ven reducida su <style=cIsUtility>velocidad de ataque</style> un <style=cIsUtility>50%</style> y su <style=cIsUtility>velocidad de movimiento</style> un <style=cIsUtility>33%</style>. Reduce el <style=cIsUtility>retroceso</style> recibido un <style=cIsUtility>50%</style>.",
+        "ITEM_GLASSHARVESTERCONSUMED_NAME": "Cosechadora de vidrio (Rota)",
+        "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Cosecha recolectada. ¿Valió la pena la experiencia?",
+        "ITEM_GLASSHARVESTERCONSUMED_DESC": "Un objeto agotado sin poder restante."
     }
 }

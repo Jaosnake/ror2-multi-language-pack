@@ -21,6 +21,6 @@
         "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "<style=cIsUtility>MAID</style> 유닛을 날려 적들을 관통하며 <style=cIsDamage>300% 피해</style>를 준 뒤 잠시 멈췄다가 돌아오게 합니다. 다시 활성화하면 <style=cIsUtility>MAID</style>를 향해 자신을 끌어당기며 폭발을 일으켜 <style=cIsDamage>500% 피해</style>를 주고 <style=cIsUtility>무중력</style>을 적용합니다.",
         "CLOUDBURST_WYATT_CLASSIC_SKIN": "클래식",
         "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: 마스터",
-        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Custodian으로 몬순 난이도에서 게임을 클리어하거나 소멸하십시오."
+        "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Custodian으로 Monsoon 난이도에서 게임을 클리어하거나 소멸하십시오."
     }
 }

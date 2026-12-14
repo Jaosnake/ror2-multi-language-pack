@@ -1,0 +1,694 @@
+{
+ "language": "RU",
+ "panel": {
+  "Stats": "Показатели",
+  "Damage": "Урон",
+  "Attack Speed": "Скор. атаки",
+  "Crit Chance": "Шанс крита",
+  "Crit Stats": "Крит",
+  "Bleed Chance": "Шанс кровотеч.",
+  "Regen": "Регенер.",
+  "Armor": "Броня",
+  "Speed": "Скорость",
+  "Jumps": "Прыжки",
+  "Kills": "Убито",
+  "Total Kills": "Всего убито",
+  "DPS": "DPS",
+  "Combo": "Комбо",
+  "Combo Timer": "Таймер комбо",
+  "Max Combo": "Макс. комбо",
+  "Mountain Shrines": "Святилища Горы",
+  "Portals": "Порталы",
+  "Portal": "Портал",
+  "Luck": "Удача",
+  "Max Hp": "Макс. ЗДР",
+  "Ehp": "Эфф. ЗДР",
+  "Ping": "Пинг",
+  "Gold": "Золотой",
+  "Shop": "Магазин",
+  "Celestial": "Божественный",
+  "Void": "Пустота",
+  "Curse": "Проклятие"
+ },
+ "portals": {
+  "Bazaar": "Базар",
+  "Gold": "Золотой",
+  "Node": "Узел",
+  "Encrypted": "Зашифрованный",
+  "Storm": "Шторм",
+  "Void": "Пустота",
+  "Celestial": "Божественный",
+  "Artifact": "Артефакт",
+  "None": "Нет"
+ },
+ "buffs": {
+  "RoR2Content.Buffs.AffixRed": {
+   "name": "Пламенный",
+   "description": "Оставляет огненный след, ранящий врагов, и при попадании накладывает <style=\"cIsDamage>ожог</style> на 50% от общего урона."
+  },
+  "RoR2Content.Buffs.AffixBlue": {
+   "name": "Перегруженный",
+   "description": "Атаки оставляют перегруженные сферы, которые после короткой задержки взрываются, нанося 50% ОБЩЕГО урона в радиусе 3м. 50% <style=\"cIsHealing>здоровья</style> заменяется <style=\"cIsUtility>щитом</style>."
+  },
+  "RoR2Content.Buffs.AffixWhite": {
+   "name": "Ледяной",
+   "description": "Оставляет ледяной взрыв при смерти и при попадании накладывает <style=\"cIsUtility>замедление</style> на 80%."
+  },
+  "RoR2Content.Buffs.AffixPoison": {
+   "name": "Малахитовый",
+   "description": "Время от времени выпускает шипы и при попадании <style=\"cIsHealth>блокирует лечение на 8с</style>."
+  },
+  "RoR2Content.Buffs.AffixHaunted": {
+   "name": "Целестиновый",
+   "description": "Делает союзников поблизости <style=\"cIsUtility>невидимыми</style> и при попадании накладывает <style=\"cIsUtility>замедление</style> на 80%."
+  },
+  "RoR2Content.Buffs.AffixLunar": {
+   "name": "Идеальный",
+   "description": "При попадании <style=\"cIsUtility>калечит</style>. Время от времени выпускает по врагам 4 взрывных снаряда. Получает +30% к <style=\"cIsUtility>скорости передвижения</style> и +25% к <style=\"cIsHealth>максимальному здоровью</style>. Всё здоровье заменяется <style=\"cIsUtility>щитами</style>."
+  },
+  "RoR2Content.Buffs.HealingDisabled": {
+   "name": "Малахитовое отравление",
+   "description": "Отключает любое лечение, включая регенерацию здоровья."
+  },
+  "RoR2Content.Buffs.AffixHauntedRecipient": {
+   "name": "Целестиновая маскировка",
+   "description": "Вы <style=\"cIsUtility>невидимы</style> благодаря целестиновому союзнику."
+  },
+  "RoR2Content.Buffs.BanditSkull": {
+   "name": "Череп бандита",
+   "description": "Desperado получает <style=\"cIsDamage>10% урона</style> за каждый заряд."
+  },
+  "RoR2Content.Buffs.ArmorBoost": {
+   "name": "Сильное усиление брони",
+   "description": "Получите <style=\"cIsUtility>+200 к броне.</style>"
+  },
+  "RoR2Content.Buffs.SmallArmorBoost": {
+   "name": "Слабое усиление брони",
+   "description": "Получите <style=\"cIsUtility>+100 к броне</style>."
+  },
+  "RoR2Content.Buffs.CrocoRegen": {
+   "name": "Регенерация",
+   "description": "Получите <style=\"cIsHealing>регенерацию здоровья</style>, равную 5% вашего <style=\"cIsHealing>максимального здоровья</style>."
+  },
+  "RoR2Content.Buffs.Weak": {
+   "name": "Слабость",
+   "description": "Снижает <style=\"cIsUtility>броню</style> на 30% и снижает <style=\"cIsUtility>скорость передвижения и урон</style> на 40%."
+  },
+  "RoR2Content.Buffs.Entangle": {
+   "name": "Опутывание",
+   "description": "Отключает <style=\"cIsUtility>передвижение.</style>"
+  },
+  "RoR2Content.Buffs.Fruiting": {
+   "name": "Плодоношение",
+   "description": "При смерти создаёт 2-8 <style=\"cIsHealing>лечебных</style> плодов."
+  },
+  "RoR2Content.Buffs.MercExpose": {
+   "name": "Уязвимость",
+   "description": "Получит <style=\"cIsDamage>350% урона</style> от следующей атаки."
+  },
+  "RoR2Content.Buffs.MedkitHeal": {
+   "name": "Лечение аптечки",
+   "description": "Восстанавливает <style=\"cIsHealing>здоровье</style> после задержки в 2 секунды."
+  },
+  "RoR2Content.Buffs.Warbanner": {
+   "name": "Боевой стяг",
+   "description": "Получите <style=\"cIsUtility>+30% к скорости атаки</style> и <style=\"cIsUtility>передвижения</style>."
+  },
+  "RoR2Content.Buffs.ElementalRingsReady": {
+   "name": "Стихийные обручи готовы",
+   "description": "Стихийные обручи можно активировать."
+  },
+  "RoR2Content.Buffs.ElementalRingsCooldown": {
+   "name": "Перезарядка стихийных обручей",
+   "description": "Стихийные обручи перезаряжаются."
+  },
+  "RoR2Content.Buffs.WhipBoost": {
+   "name": "Усиление хлыста",
+   "description": "Получите <style=\"cIsUtility>+30% к скорости передвижения</style> за каждый Красный хлыст."
+  },
+  "RoR2Content.Buffs.AttackSpeedOnCrit": {
+   "name": "Скорость атаки от крита",
+   "description": "Получите <style=\"cIsUtility>+12% к скорости атаки</style> за каждый заряд."
+  },
+  "RoR2Content.Buffs.Cloak": {
+   "name": "Маскировка",
+   "description": "<style=\"cIsUtility>Исчезает</style>. Враги не могут целиться в невидимых союзников."
+  },
+  "RoR2Content.Buffs.CloakSpeed": {
+   "name": "Скорость маскировки",
+   "description": "Получите <style=\"cIsUtility>+40% к скорости передвижения</style>, пока вы невидимы."
+  },
+  "RoR2Content.Buffs.Energized": {
+   "name": "Заряженность",
+   "description": "Получите <style=\"cIsUtility>+70% к скорости атаки</style>."
+  },
+  "RoR2Content.Buffs.DeathMark": {
+   "name": "Метка смерти",
+   "description": "Увеличивает <style=\"cIsDamage>получаемый урон</style> от <style=\"cIsHealth>всех источников</style> на 50% на 7 (+7 за каждый заряд) секунд."
+  },
+  "RoR2Content.Buffs.NoCooldowns": {
+   "name": "Без перезарядки",
+   "description": "Перезарядка умений снижена до 0,5с."
+  },
+  "RoR2Content.Buffs.LaserTurbineKillCharge": {
+   "name": "Заряд убийств Резонансного диска",
+   "description": "Получайте заряд за каждое убийство, длящийся 7 секунд. При 4 зарядах Резонансный диск стреляет, и все заряды сбрасываются."
+  },
+  "RoR2Content.Buffs.TeslaField": {
+   "name": "Поле Теслы",
+   "description": "Бьёт током врагов поблизости, нанося <style=\"cIsDamage>200% урона</style> каждые 0,5с."
+  },
+  "RoR2Content.Buffs.Pulverized": {
+   "name": "Раздробление",
+   "description": "Снижает <style=\"cIsUtility>броню</style> на 60."
+  },
+  "RoR2Content.Buffs.PulverizeBuildup": {
+   "name": "Накопление раздробления",
+   "description": "При достижении 5 зарядов сбрасывает все заряды и накладывает дебафф «Раздробление»."
+  },
+  "RoR2Content.Buffs.PowerBuff": {
+   "name": "Ртутный стебель",
+   "description": "Получите <style=\"cIsDamage>+50% к урону</style>."
+  },
+  "RoR2Content.Buffs.LunarSecondaryRoot": {
+   "name": "Лунный корень",
+   "description": "Отключает <style=\"cIsUtility>передвижение</style>."
+  },
+  "RoR2Content.Buffs.LunarDetonationCharge": {
+   "name": "Опустошение",
+   "description": "Расходует заряды Опустошения, нанося 300% <style=\"cIsDamage>урона</style> плюс 120% <style=\"cIsDamage>урона</style> за каждый заряд Опустошения."
+  },
+  "RoR2Content.Buffs.ElephantArmorBoost": {
+   "name": "Усиление брони слона",
+   "description": "Получите <style=\"cShrine>+500 к броне</style>, сводящей на нет большинство атак."
+  },
+  "RoR2Content.Buffs.FullCrit": {
+   "name": "Полный крит",
+   "description": "Получите <style=\"cIsDamage>100% шанс критического удара</style>."
+  },
+  "RoR2Content.Buffs.LifeSteal": {
+   "name": "Похищение жизни",
+   "description": "<style=\"cIsHealing>Лечит</style> на 20% от нанесённого <style=\"cIsDamage>урона</style>."
+  },
+  "RoR2Content.Buffs.TeamWarCry": {
+   "name": "Боевой клич команды",
+   "description": "Получите <style=\"cIsUtility>+50% к скорости передвижения</style> и <style=\"cIsUtility>+100% к скорости атаки</style>."
+  },
+  "RoR2Content.Buffs.WarCryBuff": {
+   "name": "Боевой клич",
+   "description": "Получите <style=\"cIsUtility>+50% к скорости передвижения</style> и <style=\"cIsUtility>+100% к скорости атаки</style>."
+  },
+  "RoR2Content.Buffs.TonicBuff": {
+   "name": "Шпинельный тоник",
+   "description": "Вы получаете следующие усиления:\n<style=\"cIsHealing>+150% к максимальному здоровью</style>\n<style=\"cIsHealing>+400% к регенерации здоровья</style>\n<style=\"cIsUtility>+170% к скорости атаки</style>\n<style=\"cIsUtility>+130% к скорости передвижения</style>\n<style=\"cIsUtility>+20 к броне</style>\n<style=\"cIsDamage>+200% к базовому урону</style>"
+  },
+  "RoR2Content.Buffs.Immune": {
+   "name": "Неуязвимость",
+   "description": "Становитесь неуязвимым ко всем атакам."
+  },
+  "RoR2Content.Buffs.HiddenInvincibility": {
+   "name": "Скрытая неуязвимость",
+   "description": "Становитесь неуязвимым ко всем атакам."
+  },
+  "RoR2Content.Buffs.PermanentCurse": {
+   "name": "Постоянное проклятие",
+   "description": "Максимальное здоровье снижено."
+  },
+  "RoR2Content.Buffs.Bleeding": {
+   "name": "Кровотечение",
+   "description": "Наносит <style=\"cIsDamage>240% урона</style> с течением времени. Обновляет длительность при повторном наложении."
+  },
+  "RoR2Content.Buffs.SuperBleed": {
+   "name": "Геморрагия",
+   "description": "<style=\"cIsDamage>2000% базового урона</style> за 15с. Обновляет длительность при повторном наложении."
+  },
+  "RoR2Content.Buffs.Poisoned": {
+   "name": "Отравление",
+   "description": "Наносит 1% от <style=\"cIsDamage>максимального здоровья</style> жертвы в секунду."
+  },
+  "RoR2Content.Buffs.Blight": {
+   "name": "Порча",
+   "description": "Наносит <style=\"cIsDamage>20% от показателя базового урона</style> за такт."
+  },
+  "RoR2Content.Buffs.OnFire": {
+   "name": "Поджог",
+   "description": "Наносит процент <style=\"cIsDamage>урона</style> с течением времени и <style=\"cIsHealth>отключает регенерацию здоровья.</style>"
+  },
+  "DLC1Content.Buffs.StrongerBurn": {
+   "name": "Сильный ожог",
+   "description": "Ожог с эффективностью как минимум в 4 раза выше обычного Поджога. Регенерация здоровья отключена."
+  },
+  "JunkContent.Buffs.Slow30": {
+   "name": "Замедление 30%",
+   "description": "Снижает <style=\"cIsUtility>скорость передвижения</style> на 30%."
+  },
+  "RoR2Content.Buffs.Slow50": {
+   "name": "Замедление 50%",
+   "description": "Снижает <style=\"cIsUtility>скорость передвижения</style> на 50%."
+  },
+  "RoR2Content.Buffs.Slow60": {
+   "name": "Замедление 60%",
+   "description": "Снижает <style=\"cIsUtility>скорость передвижения</style> на 60%."
+  },
+  "RoR2Content.Buffs.Slow80": {
+   "name": "Замедление 80%",
+   "description": "Снижает <style=\"cIsUtility>скорость передвижения</style> на 80%."
+  },
+  "RoR2Content.Buffs.BeetleJuice": {
+   "name": "Жучиный сок",
+   "description": "Снижает на 5% <style=\"cIsDamage>скорость передвижения</style>, <style=\"cIsHealing>урон персонажа</style> и <style=\"cIsDamage>скорость атаки</style>."
+  },
+  "RoR2Content.Buffs.Cripple": {
+   "name": "Увечье",
+   "description": "Снижает <style=\"cIsUtility>броню</style> на 20. Снижает <style=\"cIsUtility>скорость передвижения</style> на 50%."
+  },
+  "RoR2Content.Buffs.Nullified": {
+   "name": "Аннулирование",
+   "description": "Отключает <style=\"cIsUtility>передвижение</style>."
+  },
+  "RoR2Content.Buffs.NullifyStack": {
+   "name": "Накопление аннулирования",
+   "description": "При достижении 3 зарядов сбрасывает все заряды и накладывает дебафф «Аннулирование»."
+  },
+  "RoR2Content.Buffs.Overheat": {
+   "name": "Перегрев",
+   "description": "Увеличивает длительность урона от ожога от солнечной атаки Старшего родителя."
+  },
+  "RoR2Content.Buffs.ClayGoo": {
+   "name": "Смола",
+   "description": "Снижает <style=\"cIsUtility>скорость передвижения</style> на 50%."
+  },
+  "RoR2Content.Buffs.VoidFogMild": {
+   "name": "Туман Пустоты",
+   "description": "Наносит небольшое количество <style=\"cIsDamage>урона</style> несколько раз в секунду, <style=\"cIsHealth>возрастающее с каждым тактом</style>."
+  },
+  "RoR2Content.Buffs.VoidFogStrong": {
+   "name": "Туман Пустоты",
+   "description": "Наносит среднее количество <style=\"cIsDamage>урона</style> несколько раз в секунду, <style=\"cIsHealth>возрастающее с каждым тактом</style>."
+  },
+  "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+   "name": "Порча Пустоты",
+   "description": "+100 к броне, а ваши умения <style=\"cIsVoid>Осквернены.</style>"
+  },
+  "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+   "name": "Опаловая броня",
+   "description": "Получите <style=\"cShrine>+100 к броне</style>. Снимается при получении удара."
+  },
+  "DLC1Content.Buffs.KillMoveSpeed": {
+   "name": "Убийство гарпуном",
+   "description": "Получите <style=\"cIsUtility>+25% к скорости передвижения</style>."
+  },
+  "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+   "name": "Сюрикэн",
+   "description": "Ваша следующая основная атака запускает Сюрикэн с высоким уроном."
+  },
+  "DLC1Content.Buffs.PermanentDebuff": {
+   "name": "Снижение брони от скорпиона",
+   "description": "Снижает <style=\"cIsUtility>броню</style> на 2 за каждый заряд до конца уровня или до смерти."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffReady": {
+   "name": "Иммунитет к дебаффам",
+   "description": "<style=\"cIsUtility>Предотвратит</style> следующий дебафф и добавит 10% барьера."
+  },
+  "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+   "name": "Перезарядка иммунитета к дебаффам",
+   "description": "Дождевик Бена перезаряжается."
+  },
+  "DLC1Content.Buffs.Fracture": {
+   "name": "Обрушение",
+   "description": "Через 3 секунды после наложения первого заряда наносит 400% <style=\"cIsDamage>урона</style> за каждый заряд и снимает все заряды."
+  },
+  "DLC1Content.Buffs.MushroomVoidActive": {
+   "name": "Регенерация Слёзогриба",
+   "description": "<style=\"cIsHealing>Лечит</style> во время спринта."
+  },
+  "DLC1Content.Buffs.BearVoidReady": {
+   "name": "Безопасное место готово",
+   "description": "Поглощает следующий источник урона, затем уходит на перезарядку."
+  },
+  "DLC1Content.Buffs.BearVoidCooldown": {
+   "name": "Перезарядка Безопасного места",
+   "description": "Поглощение урона перезаряжается."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidReady": {
+   "name": "Обруч сингулярности готов",
+   "description": "Обруч сингулярности можно активировать."
+  },
+  "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+   "name": "Перезарядка Обруча сингулярности",
+   "description": "Обруч сингулярности перезаряжается."
+  },
+  "DLC1Content.Buffs.EliteEarth": {
+   "name": "Восстанавливающий",
+   "description": "<style=\"cIsHealing>Лечит</style> союзников поблизости, не являющихся восстанавливающими. При смерти создаёт <style=\"cIsHealing>лечебное ядро</style>, которое взрывается и лечит всех союзников поблизости."
+  },
+  "DLC1Content.Buffs.EliteVoid": {
+   "name": "Опустошённый",
+   "description": "<style=\"cIsDamage>Обрушение</style> при попадании и <style=\"cIsUtility>блокировка одного удара</style> каждые 15 секунд."
+  },
+  "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+   "name": "Туман Пустотника",
+   "description": "Наносит небольшое количество <style=\"cIsDamage>урона</style> несколько раз в секунду, <style=\"cIsHealth>возрастающее с каждым тактом</style>. Пока вы не вернётесь к Пустотнику."
+  },
+  "DLC2Content.Buffs.ChakraBuff": {
+   "name": "Безмятежность",
+   "description": "Различными способами улучшает умения Искательницы."
+  },
+  "DLC2Content.Buffs.RevitalizeBuff": {
+   "name": "Спасение",
+   "description": "Увеличивает ваши показатели на 7%. Искательница может возродить вас с помощью Медитации."
+  },
+  "DLC2Content.Buffs.SeekerRevivedOnce": {
+   "name": "Спасение потрачено",
+   "description": "Искательница возродила вас, и она не сможет сделать это снова до следующего уровня."
+  },
+  "DLC2Content.Buffs.Boosted": {
+   "name": "Да, ПОВАР!",
+   "description": "Следующая атака ПОВАРА будет улучшена."
+  },
+  "DLC2Content.Buffs.Oiled": {
+   "name": "Промасленность",
+   "description": "Вы получаете +300% урона от ожога."
+  },
+  "DLC2Content.Buffs.Frost": {
+   "name": "Мороз",
+   "description": "Замедляет вас с нарастающей силой. Замораживает при достижении 6 зарядов или если вы промаслены."
+  },
+  "DLC2Content.Buffs.CookingChopped": {
+   "name": "Готовка",
+   "description": "Враги с 2 эффектами Готовки роняют Еду. Еда лечит 2 ЗДР + 4% максимального ЗДР за каждый разный эффект Готовки."
+  },
+  "DLC2Content.Buffs.CookingRoasted": {
+   "name": "Готовка",
+   "description": "Враги с 2 эффектами Готовки роняют Еду. Еда лечит 2 ЗДР + 4% максимального ЗДР за каждый разный эффект Готовки."
+  },
+  "DLC2Content.Buffs.CookingChilled": {
+   "name": "Готовка",
+   "description": "Враги с 2 эффектами Готовки роняют Еду. Еда лечит 2 ЗДР + 4% максимального ЗДР за каждый разный эффект Готовки."
+  },
+  "DLC2Content.Buffs.CookingRolled": {
+   "name": "Готовка",
+   "description": "Враги с 2 эффектами Готовки роняют Еду. Еда лечит 2 ЗДР + 4% максимального ЗДР за каждый разный эффект Готовки."
+  },
+  "DLC2Content.Buffs.CookingOiled": {
+   "name": "Готовка",
+   "description": "Враги с 2 эффектами Готовки роняют Еду. Еда лечит 2 ЗДР + 4% максимального ЗДР за каждый разный эффект Готовки."
+  },
+  "DLC2Content.Buffs.EnergizedCore": {
+   "name": "Заряженное ядро",
+   "description": "Изменения показателей от Лунного усиления будут втрое эффективнее."
+  },
+  "DLC2Content.Buffs.lunarruin": {
+   "name": "Лунная порча",
+   "description": "Увеличивает получаемый урон на 10% за каждый эффект. Снижает лечение на 20%."
+  },
+  "DLC2Content.Buffs.DisableAllSkills": {
+   "name": "Умения отключены",
+   "description": "Ваши умения и снаряжение отключены."
+  },
+  "DLC2Content.Buffs.ExtraLifeBuff": {
+   "name": "Дополнительная жизнь",
+   "description": "Вы возродитесь, если умрёте на этом уровне."
+  },
+  "DLC2Content.Buffs.SoulCost": {
+   "name": "Цена души",
+   "description": "Снижает здоровье на 10%."
+  },
+  "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+   "name": "Усиливающий фонарь",
+   "description": "Вы получаете бонус к скорости атаки, потому что рядом есть союзник."
+  },
+  "DLC2Content.Buffs.DelayedDamageBuff": {
+   "name": "Искажённое эхо",
+   "description": "Искажённое эхо готово разделить урон."
+  },
+  "DLC2Content.Buffs.DelayedDamageDebuff": {
+   "name": "Эхо урона",
+   "description": "Единицы урона с Эхом разделяются."
+  },
+  "DLC2Content.Buffs.ElusiveAntlersBuff": {
+   "name": "Неуловимые рога",
+   "description": "Временно увеличивает скорость на 12% на 12с. Обновляет длительность заряда при повторном наложении."
+  },
+  "DLC2Content.Buffs.IncreaseDamageBuff": {
+   "name": "Хроническое расширение",
+   "description": "Увеличивает ваш урон."
+  },
+  "DLC2Content.Buffs.KnockBackAvailable": {
+   "name": "Мощный плавник готов",
+   "description": "Мощный плавник готов."
+  },
+  "DLC2Content.Buffs.KnockBackUnavailable": {
+   "name": "Перезарядка Мощного плавника",
+   "description": "Мощный плавник перезаряжается 15с."
+  },
+  "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+   "name": "Опыт Чёток",
+   "description": "Накопленный опыт, который при удалении одной Чётки даст показатели 0,2 (+0,05 за каждые Чётки) уровня."
+  },
+  "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+   "name": "Световой заряд",
+   "description": "Накопленная молния для вашей следующей основной атаки. Можно использовать только при 3 и более зарядах."
+  },
+  "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+   "name": "Пространственная аура",
+   "description": "Нестабильный передатчик активировал пространственную ауру. Враги, которые коснутся её и умрут, увеличат длительность на 1с."
+  },
+  "DLC2Content.Buffs.BoostAllStatsBuff": {
+   "name": "Нектар роста",
+   "description": "Увеличивает все показатели на 4%."
+  },
+  "DLC2Content.Buffs.ExtraBossMissile": {
+   "name": "Ракета Военных облигаций",
+   "description": "Накопленные ракеты, наносящие урон в размере 2,5% максимального здоровья, для следующей встречи с боссом или Собирателем."
+  },
+  "DLC2Content.Buffs.FreeUnlocks": {
+   "name": "Бесплатная покупка",
+   "description": "Ваша следующая покупка бесплатна."
+  },
+  "DLC2Content.Buffs.EliteAurelionite": {
+   "name": "Позолоченный",
+   "description": "Каждые 10-15с выпускает Позолоченный шип. Нанесение урона может создать дополнительное Золото."
+  },
+  "DLC2Content.Buffs.EliteBead": {
+   "name": "Искажённый",
+   "description": "Даёт союзникам поблизости 300 брони. Выпускает Искажённый шип после того, как союзникам поблизости нанесли урон 10 раз. Перезарядка этой способности — 10с."
+  },
+  "DLC2Content.Buffs.BeadArmor": {
+   "name": "Искажённая броня",
+   "description": "Получите 300 брони."
+  },
+  "DLC3Content.Buffs.StimShot": {
+   "name": "Стимулятор",
+   "description": "Увеличивает <style=cIsDamage>скорость атаки</style> и <style=cIsDamage>скорость передвижения</style> на <style=cIsDamage>25%</style>."
+  },
+  "DLC3Content.Buffs.NanoBug": {
+   "name": "Наножучок",
+   "description": "Наножучок"
+  },
+  "DLC3Content.Buffs.EliteCollective": {
+   "name": "Единенный",
+   "description": "Создаёт купол радиусом 30м, защищающий вас от атак извне. Все союзники внутри получают 25% к скорости перезарядки."
+  },
+  "DLC3Content.Buffs.CollectiveShareBuff": {
+   "name": "Часть коллектива",
+   "description": "Получите 25% к скорости перезарядки."
+  },
+  "DLC3Content.Buffs.InventoryDisable": {
+   "name": "Предметы отключены",
+   "description": "Все ваши предметы временно отключены."
+  },
+  "DLC3Content.Buffs.Accelerant": {
+   "name": "Смазанность",
+   "description": "Поджог или попадание огненных атак заставляет вас взорваться."
+  },
+  "DLC3Content.Buffs.PowerCubeBuff": {
+   "name": "Матрица сдерживания",
+   "description": "Увеличивает базовую броню на 50%."
+  },
+  "DLC3Content.Buffs.PowerPyramidBuff": {
+   "name": "Ключ стража",
+   "description": "Увеличивает скорость передвижения на 15%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureWhite": {
+   "name": "Обычный ценный хлам",
+   "description": "Увеличивает скорость передвижения на 6%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureGreen": {
+   "name": "Необычный ценный хлам",
+   "description": "Увеличивает базовую регенерацию здоровья на 3 ЗДР/с."
+  },
+  "DLC3Content.Buffs.TrashToTreasureRed": {
+   "name": "Легендарный ценный хлам",
+   "description": "Увеличивает скорость атаки на 30%."
+  },
+  "DLC3Content.Buffs.TrashToTreasureYellow": {
+   "name": "Ценный хлам босса",
+   "description": "Снижает перезарядку умений на 15%."
+  },
+  "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+   "name": "Заряд Фарадея",
+   "description": "Увеличивает скорость передвижения на 1,6% и высоту прыжка на 2%."
+  },
+  "DLC3Content.Buffs.SpeedOnPickup": {
+   "name": "Одержимость потребителя",
+   "description": "Увеличивает все показатели на 3%."
+  },
+  "DLC3Content.Buffs.SharedSuffering": {
+   "name": "Сетевое страдание",
+   "description": "Ваше страдание объединено в сеть."
+  },
+  "DLC3Content.Buffs.SharedSufferingStock": {
+   "name": "Ёмкость сетевого страдания",
+   "description": "Ваша сеть страдания заполнена до предела."
+  },
+  "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+   "name": "Сетевое страдание заполнено",
+   "description": "Ваша сеть страдания заполнена до предела."
+  },
+  "DLC3Content.Buffs.ShockDamageEnergized": {
+   "name": "Заряженный проводник",
+   "description": "Увеличивает скорость атаки и передвижения на 30%. Все электрические атаки наносят критический урон."
+  },
+  "DLC3Content.Buffs.Brittle": {
+   "name": "Охлаждение",
+   "description": "Мгновенно снимает все эффекты перегрева и ожога."
+  },
+  "DLC3Content.Buffs.UltimateMealBoost": {
+   "name": "Совершенное блюдо",
+   "description": "+2 к Удаче за каждое Совершенное блюдо."
+  },
+  "DLC3Content.Buffs.CritChanceAndDamage": {
+   "name": "Походные ботинки",
+   "description": "+1% к шансу крита и урону."
+  },
+  "DLC3Content.Buffs.Parrying": {
+   "name": "Парирование",
+   "description": "Один раз блокирует входящий урон и превращает его в благословение."
+  },
+  "DLC3Content.Buffs.SureProc": {
+   "name": "Благословение Бога из машины",
+   "description": "Ваша следующая атака активирует все эффекты, зависящие от шанса при попадании и при убийстве."
+  },
+  "DLC3Content.Buffs.Slow10Stacking": {
+   "name": "Замедление 10%",
+   "description": "Снижает скорость передвижения на 10%."
+  },
+  "DLC3Content.Buffs.HealNovaRegen": {
+   "name": "Регенерация аварийной новы",
+   "description": "Получите <style=\"cIsHealing>регенерацию здоровья</style>, равную 2,5% вашего <style=\"cIsHealing>максимального здоровья</style>."
+  },
+  "DLC3Content.Buffs.TransferDebuffOnHit": {
+   "name": "Груз нейтрония",
+   "description": "Груз нейтрония снижает все ваши показатели."
+  },
+  "DLC3Content.Buffs.Jailed": {
+   "name": "Заключение",
+   "description": "Обездвижен."
+  },
+  "DLC4Content.Buffs.BogSlow": {
+   "name": "Замедление болота",
+   "description": "Снижает скорость передвижения на -50%, пока вы стоите на этой поверхности."
+  },
+  "DLC4Content.Buffs.EliteDeath": {
+   "name": "Стигийский",
+   "description": "Союзники, убитые в радиусе 60м, возрождаются неуязвимыми призраками с +45 к скорости передвижения и снижением перезарядки умений на 70%. Призраки существуют 15 секунд. Максимум 3 призрака."
+  },
+  "DLC4Content.Buffs.WispOnKillCounter": {
+   "name": "Счётчик Шепчущего фрагмента",
+   "description": "При достижении 5 вы получаете вращающийся дух от Шепчущего фрагмента."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+   "name": "Сонное горнило готово",
+   "description": "Сонное горнило может не дать предмету уйти на перезарядку."
+  },
+  "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+   "name": "Перезарядка Сонного горнила",
+   "description": "Сонное горнило перезаряжается."
+  },
+  "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+   "name": "Прыжок Земного сосуда",
+   "description": "Дополнительный прыжок. Пассивно увеличивает броню на 5 до приземления после его использования."
+  },
+  "DLC4Content.Buffs.MalignantAttraction": {
+   "name": "Накопление Клейма души",
+   "description": "При достижении 10 зарядов вы получаете Клеймо души."
+  },
+  "DLC4Content.Buffs.MalignantAttractionActive": {
+   "name": "Клеймо души",
+   "description": "Члены той же команды могут наносить вам урон и будут целиться в вас."
+  },
+  "DLC4Content.Buffs.PheromoneExhaustion": {
+   "name": "Перезарядка Адской метки",
+   "description": ""
+  },
+  "DLC4Content.Buffs.MidasTouchCooldown": {
+   "name": "Перезарядка Тотема алчности",
+   "description": "Тотем алчности перезаряжается."
+  },
+  "DLC4Content.Buffs.MidasTouchReady": {
+   "name": "Тотем алчности готов",
+   "description": "Тотем алчности можно использовать."
+  },
+  "DLC4Content.Buffs.MidasTouchFrozen": {
+   "name": "Мидас",
+   "description": "Обездвижен."
+  },
+  "DLC4Content.Buffs.SprintDamageCooldown": {
+   "name": "Перезарядка Ритуального шлема",
+   "description": "Ритуальный шлем нужно перезаряжать спринтом."
+  },
+  "DLC4Content.Buffs.SprintDamageReady": {
+   "name": "Ритуальный шлем готов",
+   "description": "Ритуальный шлем можно использовать."
+  },
+  "DLC4Content.Buffs.SprintDamageSpeed": {
+   "name": "Скорость Ритуального шлема",
+   "description": "Увеличивает скорость передвижения на +5%."
+  },
+  "DLC4Content.Buffs.VengefulRage": {
+   "name": "Мстительный дух",
+   "description": "Увеличивает скорость атаки на +40% и снижает перезарядку умений на 20%."
+  },
+  "DLC4Content.Buffs.OutOfTPRadius": {
+   "name": "Проклятие терпения",
+   "description": "Получает урон. Размер урона увеличивается каждые 10 секунд."
+  },
+  "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+   "name": "Проклятие прыжка",
+   "description": "Снижает высоту прыжка на 0,5%."
+  },
+  "DLC4Content.Buffs.Clarity": {
+   "name": "Ясность",
+   "description": "Снижает перезарядку умений и снаряжения на 75%."
+  },
+  "DLC4Content.Buffs.DisableDefenses": {
+   "name": "Жертва",
+   "description": "Получает урон."
+  },
+  "DLC4Content.Buffs.CrowdControlBuff": {
+   "name": "Точка сбора",
+   "description": "При убийстве вы получаете барьер, равный 10% вашего максимального здоровья."
+  },
+  "DLC4Content.Buffs.TearGasBerserk": {
+   "name": "Провокация",
+   "description": "Снижает броню на 10. Персонажи под управлением ИИ действуют агрессивнее."
+  },
+  "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+   "name": "Милость Н'куханы",
+   "description": "Увеличивает скорость атаки на 1%."
+  },
+  "DLC4Content.Buffs.AcoAttackSpeed": {
+   "name": "Благосклонность Н'куханы",
+   "description": "Увеличивает скорость атаки на 1%."
+  },
+  "DLC4Content.Buffs.Haunted": {
+   "name": "Одержимость",
+   "description": "Получает 50% урона в секунду и при смерти выпускает преследующего призрака."
+  },
+  "DLC4Content.Buffs.LynxPoison": {
+   "name": "Яд рыси",
+   "description": "Получает 45% урона в секунду."
+  }
+ }
+}
