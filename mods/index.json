@@ -1,5 +1,5 @@
 {
-  "serial": 1797272543,
+  "serial": 1797283181,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -568,10 +568,10 @@
     {
       "mod": "rob-HUNK",
       "package": "Jaosnake-HUNK_LanguagePack",
-      "version": "1.0.4",
-      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.4.zip",
-      "sha256": "ff24aa06ac58a61520c3ce8f389f97d2ede9839d47d6ce9d55bf7da85c486487",
-      "size": 280310,
+      "version": "1.0.5",
+      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.5.zip",
+      "sha256": "f4a3c7ed8cdf4328836f76478181688c407842b8f2c21fa7ffde7dc844b80b9e",
+      "size": 279482,
       "code": false,
       "for": [
         "rob-HUNK"

@@ -129,7 +129,7 @@ Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a 
 | [Heretic](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Heretic_LanguagePack/) | `1.0.5` | [Moffein-Heretic 1.2.11](https://thunderstore.io/c/riskofrain2/p/Moffein/Heretic/v/1.2.11/) |
 | [HexingChaos](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HexingChaos_LanguagePack/) | `1.0.2` | [duckduckgreyduck-HexingChaos 1.1.5](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/v/1.1.5/) |
 | [Hivekeeper](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Hivekeeper_LanguagePack/) | `1.0.1` | [TheFriendlyMinersInc-Hivekeeper 1.0.4](https://thunderstore.io/c/riskofrain2/p/TheFriendlyMinersInc/Hivekeeper/v/1.0.4/) |
-| [HUNK](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HUNK_LanguagePack/) | `1.0.4` | [rob-HUNK 1.6.1](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/v/1.6.1/) |
+| [HUNK](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HUNK_LanguagePack/) | `1.0.5` | [rob-HUNK 1.7.0](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/v/1.7.0/) |
 | [Interrogator](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Interrogator_LanguagePack/) | `1.0.4` | [tsuyoikenko-Interrogator 0.8.2](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/v/0.8.2/) |
 | [Lee_Hyperreal](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lee_Hyperreal_LanguagePack/) | `1.0.5` | [PopcornFactory-Lee_Hyperreal 2.2.0](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Lee_Hyperreal/v/2.2.0/) |
 | [Lemurian](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lemurian_LanguagePack/) | `1.0.0` | [Tymmey-Lemurian 8.1.4](https://thunderstore.io/c/riskofrain2/p/Tymmey/Lemurian/v/8.1.4/) |

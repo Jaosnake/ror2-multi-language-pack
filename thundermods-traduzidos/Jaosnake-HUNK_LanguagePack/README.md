@@ -1,6 +1,6 @@
 # HUNK — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [HUNK](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/), by rob: weapons, skills, weapon cases, achievements and lore. Install it and play in your language.
 
@@ -16,7 +16,7 @@ These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE
 
 ## Requirements
 
-- [HUNK](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/) `1.6.1`
+- [HUNK](https://thunderstore.io/c/riskofrain2/p/rob/HUNK/) `1.7.0`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Found a mistake?

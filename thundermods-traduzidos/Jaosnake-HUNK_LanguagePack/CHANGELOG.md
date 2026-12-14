@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Works with HUNK 1.7.0: Combat Knife damage (200% to 90%) and the Perfect Parry tooltip (800% to 200%) updated in 14 languages.
+- Parry skill description rewritten in 14 languages: the cooldown is now refunded only on a Perfect Parry.
+
 ## 1.0.4
 
 - Works with HUNK 1.6.1: the artifact now called Artifact of Assault is translated in 14 languages (it still had the old joke name).
