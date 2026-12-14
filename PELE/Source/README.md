@@ -22,10 +22,3 @@ dotnet build LanguageSupport/LanguageSupport.csproj -c Release "-p:GameManaged=$
 
 The core must be built first. Both projects build deterministically without debug information, so the DLLs carry no build-machine paths. The projects write to their own `bin/Release/netstandard2.1/` directories. Keep game DLLs and the official R2API.Language DLL in the profile as references/dependencies. The archive records the exact distributed files and install paths. See the [technical manual (PT-BR)](../../docs/PELE.md) for runtime diagnosis.
 
-## Validate a translation file
-
-```text
-python validate_translation_pack.py reference.json translation.json
-```
-
-Use a verified reference in the supported JSON format. The validator checks duplicate keys, placeholder names and counts, and supported markup in the translated keys. Review the meaning in context and verify the result in-game.
