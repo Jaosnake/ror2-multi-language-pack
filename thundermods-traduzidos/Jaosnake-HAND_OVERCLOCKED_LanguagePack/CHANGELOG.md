@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Added in-game screenshots to the README.
+- Translated the achievement names that were left in English in the older languages.
+
 ## 1.0.5
 
 - Now requires HAN-D OVERCLOCKED 1.5.9, the version these translations were reviewed against.

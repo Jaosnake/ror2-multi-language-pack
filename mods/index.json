@@ -1,5 +1,5 @@
 {
-  "serial": 1797357520,
+  "serial": 1797360057,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -148,10 +148,10 @@
     {
       "mod": "EnforcerGang-HAND_OVERCLOCKED",
       "package": "Jaosnake-HAND_OVERCLOCKED_LanguagePack",
-      "version": "1.0.5",
-      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.5.zip",
-      "sha256": "8d1aa595c2f33c110f799da4a92231fcb1280f8f93eeb194d4d8a571b63f10c2",
-      "size": 143136,
+      "version": "1.0.6",
+      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.6.zip",
+      "sha256": "3460cdf889e998851c03cedc735dafdd63c6f95432c467bbb11dfba2e6f98b9b",
+      "size": 168425,
       "code": false,
       "for": [
         "EnforcerGang-HAND_OVERCLOCKED"
@@ -220,10 +220,10 @@
     {
       "mod": "Frosthex-SorceressMod",
       "package": "Jaosnake-Sorceress_LanguagePack",
-      "version": "1.0.5",
-      "file": "Frosthex-SorceressMod/Jaosnake-Sorceress_LanguagePack-1.0.5.zip",
-      "sha256": "dfe41580d4c212a9c70594a7d45bbb0aff3cbcf911dee041dec50e854e5dd4d0",
-      "size": 168053,
+      "version": "1.0.6",
+      "file": "Frosthex-SorceressMod/Jaosnake-Sorceress_LanguagePack-1.0.6.zip",
+      "sha256": "733dbf646648b255daa15719bdfb814740c81353a0ae00b695491ee02fc9ac9f",
+      "size": 186979,
       "code": false,
       "for": [
         "Frosthex-SorceressMod"

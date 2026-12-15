@@ -1,7 +1,15 @@
 # Changelog
 
+## 1.0.6
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Added in-game screenshots to the README.
+- Translated the achievement names that were left in English in the older languages.
+
 ## 1.0.5
 
+- Updated package documentation and README formatting to official Jaosnake template.
 - Added comprehensive coverage for Esperanto and Latin via P.E.L.E.
 - Validated Turkish and Italian in-game localizations.
 
