@@ -21,7 +21,7 @@
         "BLKNeko_X_EXTRA_SECOND_MAX_ARMOR_NAME": "Макс Броня",
         "BLKNeko_X_EXTRA_SECOND_MAX_ARMOR_DESCRIPTION": "Третья броня X. Макс Бастер выпускает дополнительные снаряды в широкой области, а эта броня заменяет особый навык X на <color=#f79902>ГИПЕР ЧИП</color>.",
         "BLKNeko_X_EXTRA_SECOND_FOURTH_ARMOR_NAME": "Броня Силы",
-        "BLKNeko_X_EXTRA_SECOND_FOURTH_ARMOR_DESCRIPTION": "Четвёртая броня X. Эта мощная броня оснащена Ультимативным Бастером, оставляющим на врагах шоковую сферу с периодическим уроном. Также заменяет ДЭШ X на <color=#f79902>НОВА РЫВОК</color>.",
+        "BLKNeko_X_EXTRA_SECOND_FOURTH_ARMOR_DESCRIPTION": "Четвёртая броня X. Эта мощная броня оснащена Ультимативным Бастером, оставляющим на врагах шоковую сферу с периодическим уроном. Также заменяет ДЭШ X на <color=#f79902>РЫВОК НОВА</color>.",
         "BLKNeko_X_EXTRA_THIRD_FALCON_ARMOR_NAME": "Броня Сокола",
         "BLKNeko_X_EXTRA_THIRD_FALCON_ARMOR_DESCRIPTION": "Эта броня делает упор на мобильность, заменяя ДЭШ X на улучшенную форму, позволяющую ему летать и парить в воздухе.",
         "BLKNeko_X_EXTRA_THIRD_GAEA_ARMOR_NAME": "Броня Геи",
@@ -31,7 +31,7 @@
         "BLKNeko_X_EXTRA_FOURTH_SHADOW_ARMOR_NAME": "Броня Тени",
         "BLKNeko_X_EXTRA_FOURTH_SHADOW_ARMOR_DESCRIPTION": "Эта броня одновременно быстрая и мощная. Пока она надета, вторичный навык X заменяется на Сейбер Тени, а Бастер Тени выпускает три куная веером, вызывая у врагов кровотечение.",
         "BLKNeko_X_EXTRA_FOURTH_ULTIMATE_ARMOR_NAME": "Ультимативная Броня",
-        "BLKNeko_X_EXTRA_FOURTH_ULTIMATE_ARMOR_DESCRIPTION": "Один из самых мощных видов брони. Ультимативный Бастер наносит повышенный урон, а ДЭШ X заменяется на <color=#f79902>НОВА УДАР</color>.",
+        "BLKNeko_X_EXTRA_FOURTH_ULTIMATE_ARMOR_DESCRIPTION": "Один из самых мощных видов брони. Ультимативный Бастер наносит повышенный урон, а ДЭШ X заменяется на <color=#f79902>УДАР НОВА</color>.",
         "BLKNeko_X_EXTRA_FOURTH_ULTIMATE_ARMOR_CM_NAME": "Ультимативная Броня КМ",
         "BLKNeko_X_EXTRA_FOURTH_ULTIMATE_ARMOR_CM_DESCRIPTION": "Ультимативная Броня из Комманд Мишн. Медленная и тяжело бронированная, она наносит огромный урон: все навыки X заменяются на самонаводящиеся <color=#f79902>МИКРОРАКЕТЫ</color>, взрывную <color=#f79902>ТЯЖЁЛУЮ РАКЕТУ</color>, <color=#f79902>ГИГА ВЗРЫВ</color> и сокрушительный <color=#f79902>РАКЕТНЫЙ ЗАЛП</color>.",
         "BLKNeko_X_EXTRA_FOURTH_RATHALOS_ARMOR_NAME": "Броня Раталоса",
@@ -76,9 +76,9 @@
         "BLKNeko_X_UTILITY_X_DASH_DESCRIPTION": "<color=#CCD3E0>Система аварийного ускорения (ДЭШ)</color> временно повышает скорость X, идеально подходя для смены позиции или уклонения от опасности.",
         "BLKNeko_X_UTILITY_FALCON_DASH_NAME": "Рывок Сокола",
         "BLKNeko_X_UTILITY_FALCON_DASH_DESCRIPTION": "Улучшенная форма <color=#CCD3E0>Системы аварийного ускорения (ДЭШ)</color>, позволяющая X использовать её до 5 раз и обновлять при приземлении на любую поверхность.",
-        "BLKNeko_X_UTILITY_NOVA_DASH_NAME": "Нова Рывок",
+        "BLKNeko_X_UTILITY_NOVA_DASH_NAME": "Рывок Нова",
         "BLKNeko_X_UTILITY_NOVA_DASH_DESCRIPTION": "<style=cIsDamage>X сначала окружает своё тело огромной энергией, а затем совершает неуязвимый летящий таран</style>.",
-        "BLKNeko_X_UTILITY_NOVA_STRIKE_NAME": "Нова Удар",
+        "BLKNeko_X_UTILITY_NOVA_STRIKE_NAME": "Удар Нова",
         "BLKNeko_X_UTILITY_NOVA_STRIKE_DESCRIPTION": "<style=cIsDamage>X сначала окружает своё тело огромной энергией, а затем совершает неуязвимый летящий таран</style>.",
         "BLKNeko_X_SPECIAL_HEAD_SCANNER_NAME": "Сканер Шлема",
         "BLKNeko_X_SPECIAL_HEAD_SCANNER_DESCRIPTION": "X использует сканер на своём шлеме, чтобы раскрывать расположение важных предметов на карте.",
@@ -125,10 +125,10 @@
         "ACHIEVEMENT_BLKNEKO_X_HEAVYLIFTINGACHIEVEMENT_NAME": "Megaman X: Тяжёлая работа",
         "ACHIEVEMENT_BLKNEKO_X_HEAVYLIFTINGACHIEVEMENT_DESCRIPTION": "Разблокируйте Loader.",
         "ACHIEVEMENT_BLKNEKO_X_ULTIMATEMASTERYACHIEVEMENT_NAME": "Megaman X: Ультимативное мастерство",
-        "ACHIEVEMENT_BLKNEKO_X_ULTIMATEMASTERYACHIEVEMENT_DESCRIPTION": "Играя за Megaman X, пройдите игру или сотрите себя на сложности Monsoon.",
+        "ACHIEVEMENT_BLKNEKO_X_ULTIMATEMASTERYACHIEVEMENT_DESCRIPTION": "Играя за Megaman X, пройдите игру или уничтожьтесь на сложности Monsoon.",
         "ACHIEVEMENT_BLKNEKO_X_WYVERNSLAYERACHIEVEMENT_NAME": "Megaman X: Убийца вивернов",
         "ACHIEVEMENT_BLKNEKO_X_WYVERNSLAYERACHIEVEMENT_DESCRIPTION": "Играя за Megaman X, победите Магмового червя.",
         "ACHIEVEMENT_BLKNEKO_X_FINALMISSIONACHIEVEMENT_NAME": "Megaman X: Финальная миссия",
-        "ACHIEVEMENT_BLKNEKO_X_FINALMISSIONACHIEVEMENT_DESCRIPTION": "Играя за Megaman X, пройдите игру или сотрите себя на сложности Monsoon в облике Комманд Мишн с экипированным X Огнём."
+        "ACHIEVEMENT_BLKNEKO_X_FINALMISSIONACHIEVEMENT_DESCRIPTION": "Играя за Megaman X, пройдите игру или уничтожьтесь на сложности Monsoon в облике Комманд Мишн с экипированным X Огнём."
     }
 }

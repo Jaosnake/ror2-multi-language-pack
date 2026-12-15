@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Ukrainian and Russian: Nova Dash and Nova Strike names now agree grammatically; Ukrainian and Russian "obliterate" wording improved.
+- Portuguese (Brazil and Portugal): fixed the gender of "serpe" (wyvern) in the Rathalos texts.
+- Thai: fixed the spelling of Chameleon Sting.
+
 ## 1.0.0
 
 - First release: 24 languages (English, Portuguese (Brazil), Spanish (Spain and Latin America), French, Italian, German, Russian, Turkish, Chinese (Simplified), Japanese, Korean, Ukrainian, Esperanto, Latin, Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese).

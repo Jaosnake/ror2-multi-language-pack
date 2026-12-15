@@ -92,7 +92,7 @@
         "BLKNeko_X_SPECIAL_MELTCREEPER_DESCRIPTION": "Xส่งคลื่นเปลวไฟไปตามพื้นจากตำแหน่งปัจจุบัน สร้าง<style=cIsDamage> ความเสียหาย 100%</style>",
         "BLKNeko_X_SPECIAL_ACID_BURST_NAME": "แอซิดเบิร์สต์ อาร์",
         "BLKNeko_X_SPECIAL_ACID_BURST_DESCRIPTION": "เมื่อยิงจะสร้างก้อนกรดซึ่งเมื่อกระทบพื้นผิวใดก็ตามจะเกิดผลึกกรด สร้าง<style=cIsDamage> ความเสียหาย 150% </style>และทำให้ศัตรูติดพิษ",
-        "BLKNeko_X_SPECIAL_CHAMELEON_STING_NAME": "คามิเลียนสติง",
+        "BLKNeko_X_SPECIAL_CHAMELEON_STING_NAME": "คาเมเลียนสติง",
         "BLKNeko_X_SPECIAL_CHAMELEON_STING_DESCRIPTION": "Xยิงลำแสงสามเส้นเป็นมุมกว้าง สร้าง<style=cIsDamage> ความเสียหาย 200% </style>",
         "BLKNeko_X_SPECIAL_HOMMING_TORPEDO_NAME": "โฮมมิงตอร์ปิโด",
         "BLKNeko_X_SPECIAL_HOMMING_TORPEDO_DESCRIPTION": "ยิงขีปนาวุธขนาดเล็กที่ติดตามเป้าหมายบางส่วน สร้าง<style=cIsDamage> ความเสียหาย 200% </style>",

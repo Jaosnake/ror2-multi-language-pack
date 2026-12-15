@@ -1,5 +1,4 @@
 4eaa8db0135d9d5acc19cb35154a76e50598e1a774f044514187db39231c0329  AlloyedTeam-Alloyed_Armorer/Jaosnake-Alloyed_Armorer_LanguagePack-1.0.4.zip
-bd25c245cc8f757843a524dccc3c2838ec71cfc195ee635267c819eb945a25a3  BLKNeko-MegamanXMod/Jaosnake-MegamanXMod_LanguagePack-1.0.0.zip
 9f927b2e0328a17b26f6210b4db2030eedc9b8ca106e41bc1c7f57f4a8ac77bd  Bog-Deputy/Jaosnake-Deputy_LanguagePack-1.0.5.zip
 9019402e9a9c768988cbed4d9e5493bd7c2cd64938dad6fd6574baf69a2a26f9  Bog-Mortician/Jaosnake-Mortician_LanguagePack-1.0.6.zip
 bd2ab2781040833fbe8a5fe161f8fe906d42aabeaf11e1b62d5db5b6a634f3c0  Bog-Pathfinder/Jaosnake-Pathfinder_LanguagePack-1.0.4.zip
