@@ -1,0 +1,7 @@
+{
+  "vi": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>Đền Chiến Đấu đã rơi ra </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>{0} đã rơi ra </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>Tín Hiệu Hư Không Sâu đã rơi ra </style>{0}"
+  }
+}

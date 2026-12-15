@@ -1,0 +1,7 @@
+{
+  "hi": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>युद्ध के मंदिर ने गिराया है </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>{0} ने गिराया है </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>गहरे शून्य के सिग्नल ने गिराया है </style>{0}"
+  }
+}

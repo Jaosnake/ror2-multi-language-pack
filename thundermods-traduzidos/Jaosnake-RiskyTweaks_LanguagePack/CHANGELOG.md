@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Updated for RiskyTweaks 1.12.2 (the text in this pack is unchanged by that update).
+
 ## 1.0.4
 - Updated compatibility for RiskyTweaks 1.11.2 and aligned Shrine of Combat, lunar pillar, and Deep Void Signal reward messages with official in-game terminology and grammar across all supported languages.
 - Added full Esperanto and Latin translations (15 languages total), with optional [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) support for Ukrainian, Esperanto, and Latin.

@@ -1,0 +1,31 @@
+{
+  "pl": {
+    "KENKO_SCOUT_NAME": "Scout",
+    "KENKO_SCOUT_SUBTITLE": "Siła natury",
+    "KENKO_SCOUT_DESCRIPTION": "Scout to niezwykle mobilny ocalały zadający ogromne obrażenia seryjne, który z łatwością eliminuje pojedynczych wrogów.<color=#CCD3E0>\n\n< ! > Wykorzystaj odrzut swojego Splatterguna, aby dotrzeć w wysoko położone miejsca lub unikać ataków wrogów.\n\n< ! > Łączenie piłki baseballowej i tasaka może zadać potężne obrażenia z dużej odległości.\n\n< ! > Kij ładuje Atomowy rdzeń najszybciej w starciu z dużymi grupami wrogów.\n\n< ! > Dodatkowe ładunki Atomowego wybuchu wydłużają jego czas trwania, a skrócenie czasu odnowienia przyspiesza ładowanie Atomowego rdzenia.</color>",
+    "KENKO_SCOUT_LORE": "Ucieczka z elektrowni. Wypadek, o którym wieści rozejdą się lotem błyskawicy po wszystkich mediach, o nieznanej przyczynie. Samotny pracownik powoli oddala się chwiejnym krokiem, a jedyną podporą jest dla niego kij. Błąkał się bez celu, gdy przez całe jego ciało przetaczały się ból i szok. Zbliżając się do czegoś, co wyglądało na opuszczone tory kolejowe, w oddali z trudem rozpoznał sylwetkę, którą logicznie uznał za innego człowieka. Otaczała ją dziwna aura, więc zachował czujność i próbował ocenić ewentualne zagrożenie ze strony tej postaci.\n\n„Ładna pora na spacer, nie masz nic przeciwko, jeśli dołączę do ciebie przy tych starych torach?”\n\n„K-Kim jesteś…? Czego o-ode mnie chcesz?”\n\n„Moja tożsamość nie powinna cię obchodzić.”\n„... jednak widzę, że masz za sobą naprawdę ciężką noc. O krok od progu śmierci, co?”\n„Być może mam coś, co może ci pomóc, pewną… ofertę.”\n\n„U-układ..?”\n\n„Dokładnie.”\n\nGardło mu się ścisnęło, serce zaczęło walić jak szalone, a umysł próbował udawać, że nic z tego się nie dzieje. Z wahaniem wypuścił w końcu powietrze, które wstrzymywał przez pozorną wieczność, gdy postać mówiła. Czy to strach? Dezorientacja? A może myśl, że mógłby mieć cały świat w zasięgu ręki, wpędziła go w niemal euforyczną pokusę? Mimo to wciąż słuchał uważnie. Skupiał się i rozszyfrowywał każde pojedyncze słowo. Może to mogło wyrwać go z tego piekła.\n\n„Czuję promieniowanie bijące od ciebie… hm…”\n„... Mam dokładnie to, czego trzeba. A gdybym zamienił to w coś, co doda ci mocy, co? Uczynię cię lepszym i silniejszym niż wcześniej w zamian za… zobaczmy… kilka przysług. Brzmi dobrze, prawda? Myślę, że tak.”\n„Mam też kilku starych kumpli, którzy mogą pomóc przy całym zabiegu.”\n\n„... A-ale co z moją pracą?”\n„Dokąd pójdę? Wolałbym nie zostać bezrobotny…”\n\n„Zabawne, że o tym wspominasz, słyszałem o robocie gdzieś w głębinach kosmosu. Wyobrażam sobie, że kiedy wszystko będzie gotowe, świetnie wykorzystają twoją nową szybkość i zwinność.”\n„... i jeszcze jedna rada: nabierz trochę pewności siebie. Może to zwiększyć twoje szanse.”\n\n„Hm…”\n„... W porządku, zgoda… kimkolwiek jesteś.”\n\n„Wspaniale.”\n\nW oddali słychać dźwięk pociągu. Gdy zwolnił i rozległ się jego stary gwizdek, oboje zniknęli.",
+    "KENKO_SCOUT_OUTRO_FLAVOR": ".. trawa rośnie, ptaki latają, słońce świeci i bracie, ja krzywdzę ludzi .",
+    "KENKO_SCOUT_OUTRO_FAILURE": "..co to do cholery było za badziewie?",
+    "KENKO_SCOUT_MASTERY_SKIN_NAME": "Alternatywna",
+    "KENKO_SCOUT_PASSIVE_NAME": "Atomowy rdzeń",
+    "KENKO_SCOUT_PASSIVE_DESCRIPTION": "Scout może <style=cIsUtility>skoczyć dwukrotnie</style>. Zadawaj <style=cIsDamage>obrażenia</style>, aby ładować <style=cHumanObjective>Atomowy rdzeń</style>. Otrzymywanie obrażeń zmniejsza <style=cHumanObjective>Atomowy rdzeń</style>. <style=cHumanObjective>Atomowy rdzeń</style> zwiększa <style=cIsUtility>prędkość ruchu</style>.",
+    "KENKO_SCOUT_PRIMARY_SPLATTERGUN_NAME": "Splattergun",
+    "KENKO_SCOUT_PRIMARY_SPLATTERGUN_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Wystrzel serię ze strzelby zadającą <style=cIsDamage>12x65% obrażeń</style>.",
+    "KENKO_SCOUT_PRIMARY_RIFLE_NAME": "Podstępny karzeł",
+    "KENKO_SCOUT_PRIMARY_RIFLE_DESCRIPTION": "Wystrzel pocisk o dużej prędkości zadający <style=cIsDamage>240% obrażeń</style>. <style=cIsDamage>Trafienia w głowę zadają 2x obrażeń</style>",
+    "KENKO_SCOUT_PRIMARY_BONK_NAME": "Słoniowa stopa",
+    "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Zamachnij się kijem, zadając <style=cIsDamage>300% obrażeń</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Toksyczny tasak",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Rzuć tasakiem, nakładając <style=cIsDamage>Zgniliznę</style> i zadając <style=cIsDamage>400% obrażeń</style>. Zadaje <style=cIsDamage>trafienie krytyczne</style> i <style=cIsHealing>zatruwa</style> <style=cIsDamage>ogłuszonych</style> wrogów.",
+    "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Kolczasta piłka",
+    "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Odbij piłkę baseballową, <style=cIsDamage>ogłuszając</style> i zadając <style=cIsDamage>300% obrażeń</style>. Czas trwania <style=cIsDamage>ogłuszenia</style> rośnie wraz z przebytą odległością.",
+    "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Atomowy wybuch",
+    "KENKO_SCOUT_UTILITY_ATOMICBLAST_DESCRIPTION": "Wyczerp swój <style=cHumanObjective>Atomowy rdzeń</style>, zyskując <style=cIsDamage>Atomowe trafienia krytyczne</style>, <style=cIsDamage>prędkość ataku</style> oraz <style=cIsUtility>prędkość ruchu</style>. Zadaj wokół siebie <style=cIsDamage>100% - 1000% obrażeń</style> w zależności od naładowania.",
+    "KENKO_SCOUT_SPECIAL_SWAP_NAME": "Zamiana",
+    "KENKO_SCOUT_SPECIAL_SWAP_DESCRIPTION": "Przełącz na swój kij.",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_NAME": "Zamiana",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "Przełącz na swój kij.\n<color=#d299ff>BERŁO: <style=cHumanObjective>Atomowy ładunek</style> nadal można zdobywać podczas wyczerpywania <style=cHumanObjective>Atomowego rdzenia</style>.</color>",
+    "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_NAME": "Scout: Mistrzostwo",
+    "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Scout ukończ grę lub dokonaj anihilacji na poziomie Monsoon."
+  }
+}

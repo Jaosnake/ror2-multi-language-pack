@@ -1,0 +1,7 @@
+{
+  "id": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>Kuil Pertempuran telah menjatuhkan </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>{0} telah menjatuhkan </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>Sinyal Kehampaan Dalam telah menjatuhkan </style>{0}"
+  }
+}

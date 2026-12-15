@@ -1,0 +1,7 @@
+{
+  "pl": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>Kapliczka Walki upuściła </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>{0} upuścił </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>Sygnał Głębokiej Pustki upuścił </style>{0}"
+  }
+}

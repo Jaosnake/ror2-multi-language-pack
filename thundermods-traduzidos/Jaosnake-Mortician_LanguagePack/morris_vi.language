@@ -1,0 +1,28 @@
+{
+  "vi": {
+    "BOG_MORRIS_BODY_NAME": "Mortician",
+    "BOG_MORRIS_BODY_SUBTITLE": "Xác Sống Bước Đi",
+    "BOG_MORRIS_BODY_DESCRIPTION": "Mortician là một pháp sư gọi hồn cận chiến chậm chạp nhưng bền bỉ, nổi trội trong việc kiểm soát khu vực bằng đội quân xác sống của mình.<color=#CCD3E0>\n\n< ! > Các Ghoul bị hất tung bằng xẻng của bạn sẽ bám vào những kẻ địch lớn hơn và cắn chúng liên tục.\n\n< ! > Ghoul không cố gắng đi theo bạn mà chỉ tập trung hoàn toàn vào mục tiêu của chúng.\n\n< ! > Bạn có thể nhanh chóng dọn dẹp các nhóm kẻ địch bay bằng cách hất tung ghoul lên cao, rồi hiến tế chúng giữa không trung.\n\n< ! > Bia mộ của bạn có thể được dùng như một công cụ hiệu quả để kiểm soát khu vực từ xa.\n\n",
+    "BOG_MORRIS_BODY_DEFAULT_SKIN_NAME": "Mặc định",
+    "BOG_MORRIS_BODY_OUTRO_FLAVOR": "..và thế là ông rời đi, nhiệm vụ u ám của ông vẫn chưa hoàn thành.",
+    "BOG_MORRIS_BODY_OUTRO_FAILURE": "..và thế là ông tan biến, cuối cùng cũng được ban cho sự bình yên mà ông hằng mong ước.",
+    "BOG_MORRIS_BODY_PASSIVE_NAME": "Hiến Tế Linh Hồn",
+    "BOG_MORRIS_BODY_PASSIVE_DESCRIPTION": "Ghoul <style=cIsUtility>kích hoạt các hiệu ứng Khi Tiêu Diệt của bạn</style> khi chúng bị giết.",
+    "BOG_GHOUL_BODY_NAME": "Ghoul",
+    "BOG_TOMBSTONE_BODY_NAME": "Bia Mộ",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Morris: Tinh Thông",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Trong vai Morris, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon.",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Morris: Tinh Thông",
+    "KEYWORD_LINKED": "<style=cKeywordName>Liên Kết Linh Hồn</style><style=cSub>Ghoul không thừa hưởng vật phẩm của bạn, nhưng mọi sát thương chúng gây ra đều được tính là của bạn.</style>",
+    "KEYWORD_EXHAUST": "<style=cKeywordName>Kiệt Sức</style><style=cSub>Giảm tốc độ di chuyển và sát thương đi <style=cIsUtility>30%</style>. Tăng thời gian hồi chiêu thêm <style=cIsUtility>20%</style>.</style>",
+    "BOG_MORRIS_BODY_LORE": "Chúa đã bỏ rơi chúng ta.\n\nThật lòng mà nói, tôi không nghĩ ngay từ đầu Ngài đã từng quan tâm.\n\nỞ một nơi nào đó vượt xa giới hạn tận cùng của nhận thức con người, tồn tại một cõi giới mà tất cả chúng ta đều bị định đoạt một ngày nào đó sẽ rơi vào. Đó không phải là cõi giới của những cánh cổng ngọc trai và thiên thần, cũng không phải của lửa và lưu huỳnh, mà là của bóng tối và tuyệt vọng. Đó là một nhà tù vực thẳm nơi mọi tù nhân đều bị thu gọn thành dữ liệu thuần túy, bị cai trị bởi những thực thể tò mò, nham hiểm, kẻ sẽ chọc ngoáy, săm soi bạn và tiến hành những thí nghiệm bệnh hoạn lên bạn đến tận vĩnh hằng.\n\nMỗi linh hồn mà tôi kéo ra khỏi nơi khốn khổ đó đều kể cho tôi một câu chuyện. Có những linh hồn bị buộc phải sống lại nỗi đau tồi tệ nhất mà họ từng trải qua, hết lần này đến lần khác. Có những linh hồn bị treo lơ lửng trong bóng tối cô độc vĩnh cửu, không bạn đồng hành hay bất kỳ kích thích nào. Có những linh hồn kể với tôi về cua và tôm. Từng người một trong số họ đều van xin tôi đừng bắt họ quay lại nơi đó. Tôi đã xoay xở tạo ra những vật chứa mới để các linh hồn này trú ngụ, và nếu chúng chết đi, chúng sẽ lại trở về với tôi một lần nữa.\n\nVà những sinh vật cai trị nhà tù này, chúng tìm đến tôi trong những giấc mơ. Để chế giễu tôi. Để nói cho tôi biết chúng sẽ làm gì với tôi một khi tôi chết và rơi vào nanh vuốt của chúng. Tôi biết rằng những gì chúng đã lên kế hoạch sẽ còn tồi tệ hơn nhiều so với bất cứ điều gì ác quỷ có thể làm với tôi. Mỗi linh hồn tôi cứu được là thêm một món đồ chơi tôi tước đi khỏi tay chúng, và chúng sẽ bắt tôi phải trả giá vì đã phá hỏng cuộc vui của chúng.\n\nTôi đã già đi, và thời khắc của tôi cũng sẽ sớm điểm. Vì vậy tôi đã quyết định; tôi sẽ tìm một lối đi dẫn tới cõi giới này, tiêu diệt những kẻ thống trị độc ác của nó, và giải phóng toàn bộ tù nhân nơi đó.\n\nTôi sẽ không làm điều đó một mình; những linh hồn tôi đã giải thoát sẽ chiến đấu sát cánh bên tôi. Họ sẽ dẫn đường cho tôi, và tôi sẽ dẫn đường cho họ. Cùng nhau, chúng tôi sẽ khôi phục sự thiêng liêng của cái chết, và giành lại sự bình yên mà chúng tôi từng được hứa hẹn.",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Đập Xẻng",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Vung xẻng gây <style=cIsDamage>800% sát thương</style>. Đánh trúng ghoul và bia mộ để <style=cIsUtility>hất tung</style> chúng, gây <style=cIsDamage>350% sát thương</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Gọi Xác Sống",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Liên Kết Linh Hồn</style>. Triệu hồi một ghoul trên mặt đất ngay trước mặt bạn. Ghoul cắn gây <style=cIsDamage>150% sát thương</style>, và phun dịch mật <style=cIsDamage>Tàn Lụi</style> gây <style=cIsDamage>100% sát thương</style>.",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Hiến Tế",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Kích nổ</style> ghoul mục tiêu gây <style=cIsDamage>700% sát thương</style>, và <style=cIsHealing>hồi 15% máu tối đa của bạn</style>.",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Bia Mộ",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_DESCRIPTION": "Dựng một bia mộ tạo ra một ghoul mỗi <style=cIsUtility>10 giây</style>. Bất cứ khi nào một ghoul bị tiêu diệt, bia mộ sẽ tạo ra quả cầu <style=cIsDamage>nổ</style> <style=cIsUtility>linh hồn báo thù</style> bắn vào kẻ địch gần đó gây <style=cIsDamage>350% sát thương</style>."
+  }
+}

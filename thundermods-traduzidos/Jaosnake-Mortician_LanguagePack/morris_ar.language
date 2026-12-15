@@ -1,0 +1,28 @@
+{
+  "ar": {
+    "BOG_MORRIS_BODY_NAME": "Mortician",
+    "BOG_MORRIS_BODY_SUBTITLE": "ميت يمشي على الأرض",
+    "BOG_MORRIS_BODY_DESCRIPTION": "Mortician هو مستحضر أرواح بطيء لكنه متين في القتال القريب، يبرع في السيطرة على الأرض بجيشه من الموتى الأحياء.<color=#CCD3E0>\r\n\r\n< ! > Ghoul التي تقذفها بمجرفتك تتشبث بالأعداء الأكبر حجمًا وتعضّهم مرارًا.\r\n\r\n< ! > Ghoul لا تحاول اللحاق بك، بل تركز على أهدافها وحدها.\r\n\r\n< ! > يمكنك القضاء بسرعة على مجموعات الأعداء الطائرين بقذف Ghoul الخاص بك عاليًا ثم التضحية بها في الهواء.\r\n\r\n< ! > يمكن استخدام شاهد القبر كأداة فعالة لفرض السيطرة على منطقة من مسافة بعيدة.\r\n\r\n\r\n",
+    "BOG_MORRIS_BODY_DEFAULT_SKIN_NAME": "افتراضي",
+    "BOG_MORRIS_BODY_OUTRO_FLAVOR": "..وهكذا رحل، وواجبه الكئيب لا يزال غير مكتمل.",
+    "BOG_MORRIS_BODY_OUTRO_FAILURE": "..وهكذا اختفى، لينال أخيرًا السلام الذي طالما تمناه.",
+    "BOG_MORRIS_BODY_PASSIVE_NAME": "قربان الأرواح",
+    "BOG_MORRIS_BODY_PASSIVE_DESCRIPTION": "عند مقتل Ghoul، <style=cIsUtility>تُفعّل تأثيرات عند القتل الخاصة بك</style>.",
+    "BOG_GHOUL_BODY_NAME": "Ghoul",
+    "BOG_TOMBSTONE_BODY_NAME": "شاهد القبر",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Morris: الإتقان",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "بشخصية Morris، اختم اللعبة أو افنِ نفسك في طور Monsoon.",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Morris: الإتقان",
+    "KEYWORD_LINKED": "<style=cKeywordName>مرتبط بالروح</style><style=cSub>لا ترث Ghoul أدواتك، لكن كل الضرر الذي تلحقه يُحتسب كأنه ضررك أنت.</style>",
+    "KEYWORD_EXHAUST": "<style=cKeywordName>الإرهاق</style><style=cSub>يقلّل سرعة الحركة والضرر بنسبة <style=cIsUtility>30%</style>. يزيد فترات التهدئة بنسبة <style=cIsUtility>20%</style>.</style>",
+    "BOG_MORRIS_BODY_LORE": "لقد تخلّى الله عنا.\n\nفي الحقيقة، لا أظن أنه اهتم لأمرنا يومًا.\n\nفي مكان ما وراء أبعد أعماق الإدراك البشري، يقع عالمٌ حُكم علينا جميعًا أن نجد أنفسنا فيه يومًا ما. ليس عالمًا من بوابات لؤلؤية وملائكة، ولا من نار وكبريت، بل عالم من الظلام واليأس. إنه سجن سحيق يُختزل فيه كل نزلائه إلى مجرد بيانات، وتحكمه كائنات فضولية شريرة تنخسك وتفحصك وتجري عليك تجاربها الملتوية إلى الأبد.\n\nكل روح أخرجها من ذلك المكان البائس تروي لي قصة. بعضها يُجبر على أن يعيش أسوأ ألم اختبره في حياته مرارًا وتكرارًا. وبعضها معلّق في ظلام أبدي موحش، بلا رفقة ولا محفّز. وبعضها يحدثني عن سلطعونات وقريدس. وكل واحدة منها تتوسل إليّ ألا أعيدها إلى ذلك المكان. لقد تمكنت من صنع أوعية جديدة لتسكنها هذه الأرواح، وإذا ماتت، فإنها تعود إليّ مرة أخرى.\n\nأما المخلوقات التي تحكم هذا السجن، فتأتيني في أحلامي. لتسخر مني. لتخبرني بما ستفعله بي حين أموت وأقع في براثنها. أعلم أن ما تخطط له سيكون أسوأ بكثير مما قد يفعله بي الشيطان نفسه. فكل روح أنقذها هي لعبة أخرى أنتزعها منها، وسيدفعونني ثمن إفساد متعتهم.\n\nلقد شخت، وحان وقتي أنا الآخر قريبًا. لذا اتخذت قراري: سأجد ممرًا إلى ذلك العالم، وأقتل أسياده الأشرار، وأحرر جميع سجنائه.\n\nلن أفعل ذلك وحدي؛ فالأرواح التي حررتها ستقاتل إلى جانبي. هي سترشدني، وأنا سأرشدها. معًا، سنعيد للموت حرمته، ونستعيد السلام الذي وُعدنا به.",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "ضربة المجرفة",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "لوّح بمجرفتك لإلحاق <style=cIsDamage>800% ضرر</style>. اضرب Ghoul وشواهد القبور لـ<style=cIsUtility>قذفها</style> وإلحاق <style=cIsDamage>350% ضرر</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "إحياء الموتى",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>مرتبط بالروح</style>. استدعِ Ghoul على الأرض أمامك. تعضّ Ghoul لتلحق <style=cIsDamage>150% ضرر</style>، وتبصق مرارة <style=cIsDamage>موبوءة</style> تلحق <style=cIsDamage>100% ضرر</style>.",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "تضحية",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>فجّر</style> Ghoul المستهدف لإلحاق <style=cIsDamage>700% ضرر</style>، و<style=cIsHealing>استعد 15% من صحتك القصوى</style>.",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "شاهد القبر",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_DESCRIPTION": "انصب شاهد قبر يستدعي Ghoul كل <style=cIsUtility>10 ثوانٍ</style>. كلما قُتل Ghoul، يولّد شاهد القبر <style=cIsDamage>قذيفة متفجرة</style> من <style=cIsUtility>روح منتقمة</style> يطلقها نحو عدو قريب لإلحاق <style=cIsDamage>350% ضرر</style>."
+  }
+}

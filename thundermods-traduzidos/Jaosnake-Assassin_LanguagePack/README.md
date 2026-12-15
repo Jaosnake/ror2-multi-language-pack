@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Assassin_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.6-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Assassin** (`HasteReapr-AssassinMod`) by **HasteReapr**.
@@ -8,12 +8,20 @@ Multi-language translation pack for **Assassin** (`HasteReapr-AssassinMod`) by *
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Tcheco (`cs`), Grego (`el`), Hindi (`hi`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`), Tailandês (`th`) e Vietnamita (`vi`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
 
 ### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Czech (`cs`), Greek (`el`), Hindi (`hi`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`), Thai (`th`), and Vietnamese (`vi`). The other 12 official game languages work directly with `R2API.Language`.
 
 ---
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Assassin.jpg)
 
 ## 📦 Dependencies
 | Package | Version |
@@ -34,7 +42,7 @@ Multi-language translation pack for **Assassin** (`HasteReapr-AssassinMod`) by *
 
 ---
 
-## 🌐 Supported Languages (15)
+## 🌐 Supported Languages (24)
 | Flag | Language | Code | Tokens |
 |:---:|---|:---:|:---:|
 | 🇺🇸 | English | `en` | 49/49 |
@@ -52,6 +60,15 @@ Multi-language translation pack for **Assassin** (`HasteReapr-AssassinMod`) by *
 | 🇨🇳 | Chinese (Simplified) | `zh-CN` | 49/49 |
 | 🟢 | Esperanto ⚡ | `eo` | 49/49 |
 | 🏛️ | Latin ⚡ | `la` | 49/49 |
+| 🇸🇦 | Arabic ⚡ | `ar` | 49/49 |
+| 🇨🇿 | Czech ⚡ | `cs` | 49/49 |
+| 🇬🇷 | Greek ⚡ | `el` | 49/49 |
+| 🇮🇳 | Hindi ⚡ | `hi` | 49/49 |
+| 🇮🇩 | Indonesian ⚡ | `id` | 49/49 |
+| 🇵🇱 | Polish ⚡ | `pl` | 49/49 |
+| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 49/49 |
+| 🇹🇭 | Thai ⚡ | `th` | 49/49 |
+| 🇻🇳 | Vietnamese ⚡ | `vi` | 49/49 |
 
 ---
 

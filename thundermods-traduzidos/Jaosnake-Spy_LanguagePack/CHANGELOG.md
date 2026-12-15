@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Added in-game screenshots to the README.
+- Fixed the cloak descriptions of Deadman's Watch and its Scepter version: the first sentence now says "Become" instead of "Stay" in every language.
+
 ## 1.0.2
 
 - Updated to match the current mod values in all 15 languages: Deadman's Watch invisibility is now 8 seconds.

@@ -1,0 +1,28 @@
+{
+  "cs": {
+    "BOG_MORRIS_BODY_NAME": "Mortician",
+    "BOG_MORRIS_BODY_SUBTITLE": "Kráčející mrtvý",
+    "BOG_MORRIS_BODY_DESCRIPTION": "Mortician je pomalý, ale odolný nekromant pro boj zblízka, který vyniká v ovládání území pomocí své armády nemrtvých.<color=#CCD3E0>\r\n\r\n< ! > Ghoulové vymrštění tvou lopatou se přichytí na větší nepřátele a opakovaně je koušou.\r\n\r\n< ! > Ghoulové se nesnaží tě následovat, ale soustředí se výhradně na své cíle.\r\n\r\n< ! > Skupiny létajících nepřátel můžeš rychle zlikvidovat tak, že vymrštíš Ghouly vysoko do vzduchu a tam je obětuješ.\r\n\r\n< ! > Tvůj náhrobek je účinný nástroj pro ovládnutí oblasti na dálku.\r\n\r\n\r\n",
+    "BOG_MORRIS_BODY_DEFAULT_SKIN_NAME": "Výchozí",
+    "BOG_MORRIS_BODY_OUTRO_FLAVOR": "..a tak odešel, jeho pochmurná povinnost zůstala nenaplněna.",
+    "BOG_MORRIS_BODY_OUTRO_FAILURE": "..a tak zmizel a konečně získal mír, po kterém toužil.",
+    "BOG_MORRIS_BODY_PASSIVE_NAME": "Oběť duší",
+    "BOG_MORRIS_BODY_PASSIVE_DESCRIPTION": "Když jsou Ghoulové zabiti, <style=cIsUtility>aktivují tvé efekty při zabití</style>.",
+    "BOG_GHOUL_BODY_NAME": "Ghoul",
+    "BOG_TOMBSTONE_BODY_NAME": "Náhrobek",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Morris: Mistrovství",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Morris dokonči hru nebo se vymaž na obtížnost Monsoon.",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Morris: Mistrovství",
+    "KEYWORD_LINKED": "<style=cKeywordName>Spoutání duší</style><style=cSub>Ghoulové nedědí tvé předměty, ale veškeré poškození, které způsobí, se počítá jako tvé vlastní.</style>",
+    "KEYWORD_EXHAUST": "<style=cKeywordName>Vyčerpání</style><style=cSub>Snižuje rychlost pohybu a poškození o <style=cIsUtility>30%</style>. Prodlužuje doby nabíjení o <style=cIsUtility>20%</style>.</style>",
+    "BOG_MORRIS_BODY_LORE": "Bůh nás opustil.\n\nPopravdě si nemyslím, že mu na nás kdy vůbec záleželo.\n\nNěkde za nejzazšími hlubinami lidského chápání leží říše, ve které jsme všichni odsouzeni jednoho dne skončit. Není to říše perlových bran a andělů, ani ohně a síry, nýbrž říše temnoty a zoufalství. Je to bezedné vězení, v němž jsou všichni vězni zredukováni na pouhá data a vládnou mu zvědavé, zlověstné bytosti, které do tebe budou šťouchat, zkoumat tě a provádět na tobě své zvrácené pokusy po celou věčnost.\n\nKaždá duše, kterou z toho ubohého místa vytáhnu, mi vypráví svůj příběh. Některé jsou nuceny stále dokola prožívat tu nejhorší bolest, jakou kdy zakusily. Jiné se vznášejí ve věčné, osamělé temnotě bez jakékoli společnosti či podnětu. Některé mi vyprávějí o krabech a krevetách. Každá z nich mě prosí, abych ji na to místo neposílal zpět. Podařilo se mi pro tyto duše vytvořit nové schránky, které mohou obývat, a pokud zemřou, znovu se ke mně vrátí.\n\nA bytosti, které tomuto vězení vládnou, za mnou přicházejí ve snech. Aby se mi posmívaly. Aby mi řekly, co mi udělají, až budu mrtvý a v jejich spárech. Vím, že to, co chystají, bude mnohem horší než cokoli, co by mi kdy mohl udělat sám ďábel. Každá duše, kterou zachráním, je další hračka, kterou jim beru, a oni mě donutí zaplatit za to, že jim kazím zábavu.\n\nZestárl jsem a brzy přijde i můj čas. Proto jsem se rozhodl: najdu cestu do této říše, pobiji její zlé vládce a osvobodím všechny její vězně.\n\nNepůjdu na to sám; duše, které jsem osvobodil, budou bojovat po mém boku. Ony povedou mě a já povedu je. Společně obnovíme posvátnost smrti a vrátíme mír, který nám byl slíben.",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Úder lopatou",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Máchneš lopatou za <style=cIsDamage>800% poškození</style>. Zásah Ghoulů a náhrobků je <style=cIsUtility>vymrští</style> za <style=cIsDamage>350% poškození</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Oživení mrtvých",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Spoutání duší</style>. Vyvolá Ghoula na zemi před tebou. Ghoulové koušou za <style=cIsDamage>150% poškození</style> a plivou <style=cIsDamage>nakažlivou</style> žluč za <style=cIsDamage>100% poškození</style>.",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Obětování",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Odpálí</style> vybraného Ghoula za <style=cIsDamage>700% poškození</style> a <style=cIsHealing>vyléčí ti 15% maximálního zdraví</style>.",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Náhrobek",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_DESCRIPTION": "Vztyčí náhrobek, který každých <style=cIsUtility>10 sekund</style> vyvolá Ghoula. Kdykoli je Ghoul zabit, náhrobek vytvoří <style=cIsDamage>výbušnou</style> <style=cIsUtility>pomstychtivou duši</style>, kterou vystřelí na blízkého nepřítele za <style=cIsDamage>350% poškození</style>."
+  }
+}

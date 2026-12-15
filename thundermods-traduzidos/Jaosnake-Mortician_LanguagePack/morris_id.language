@@ -1,0 +1,28 @@
+{
+  "id": {
+    "BOG_MORRIS_BODY_NAME": "Mortician",
+    "BOG_MORRIS_BODY_SUBTITLE": "Orang Mati Berjalan",
+    "BOG_MORRIS_BODY_DESCRIPTION": "Mortician adalah necromancer jarak dekat yang lambat namun tangguh, yang unggul dalam menguasai wilayah dengan pasukan mayat hidupnya.<color=#CCD3E0>\n\n< ! > Ghoul yang diluncurkan oleh sekopmu akan menempel pada musuh yang lebih besar dan menggigit mereka berulang kali.\n\n< ! > Ghoul tidak berusaha mengikutimu, melainkan hanya berfokus pada target mereka.\n\n< ! > Kamu dapat dengan cepat menghabisi kelompok musuh terbang dengan meluncurkan ghoul tinggi ke udara, lalu mengorbankan mereka di tengah udara.\n\n< ! > Batu nisanmu dapat digunakan sebagai alat yang efektif untuk menguasai area dari jarak jauh.\n\n",
+    "BOG_MORRIS_BODY_DEFAULT_SKIN_NAME": "Bawaan",
+    "BOG_MORRIS_BODY_OUTRO_FLAVOR": "..dan begitulah ia pergi, tugas kelamnya masih belum tuntas.",
+    "BOG_MORRIS_BODY_OUTRO_FAILURE": "..dan begitulah ia lenyap, akhirnya memperoleh kedamaian yang ia dambakan.",
+    "BOG_MORRIS_BODY_PASSIVE_NAME": "Persembahan Jiwa",
+    "BOG_MORRIS_BODY_PASSIVE_DESCRIPTION": "Ghoul <style=cIsUtility>mengaktifkan efek Saat Membunuh milikmu</style> ketika mereka terbunuh.",
+    "BOG_GHOUL_BODY_NAME": "Ghoul",
+    "BOG_TOMBSTONE_BODY_NAME": "Batu Nisan",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Morris: Penguasaan",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Sebagai Morris, tamatkan permainan atau lenyapkan diri di Monsoon.",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Morris: Penguasaan",
+    "KEYWORD_LINKED": "<style=cKeywordName>Terikat Jiwa</style><style=cSub>Ghoul tidak mewarisi item milikmu, tetapi semua damage yang mereka hasilkan dianggap sebagai milikmu.</style>",
+    "KEYWORD_EXHAUST": "<style=cKeywordName>Kelelahan</style><style=cSub>Mengurangi kecepatan gerak dan damage sebesar <style=cIsUtility>30%</style>. Meningkatkan cooldown sebesar <style=cIsUtility>20%</style>.</style>",
+    "BOG_MORRIS_BODY_LORE": "Tuhan telah meninggalkan kita.\n\nSejujurnya, aku rasa Ia memang tidak pernah peduli sejak awal.\n\nDi suatu tempat di luar batas terjauh pemahaman manusia, terbentang sebuah alam tempat kita semua kelak ditakdirkan untuk berada. Itu bukanlah alam gerbang mutiara dan para malaikat, bukan pula api dan belerang, melainkan alam kegelapan dan keputusasaan. Itu adalah penjara jurang maut tempat seluruh penghuninya direduksi menjadi sekadar data, diperintah oleh makhluk-makhluk penasaran nan keji yang akan menusuk dan memeriksamu serta melakukan eksperimen kejam mereka padamu untuk selamanya.\n\nSetiap jiwa yang kutarik keluar dari tempat terkutuk itu menceritakan sebuah kisah kepadaku. Sebagian dipaksa mengalami kembali rasa sakit terburuk yang pernah mereka rasakan, berulang kali. Sebagian lainnya terkatung-katung dalam kegelapan abadi yang sunyi, tanpa teman maupun rangsangan. Sebagian bercerita kepadaku tentang kepiting dan udang. Setiap satu dari mereka memohon agar aku tidak memaksa mereka kembali ke tempat itu. Aku berhasil menciptakan wadah baru bagi jiwa-jiwa ini untuk ditinggali, dan jika mereka mati, mereka akan kembali kepadaku sekali lagi.\n\nDan makhluk-makhluk yang menguasai penjara ini, mereka mendatangiku dalam mimpiku. Untuk mengejekku. Untuk memberitahuku apa yang akan mereka lakukan padaku begitu aku mati dan berada dalam cengkeraman mereka. Aku tahu bahwa apa yang telah mereka rencanakan akan jauh lebih buruk daripada apa pun yang bisa dilakukan iblis kepadaku. Setiap jiwa yang kuselamatkan adalah satu mainan lagi yang kurenggut dari mereka, dan mereka akan membuatku membayar karena telah merusak kesenangan mereka.\n\nAku sudah menua, dan waktuku pun akan segera tiba. Maka aku telah memutuskan; aku akan menemukan jalan menuju alam ini, membantai para penguasa jahatnya, dan membebaskan semua tahanannya.\n\nAku tidak akan melakukannya sendirian; jiwa-jiwa yang telah kubebaskan akan bertarung di sisiku. Mereka akan membimbingku, dan aku akan membimbing mereka. Bersama-sama, kita akan memulihkan kesucian dalam kematian, dan mengembalikan kedamaian yang pernah dijanjikan kepada kita.",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Ayunan Sekop",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Ayunkan sekopmu untuk <style=cIsDamage>800% damage</style>. Pukul ghoul dan batu nisan untuk <style=cIsUtility>meluncurkannya</style> sebesar <style=cIsDamage>350% damage</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Bangkitkan Orang Mati",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Terikat Jiwa</style>. Munculkan seekor ghoul di tanah di depanmu. Ghoul menggigit untuk <style=cIsDamage>150% damage</style>, dan meludahkan empedu <style=cIsDamage>Hawar</style> untuk <style=cIsDamage>100% damage</style>.",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Pengorbanan",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Ledakkan</style> ghoul target untuk <style=cIsDamage>700% damage</style>, dan <style=cIsHealing>pulihkan 15% dari nyawa maksimummu</style>.",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Batu Nisan",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_DESCRIPTION": "Dirikan sebuah batu nisan yang memunculkan seekor ghoul setiap <style=cIsUtility>10 detik</style>. Setiap kali seekor ghoul terbunuh, batu nisan menghasilkan <style=cIsDamage>ledakan</style> <style=cIsUtility>jiwa pendendam</style> yang akan ditembakkan ke musuh terdekat untuk <style=cIsDamage>350% damage</style>."
+  }
+}

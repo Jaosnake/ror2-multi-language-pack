@@ -1,0 +1,28 @@
+{
+  "pl": {
+    "BOG_MORRIS_BODY_NAME": "Mortician",
+    "BOG_MORRIS_BODY_SUBTITLE": "Chodzący trup",
+    "BOG_MORRIS_BODY_DESCRIPTION": "Mortician to powolny, lecz wytrzymały nekromanta walczący wręcz, który świetnie kontroluje teren za pomocą swojej armii nieumarłych.<color=#CCD3E0>\r\n\r\n< ! > Ghoule wystrzelone twoją łopatą przyczepiają się do większych wrogów i wielokrotnie ich gryzą.\r\n\r\n< ! > Ghoule nie próbują za tobą podążać, lecz skupiają się wyłącznie na swoich celach.\r\n\r\n< ! > Możesz szybko wyeliminować grupy latających wrogów, wystrzeliwując Ghoule wysoko w górę, a następnie poświęcając je w powietrzu.\r\n\r\n< ! > Twój nagrobek może służyć jako skuteczne narzędzie do przejęcia kontroli nad obszarem z dystansu.\r\n\r\n\r\n",
+    "BOG_MORRIS_BODY_DEFAULT_SKIN_NAME": "Domyślny",
+    "BOG_MORRIS_BODY_OUTRO_FLAVOR": "..i tak odszedł, a jego ponury obowiązek wciąż pozostał niespełniony.",
+    "BOG_MORRIS_BODY_OUTRO_FAILURE": "..i tak zniknął, wreszcie zaznając spokoju, którego pragnął.",
+    "BOG_MORRIS_BODY_PASSIVE_NAME": "Ofiara z dusz",
+    "BOG_MORRIS_BODY_PASSIVE_DESCRIPTION": "Gdy Ghoule giną, <style=cIsUtility>aktywują twoje efekty przy zabiciu</style>.",
+    "BOG_GHOUL_BODY_NAME": "Ghoul",
+    "BOG_TOMBSTONE_BODY_NAME": "Nagrobek",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Morris: Mistrzostwo",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Morris ukończ grę lub unicestwij się na poziomie Monsoon.",
+    "BOG_MORRIS_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Morris: Mistrzostwo",
+    "KEYWORD_LINKED": "<style=cKeywordName>Więź dusz</style><style=cSub>Ghoule nie dziedziczą twoich przedmiotów, ale wszystkie zadawane przez nie obrażenia są traktowane jako twoje własne.</style>",
+    "KEYWORD_EXHAUST": "<style=cKeywordName>Wyczerpanie</style><style=cSub>Zmniejsza szybkość ruchu i obrażenia o <style=cIsUtility>30%</style>. Wydłuża czasy odnowienia o <style=cIsUtility>20%</style>.</style>",
+    "BOG_MORRIS_BODY_LORE": "Bóg nas opuścił.\n\nPrawdę mówiąc, nie sądzę, żeby kiedykolwiek się nami przejmował.\n\nGdzieś poza najdalszymi granicami ludzkiego pojmowania leży kraina, do której wszyscy jesteśmy skazani pewnego dnia trafić. Nie jest to kraina perłowych bram i aniołów, ani ognia i siarki, lecz mroku i rozpaczy. To bezdenne więzienie, w którym wszyscy osadzeni zostają sprowadzeni do zwykłych danych, rządzone przez ciekawskie, złowrogie istoty, które będą cię szturchać, badać i przeprowadzać na tobie swoje chore eksperymenty przez całą wieczność.\n\nKażda dusza, którą wyciągam z tego przeklętego miejsca, opowiada mi swoją historię. Niektóre są zmuszane do ciągłego przeżywania na nowo najgorszego bólu, jakiego kiedykolwiek doświadczyły. Inne tkwią zawieszone w wiecznej, samotnej ciemności, bez towarzystwa ani bodźców. Niektóre opowiadają mi o krabach i krewetkach. Każda bez wyjątku błaga mnie, bym nie kazał jej wracać w tamto miejsce. Udało mi się stworzyć nowe naczynia, które te dusze mogą zamieszkiwać, a jeśli zginą, wracają do mnie po raz kolejny.\n\nA istoty rządzące tym więzieniem przychodzą do mnie w snach. By ze mnie szydzić. By opowiadać mi, co ze mną zrobią, gdy już umrę i znajdę się w ich szponach. Wiem, że to, co zaplanowały, będzie o wiele gorsze niż wszystko, co mógłby mi zrobić sam diabeł. Każda uratowana dusza to kolejna zabawka, którą im odbieram, i każą mi zapłacić za popsucie im zabawy.\n\nZestarzałem się i wkrótce nadejdzie też mój czas. Dlatego podjąłem decyzję: znajdę przejście do tej krainy, zgładzę jej nikczemnych władców i uwolnię wszystkich jej więźniów.\n\nNie zrobię tego sam; dusze, które uwolniłem, będą walczyć u mojego boku. One poprowadzą mnie, a ja poprowadzę je. Razem przywrócimy świętość śmierci i pokój, który nam obiecano.",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Uderzenie łopatą",
+    "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Zamachnij się łopatą, zadając <style=cIsDamage>800% obrażeń</style>. Uderz w Ghoule i nagrobki, aby je <style=cIsUtility>wystrzelić</style>, zadając <style=cIsDamage>350% obrażeń</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Wskrzeszenie umarłych",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Więź dusz</style>. Przywołaj Ghoula na ziemi przed sobą. Ghoule gryzą za <style=cIsDamage>150% obrażeń</style> i plują <style=cIsDamage>skażoną</style> żółcią za <style=cIsDamage>100% obrażeń</style>.",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Poświęcenie",
+    "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Zdetonuj</style> wybranego Ghoula za <style=cIsDamage>700% obrażeń</style> i <style=cIsHealing>ulecz 15% swojego maksymalnego zdrowia</style>.",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Nagrobek",
+    "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_DESCRIPTION": "Postaw nagrobek, który co <style=cIsUtility>10 sekund</style> przywołuje Ghoula. Za każdym razem, gdy Ghoul ginie, nagrobek tworzy <style=cIsDamage>wybuchową</style> <style=cIsUtility>mściwą duszę</style>, którą wystrzeliwuje w pobliskiego wroga za <style=cIsDamage>350% obrażeń</style>."
+  }
+}

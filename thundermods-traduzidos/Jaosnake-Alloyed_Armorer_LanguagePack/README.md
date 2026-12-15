@@ -1,8 +1,16 @@
 # Alloyed Armorer — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Alloyed Armorer](https://thunderstore.io/c/riskofrain2/p/TatertotticusSquad/Alloyed_Armorer/), by TatertotticusSquad: skills, skins, achievements and lore. Install it and play in your language.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Alloyed_Armorer.jpg)
 
 ## Game languages
 
@@ -10,15 +18,15 @@ Translates [Alloyed Armorer](https://thunderstore.io/c/riskofrain2/p/Tatertottic
 
 ## Extra languages with P.E.L.E
 
-![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt
 
-These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
 *If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
 ## Requirements
 
-- [Alloyed_Armorer](https://thunderstore.io/c/riskofrain2/p/TatertotticusSquad/Alloyed_Armorer/) `1.3.2`
+- [Alloyed_Armorer](https://thunderstore.io/c/riskofrain2/p/TatertotticusSquad/Alloyed_Armorer/) `1.3.3`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Credits

@@ -1,0 +1,31 @@
+{
+  "pt-PT": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "O Cadet é um atirador versátil capaz de se esquivar em combate com armas de curto alcance e mobilidade ágil.<color=#CCD3E0>\n\n< ! > Certifica-te de disparar a curta distância para aproveitar bem a tua munição limitada sem perder dano.\n\n< ! > Plano C aumenta o dano e o raio de explosão conforme a tua munição atual, por isso usa-o quando o carregador estiver cheio.\n\n< ! > Usa Rolamento Reabastecedor para evitar dano explosivo rapidamente e recarregar totalmente o teu carregador.\n\n< ! > Tenta usar Drones de Eco com a maior frequência possível para eliminar inimigos que tenhas deixado para trás enquanto te movimentas.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "Soldado Aspirante",
+    "KENKO_CADET_LORE": "\"Já pensaste em fazer a diferença neste mundo? Acreditas que estás destinado à glória guiada pela honra? O teu corpo anseia pela descarga de adrenalina que só situações de vida ou morte proporcionam? Se respondeste sim a qualquer uma dessas perguntas, considera juntar-te às nossas fileiras!\"\r\n\r\nA televisão mal audível dava no abrigo, uma aquisição recente. Perfeitamente posicionada no centro, era o foco das atenções dos olhos jovens e impressionáveis da região, sem nada a perder. Alguns vieram depressa, imediatamente hipnotizados pela promessa de algo melhor do que aquilo a que chamavam a sua situação atual. Outros tentaram resistir, temerosos da ideia de uma vida militar, embora só se possa resistir durante algum tempo antes de não restar outra opção senão engolir qualquer reclamação e seguir em frente.\r\n\r\nQuanto ao resto deles? Ou entraram no ritmo, ou foram esmagados sob os escombros da cidade. A indecisão não é uma opção, pelo menos não nesta era.\r\n\r\n\"E lembra-te, terás sempre um lugar aqui! Visita o centro de recrutamento local hoje mesmo! Até breve, soldado!\"\r\n\r\nPois. Não é uma opção, nunca foi.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "e ele partiu, um eco do que fora no passado.",
+    "KENKO_CADET_OUTRO_FAILURE": "e ele desapareceu, um desperdício de paixão.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "Tenente",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "Tempestade de Balas",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Dispara um laser que causa <style=cIsDamage>60% de dano</style>. Requer <style=cIsUtility>recarga</style> após <style=cIsDamage>20</style> balas.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "Marés Avassaladoras",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Dispara uma rajada que causa <style=cIsDamage>3x100% de dano</style>. Requer <style=cIsUtility>recarga</style> após <style=cIsDamage>10</style> balas.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "Plano C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "Lança a tua arma e causa <style=cIsDamage>250 - 750% de dano</style> com base na tua munição atual.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "Plano B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "Dispara o teu lança-granadas leve e causa <style=cIsDamage>400% de dano</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "Rolamento Reabastecedor",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "Rola numa direção, a <style=cIsUtility>recarregar</style> instantaneamente a tua arma.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "Reposicionamento Recarregador",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "Desliza numa direção, a <style=cIsUtility>recarregar</style> instantaneamente a tua arma.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "Plano A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Dispara uma rajada pesada de projéteis que causa <style=cIsDamage>32x150% de dano</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "Drones de Eco",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Fabrica <style=cIsDamage>dois drones</style> que perseguem inimigos próximos e causam <style=cIsDamage>2x370% de dano</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Maestria",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Como Cadet, vence o jogo ou oblitera-te no Monsoon."
+  }
+}

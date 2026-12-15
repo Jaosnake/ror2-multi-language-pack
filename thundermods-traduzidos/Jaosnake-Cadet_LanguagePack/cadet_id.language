@@ -1,0 +1,31 @@
+{
+  "id": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet adalah penembak serbabisa yang mampu bermanuver di tengah pertempuran dengan senjata jarak dekat dan mobilitas cepat.<color=#CCD3E0>\n\n< ! > Pastikan menembak dari jarak dekat untuk memanfaatkan jumlah amunisimu yang terbatas secara efektif tanpa mengurangi damage.\n\n< ! > Rencana C meningkatkan damage dan radiusnya sesuai amunisimu saat ini, jadi pastikan menggunakannya saat magazenmu penuh.\n\n< ! > Gunakan Gulingan Pengisi Ulang untuk menghindari burst damage dengan cepat sekaligus mengisi penuh magazenmu.\n\n< ! > Usahakan menggunakan Drone Gema sesering mungkin karena dapat membantu menghabisi musuh yang mungkin terlewat saat kamu bergerak.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "Calon Prajurit",
+    "KENKO_CADET_LORE": "\"Pernahkah kamu berpikir untuk membuat perbedaan di dunia ini? Apakah kamu percaya bahwa dirimu ditakdirkan untuk kejayaan penuh kehormatan? Apakah tubuhmu mendambakan lonjakan adrenalin yang hanya diberikan oleh situasi hidup dan mati? Jika kamu menjawab ya pada salah satu pertanyaan ini, pertimbangkanlah untuk bergabung dalam barisan kami!\"\r\n\r\nTelevisi yang nyaris tak terdengar itu menyala di tempat penampungan, sebuah tambahan baru. Diletakkan tepat di tengah, benda itu menjadi pusat perhatian mata-mata muda yang mudah terpengaruh di daerah tersebut yang tidak memiliki apa pun untuk dipertaruhkan. Sebagian dari mereka datang dengan cepat, langsung terpesona oleh janji akan sesuatu yang lebih baik daripada apa pun yang mereka sebut sebagai keadaan mereka saat ini. Yang lain mencoba bertahan, takut akan bayangan kehidupan militer, meskipun seseorang hanya bisa bertahan sekian lama sebelum tak punya pilihan lain selain menelan semua keluhan dan ikut arus.\r\n\r\nBagaimana dengan sisanya? Mereka entah ikut programnya, atau tertimbun di bawah reruntuhan kota. Keraguan bukanlah pilihan, setidaknya tidak di zaman ini.\r\n\r\n\"Dan ingat, kamu akan selalu punya tempat di sini! Kunjungi pusat perekrutan setempat hari ini! Sampai jumpa segera, prajurit!\"\r\n\r\nYa. Bukan pilihan, tidak pernah menjadi pilihan.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "dan ia pergi, menjadi gema dari dirinya di masa lalu.",
+    "KENKO_CADET_OUTRO_FAILURE": "dan ia lenyap, sebuah gairah yang terbuang sia-sia.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "Letnan",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "Badai Peluru",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Tembakkan laser dengan <style=cIsDamage>60% damage</style>. Memerlukan <style=cIsUtility>isi ulang</style> setelah <style=cIsDamage>20</style> peluru.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "Ombak Menghantam",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Tembakkan rentetan dengan <style=cIsDamage>3x100% damage</style>. Memerlukan <style=cIsUtility>isi ulang</style> setelah <style=cIsDamage>10</style> peluru.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "Rencana C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "Lempar senjatamu dan berikan <style=cIsDamage>250 - 750% damage</style> berdasarkan amunisimu saat ini.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "Rencana B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "Tembakkan peluncur granat ringanmu dan berikan <style=cIsDamage>400% damage</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "Gulingan Pengisi Ulang",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "Berguling ke satu arah sambil langsung <style=cIsUtility>mengisi ulang</style> senjatamu.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "Reposisi Pengisi Ulang",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "Meluncur ke satu arah sambil langsung <style=cIsUtility>mengisi ulang</style> senjatamu.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "Rencana A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Tembakkan rentetan gotri berat yang memberikan <style=cIsDamage>32x150% damage</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "Drone Gema",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Buat <style=cIsDamage>dua drone</style> yang mencari musuh terdekat dan memberikan <style=cIsDamage>2x370% damage</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Penguasaan",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Sebagai Cadet, tamatkan permainan atau musnahkan diri di Monsoon."
+  }
+}

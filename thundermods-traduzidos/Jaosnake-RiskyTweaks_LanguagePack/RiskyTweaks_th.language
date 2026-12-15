@@ -1,0 +1,7 @@
+{
+  "th": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>ศาลเจ้าแห่งการต่อสู้ได้ดรอป </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>{0} ได้ดรอป </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>สัญญาณแห่งความว่างเปล่าลึกได้ดรอป </style>{0}"
+  }
+}

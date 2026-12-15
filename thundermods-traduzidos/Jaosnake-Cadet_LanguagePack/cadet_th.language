@@ -1,0 +1,31 @@
+{
+  "th": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet เป็นมือปืนสารพัดประโยชน์ที่สามารถพลิ้วไหวผ่านการต่อสู้ด้วยอาวุธระยะประชิดและความคล่องตัวสูง<color=#CCD3E0>\n\n< ! > อย่าลืมยิงในระยะประชิดเพื่อใช้กระสุนที่มีจำกัดอย่างมีประสิทธิภาพโดยไม่ลดความเสียหาย\n\n< ! > แผน C จะเพิ่มความเสียหายและรัศมีตามกระสุนที่มีอยู่ขณะนั้น ดังนั้นควรใช้เมื่อแม็กกาซีนเต็ม\n\n< ! > ใช้กลิ้งเติมกระสุนเพื่อหลบความเสียหายฉับพลันอย่างรวดเร็วและเติมกระสุนในแม็กกาซีนให้เต็ม\n\n< ! > พยายามใช้โดรนสะท้อนให้บ่อยที่สุดเท่าที่จะทำได้ เพราะจะช่วยกำจัดศัตรูที่อาจหลุดรอดไปขณะเคลื่อนที่\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "ทหารผู้ใฝ่ฝัน",
+    "KENKO_CADET_LORE": "\"คุณเคยคิดที่จะสร้างความเปลี่ยนแปลงให้โลกใบนี้ไหม? คุณเชื่อหรือไม่ว่าตัวเองเกิดมาเพื่อเกียรติยศอันรุ่งโรจน์? ร่างกายของคุณโหยหาความตื่นเต้นของอะดรีนาลีนที่มีเพียงสถานการณ์เสี่ยงเป็นเสี่ยงตายเท่านั้นที่จะมอบให้ได้หรือไม่? หากคุณตอบว่าใช่แม้เพียงข้อเดียว ลองพิจารณามาร่วมกองกำลังของเราสิ!\"\r\n\r\nโทรทัศน์ที่แทบไม่ได้ยินเสียงกำลังเปิดอยู่ในที่หลบภัย เป็นของใหม่ที่เพิ่งนำเข้ามา มันถูกจัดวางไว้ตรงกลางอย่างพอเหมาะ กลายเป็นจุดสนใจของสายตาเยาวชนผู้คล้อยตามง่ายในละแวกนั้นซึ่งไม่มีอะไรจะเสีย บางคนเข้าร่วมอย่างรวดเร็ว ถูกสะกดใจทันทีด้วยคำสัญญาถึงสิ่งที่ดีกว่าสภาพที่พวกเขาต้องเผชิญอยู่ คนอื่นๆ พยายามยื้อไว้เพราะหวาดกลัวชีวิตทหาร แม้ว่าจะยื้อไปได้อีกไม่นานก่อนที่จะไม่เหลือทางเลือกอื่นนอกจากกล้ำกลืนคำบ่นทั้งหมดแล้วจำยอมตามน้ำไป\r\n\r\nส่วนที่เหลือน่ะหรือ? ถ้าไม่ยอมทำตามระบบ ก็ต้องถูกบดขยี้อยู่ใต้ซากปรักหักพังของเมือง ความลังเลไม่ใช่ทางเลือก อย่างน้อยก็ไม่ใช่ในยุคนี้\r\n\r\n\"และอย่าลืมว่าคุณจะมีที่ยืนที่นี่เสมอ! แวะมาที่ศูนย์รับสมัครใกล้บ้านคุณวันนี้เลย! แล้วพบกันเร็วๆ นี้ ทหาร!\"\r\n\r\nใช่ ไม่ใช่ทางเลือก และไม่เคยเป็นมาตั้งแต่แรก\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "และเขาก็จากไป เหลือเพียงเงาสะท้อนของตัวตนในอดีต",
+    "KENKO_CADET_OUTRO_FAILURE": "และเขาก็หายสาบสูญไป สิ้นเปลืองซึ่งแรงปรารถนา",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "ผู้หมวด",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "พายุกระสุน",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>คล่องแคล่ว</style> ยิงเลเซอร์สร้าง<style=cIsDamage>ความเสียหาย 60%</style> ต้อง<style=cIsUtility>บรรจุกระสุนใหม่</style>หลังยิงครบ <style=cIsDamage>20</style> นัด",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "คลื่นซัดกระหน่ำ",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>คล่องแคล่ว</style> ยิงชุดกระสุนสร้าง<style=cIsDamage>ความเสียหาย 3x100%</style> ต้อง<style=cIsUtility>บรรจุกระสุนใหม่</style>หลังยิงครบ <style=cIsDamage>10</style> นัด",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "แผน C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "ขว้างปืนของคุณสร้าง<style=cIsDamage>ความเสียหาย 250 - 750%</style> ตามจำนวนกระสุนที่มีอยู่ขณะนั้น",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "แผน B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "ยิงเครื่องยิงลูกระเบิดน้ำหนักเบาสร้าง<style=cIsDamage>ความเสียหาย 400%</style>",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "กลิ้งเติมกระสุน",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "กลิ้งตัวไปในทิศทางที่เลือกพร้อม<style=cIsUtility>บรรจุกระสุน</style>ปืนทันที",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "สไลด์เติมกระสุน",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "สไลด์ไปในทิศทางที่เลือกพร้อม<style=cIsUtility>บรรจุกระสุน</style>ปืนทันที",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "แผน A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>คล่องแคล่ว</style> ยิงชุดกระสุนลูกปรายหนักหน่วง สร้าง<style=cIsDamage>ความเสียหาย 32x150%</style>",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "โดรนสะท้อน",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "สร้าง<style=cIsDamage>โดรนสองลำ</style>ที่ไล่ล่าศัตรูใกล้เคียงและสร้าง<style=cIsDamage>ความเสียหาย 2x370%</style>",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: ความเชี่ยวชาญ",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "เล่นเป็น Cadet แล้วเคลียร์เกมหรือสลายตัวในระดับ Monsoon"
+  }
+}

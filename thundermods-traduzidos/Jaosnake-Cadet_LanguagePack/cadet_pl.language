@@ -1,0 +1,31 @@
+{
+  "pl": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet to wszechstronny strzelec potrafiący lawirować w walce dzięki broni krótkiego zasięgu i wysokiej mobilności.<color=#CCD3E0>\n\n< ! > Strzelaj z bliskiej odległości, aby efektywnie wykorzystywać ograniczoną amunicję bez utraty obrażeń.\n\n< ! > Plan C zwiększa swoje obrażenia i zasięg wraz z aktualną amunicją, więc używaj go przy pełnym magazynku.\n\n< ! > Używaj Uzupełniającego Przewrotu, aby szybko unikać nagłych obrażeń i całkowicie uzupełniać magazynek.\n\n< ! > Staraj się używać Dronów Echa jak najczęściej, ponieważ pomogą wyeliminować wrogów pominiętych w ruchu.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "Aspirujący żołnierz",
+    "KENKO_CADET_LORE": "\"Czy kiedykolwiek myślałeś o tym, by zmienić coś na tym świecie? Czy wierzysz, że jesteś stworzony do pełnej honoru chwały? Czy twoje ciało łaknie zastrzyku adrenaliny, który zapewniają tylko sytuacje zagrożenia życia? Jeśli odpowiedziałeś twierdząco na którekolwiek z tych pytań, rozważ wstąpienie w nasze szeregi!\"\r\n\r\nLedwo słyszalny telewizor grał w schronie — nowy nabytek. Idealnie ustawiony na samym środku, przyciągał uwagę młodych, podatnych na wpływy oczu z okolicy, które nie miały nic do stracenia. Niektórzy zgłaszali się szybko, natychmiast oczarowani obietnicą czegoś lepszego niż to, co nazywali swoją obecną sytuacją. Inni próbowali się opierać, przerażeni wizją wojskowego życia, choć można się opierać tylko do czasu, aż nie zostanie już żadna inna opcja poza przełknięciem narzekań i pogodzeniem się z losem.\r\n\r\nA reszta? Albo się dostosowali, albo zostali pogrzebani pod gruzami miasta. Niezdecydowanie nie wchodzi w grę, przynajmniej nie w tych czasach.\r\n\r\n\"I pamiętaj, zawsze znajdziesz tu dla siebie miejsce! Odwiedź lokalne centrum rekrutacyjne już dziś! Do zobaczenia wkrótce, żołnierzu!\"\r\n\r\nTak. Nie wchodzi w grę, nigdy nie wchodziło.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "i odszedł, echo samego siebie z przeszłości.",
+    "KENKO_CADET_OUTRO_FAILURE": "i zniknął, zmarnowana pasja.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "Porucznik",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "Burza Kul",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Wystrzel laser zadający <style=cIsDamage>60% obrażeń</style>. Wymaga <style=cIsUtility>przeładowania</style> po <style=cIsDamage>20</style> pociskach.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "Rozbijające Fale",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Wystrzel serię zadającą <style=cIsDamage>3x100% obrażeń</style>. Wymaga <style=cIsUtility>przeładowania</style> po <style=cIsDamage>10</style> pociskach.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "Plan C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "Rzuć swoją bronią, zadając <style=cIsDamage>250 - 750% obrażeń</style> zależnie od aktualnej amunicji.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "Plan B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "Wystrzel z lekkiego granatnika, zadając <style=cIsDamage>400% obrażeń</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "Uzupełniający Przewrót",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "Wykonaj przewrót w wybranym kierunku, natychmiast <style=cIsUtility>przeładowując</style> broń.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "Zmiana Pozycji z Przeładowaniem",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "Wykonaj wślizg w wybranym kierunku, natychmiast <style=cIsUtility>przeładowując</style> broń.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "Plan A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Wystrzel ciężką serię śrutu, zadając <style=cIsDamage>32x150% obrażeń</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "Drony Echa",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Wytwórz <style=cIsDamage>dwa drony</style>, które wyszukują pobliskich wrogów, zadając <style=cIsDamage>2x370% obrażeń</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Mistrzostwo",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Cadet ukończ grę lub dokonaj anihilacji na poziomie Monsoon."
+  }
+}

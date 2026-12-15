@@ -1,3 +1,9 @@
+## 1.0.5
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Added in-game screenshots to the README.
+
 ## 1.0.4
 - Added full Esperanto and Latin translations (use optional [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) to enable Ukrainian, Esperanto, and Latin in-game).
 - Translated skill keyword tooltips (Agile, Omen, and Aerodynamic), the unlock achievement title, and the Monsoon Mastery challenge across all 15 languages.

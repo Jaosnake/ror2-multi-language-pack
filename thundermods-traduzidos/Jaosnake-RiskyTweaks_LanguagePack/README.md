@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-RiskyTweaks_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **RiskyTweaks** (`Risky_Lives-RiskyTweaks`) by **Risky_Lives**.
@@ -8,20 +8,20 @@ Multi-language translation pack for **RiskyTweaks** (`Risky_Lives-RiskyTweaks`) 
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Tcheco (`cs`), Grego (`el`), Hindi (`hi`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`), Tailandês (`th`) e Vietnamita (`vi`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
 
 ### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Czech (`cs`), Greek (`el`), Hindi (`hi`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`), Thai (`th`), and Vietnamese (`vi`). The other 12 official game languages work directly with `R2API.Language`.
 
 ---
 
 ## 📦 Dependencies
 | Package | Version |
 |---------|---------|
-| Risky_Lives-RiskyTweaks | `1.11.2` |
+| Risky_Lives-RiskyTweaks | `1.12.2` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
-## 🌐 Supported Languages (15)
+## 🌐 Supported Languages (24)
 | Flag | Language | Code | Tokens |
 |:---:|---|:---:|:---:|
 | 🇺🇸 | English | `en` | 3/3 |
@@ -39,6 +39,15 @@ Multi-language translation pack for **RiskyTweaks** (`Risky_Lives-RiskyTweaks`) 
 | 🇨🇳 | Chinese (Simplified) | `zh-CN` | 3/3 |
 | 🟢 | Esperanto ⚡ | `eo` | 3/3 |
 | 🏛️ | Latin ⚡ | `la` | 3/3 |
+| 🇸🇦 | Arabic ⚡ | `ar` | 3/3 |
+| 🇨🇿 | Czech ⚡ | `cs` | 3/3 |
+| 🇬🇷 | Greek ⚡ | `el` | 3/3 |
+| 🇮🇳 | Hindi ⚡ | `hi` | 3/3 |
+| 🇮🇩 | Indonesian ⚡ | `id` | 3/3 |
+| 🇵🇱 | Polish ⚡ | `pl` | 3/3 |
+| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 3/3 |
+| 🇹🇭 | Thai ⚡ | `th` | 3/3 |
+| 🇻🇳 | Vietnamese ⚡ | `vi` | 3/3 |
 
 ---
 

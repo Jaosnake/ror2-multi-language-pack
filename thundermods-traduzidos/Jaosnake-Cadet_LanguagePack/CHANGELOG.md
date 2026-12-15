@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Added in-game screenshots to the README.
+
 ## 1.0.4
 
 - Fixed the mastery achievement name and description, which showed in English in every language: the text keys did not match the ones the game asks for.

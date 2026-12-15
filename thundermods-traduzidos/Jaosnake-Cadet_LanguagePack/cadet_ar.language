@@ -1,0 +1,31 @@
+{
+  "ar": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet هو رامٍ متعدد المهارات قادر على المناورة في القتال باستخدام أسلحة قصيرة المدى وحركة سريعة.<color=#CCD3E0>\n\n< ! > احرص على إطلاق النار من مسافة قريبة للاستفادة الفعالة من ذخيرتك المحدودة دون تقليل الضرر.\n\n< ! > تزيد الخطة C من ضررها ونطاقها حسب ذخيرتك الحالية، لذا احرص على استخدامها عندما يكون مخزنك ممتلئًا.\n\n< ! > استخدم دحرجة التجديد لتفادي الضرر الانفجاري بسرعة وإعادة تعبئة مخزنك بالكامل.\n\n< ! > حاول استخدام طائرات الصدى بأكبر قدر ممكن، إذ ستساعد في القضاء على أي أعداء ربما فاتوك أثناء التحرك.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "جندي طموح",
+    "KENKO_CADET_LORE": "\"هل فكرت يومًا في إحداث فرق في هذا العالم؟ هل تؤمن بأن قدرك هو المجد المرتبط بالشرف؟ هل يتوق جسدك لاندفاع الأدرينالين الذي لا توفره إلا المواقف المهددة للحياة؟ إذا أجبت بنعم عن أي من هذه الأسئلة، ففكر في الانضمام إلى صفوفنا!\"\r\n\r\nكان التلفاز بالكاد مسموعًا وهو يعمل في الملجأ، إضافة جديدة. وُضع بإتقان في المنتصف، فكان محط أنظار العيون الشابة سريعة التأثر في المنطقة، ممن ليس لديهم ما يخسرونه. جاء بعضهم بسرعة، مفتونين تلقائيًا بالوعد بشيء أفضل مما كانوا يسمونه وضعهم الحالي. حاول آخرون الصمود، خائفين من فكرة الحياة العسكرية، غير أن المرء لا يستطيع الصمود إلا لفترة محدودة قبل ألا يبقى أمامه خيار سوى ابتلاع أي شكاوى لديه والمسايرة.\r\n\r\nأما البقية؟ فإما انضموا إلى البرنامج، أو سُحقوا تحت أنقاض المدينة. التردد ليس خيارًا، ليس في هذا العصر على الأقل.\r\n\r\n\"وتذكر، سيكون لك دائمًا مكان هنا! زر مركز التجنيد المحلي اليوم! أراك قريبًا أيها الجندي!\"\r\n\r\nنعم. ليس خيارًا، ولم يكن يومًا كذلك.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "ورحل، صدى لماضيه.",
+    "KENKO_CADET_OUTRO_FAILURE": "وتلاشى، ضياعًا لشغفه.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "ملازم",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "عاصفة الرصاص",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>رشيق</style>. أطلق ليزرًا يسبب <style=cIsDamage>ضررًا بنسبة 60%</style>. يتطلب <style=cIsUtility>إعادة تلقيم</style> بعد <style=cIsDamage>20</style> رصاصة.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "أمواج متلاطمة",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>رشيق</style>. أطلق رشقة تسبب <style=cIsDamage>ضررًا بنسبة 3x100%</style>. يتطلب <style=cIsUtility>إعادة تلقيم</style> بعد <style=cIsDamage>10</style> رصاصات.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "الخطة C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "ارمِ سلاحك لتسبب <style=cIsDamage>ضررًا بنسبة 250 - 750%</style> بناءً على ذخيرتك الحالية.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "الخطة B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "أطلق قاذف القنابل الخفيف الخاص بك لتسبب <style=cIsDamage>ضررًا بنسبة 400%</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "دحرجة التجديد",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "تدحرج في اتجاه ما مع <style=cIsUtility>إعادة تلقيم</style> سلاحك فورًا.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "تموضع الإمداد",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "انزلق في اتجاه ما مع <style=cIsUtility>إعادة تلقيم</style> سلاحك فورًا.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "الخطة A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>رشيق</style>. أطلق رشقة كثيفة من الكريات، تسبب <style=cIsDamage>ضررًا بنسبة 32x150%</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "طائرات الصدى",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "اصنع <style=cIsDamage>طائرتين مسيرتين</style> تلاحقان الأعداء القريبين وتسببان <style=cIsDamage>ضررًا بنسبة 2x370%</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: الإتقان",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "بشخصية Cadet، أنهِ اللعبة أو امحُ نفسك على صعوبة Monsoon."
+  }
+}

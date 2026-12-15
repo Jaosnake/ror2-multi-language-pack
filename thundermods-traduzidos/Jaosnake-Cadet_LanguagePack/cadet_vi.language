@@ -1,0 +1,31 @@
+{
+  "vi": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet là một xạ thủ đa năng có thể luồn lách trong giao tranh bằng vũ khí tầm gần và độ cơ động nhanh.<color=#CCD3E0>\n\n< ! > Hãy chắc chắn bắn ở cự ly gần để tận dụng hiệu quả lượng đạn hạn chế mà không bị giảm sát thương.\n\n< ! > Kế hoạch C tăng sát thương và bán kính dựa trên lượng đạn hiện tại, vì vậy hãy sử dụng khi băng đạn đầy.\n\n< ! > Sử dụng Lộn Tiếp Đạn để nhanh chóng né tránh sát thương dồn và nạp đầy băng đạn.\n\n< ! > Hãy cố gắng sử dụng Drone Tiếng Vang thường xuyên nhất có thể vì nó sẽ giúp dọn sạch những kẻ địch bạn có thể đã bỏ sót khi di chuyển.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "Chiến Binh Đầy Khát Vọng",
+    "KENKO_CADET_LORE": "\"Bạn đã bao giờ nghĩ đến việc tạo ra sự khác biệt trên thế giới này chưa? Bạn có tin rằng mình sinh ra để hướng tới vinh quang gắn liền với danh dự? Cơ thể bạn có khao khát cảm giác bùng nổ adrenaline mà chỉ những tình huống ngàn cân treo sợi tóc mới mang lại? Nếu bạn trả lời có cho bất kỳ câu hỏi nào trong số này, hãy cân nhắc gia nhập hàng ngũ của chúng tôi!\"\r\n\r\nChiếc tivi phát ra âm thanh nhỏ xíu trong khu trú ẩn, một món đồ mới được bổ sung. Được đặt hoàn hảo ở chính giữa, nó là tâm điểm thu hút những ánh mắt trẻ tuổi dễ bị tác động trong khu vực, những người chẳng còn gì để mất. Một số người đến rất nhanh, lập tức bị mê hoặc bởi lời hứa về điều gì đó tốt đẹp hơn cái gọi là hoàn cảnh hiện tại của họ. Những người khác cố gắng cầm cự, lo sợ trước viễn cảnh của cuộc sống quân ngũ, dù ai cũng chỉ có thể cầm cự đến một lúc nào đó trước khi không còn lựa chọn nào khác ngoài việc nuốt ngược mọi lời phàn nàn và chấp nhận số phận.\r\n\r\nCòn những người còn lại thì sao? Họ hoặc là đi theo guồng quay, hoặc bị nghiền nát dưới đống đổ nát của thành phố. Do dự không phải là một lựa chọn, ít nhất là không phải trong thời đại này.\r\n\r\n\"Và hãy nhớ rằng, bạn sẽ luôn có một chỗ đứng ở đây! Hãy ghé thăm trung tâm tuyển quân địa phương ngay hôm nay! Hẹn sớm gặp lại, chiến binh!\"\r\n\r\nPhải. Không phải là một lựa chọn, chưa bao giờ là vậy.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "và anh rời đi, chỉ còn là tiếng vọng của chính mình trong quá khứ.",
+    "KENKO_CADET_OUTRO_FAILURE": "và anh biến mất, một sự lãng phí của lòng nhiệt huyết.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "Trung Úy",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "Bão Đạn",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>Linh hoạt</style>. Bắn một tia laser gây <style=cIsDamage>60% sát thương</style>. Cần <style=cIsUtility>nạp đạn</style> sau <style=cIsDamage>20</style> viên.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "Thủy Triều Dữ Dội",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>Linh hoạt</style>. Bắn một loạt đạn gây <style=cIsDamage>3x100% sát thương</style>. Cần <style=cIsUtility>nạp đạn</style> sau <style=cIsDamage>10</style> viên.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "Kế hoạch C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "Ném khẩu súng của bạn gây <style=cIsDamage>250 - 750% sát thương</style> dựa trên lượng đạn hiện tại.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "Kế hoạch B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "Bắn súng phóng lựu hạng nhẹ gây <style=cIsDamage>400% sát thương</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "Lộn Tiếp Đạn",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "Lộn về một hướng và lập tức <style=cIsUtility>nạp đạn</style> cho súng của bạn.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "Đổi Vị Trí Tiếp Đạn",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "Trượt về một hướng và lập tức <style=cIsUtility>nạp đạn</style> cho súng của bạn.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "Kế hoạch A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Linh hoạt</style>. Bắn một loạt đạn ghém hạng nặng, gây <style=cIsDamage>32x150% sát thương</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "Drone Tiếng Vang",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Chế tạo <style=cIsDamage>hai drone</style> tự tìm kiếm kẻ địch gần đó và gây <style=cIsDamage>2x370% sát thương</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Tinh Thông",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Cadet, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon."
+  }
+}

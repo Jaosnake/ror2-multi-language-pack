@@ -1,0 +1,31 @@
+{
+  "pt-PT": {
+    "KENKO_SCOUT_NAME": "Scout",
+    "KENKO_SCOUT_SUBTITLE": "Força da Natureza",
+    "KENKO_SCOUT_DESCRIPTION": "O Scout é um sobrevivente extremamente móvel de dano explosivo, capaz de se concentrar e eliminar alvos individuais com facilidade.<color=#CCD3E0>\n\n< ! > Usa a repulsão da tua Espingarda Borrifadora para alcançar pontos elevados ou evitar ataques inimigos.\n\n< ! > Combinar a tua Bola de Basebol com o Cutelo pode causar dano devastador a longa distância.\n\n< ! > O Taco pode acumular o máximo de carga do Núcleo Atómico contra grandes grupos de inimigos.\n\n< ! > Cargas extras da Explosão Atómica aumentam a sua duração, enquanto a redução de recarga acelera o carregamento do Núcleo Atómico.</color>",
+    "KENKO_SCOUT_LORE": "Uma fuga da central nuclear. Um acidente que se espalharia como fogo pelas notícias, de causa desconhecida. Um trabalhador solitário cambaleia lentamente para longe, com o seu taco como único apoio. Vagava sem rumo, com dor e choque a ecoar por todo o corpo. Ao aproximar-se do que parecia ser uma linha férrea abandonada, à distância mal conseguia distinguir o que, logicamente, considerava ser outra pessoa. Como emanava uma aura estranha, manteve a guarda alta e tentou identificar qualquer ameaça potencial vinda daquela silhueta.\n\n“É uma bela noite para uma caminhada; importas-te que me junte a ti perto destes velhos carris?”\n\n“Q-Quem és tu...? O que q-queres de mim?”\n\n“A minha identidade não te diz respeito.”\n“... no entanto, consigo ver que tiveste uma noite bem difícil. Às portas da morte, não?”\n“Talvez eu tenha algo que te possa ajudar, uma... proposta de algum tipo.”\n\n“Um... a-acordo..?”\n\n“Precisamente.”\n\nA sua garganta fechou-se, o coração disparou e a mente começou a fingir que nada daquilo estava a acontecer. Hesitante, soltou finalmente o ar que segurava pelo que pareceu uma eternidade enquanto a figura falava. Era medo o que sentia? Confusão? Ou era a ideia de ter o mundo na ponta dos dedos que o lançava numa tentação quase eufórica? De qualquer forma, continuava a ouvir com atenção, concentrado e a decifrar cada palavra. Talvez aquilo o pudesse tirar daquele inferno.\n\n“Consigo sentir a radiação a emanar de ti... hm…”\n“... Tenho a coisa perfeita. Que tal transformarmos isso em algo que te dê energia, hein? Tornar-te melhor e mais forte do que antes, em troca de... vejamos... alguns favores. Soa bem, não soa? Acho que sim.”\n“Também tenho alguns velhos amigos meus que podem ajudar no procedimento.”\n\n“... M-mas e quanto ao meu emprego?”\n“Para onde vou? Preferia não ficar desempregado…”\n\n“Curioso mencionares isso, ouvi falar de um trabalho que vai para algum lugar nas profundezas do espaço. Imagino que consigam aproveitar a tua nova velocidade e agilidade quando tudo terminar.”\n“... e também um conselho: ganha alguma confiança. Isso pode melhorar as tuas hipóteses.”\n\n“Hm…”\n“... Está bem, fechamos o acordo... quem quer que sejas.”\n\n“Maravilhoso.”\n\nO som de um comboio distante pôde ser ouvido. À medida que desacelerava e ao som do seu velho apito a ressoar, os dois já tinham partido.",
+    "KENKO_SCOUT_OUTRO_FLAVOR": ".. a relva cresce, os pássaros voam, o sol brilha e, irmão, eu magoo pessoas .",
+    "KENKO_SCOUT_OUTRO_FAILURE": "..que raio foi essa porcaria?",
+    "KENKO_SCOUT_MASTERY_SKIN_NAME": "Alternativo",
+    "KENKO_SCOUT_PASSIVE_NAME": "Núcleo Atómico",
+    "KENKO_SCOUT_PASSIVE_DESCRIPTION": "O Scout pode <style=cIsUtility>saltar duas vezes</style>. Causar <style=cIsDamage>dano</style> carrega o <style=cHumanObjective>Núcleo Atómico</style>. Sofrer dano reduz o <style=cHumanObjective>Núcleo Atómico</style>. O <style=cHumanObjective>Núcleo Atómico</style> aumenta a <style=cIsUtility>velocidade de movimento</style>.",
+    "KENKO_SCOUT_PRIMARY_SPLATTERGUN_NAME": "Espingarda Borrifadora",
+    "KENKO_SCOUT_PRIMARY_SPLATTERGUN_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Dispara uma rajada de dispersão que causa <style=cIsDamage>12x65% de dano</style>.",
+    "KENKO_SCOUT_PRIMARY_RIFLE_NAME": "Anão Cobarde",
+    "KENKO_SCOUT_PRIMARY_RIFLE_DESCRIPTION": "Dispara um projétil de alta velocidade que causa <style=cIsDamage>240% de dano</style>. <style=cIsDamage>Tiros na cabeça causam 2x de dano</style>",
+    "KENKO_SCOUT_PRIMARY_BONK_NAME": "Pata de Elefante",
+    "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Balança o teu taco e causa <style=cIsDamage>300% de dano</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Cutelo Tóxico",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Lança o teu cutelo para aplicar <style=cIsDamage>Praga</style> e causar <style=cIsDamage>400% de dano</style>. Causa <style=cIsDamage>Acerto Crítico</style> e <style=cIsHealing>Envenena</style> inimigos <style=cIsDamage>Atordoados</style>.",
+    "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Bola de Espinhos",
+    "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Rebate a tua bola de basebol para <style=cIsDamage>Atordoar</style> e causar <style=cIsDamage>300% de dano</style>. A duração do <style=cIsDamage>Atordoamento</style> aumenta com a distância percorrida.",
+    "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Explosão Atómica",
+    "KENKO_SCOUT_UTILITY_ATOMICBLAST_DESCRIPTION": "Drena o teu <style=cHumanObjective>Núcleo Atómico</style> para ganhar <style=cIsDamage>Críticos Atómicos</style>, <style=cIsDamage>velocidade de ataque</style> e <style=cIsUtility>velocidade de movimento</style>. Causa <style=cIsDamage>100% - 1000% de dano</style> à tua volta com base na carga.",
+    "KENKO_SCOUT_SPECIAL_SWAP_NAME": "Alternar",
+    "KENKO_SCOUT_SPECIAL_SWAP_DESCRIPTION": "Muda para o teu taco.",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_NAME": "Alternar",
+    "KENKO_SCOUT_SPECIAL_SCEPTER_SWAP_DESCRIPTION": "Muda para o teu taco.\n<color=#d299ff>CETRO: <style=cHumanObjective>Carga Atómica</style> ainda pode ser obtida enquanto o <style=cHumanObjective>Núcleo Atómico</style> drena.</color>",
+    "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_NAME": "Scout: Maestria",
+    "ACHIEVEMENT_KENKO_SCOUT_MASTERYACHIEVEMENT_DESCRIPTION": "Como Scout, vence o jogo ou oblitera-te no Monsoon."
+  }
+}

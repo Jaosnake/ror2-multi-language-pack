@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Banshee_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Banshee** (`tsuyoikenko-Banshee`) by **tsuyoikenko**.
@@ -8,12 +8,20 @@ Multi-language translation pack for **Banshee** (`tsuyoikenko-Banshee`) by **tsu
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Tcheco (`cs`), Grego (`el`), Hindi (`hi`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`), Tailandês (`th`) e Vietnamita (`vi`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
 
 ### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Czech (`cs`), Greek (`el`), Hindi (`hi`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`), Thai (`th`), and Vietnamese (`vi`). The other 12 official game languages work directly with `R2API.Language`.
 
 ---
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Banshee.jpg)
 
 ## 📦 Dependencies
 | Package | Version |
@@ -21,7 +29,7 @@ Multi-language translation pack for **Banshee** (`tsuyoikenko-Banshee`) by **tsu
 | tsuyoikenko-Banshee | `1.0.2` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
-## 🌐 Supported Languages (15)
+## 🌐 Supported Languages (24)
 | Flag | Language | Code | Tokens |
 |:---:|---|:---:|:---:|
 | 🇺🇸 | English | `en` | 31/31 |
@@ -39,6 +47,15 @@ Multi-language translation pack for **Banshee** (`tsuyoikenko-Banshee`) by **tsu
 | 🇨🇳 | Chinese (Simplified) | `zh-CN` | 31/31 |
 | 🟢 | Esperanto ⚡ | `eo` | 31/31 |
 | 🏛️ | Latin ⚡ | `la` | 31/31 |
+| 🇸🇦 | Arabic ⚡ | `ar` | 31/31 |
+| 🇨🇿 | Czech ⚡ | `cs` | 31/31 |
+| 🇬🇷 | Greek ⚡ | `el` | 31/31 |
+| 🇮🇳 | Hindi ⚡ | `hi` | 31/31 |
+| 🇮🇩 | Indonesian ⚡ | `id` | 31/31 |
+| 🇵🇱 | Polish ⚡ | `pl` | 31/31 |
+| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 31/31 |
+| 🇹🇭 | Thai ⚡ | `th` | 31/31 |
+| 🇻🇳 | Vietnamese ⚡ | `vi` | 31/31 |
 
 > **Note:** Skill values in the translations reflect Banshee's default configuration settings and do not dynamically update if those settings are modified.
 

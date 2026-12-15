@@ -1,0 +1,31 @@
+{
+  "cs": {
+    "KENKO_CADET_NAME": "Cadet",
+    "KENKO_CADET_DESCRIPTION": "Cadet je všestranný střelec, který dokáže proplouvat bojem se zbraněmi na krátkou vzdálenost a rychlou pohyblivostí.<color=#CCD3E0>\n\n< ! > Střílej zblízka, abys efektivně využil omezenou munici bez snížení poškození.\n\n< ! > Plán C zvyšuje své poškození i dosah podle aktuální munice, proto ho používej s plným zásobníkem.\n\n< ! > Používej Doplňující kotoul k rychlému vyhnutí se nárazovému poškození a úplnému doplnění zásobníku.\n\n< ! > Používej Ozvěnové drony co nejčastěji, pomohou ti zlikvidovat nepřátele, které jsi v pohybu minul.\n\n</color>",
+    "KENKO_CADET_SUBTITLE": "Ctižádostivý voják",
+    "KENKO_CADET_LORE": "\"Přemýšlel jsi někdy o tom, že bys v tomto světě něco změnil? Věříš, že jsi předurčen k čestné slávě? Touží tvé tělo po přívalu adrenalinu, který dokážou nabídnout jen život ohrožující situace? Pokud jsi na některou z těchto otázek odpověděl ano, zvaž vstup do našich řad!\"\r\n\r\nV krytu hrála sotva slyšitelná televize, nový přírůstek. Dokonale umístěná uprostřed přitahovala pohledy mladých, snadno ovlivnitelných očí z okolí, které neměly co ztratit. Někteří přišli rychle, okamžitě okouzleni příslibem něčeho lepšího, než byla ta jejich současná situace. Jiní se snažili vzdorovat ze strachu z vojenského života, ale vzdorovat se dá jen do určité chvíle, než člověku nezbude nic jiného než spolknout všechny výhrady a jít s proudem.\r\n\r\nA ti ostatní? Buď se přizpůsobili, nebo je pohřbily trosky města. Nerozhodnost není možnost, alespoň ne v této době.\r\n\r\n\"A pamatuj, tady pro tebe vždycky bude místo! Navštiv své místní náborové středisko ještě dnes! Brzy na viděnou, vojáku!\"\r\n\r\nJo. Není to možnost, nikdy nebyla.\r\n",
+    "KENKO_CADET_OUTRO_FLAVOR": "a odešel jako ozvěna svého minulého já.",
+    "KENKO_CADET_OUTRO_FAILURE": "a zmizel, promarněná vášeň.",
+    "KENKO_CADET_MASTERY_SKIN_NAME": "Poručík",
+    "KENKO_CADET_PASSIVE_NAME": "",
+    "KENKO_CADET_PASSIVE_DESCRIPTION": ".",
+    "KENKO_CADET_PRIMARY_SMG_NAME": "Bouře kulek",
+    "KENKO_CADET_PRIMARY_SMG_DESCRIPTION": "<style=cIsUtility>Hbitý</style>. Vystřel laser za <style=cIsDamage>60% poškození</style>. Vyžaduje <style=cIsUtility>přebití</style> po <style=cIsDamage>20</style> nábojích.",
+    "KENKO_CADET_PRIMARY_SHOTGUN_NAME": "Burácející příliv",
+    "KENKO_CADET_PRIMARY_SHOTGUN_DESCRIPTION": "<style=cIsUtility>Hbitý</style>. Vystřel dávku za <style=cIsDamage>3x100% poškození</style>. Vyžaduje <style=cIsUtility>přebití</style> po <style=cIsDamage>10</style> nábojích.",
+    "KENKO_CADET_SECONDARY_THROWGUN_NAME": "Plán C",
+    "KENKO_CADET_SECONDARY_THROWGUN_DESCRIPTION": "Hoď svou zbraň a způsob <style=cIsDamage>250 - 750% poškození</style> podle aktuálního počtu nábojů.",
+    "KENKO_CADET_SECONDARY_GRENADE_NAME": "Plán B",
+    "KENKO_CADET_SECONDARY_GRENADE_DESCRIPTION": "Vystřel z lehkého granátometu a způsob <style=cIsDamage>400% poškození</style>.",
+    "KENKO_CADET_UTILITY_ROLLOAD_NAME": "Doplňující kotoul",
+    "KENKO_CADET_UTILITY_ROLLOAD_DESCRIPTION": "Udělej kotoul zvoleným směrem a okamžitě <style=cIsUtility>přebij</style> svou zbraň.",
+    "KENKO_CADET_UTILITY_SLIDE_NAME": "Přesun s přebitím",
+    "KENKO_CADET_UTILITY_SLIDE_DESCRIPTION": "Sklouzni se zvoleným směrem a okamžitě <style=cIsUtility>přebij</style> svou zbraň.",
+    "KENKO_CADET_SPECIAL_ULTRA_NAME": "Plán A",
+    "KENKO_CADET_SPECIAL_ULTRA_DESCRIPTION": "<style=cIsUtility>Hbitý</style>. Vystřel silnou dávku broků, která způsobí <style=cIsDamage>32x150% poškození</style>.",
+    "KENKO_CADET_SPECIAL_ECHO_NAME": "Ozvěnové drony",
+    "KENKO_CADET_SPECIAL_ECHO_DESCRIPTION": "Vyrob <style=cIsDamage>dva drony</style>, které vyhledávají blízké nepřátele a způsobují <style=cIsDamage>2x370% poškození</style>.",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_NAME": "Cadet: Mistrovství",
+    "ACHIEVEMENT_KENKO_CADET_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Cadet dohraj hru nebo se nech vyhladit na obtížnost Monsoon."
+  }
+}

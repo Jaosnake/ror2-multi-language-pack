@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Updated for SniperClassic 2.1.0 (the text in this pack is unchanged by that update).
+- Added in-game screenshots to the README.
+
 ## 1.0.3
 - Updated for EnforcerGang-SniperClassic 2.0.13 and expanded standalone coverage to all 15 supported languages (adding Esperanto and Latin).
 - Clarified Spotter: FEEDBACK / OVERLOAD trigger conditions and damage scaling across all languages to match in-game behavior.

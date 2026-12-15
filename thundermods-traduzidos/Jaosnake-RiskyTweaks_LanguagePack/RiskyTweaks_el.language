@@ -1,0 +1,7 @@
+{
+  "el": {
+    "SHRINE_COMBAT_END_TRIAL_RISKYMOD": "<style=cShrine>Ο Βωμός της Μάχης άφησε </style>{0}",
+    "MOON_PILLAR_COMPLETE_RISKYMOD": "<color=#c6d5ff>Το {0} άφησε </color>{1}",
+    "VOID_SIGNAL_COMPLETE_RISKYMOD": "<style=cWorldEvent>Το Σήμα του Βαθιού Κενού άφησε </style>{0}"
+  }
+}

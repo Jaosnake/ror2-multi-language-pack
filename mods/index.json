@@ -1,13 +1,13 @@
 {
-  "serial": 1797296154,
+  "serial": 1797357520,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
       "package": "Jaosnake-Alloyed_Armorer_LanguagePack",
-      "version": "1.0.3",
-      "file": "AlloyedTeam-Alloyed_Armorer/Jaosnake-Alloyed_Armorer_LanguagePack-1.0.3.zip",
-      "sha256": "5db3f37fc93aac8bf67b4c4810ffcb889bc1c6c8c0dd79c64748c37e9d4ee632",
-      "size": 124868,
+      "version": "1.0.4",
+      "file": "AlloyedTeam-Alloyed_Armorer/Jaosnake-Alloyed_Armorer_LanguagePack-1.0.4.zip",
+      "sha256": "4eaa8db0135d9d5acc19cb35154a76e50598e1a774f044514187db39231c0329",
+      "size": 139906,
       "code": false,
       "for": [
         "TatertotticusSquad-Alloyed_Armorer"
@@ -28,10 +28,10 @@
     {
       "mod": "Bog-Mortician",
       "package": "Jaosnake-Mortician_LanguagePack",
-      "version": "1.0.5",
-      "file": "Bog-Mortician/Jaosnake-Mortician_LanguagePack-1.0.5.zip",
-      "sha256": "0dd2f9f824101e0e268754b52af9b1c31fab03021b32d7b399e5f0c526057cc3",
-      "size": 139955,
+      "version": "1.0.6",
+      "file": "Bog-Mortician/Jaosnake-Mortician_LanguagePack-1.0.6.zip",
+      "sha256": "9019402e9a9c768988cbed4d9e5493bd7c2cd64938dad6fd6574baf69a2a26f9",
+      "size": 164222,
       "code": false,
       "for": [
         "Bog-Mortician"
@@ -172,10 +172,10 @@
     {
       "mod": "EnforcerGang-Pilot",
       "package": "Jaosnake-Pilot_LanguagePack",
-      "version": "1.0.4",
-      "file": "EnforcerGang-Pilot/Jaosnake-Pilot_LanguagePack-1.0.4.zip",
-      "sha256": "32d6795714f6b7656431d4184619434fd7195bc97bba51171b3bafedc360f769",
-      "size": 132160,
+      "version": "1.0.5",
+      "file": "EnforcerGang-Pilot/Jaosnake-Pilot_LanguagePack-1.0.5.zip",
+      "sha256": "db5b044c94bbbe388f7860756f282e15030c44f00cb1d12e046708777ff83c32",
+      "size": 150439,
       "code": false,
       "for": [
         "EnforcerGang-Pilot"
@@ -184,10 +184,10 @@
     {
       "mod": "EnforcerGang-Rocket",
       "package": "Jaosnake-Rocket_LanguagePack",
-      "version": "1.0.5",
-      "file": "EnforcerGang-Rocket/Jaosnake-Rocket_LanguagePack-1.0.5.zip",
-      "sha256": "67816ffdfdd8fdcd6960147e52cf6028a68aadd77426276a241d7a870423b929",
-      "size": 138654,
+      "version": "1.0.6",
+      "file": "EnforcerGang-Rocket/Jaosnake-Rocket_LanguagePack-1.0.6.zip",
+      "sha256": "0d0f97bd5ce40f2a7d73cf13f7568ee7517bb39a85b04f655b1d73f2e318eafd",
+      "size": 161098,
       "code": false,
       "for": [
         "EnforcerGang-Rocket"
@@ -196,10 +196,10 @@
     {
       "mod": "EnforcerGang-SniperClassic",
       "package": "Jaosnake-SniperClassic_LanguagePack",
-      "version": "1.0.3",
-      "file": "EnforcerGang-SniperClassic/Jaosnake-SniperClassic_LanguagePack-1.0.3.zip",
-      "sha256": "732702b53dce938a68635cb906a42da4eb9366ee166ce275724c08b66abd1821",
-      "size": 145761,
+      "version": "1.0.4",
+      "file": "EnforcerGang-SniperClassic/Jaosnake-SniperClassic_LanguagePack-1.0.4.zip",
+      "sha256": "940345ad70cdab2d92f915fbcdda98f1471cf1261351ff630d0017dff2f8f21c",
+      "size": 172521,
       "code": false,
       "for": [
         "EnforcerGang-SniperClassic"
@@ -256,10 +256,10 @@
     {
       "mod": "HasteReapr-AssassinMod",
       "package": "Jaosnake-Assassin_LanguagePack",
-      "version": "1.0.5",
-      "file": "HasteReapr-AssassinMod/Jaosnake-Assassin_LanguagePack-1.0.5.zip",
-      "sha256": "b35d424fd99070a3f24eea62afa9f1667c08c29f952a130039cf271fcdb39c4a",
-      "size": 149806,
+      "version": "1.0.6",
+      "file": "HasteReapr-AssassinMod/Jaosnake-Assassin_LanguagePack-1.0.6.zip",
+      "sha256": "2111673a27d474963d7090244cdce84848b9d2b7804146fc025281d89eddcfd7",
+      "size": 179136,
       "code": false,
       "for": [
         "HasteReapr-AssassinMod"
@@ -412,10 +412,10 @@
     {
       "mod": "nayDPz-Dancer",
       "package": "Jaosnake-Dancer_LanguagePack",
-      "version": "1.0.4",
-      "file": "nayDPz-Dancer/Jaosnake-Dancer_LanguagePack-1.0.4.zip",
-      "sha256": "38709ded0e7a21b5a7f2e9865559e490ac2c99a310e950f025b2782bc2dd940a",
-      "size": 131180,
+      "version": "1.0.5",
+      "file": "nayDPz-Dancer/Jaosnake-Dancer_LanguagePack-1.0.5.zip",
+      "sha256": "6a85b7a53f01eaac6f069fcd22b1eeb707dc4d5909d6bd351320e7c112fe0ee7",
+      "size": 148882,
       "code": false,
       "for": [
         "nayDPz-Dancer"
@@ -508,10 +508,10 @@
     {
       "mod": "Risky_Lives-RiskyTweaks",
       "package": "Jaosnake-RiskyTweaks_LanguagePack",
-      "version": "1.0.4",
-      "file": "Risky_Lives-RiskyTweaks/Jaosnake-RiskyTweaks_LanguagePack-1.0.4.zip",
-      "sha256": "88d8df26a10683da3cad4d725be01dbc2e40b39dd05c69fc04b87758b464bd47",
-      "size": 109461,
+      "version": "1.0.5",
+      "file": "Risky_Lives-RiskyTweaks/Jaosnake-RiskyTweaks_LanguagePack-1.0.5.zip",
+      "sha256": "126af16a1c2043e6994d7b9d0acb28e8e819dfdda6c0a2bcf9ce0f4b2675f4a3",
+      "size": 113174,
       "code": false,
       "for": [
         "Risky_Lives-RiskyTweaks"
@@ -701,10 +701,10 @@
     {
       "mod": "The_Bozos-RobomandoMod",
       "package": "Jaosnake-Robomando_LanguagePack",
-      "version": "1.0.6",
-      "file": "The_Bozos-RobomandoMod/Jaosnake-Robomando_LanguagePack-1.0.6.zip",
-      "sha256": "fd741e57c1b0c59c5c0a00bb9c767592cbee38093ed0a086112baca5246570af",
-      "size": 169766,
+      "version": "1.0.7",
+      "file": "The_Bozos-RobomandoMod/Jaosnake-Robomando_LanguagePack-1.0.7.zip",
+      "sha256": "106a0e7ae284baee4b8821c9df81504248f752768149b3f865543e166d9e008c",
+      "size": 185118,
       "code": true,
       "for": [
         "The_Bozos-RobomandoMod"
@@ -773,10 +773,10 @@
     {
       "mod": "tsuyoikenko-Banshee",
       "package": "Jaosnake-Banshee_LanguagePack",
-      "version": "1.0.4",
-      "file": "tsuyoikenko-Banshee/Jaosnake-Banshee_LanguagePack-1.0.4.zip",
-      "sha256": "6701dc1eefa4a6efd05de757cd811558d323ff9d81667d8d9df7262e3590f9ff",
-      "size": 136290,
+      "version": "1.0.5",
+      "file": "tsuyoikenko-Banshee/Jaosnake-Banshee_LanguagePack-1.0.5.zip",
+      "sha256": "5c90c5efbefaf25b0f836e73f38c5adbdd16938e5e21d741e49fc480ecacd682",
+      "size": 157343,
       "code": false,
       "for": [
         "tsuyoikenko-Banshee"
@@ -785,10 +785,10 @@
     {
       "mod": "tsuyoikenko-Cadet",
       "package": "Jaosnake-Cadet_LanguagePack",
-      "version": "1.0.4",
-      "file": "tsuyoikenko-Cadet/Jaosnake-Cadet_LanguagePack-1.0.4.zip",
-      "sha256": "31967a082a26bad127023b6dfa39c94deb04d4b1bfd7b5f83e63ae95344e79ac",
-      "size": 133922,
+      "version": "1.0.5",
+      "file": "tsuyoikenko-Cadet/Jaosnake-Cadet_LanguagePack-1.0.5.zip",
+      "sha256": "3d64946f1d3aa463a69126d2a02c2c29ec2e1f527e32d1efa386fbc4d0e1a5d4",
+      "size": 153163,
       "code": false,
       "for": [
         "tsuyoikenko-Cadet"
@@ -809,10 +809,10 @@
     {
       "mod": "tsuyoikenko-Scout",
       "package": "Jaosnake-Scout_LanguagePack",
-      "version": "1.0.2",
-      "file": "tsuyoikenko-Scout/Jaosnake-Scout_LanguagePack-1.0.2.zip",
-      "sha256": "fba6ed469d35a3323884c7987c1a963ac217e3a08def7386ea2899a4e12cb773",
-      "size": 147614,
+      "version": "1.0.3",
+      "file": "tsuyoikenko-Scout/Jaosnake-Scout_LanguagePack-1.0.3.zip",
+      "sha256": "81d20b32fe3902a98eea8e27549774a1777be6e51f53aaa5fd9fe0c93512d5aa",
+      "size": 175247,
       "code": false,
       "for": [
         "tsuyoikenko-Scout"
@@ -821,10 +821,10 @@
     {
       "mod": "tsuyoikenko-Seamstress",
       "package": "Jaosnake-Seamstress_LanguagePack",
-      "version": "1.0.5",
-      "file": "tsuyoikenko-Seamstress/Jaosnake-Seamstress_LanguagePack-1.0.5.zip",
-      "sha256": "79e57f73f5cebdc5f9da7213ddaf5d806a3a4a53cadce31c27ce06cf56b2ba8d",
-      "size": 150133,
+      "version": "1.0.6",
+      "file": "tsuyoikenko-Seamstress/Jaosnake-Seamstress_LanguagePack-1.0.6.zip",
+      "sha256": "76613b1e67d2d50a64f30ca2eaa4443e7c3cbe788b9cb521e9bc9645f30b18da",
+      "size": 178991,
       "code": false,
       "for": [
         "tsuyoikenko-Seamstress"
@@ -833,10 +833,10 @@
     {
       "mod": "tsuyoikenko-Spy",
       "package": "Jaosnake-Spy_LanguagePack",
-      "version": "1.0.2",
-      "file": "tsuyoikenko-Spy/Jaosnake-Spy_LanguagePack-1.0.2.zip",
-      "sha256": "cc9bbb4c7ca7f1f2f6b8580d11fa89618b22bbfb7bb5f74edb83abc488efa383",
-      "size": 149787,
+      "version": "1.0.3",
+      "file": "tsuyoikenko-Spy/Jaosnake-Spy_LanguagePack-1.0.3.zip",
+      "sha256": "37e81bebd281bac8a30de180c7036afa1e2afd975e436b151ce21f725c055c2d",
+      "size": 179487,
       "code": false,
       "for": [
         "tsuyoikenko-Spy"
