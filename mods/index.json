@@ -1,5 +1,5 @@
 {
-  "serial": 1797283181,
+  "serial": 1797296154,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -16,10 +16,10 @@
     {
       "mod": "Bog-Deputy",
       "package": "Jaosnake-Deputy_LanguagePack",
-      "version": "1.0.4",
-      "file": "Bog-Deputy/Jaosnake-Deputy_LanguagePack-1.0.4.zip",
-      "sha256": "8d0347143729893e39714052ff05f8f82ae1d28105a15fe370183ea21fb726e7",
-      "size": 126572,
+      "version": "1.0.5",
+      "file": "Bog-Deputy/Jaosnake-Deputy_LanguagePack-1.0.5.zip",
+      "sha256": "9f927b2e0328a17b26f6210b4db2030eedc9b8ca106e41bc1c7f57f4a8ac77bd",
+      "size": 141774,
       "code": false,
       "for": [
         "Bog-Deputy"
@@ -388,10 +388,10 @@
     {
       "mod": "Moffein-Heretic",
       "package": "Jaosnake-Heretic_LanguagePack",
-      "version": "1.0.5",
-      "file": "Moffein-Heretic/Jaosnake-Heretic_LanguagePack-1.0.5.zip",
-      "sha256": "40b3314e0f06f6bd6e4d830b490aefb1aa8d3d9f61185ac8522fff85bd07e86c",
-      "size": 117046,
+      "version": "1.0.6",
+      "file": "Moffein-Heretic/Jaosnake-Heretic_LanguagePack-1.0.6.zip",
+      "sha256": "a3f23fb270ba2c0db83f8d6de9b95029dd4126c9c76fe4cb59bbc7e89e1271fe",
+      "size": 125874,
       "code": false,
       "for": [
         "Moffein-Heretic"
@@ -689,10 +689,10 @@
     {
       "mod": "TeamSillyGuy-Bastian",
       "package": "Jaosnake-Bastian_LanguagePack",
-      "version": "1.0.4",
-      "file": "TeamSillyGuy-Bastian/Jaosnake-Bastian_LanguagePack-1.0.4.zip",
-      "sha256": "2b7dfa13aa059507f69a52a878be0378bf2e7b21682bb295c7b24d8e3c1a836e",
-      "size": 129729,
+      "version": "1.0.5",
+      "file": "TeamSillyGuy-Bastian/Jaosnake-Bastian_LanguagePack-1.0.5.zip",
+      "sha256": "52b626340847076c171c74f1ace1cb7b460b341f8cdea0b5cd6985f2f4b8c03b",
+      "size": 146812,
       "code": false,
       "for": [
         "TeamSillyGuy-Bastian"
@@ -797,10 +797,10 @@
     {
       "mod": "tsuyoikenko-Interrogator",
       "package": "Jaosnake-Interrogator_LanguagePack",
-      "version": "1.0.4",
-      "file": "tsuyoikenko-Interrogator/Jaosnake-Interrogator_LanguagePack-1.0.4.zip",
-      "sha256": "aced7955125c058b0bf7379115d2efd16d0052dc81af2831bda3dc0077f0cbd7",
-      "size": 153259,
+      "version": "1.0.5",
+      "file": "tsuyoikenko-Interrogator/Jaosnake-Interrogator_LanguagePack-1.0.5.zip",
+      "sha256": "448d11a7c77f20a5d4ed0f5aa652f58c13725ea0d63e0b7c12737148f09409ac",
+      "size": 185016,
       "code": false,
       "for": [
         "tsuyoikenko-Interrogator"
@@ -857,10 +857,10 @@
     {
       "mod": "tsuyoikenko-Wanderer",
       "package": "Jaosnake-Wanderer_LanguagePack",
-      "version": "1.0.5",
-      "file": "tsuyoikenko-Wanderer/Jaosnake-Wanderer_LanguagePack-1.0.5.zip",
-      "sha256": "cf56c7588e61eab2852c74ff8fa560f7256c729c03f8cc4ac8a19e677fd8613c",
-      "size": 134214,
+      "version": "1.0.6",
+      "file": "tsuyoikenko-Wanderer/Jaosnake-Wanderer_LanguagePack-1.0.6.zip",
+      "sha256": "a1555addd244417c3bba3a0488efa7970cc13da4d5a19cf7c384c8c8f26c12b7",
+      "size": 153324,
       "code": false,
       "for": [
         "tsuyoikenko-Wanderer"
@@ -883,8 +883,8 @@
       "package": "Jaosnake-WolfoQualityOfLife_LanguagePack",
       "version": "1.0.1",
       "file": "Wolfo-WolfoQualityOfLife/Jaosnake-WolfoQualityOfLife_LanguagePack-1.0.1.zip",
-      "sha256": "c3521dba372987b8356027556be6bd42787a7d637306d0ebca7683c26fd67a29",
-      "size": 262959,
+      "sha256": "106030e777e1ded45980a0c7e351535495420d0bb070e811d9d05342e6ec7de4",
+      "size": 263282,
       "code": false,
       "for": [
         "Wolfo-WolfoQualityOfLife"

@@ -1,0 +1,26 @@
+{
+  "vi": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy là một ác quỷ tốc độ cực kỳ hung hãn, thực thi công lý bằng cặp súng lục ổ quay và những cú đá chết người của mình.<color=#CCD3E0>\n\n< ! > Bóp Cò có độ chính xác hoàn hảo và không giảm sát thương theo khoảng cách, nhưng tầm bắn tối đa của nó khá hạn chế so với hầu hết các đòn tấn công bằng súng khác.\n\n< ! > Những khẩu súng lục được ném ra từ Ném Súng sẽ luôn ưu tiên kẻ địch ở gần chúng nhất.\n\n< ! > Sao Băng có thể hơi hướng lên trên bằng cách nhìn lên.\n\n< ! > Sao Chổi Lao Xuống có thể gây sát thương dồn hủy diệt khi tốc độ di chuyển cao. Hãy dùng súng để tích lũy cộng dồn Truy Đuổi Gắt Gao, rồi lao vào kết liễu.\n\n\n<style=cShrine>Ghi chú của tác giả mod:</style> <style=cUserSetting>Cảm ơn bạn đã quan tâm đến <color=#e1c100>The Deputy</color>! Để gửi góp ý và báo lỗi, vui lòng liên hệ <style=cIsUtility>Bog#4770</style> trên Discord.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "Mỹ Nhân Tốc Độ",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..và thế là cô rời đi, trong tiếng vỗ tay vang dội.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..và thế là cô biến mất, màn trình diễn của cô cuối cùng cũng khép lại.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Mặc định",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "Truy Đuổi Gắt Gao",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy có thể chạy nước rút theo mọi hướng. Đánh trúng kẻ địch bằng kỹ năng sẽ nhận được bùa lợi tăng <style=cIsUtility>tốc độ di chuyển</style> có thể cộng dồn.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Bóp Cò",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>Nhanh nhẹn</style>. Bắn súng lục ổ quay tầm trung gây <style=cIsDamage>150% sát thương</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Ném Súng",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Nhanh nhẹn</style>. Ném hai khẩu súng lục ổ quay. Mỗi khẩu súng sẽ bắn một kẻ địch gần đó gây <style=cIsDamage>6x100%</style> sát thương</style>, sau đó phát nổ gây <style=cIsDamage>300% sát thương</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Sao Băng",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Gây choáng</style>. Nhảy vọt về phía trước và bắn một kẻ địch bên dưới bạn gây <style=cIsDamage>4x150% sát thương</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Sao Chổi Lao Xuống",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Nặng nề</style>. <style=cIsUtility>Lướt</style> về phía trước và bật nảy khỏi một kẻ địch, gây <style=cIsDamage>800% sát thương</style>. <style=cIsUtility>Hạ gục kẻ địch sẽ đặt lại thời gian hồi chiêu của kỹ năng tiện ích</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Thiên Đường Đạn",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Nhảy cao lên không trung, sau đó bắn đạn điên cuồng xuống dưới với <style=cIsDamage>150% sát thương</style> mỗi phát. Số lượng phát bắn tỷ lệ theo tốc độ đánh.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Tinh Thông",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Trong vai Deputy, hoàn thành trò chơi hoặc tự xóa sổ bản thân ở độ khó Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Tinh Thông",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

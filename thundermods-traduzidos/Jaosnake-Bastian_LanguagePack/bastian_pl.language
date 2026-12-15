@@ -1,0 +1,25 @@
+{
+  "pl": {
+    "BASTIAN_NAME": "Translator",
+    "BASTIAN_SUBTITLE": "Model 4.I.N.K.",
+    "BASTIAN_DESCRIPTION": "Zbuntowany tłumacz — ten nowy, ulepszony model stara się prześcignąć swoje starsze odpowiedniki wszelkimi możliwymi środkami.<style=cSub>\r\n\r\n< ! > Używaj Ciosu Jonowego, aby zwiększyć obrażenia Wybuchu Architekta.\r\n<style=cSub>\r\n\r\n< ! > Mikropocisk pozwala utrzymać się w walce, ogłuszając źródła bezpośredniego zagrożenia.\r\n<style=cSub>\r\n\r\n< ! > Nanosprężyna pozwala wydostać się z gęstego tłumu, ogłuszając wrogów i dając kilka sekund wytchnienia.\r\n<style=cSub>\r\n\r\n< ! > TYLKO W NAGŁYCH WYPADKACH! Wszystkie modele Bastian wyposażono w „Samodzielny Ładunek Jonowy / Wewnętrzną Detonację Awaryjną”, zwaną „Wybuch Architekta”, która zdetonuje sam model i wszystko w jego otoczeniu. Przetrwanie jest możliwe, ale tylko jeśli zareagujesz NATYCHMIAST po użyciu.",
+    "BASTIAN_NAME_EPIC": "Bastian",
+    "BASTIAN_ROO_DESCRIPTION": "Bastian, Tłumacz, Model 4.I.N.K.",
+    "BASTIAN_OUTRO": "..i tak odszedł, gdy gasła jego wiara w tych, za których mówił, a rozkwitało jego własne poczucie tożsamości.",
+    "BASTIAN_FAIL": "..i tak zniknął, pojedyncza iskra w nurcie przemian.",
+    "BASTIAN_M1": "Cios Jonowy",
+    "BASTIAN_M1_DESCRIPTION": "Zadaj cios za <style=cIsDamage>250% obrażeń</style>. Kumuluje <style=cIsUtility>Ładunki Jonowe</style>. Obrażenia są zmniejszone o <style=cIsHealth>połowę</style> podczas stanu <color=#E9AFEA>Uchylenia</color>.",
+    "BASTIAN_M2": "Mikropocisk",
+    "BASTIAN_M2_DESCRIPTION": "Wystrzel do 5 <style=cIsUtility>ogłuszających</style> pocisków energetycznych, z których każdy zadaje <style=cIsDamage>250% obrażeń</style>. Nie ma czasu odnowienia i nie <style=cIsUtility>ogłusza</style> podczas stanu <color=#E9AFEA>Uchylenia</color>.",
+    "BASTIAN_UTIL": "Nanosprężyna",
+    "BASTIAN_UTIL_DESCRIPTION": "Wykonaj szybki zryw w dowolnym kierunku, <style=cIsUtility>ogłuszając</style> wrogów na swojej drodze.",
+    "BASTIAN_SPEC": "Wybuch Architekta",
+    "BASTIAN_SPEC_DESCRIPTION": "Zużyj <style=cIsHealth>33% obecnego zdrowia</style> oraz <style=cIsUtility>wszystkie Ładunki Jonowe</style>, aby wywołać potężny wybuch zadający <style=cIsDamage>500-3000% obrażeń</style>. Następnie zyskujesz stan <color=#E9AFEA>Uchylenia</color> na 10 sekund.",
+    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Uchylenie</style><style=cSub>Zyskaj <style=cIsUtility>35% szybkości ruchu</style> i <style=cIsUtility>20% regeneracji</style>, a także wzmocnij swoje umiejętności.</style>",
+    "BASTIANBODY_DEFAULT_SKIN_NAME": "Domyślna",
+    "BASTIANBODY_MASTERY_SKIN_NAME": "Stwórca",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Mistrzostwo",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Jako Translator ukończ grę lub unicestwij się na poziomie Monsoon.",
+    "BASTIAN_LORE": "Lokalny robot zbudowany do pomocy w negocjowaniu umów z obcymi ciałami planetarnymi. Jego pierwotnym zadaniem była rola pośrednika, zaprojektowanego do przetrwania na planetach z atmosferą i temperaturami, których zwykły człowiek by nie zniósł. Zabrano go na pokład UES Contact Light jako część planu awaryjnego na wypadek konieczności negocjacji o przetrwanie pozostałych członków załogi. Ostatecznie jednak został przeprogramowany do walki, mimo że była to prosta misja szybkiego odbioru."
+  }
+}

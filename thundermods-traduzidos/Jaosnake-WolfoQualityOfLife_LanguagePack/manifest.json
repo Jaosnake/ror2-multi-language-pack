@@ -4,7 +4,7 @@
   "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
   "description": "Multi-language translation pack for WolfoQualityOfLife by Wolfo.",
   "dependencies": [
-    "Wolfo-WolfoQualityOfLife-5.2.5",
+    "Wolfo-WolfoQualityOfLife-5.2.7",
     "RiskofThunder-R2API_Language-1.1.0"
   ]
 }

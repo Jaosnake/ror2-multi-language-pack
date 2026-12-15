@@ -1,0 +1,26 @@
+{
+  "ar": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy هي شيطانة سرعة فائقة العدوانية تفرض العدالة بمسدسيها التوأمين وركلاتها القاتلة.<color=#CCD3E0>\n\n< ! > تتمتع مهارة نقرة الزناد بدقة مثالية ولا تفقد ضررها مع المسافة، لكن مداها الأقصى محدود جدا مقارنة بمعظم الهجمات النارية الأخرى.\n\n< ! > المسدسات التي تُلقى عبر رمي المسدسين تعطي الأولوية دائما لأقرب عدو إليها.\n\n< ! > يمكن توجيه الشهاب الساقط للأعلى قليلا عبر النظر للأعلى.\n\n< ! > يمكن لمهارة المذنب المصطدم إحداث ضرر انفجاري مدمر عند ارتفاع سرعة الحركة. استخدم مسدسيك لتجميع تكديسات المطاردة الساخنة، ثم انقضّ للقضاء على العدو.\n\n\n<style=cShrine>ملاحظة المطوّر:</style> <style=cUserSetting>شكرا لاهتمامك بشخصية <color=#e1c100>The Deputy</color>! لتقديم الملاحظات والإبلاغ عن الأخطاء، يرجى التواصل مع <style=cIsUtility>Bog#4770</style> على Discord.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "الجمال الخاطف",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..وهكذا غادرت، على وقع تصفيق مدوّ.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..وهكذا اختفت، وبلغ عرضها نهايته أخيرا.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "الافتراضي",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "المطاردة الساخنة",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "تستطيع Deputy الركض في أي اتجاه. إصابة الأعداء بمهاراتك تمنح تعزيزا متراكما في <style=cIsUtility>سرعة الحركة</style>.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "نقرة الزناد",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>رشيق</style>. أطلق النار من مسدسين متوسطي المدى لإحداث <style=cIsDamage>150% ضررا</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "رمي المسدسين",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>رشيق</style>. ارمِ مسدسين. يطلق كل مسدس النار على عدو قريب لإحداث <style=cIsDamage>6x100%</style> ضررا</style>، ثم ينفجر محدثا <style=cIsDamage>300% ضررا</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "الشهاب الساقط",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>مُذهل</style>. اقفز للأمام وأطلق النار على عدو أسفلك لإحداث <style=cIsDamage>4x150% ضررا</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "المذنب المصطدم",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>ثقيل</style>. <style=cIsUtility>اندفع</style> للأمام وارتدّ عن عدو محدثا <style=cIsDamage>800% ضررا</style>. <style=cIsUtility>عمليات القتل تعيد ضبط فترة انتظار مهارتك الخدمية</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "سماء الرصاص",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "اقفز عاليا في الهواء ثم أطلق الرصاص بجنون نحو الأسفل لإحداث <style=cIsDamage>150% ضررا</style> لكل طلقة. يزداد عدد الطلقات مع سرعة الهجوم.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: الإتقان",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "بشخصية Deputy، أنهِ اللعبة أو امحُ نفسك على صعوبة Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: الإتقان",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "vi": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>di chuyển nhanh hơn</style> và có thể <style=cIsUtility>vỗ cánh hai lần</style> để tăng độ cao khi ở trên không.",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "Dấu Ấn Dị Giáo",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "Nhận tăng cường chỉ số cực lớn... <color=#FF7F7F>NHƯNG máu của bạn giảm dần theo thời gian.</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "Tăng <style=cIsHealing>máu</style> thêm <style=cIsHealing>400%</style> và <style=cIsDamage>sát thương</style> thêm <style=cIsDamage>50%</style>. Giảm <style=cIsHealing>hồi máu cơ bản</style> xuống <style=cIsHealing>-6 máu/giây</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "Tụ một quả cầu lưỡi dao liên tục gây <style=cIsDamage>175% sát thương</style>. Sau một khoảng trễ, quả cầu phát nổ và <style=cIsDamage>trói chân</style> toàn bộ kẻ địch, gây <style=cIsDamage>700% sát thương</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "Gây sát thương sẽ cộng thêm một cộng dồn <style=cIsDamage>Hủy Diệt</style>. Kích hoạt kỹ năng sẽ <style=cIsDamage>kích nổ toàn bộ cộng dồn Hủy Diệt</style> ở tầm không giới hạn, gây <style=cIsDamage>300% sát thương</style> cộng thêm <style=cIsDamage>120% sát thương</style> cho mỗi cộng dồn <style=cIsDamage>Hủy Diệt</style>.",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "Dị Thuyết Trỗi Dậy",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "Thoát khỏi mặt trăng với tư cách người sống sót bí mật.",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "Dị Thuyết Trỗi Dậy"
+  }
+}

@@ -4,6 +4,7 @@
 
 - Adds 6 languages: Czech, Greek, Indonesian, Polish, Portuguese (Portugal) and Vietnamese.
 - These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- Updated for WolfoQualityOfLife 5.2.7 (the only text that changed in the mod is an unused item, which this pack does not translate).
 
 ## 1.0.0
 

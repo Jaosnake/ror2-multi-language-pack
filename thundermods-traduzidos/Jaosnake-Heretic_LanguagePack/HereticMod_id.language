@@ -1,0 +1,13 @@
+{
+  "id": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>bergerak lebih cepat</style> dan dapat <style=cIsUtility>mengepakkan sayapnya dua kali</style> untuk menambah ketinggian saat di udara.",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "Tanda Bidah",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "Dapatkan peningkatan stat yang besar... <color=#FF7F7F>NAMUN nyawamu berkurang seiring waktu.</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "Meningkatkan <style=cIsHealing>nyawa</style> sebesar <style=cIsHealing>400%</style> dan <style=cIsDamage>damage</style> sebesar <style=cIsDamage>50%</style>. Mengurangi <style=cIsHealing>regenerasi nyawa dasar</style> menjadi <style=cIsHealing>-6 HP/dtk</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "Isi daya bola bilah yang berulang kali menghasilkan <style=cIsDamage>175% damage</style>. Setelah jeda singkat, bola meledak dan <style=cIsDamage>mengikat</style> semua musuh untuk <style=cIsDamage>700% damage</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "Menghasilkan damage menambahkan satu tumpukan <style=cIsDamage>Kehancuran</style>. Mengaktifkan skill <style=cIsDamage>meledakkan semua tumpukan Kehancuran</style> pada jarak tak terbatas, menghasilkan <style=cIsDamage>300% damage</style> ditambah <style=cIsDamage>120% damage</style> per tumpukan <style=cIsDamage>Kehancuran</style>.",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "Kebangkitan Non-Ortodoks",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "Melarikan diri dari bulan sebagai penyintas rahasia.",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "Kebangkitan Non-Ortodoks"
+  }
+}

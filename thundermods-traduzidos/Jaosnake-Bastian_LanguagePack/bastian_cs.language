@@ -1,0 +1,25 @@
+{
+  "cs": {
+    "BASTIAN_NAME": "Translator",
+    "BASTIAN_SUBTITLE": "Model 4.I.N.K.",
+    "BASTIAN_DESCRIPTION": "Tlumočník, který se vymkl kontrole. Tento nový a vylepšený model se snaží překonat své starší protějšky všemi dostupnými prostředky.<style=cSub>\r\n\r\n< ! > Používej Iontový úder k navýšení poškození Výbuchu architekta.\r\n<style=cSub>\r\n\r\n< ! > Mikrostřela ti umožní zůstat v boji omráčením bezprostředních hrozeb.\r\n<style=cSub>\r\n\r\n< ! > Nanopružina ti pomůže uniknout z hustého davu tím, že omráčí nepřátele a poskytne ti pár sekund úlevy.\r\n<style=cSub>\r\n\r\n< ! > POUZE PRO NOUZOVÉ PŘÍPADY! Všechny modely Bastian jsou vybaveny „Samostatně využitou iontovou náloží / Vnitřní detonací pro nouzové případy“, přezdívanou „Výbuch architekta“, která odpálí samotný model i vše v jeho okolí. Přežití je možné, ale pouze pokud jednáš OKAMŽITĚ po použití.",
+    "BASTIAN_NAME_EPIC": "Bastian",
+    "BASTIAN_ROO_DESCRIPTION": "Bastian, Tlumočník, Model 4.I.N.K.",
+    "BASTIAN_OUTRO": "..a tak odešel, jeho víra v ty, za něž mluvil, vyhasínala a jeho vlastní vědomí rozkvétalo.",
+    "BASTIAN_FAIL": "..a tak zmizel, jediná jiskra v proudu změny.",
+    "BASTIAN_M1": "Iontový úder",
+    "BASTIAN_M1_DESCRIPTION": "Zasaď úder za <style=cIsDamage>250% poškození</style>. Hromadí <style=cIsUtility>Iontové náboje</style>. Poškození je sníženo na <style=cIsHealth>polovinu</style>, dokud jsi <color=#E9AFEA>Úhybný</color>.",
+    "BASTIAN_M2": "Mikrostřela",
+    "BASTIAN_M2_DESCRIPTION": "Vystřel až 5 <style=cIsUtility>omračujících</style> energetických projektilů, z nichž každý způsobí <style=cIsDamage>250% poškození</style>. Nemá žádnou dobu zotavení a <style=cIsUtility>neomračuje</style>, dokud jsi <color=#E9AFEA>Úhybný</color>.",
+    "BASTIAN_UTIL": "Nanopružina",
+    "BASTIAN_UTIL_DESCRIPTION": "Proveď rychlý výpad v libovolném směru a <style=cIsUtility>omrač</style> nepřátele v cestě.",
+    "BASTIAN_SPEC": "Výbuch architekta",
+    "BASTIAN_SPEC_DESCRIPTION": "Spotřebuj <style=cIsHealth>33% aktuálního zdraví</style> a <style=cIsUtility>všechny Iontové náboje</style> pro mohutný výbuch za <style=cIsDamage>500-3000% poškození</style>. Poté jsi <color=#E9AFEA>Úhybný</color> po dobu 10 sekund.",
+    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Úhybný</style><style=cSub>Získej <style=cIsUtility>35% rychlost pohybu</style> a <style=cIsUtility>20% regeneraci</style> a zároveň posil své schopnosti.</style>",
+    "BASTIANBODY_DEFAULT_SKIN_NAME": "Výchozí",
+    "BASTIANBODY_MASTERY_SKIN_NAME": "Tvůrce",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Mistrovství",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Jako Translator dokonči hru nebo se vymaž na obtížnosti Monsoon.",
+    "BASTIAN_LORE": "Místní robot postavený pro pomoc při vyjednávání dohod s cizími planetárními tělesy. Jeho původním účelem bylo sloužit jako prostředník, navržený tak, aby přežil na planetách s ovzduším a teplotami, které by běžný člověk nevydržel. Na palubu lodi UES Contact Light byl vzat jako součást záložního plánu pro případ, že by bylo nutné vyjednávat o přežití ostatních členů posádky. Nakonec však byl přeprogramován pro boj, přestože šlo o jednoduchou misi typu sebrat a zmizet."
+  }
+}

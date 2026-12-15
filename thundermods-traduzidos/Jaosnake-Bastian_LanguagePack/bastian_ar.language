@@ -1,0 +1,25 @@
+{
+  "ar": {
+    "BASTIAN_NAME": "Translator",
+    "BASTIAN_SUBTITLE": "الطراز 4.I.N.K.",
+    "BASTIAN_DESCRIPTION": "مترجم تمرد على برمجته؛ يسعى هذا الطراز الجديد والمطور إلى التفوق على نظرائه الأقدم بكل الوسائل الممكنة.<style=cSub>\r\n\r\n< ! > استخدم ضربة الأيونات لتراكم ضرر انفجار المعماري.\r\n<style=cSub>\r\n\r\n< ! > تتيح لك الرصاصة الدقيقة البقاء في قلب القتال عبر صعق مصادر الخطر الوشيك.\r\n<style=cSub>\r\n\r\n< ! > يتيح لك نابض النانو الخروج من الحشود المكتظة عبر صعق الأعداء لمنحك بضع ثوانٍ من الراحة.\r\n<style=cSub>\r\n\r\n< ! > لحالات الطوارئ فقط! جميع طرازات Bastian مزودة بنظام \"شحنة أيونية ذاتية الاستخدام / تفجير داخلي للطوارئ\" يُعرف باسم \"انفجار المعماري\"، والذي يفجر الطراز وكل ما يحيط به. النجاة ممكنة، ولكن فقط إذا تصرفت فورا بعد الاستخدام.",
+    "BASTIAN_NAME_EPIC": "Bastian",
+    "BASTIAN_ROO_DESCRIPTION": "Bastian، المترجم، الطراز 4.I.N.K.",
+    "BASTIAN_OUTRO": "..وهكذا رحل، وإيمانه بمن كان يتحدث باسمهم يتلاشى، بينما يزهر إحساسه بذاته.",
+    "BASTIAN_FAIL": "..وهكذا اختفى، شرارة واحدة وسط تيار التغيير.",
+    "BASTIAN_M1": "ضربة الأيونات",
+    "BASTIAN_M1_DESCRIPTION": "وجه لكمة تسبب <style=cIsDamage>ضررا بنسبة 250%</style>. تراكم <style=cIsUtility>شحنات الأيونات</style>. ينخفض الضرر إلى <style=cIsHealth>النصف</style> أثناء حالة <color=#E9AFEA>المراوغة</color>.",
+    "BASTIAN_M2": "الرصاصة الدقيقة",
+    "BASTIAN_M2_DESCRIPTION": "أطلق ما يصل إلى 5 طلقات من رصاصات الطاقة <style=cIsUtility>الصاعقة</style>، تسبب كل منها <style=cIsDamage>ضررا بنسبة 250%</style>. ليس لها فترة انتظار ولا <style=cIsUtility>تصعق</style> أثناء حالة <color=#E9AFEA>المراوغة</color>.",
+    "BASTIAN_UTIL": "نابض النانو",
+    "BASTIAN_UTIL_DESCRIPTION": "نفذ اندفاعا سريعا في أي اتجاه، مما <style=cIsUtility>يصعق</style> الأعداء في طريقك.",
+    "BASTIAN_SPEC": "انفجار المعماري",
+    "BASTIAN_SPEC_DESCRIPTION": "استهلك <style=cIsHealth>33% من الصحة الحالية</style> و<style=cIsUtility>جميع شحنات الأيونات</style> لإطلاق انفجار هائل يسبب <style=cIsDamage>ضررا بنسبة 500-3000%</style>. بعد ذلك، تدخل في حالة <color=#E9AFEA>المراوغة</color> لمدة 10 ثوانٍ.",
+    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>المراوغة</style><style=cSub>اكسب <style=cIsUtility>35% سرعة حركة</style> و<style=cIsUtility>20% تجديدا للصحة</style>، بالإضافة إلى تعزيز قدراتك.</style>",
+    "BASTIANBODY_DEFAULT_SKIN_NAME": "الافتراضي",
+    "BASTIANBODY_MASTERY_SKIN_NAME": "الصانع",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: الإتقان",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "بشخصية Translator، أنهِ اللعبة أو دمر نفسك على مستوى Monsoon.",
+    "BASTIAN_LORE": "روبوت محلي بُني للمساعدة في التفاوض على الصفقات مع الكيانات الكوكبية الأجنبية. كان غرضه الأصلي العمل كوسيط، ومصمما للبقاء على قيد الحياة في كواكب ذات هواء ودرجات حرارة لا يستطيع الإنسان العادي تحملها. أُحضر على متن UES Contact Light كجزء من خطة احتياطية، في حال استدعى الأمر إجراء مفاوضات لبقاء بقية أفراد الطاقم. ومع ذلك، انتهى به الأمر مُعاد البرمجة للقتال، رغم أن المهمة كانت مجرد مهمة استرجاع سريعة."
+  }
+}

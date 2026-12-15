@@ -1,0 +1,26 @@
+{
+  "el": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Η Deputy είναι μια υπερεπιθετική δαίμονας της ταχύτητας που απονέμει δικαιοσύνη με τα δίδυμα περίστροφά της και θανατηφόρες κλωτσιές.<color=#CCD3E0>\n\n< ! > Το Πάτημα Σκανδάλης έχει τέλεια ακρίβεια και καμία μείωση ζημιάς με την απόσταση, αλλά η μέγιστη εμβέλειά του είναι αρκετά περιορισμένη σε σύγκριση με τις περισσότερες άλλες επιθέσεις με όπλα.\n\n< ! > Τα περίστροφα που εκτοξεύονται με τη Ρίψη Περιστρόφων δίνουν πάντα προτεραιότητα στον πλησιέστερο εχθρό.\n\n< ! > Το Πεφταστέρι μπορεί να πάρει ελαφριά ανοδική κλίση κοιτάζοντας προς τα πάνω.\n\n< ! > Ο Κομήτης που Συντρίβεται μπορεί να προκαλέσει καταστροφική αιφνίδια ζημιά σε υψηλή ταχύτητα κίνησης. Χρησιμοποίησε τα όπλα σου για να συγκεντρώσεις στοίβες Θερμής Καταδίωξης και μετά όρμησε για το τελειωτικό χτύπημα.\n\n\n<style=cShrine>Σημείωση δημιουργού mod:</style> <style=cUserSetting>Ευχαριστούμε για το ενδιαφέρον σου για την <color=#e1c100>The Deputy</color>! Για σχόλια και αναφορές σφαλμάτων, επικοινώνησε με <style=cIsUtility>Bog#4770</style> στο Discord.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "Ορμητική Ομορφιά",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..και έτσι έφυγε, υπό τον ήχο εκκωφαντικού χειροκροτήματος.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..και έτσι εξαφανίστηκε, με την παράστασή της να φτάνει επιτέλους στο τέλος της.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Προεπιλογή",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "Θερμή Καταδίωξη",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Η Deputy μπορεί να τρέχει προς οποιαδήποτε κατεύθυνση. Το χτύπημα εχθρών με τις δεξιότητές σου δίνει μια στοιβαζόμενη ενίσχυση <style=cIsUtility>ταχύτητας κίνησης</style>.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Πάτημα Σκανδάλης",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Πυροβόλησε με περίστροφα μεσαίας εμβέλειας για <style=cIsDamage>150% ζημιά</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Ρίψη Περιστρόφων",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Πέτα δύο περίστροφα. Κάθε περίστροφο πυροβολεί έναν κοντινό εχθρό για <style=cIsDamage>6x100%</style> ζημιά</style> και έπειτα εκρήγνυται για <style=cIsDamage>300% ζημιά</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Πεφταστέρι",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Ζαλιστικό</style>. Πήδηξε μπροστά και πυροβόλησε έναν εχθρό από κάτω σου για <style=cIsDamage>4x150% ζημιά</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Κομήτης που Συντρίβεται",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Βαρύ</style>. <style=cIsUtility>Όρμησε</style> μπροστά και αναπήδησε από έναν εχθρό, προκαλώντας <style=cIsDamage>800% ζημιά</style>. <style=cIsUtility>Οι εξοντώσεις μηδενίζουν τον χρόνο επαναφόρτισης της βοηθητικής σου δεξιότητας</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Παράδεισος Σφαιρών",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Πήδηξε ψηλά στον αέρα και πυροβόλησε μανιωδώς σφαίρες προς τα κάτω για <style=cIsDamage>150% ζημιά</style> η καθεμία. Ο αριθμός των βολών αυξάνεται με την ταχύτητα επίθεσης.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Μαεστρία",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Ως Deputy, ολοκλήρωσε το παιχνίδι ή εξαϋλώσου στη δυσκολία Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Μαεστρία",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
 ## 1.0.5
 - Updated compatibility for Heretic `1.2.11` and added Esperanto (`eo`) and Latin (`la`), expanding coverage to 15 languages (optional [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) enables Ukrainian, Esperanto, and Latin in-game).
 - Translated Heretic's achievement and unlockable title across all non-English languages, aligned in-game debuff names (such as Ruin) with each official game language, and fixed a missing unlockable title display.

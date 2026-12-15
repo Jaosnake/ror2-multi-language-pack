@@ -1,0 +1,13 @@
+{
+  "cs": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>se pohybuje rychleji</style> a může ve vzduchu <style=cIsUtility>dvakrát mávnout křídly</style> pro získání větší výšky.",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "Znamení kacířství",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "Získej obrovské posílení statistik... <color=#FF7F7F>ALE tvé zdraví postupem času ubývá.</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "Zvyšuje <style=cIsHealing>zdraví</style> o <style=cIsHealing>400%</style> a <style=cIsDamage>poškození</style> o <style=cIsDamage>50%</style>. Snižuje <style=cIsHealing>základní regeneraci zdraví</style> na <style=cIsHealing>-6 HP/s</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "Nabij kouli čepelí, která opakovaně způsobuje <style=cIsDamage>175% poškození</style>. Po krátké prodlevě vybuchne, <style=cIsDamage>znehybní</style> všechny nepřátele a způsobí <style=cIsDamage>700% poškození</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "Způsobování poškození přidává stupeň efektu <style=cIsDamage>Zkáza</style>. Aktivace schopnosti <style=cIsDamage>odpálí všechny stupně Zkázy</style> na neomezenou vzdálenost a způsobí <style=cIsDamage>300% poškození</style> plus <style=cIsDamage>120% poškození</style> za každý stupeň efektu <style=cIsDamage>Zkáza</style>.",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "Vzestup neortodoxnosti",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "Unikni z měsíce jako tajný přeživší.",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "Vzestup neortodoxnosti"
+  }
+}

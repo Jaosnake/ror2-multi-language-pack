@@ -3,7 +3,7 @@
 ![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.1-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **WolfoQualityOfLife** (`Wolfo-WolfoQualityOfLife`) by **Wolfo** (v5.2.5).
+Multi-language translation pack for **WolfoQualityOfLife** (`Wolfo-WolfoQualityOfLife`) by **Wolfo** (v5.2.7).
 
 It translates the death and results screen, chat messages, objective reminders, drone info and the item and map texts the mod changes.
 
@@ -22,7 +22,7 @@ English, Brazilian Portuguese, Russian, Simplified Chinese and a few German name
 ## 📦 Dependencies
 | Package | Version |
 |---------|---------|
-| Wolfo-WolfoQualityOfLife | `5.2.5` |
+| Wolfo-WolfoQualityOfLife | `5.2.7` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
 ## 🌐 Added Languages (20)
@@ -72,6 +72,10 @@ Unused and hidden items or equipment that the mod names for fun are not translat
 | Translations | Jaosnake (AI assisted) |
 
 ---
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 

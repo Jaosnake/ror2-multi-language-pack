@@ -1,0 +1,25 @@
+{
+  "id": {
+    "KENKO_UNFORGIVEN_NAME": "Wanderer",
+    "KENKO_UNFORGIVEN_DESCRIPTION": "Wanderer adalah penyintas yang mudah dipelajari namun sulit dikuasai, yang dapat membatalkan animasi untuk menjaga damage tetap tinggi.<color=#CCD3E0>\n\n< ! > Gunakan Badai Baja di sela Serangan Cepat untuk memaksimalkan damage.\n\n< ! > Pantau tumpukan Badai Baja karena tornadonya sangat mematikan untuk menghabisi musuh.\n\n< ! > Menggunakan Badai Baja saat Bilah Menyapu akan menebas melingkar untuk damage area lebih luas.\n\n< ! > Airblade: siapkan Badai Baja selama Bilah Menyapu lalu gunakan Napas Terakhir sebelum tebasan berputar mengenai target untuk membawa damagenya ke tujuan. Putaran normal yang terbawa tetap memberikan Badai Mengumpul saat mengenai musuh.</color>",
+    "KENKO_UNFORGIVEN_SUBTITLE": "Yang Tak Termaafkan",
+    "KENKO_UNFORGIVEN_LORE": "jika kamu mati oleh yasuo, kamu kalah main. itu artinya dia harus menghitung (dan mengeksekusi) pertarungan tepat sesuai perhitungannya, memperhitungkan cooldown milikmu dan miliknya, posisi kedua jungler, gelombang creep, dan \"rasa\" umum dari lane (kemampuan yang harus diasah selama bertahun-tahun, mungkin puluhan tahun dari apa yang kamu sebut sekadar \"gaming\"). Sungguh, dikalahkan oleh yasuo berarti menyadari bahwa kamu telah menemukan orang yang lebih unggul darimu, baik sebagai pemain maupun sebagai manusia. Nyalimu gagal, tetapi pemain yasuo adalah baja padat -keras, dingin, dapat diandalkan- dan saat dia mengamankan first blood sementara kamu cemas menunggu voting menyerah, pikirannya masih bekerja dengan kapasitas penuh menyiapkan strategi untuk jumlah kemungkinan yang nyaris tak terbatas. Aku ambil LP-ku sekarang, pastikan kamu melakukan ban dengan benar lain kali.",
+    "KENKO_UNFORGIVEN_OUTRO_FLAVOR": "..dan begitulah dia pergi, 10/0.",
+    "KENKO_UNFORGIVEN_OUTRO_FAILURE": "..dan begitulah dia lenyap, 0/10.",
+    "KENKO_UNFORGIVEN_MASTERY_SKIN_NAME": "Alternatif",
+    "KENKO_UNFORGIVEN_PASSIVE_NAME": "Jalan Angin",
+    "KENKO_UNFORGIVEN_PASSIVE_DESCRIPTION": "Membangun <style=cIsHealing>perisai</style> pasif saat bergerak. Saat terkena serangan pada tumpukan maksimum, <style=cIsHealing>perisai</style> pecah dan memberikan <style=cIsHealing>pelindung</style>. <style=cIsDamage>Peluang Serangan Kritis</style> meningkat sebesar <style=cIsDamage>1.5x</style>.",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_NAME": "Serangan Cepat",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_DESCRIPTION": "Menebas ke depan memberikan <style=cIsDamage>240% damage</style>.",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_NAME": "Badai Baja",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_DESCRIPTION": "<style=cIsUtility>Cepat</style>. Menusuk ke depan memberikan <style=cIsDamage>260% damage</style>. Saat mengenai target, dapatkan satu tumpukan <color=#FFBF66>Badai Mengumpul</color>. Pada 2 tumpukan, <color=#FFBF66>Badai Baja</color> berikutnya akan meluncurkan tornado yang memberikan <style=cIsDamage>400% damage</style>.",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "Bilah Menyapu",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_DESCRIPTION": "Menerjang ke arah musuh memberikan <style=cIsDamage>150% damage</style>. Setelah setiap terjangan, terjangan berikutnya memberikan tambahan <style=cIsDamage>25% damage</style> hingga batas <style=cIsDamage>100% bonus damage</style>.",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_NAME": "Napas Terakhir",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "Berpindah seketika ke musuh <style=cIsUtility>di udara</style> yang ditargetkan atau terdekat lalu menyerang cepat untuk <style=cIsDamage>2x250% + 800% damage</style>. Mendapatkan bonus <style=cIsDamage>penetrasi zirah</style> selama 6 detik.",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "Napas Pertama",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Berpindah seketika ke musuh <style=cIsUtility>di udara</style> yang ditargetkan atau terdekat lalu menyerang cepat untuk <style=cIsDamage>2x250% + 800% damage</style>. Mendapatkan bonus <style=cIsDamage>penetrasi zirah</style> selama 6 detik.\n<color=#d299ff>TONGKAT: <style=cIsUtility>Mereset cooldown kemampuan sekunder Anda</style>. Musuh yang terkena <color=#FFBF66>Napas Pertama</color> dapat ditargetkan lagi oleh <color=#FFBF66>Bilah Menyapu</color>.</color>",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Penguasaan",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Sebagai Wanderer, tamatkan permainan atau lenyapkan diri di Monsoon."
+  }
+}

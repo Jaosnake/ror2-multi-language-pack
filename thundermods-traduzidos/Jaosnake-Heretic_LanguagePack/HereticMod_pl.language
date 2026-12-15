@@ -1,0 +1,13 @@
+{
+  "pl": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>porusza się szybciej</style> i może <style=cIsUtility>dwukrotnie machnąć skrzydłami</style> w powietrzu, aby wznieść się wyżej.",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "Znak Herezji",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "Zyskaj ogromną premię do statystyk... <color=#FF7F7F>ALE twoje zdrowie spada z czasem.</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "Zwiększa <style=cIsHealing>zdrowie</style> o <style=cIsHealing>400%</style> i <style=cIsDamage>obrażenia</style> o <style=cIsDamage>50%</style>. Zmniejsza <style=cIsHealing>bazową regenerację zdrowia</style> do <style=cIsHealing>-6 PZ/s</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "Naładuj kulę ostrzy, która wielokrotnie zadaje <style=cIsDamage>175% obrażeń</style>. Po chwili wybucha, <style=cIsDamage>unieruchamia</style> wszystkich wrogów i zadaje <style=cIsDamage>700% obrażeń</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "Zadawanie obrażeń dodaje ładunek <style=cIsDamage>Ruiny</style>. Aktywacja umiejętności <style=cIsDamage>detonuje wszystkie ładunki Ruiny</style> z nieograniczonego zasięgu, zadając <style=cIsDamage>300% obrażeń</style> plus <style=cIsDamage>120% obrażeń</style> za każdy ładunek <style=cIsDamage>Ruiny</style>.",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "Powstanie Nieortodoksji",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "Ucieknij z księżyca jako sekretny ocalały.",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "Powstanie Nieortodoksji"
+  }
+}

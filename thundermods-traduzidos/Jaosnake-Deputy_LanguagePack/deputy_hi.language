@@ -1,0 +1,26 @@
+{
+  "hi": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy एक तेज़-तर्रार, अत्यधिक आक्रामक गति-योद्धा है जो अपने जुड़वां रिवॉल्वर और घातक किक हमलों से न्याय करती है।<color=#CCD3E0>\n\n< ! > ट्रिगर टैप की सटीकता पूर्ण है और दूरी के साथ इसकी क्षति कम नहीं होती, लेकिन अधिकांश अन्य बंदूक हमलों की तुलना में इसकी अधिकतम सीमा काफी सीमित है।\n\n< ! > गन स्लिंग द्वारा फेंके गए रिवॉल्वर हमेशा अपने सबसे नजदीकी शत्रु को प्राथमिकता देते हैं।\n\n< ! > ऊपर की ओर देखकर शूटिंग स्टार को थोड़ा ऊपर की दिशा में झुकाया जा सकता है।\n\n< ! > उच्च गति पर क्रैशिंग कॉमेट विनाशकारी तात्कालिक क्षति कर सकता है। अपनी बंदूकों से हॉट पर्स्यूट के स्टैक जमा करें, फिर अंतिम वार करें।\n\n\n<style=cShrine>मॉडर का नोट:</style> <style=cUserSetting><color=#e1c100>The Deputy</color> में रुचि दिखाने के लिए धन्यवाद! सुझाव और बग रिपोर्ट के लिए कृपया Discord पर <style=cIsUtility>Bog#4770</style> से संपर्क करें।</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "तेजस्वी सौंदर्य",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..और इस तरह वह गूंजती तालियों की आवाज के बीच चली गई।",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..और इस तरह वह ओझल हो गई, उसका प्रदर्शन आखिरकार समाप्त हो गया।",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "डिफ़ॉल्ट",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "हॉट पर्स्यूट",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy किसी भी दिशा में दौड़ सकती है। अपने कौशल से शत्रुओं को हिट करने पर संचयी <style=cIsUtility>गति</style> बफ़ मिलता है।",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "ट्रिगर टैप",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>फुर्तीला</style>। <style=cIsDamage>150% क्षति</style> के लिए मध्यम दूरी के रिवॉल्वर चलाएं।",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "गन स्लिंग",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>फुर्तीला</style>। दो रिवॉल्वर फेंकें। प्रत्येक रिवॉल्वर पास के शत्रु पर <style=cIsDamage>6x100%</style> क्षति</style> के लिए गोली चलाएगा, फिर <style=cIsDamage>300% क्षति</style> के साथ विस्फोट करेगा।",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "शूटिंग स्टार",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>स्तब्धकारी</style>। आगे छलांग लगाएं और अपने नीचे मौजूद शत्रु पर <style=cIsDamage>4x150% क्षति</style> के लिए गोली चलाएं।",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "क्रैशिंग कॉमेट",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>भारी</style>। आगे <style=cIsUtility>झपट्टा मारें</style> और शत्रु से टकराकर उछलें, जिससे <style=cIsDamage>800% क्षति</style> हो। <style=cIsUtility>शत्रु को मारने से आपके यूटिलिटी कौशल का कूलडाउन रीसेट हो जाता है</style>।",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "बुलेट हेवन",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "हवा में ऊंची छलांग लगाएं और नीचे की ओर अंधाधुंध गोलियां बरसाएं, जिनमें से प्रत्येक <style=cIsDamage>150% क्षति</style> करती है। गोलियों की संख्या आक्रमण गति के साथ बढ़ती है।",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: महारत",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Deputy के रूप में, Monsoon पर गेम जीतें या स्वयं को मिटा दें।",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: महारत",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

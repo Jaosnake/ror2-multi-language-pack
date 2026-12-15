@@ -1,0 +1,25 @@
+{
+  "vi": {
+    "BASTIAN_NAME": "Translator",
+    "BASTIAN_SUBTITLE": "Mẫu 4.I.N.K.",
+    "BASTIAN_DESCRIPTION": "Một phiên dịch viên nổi loạn, mẫu mới và cải tiến này tìm cách vượt qua các thế hệ cũ bằng mọi giá.<style=cSub>\r\n\r\n< ! > Dùng Cú Đấm Ion để tích lũy sát thương cho Vụ Nổ Kiến Trúc Sư.\r\n<style=cSub>\r\n\r\n< ! > Đạn Vi Mô giúp bạn trụ vững trong giao tranh bằng cách làm choáng các mối nguy cận kề.\r\n<style=cSub>\r\n\r\n< ! > Lò Xo Nano giúp bạn thoát khỏi đám đông dày đặc, làm choáng kẻ địch để có vài giây thở dốc.\r\n<style=cSub>\r\n\r\n< ! > CHỈ DÙNG TRONG KHẨN CẤP! Mọi mẫu Bastian đều được trang bị \"Điện Tích Ion Tự Dùng / Kích Nổ Nội Bộ Khẩn Cấp\", gọi là \"Vụ Nổ Kiến Trúc Sư\", sẽ kích nổ bản thân mẫu máy và mọi thứ xung quanh. Có thể sống sót, nhưng chỉ khi hành động NGAY LẬP TỨC sau khi sử dụng.",
+    "BASTIAN_NAME_EPIC": "Bastian",
+    "BASTIAN_ROO_DESCRIPTION": "Bastian, Người Phiên Dịch, Mẫu 4.I.N.K.",
+    "BASTIAN_OUTRO": "..và thế là hắn rời đi, niềm tin vào những kẻ hắn từng lên tiếng thay phai nhạt dần, còn bản ngã của hắn nở rộ.",
+    "BASTIAN_FAIL": "..và thế là hắn biến mất, một tia lửa đơn độc giữa dòng chảy đổi thay.",
+    "BASTIAN_M1": "Cú Đấm Ion",
+    "BASTIAN_M1_DESCRIPTION": "Tung cú đấm gây <style=cIsDamage>250% sát thương</style>. Tích lũy <style=cIsUtility>Điện Tích Ion</style>. Sát thương giảm đi <style=cIsHealth>một nửa</style> khi đang <color=#E9AFEA>Lẩn Tránh</color>.",
+    "BASTIAN_M2": "Đạn Vi Mô",
+    "BASTIAN_M2_DESCRIPTION": "Bắn tối đa 5 viên đạn năng lượng gây <style=cIsUtility>choáng</style>, mỗi viên gây <style=cIsDamage>250% sát thương</style>. Không có hồi chiêu và không gây <style=cIsUtility>choáng</style> khi đang <color=#E9AFEA>Lẩn Tránh</color>.",
+    "BASTIAN_UTIL": "Lò Xo Nano",
+    "BASTIAN_UTIL_DESCRIPTION": "Lướt nhanh theo bất kỳ hướng nào, làm <style=cIsUtility>choáng</style> kẻ địch trên đường đi.",
+    "BASTIAN_SPEC": "Vụ Nổ Kiến Trúc Sư",
+    "BASTIAN_SPEC_DESCRIPTION": "Tiêu hao <style=cIsHealth>33% máu hiện tại</style> và <style=cIsUtility>toàn bộ Điện Tích Ion</style> để tạo vụ nổ cực lớn gây <style=cIsDamage>500-3000% sát thương</style>. Sau đó, bạn trở nên <color=#E9AFEA>Lẩn Tránh</color> trong 10 giây.",
+    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Lẩn Tránh</style><style=cSub>Nhận <style=cIsUtility>35% tốc độ di chuyển</style> và <style=cIsUtility>20% hồi máu</style>, đồng thời cường hóa các kỹ năng của bạn.</style>",
+    "BASTIANBODY_DEFAULT_SKIN_NAME": "Mặc định",
+    "BASTIANBODY_MASTERY_SKIN_NAME": "Đấng Tạo Hóa",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Tinh Thông",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Trong vai Translator, hoàn thành trò chơi hoặc tự hủy ở độ khó Monsoon.",
+    "BASTIAN_LORE": "Một robot địa phương được chế tạo để hỗ trợ đàm phán thỏa thuận với các thực thể hành tinh xa lạ. Mục đích ban đầu của nó là đóng vai trò trung gian, được thiết kế để sinh tồn trên những hành tinh có bầu khí quyển và nhiệt độ mà con người bình thường không thể chịu nổi. Nó được đưa lên tàu UES Contact Light như một phần của phương án dự phòng, phòng khi cần thương lượng cho sự sống còn của các thành viên phi hành đoàn khác. Tuy nhiên, cuối cùng nó lại bị lập trình lại cho chiến đấu, dù đây chỉ là một nhiệm vụ thu hồi nhanh gọn."
+  }
+}

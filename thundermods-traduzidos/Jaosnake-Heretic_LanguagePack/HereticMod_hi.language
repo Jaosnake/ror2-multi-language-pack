@@ -1,0 +1,13 @@
+{
+  "hi": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>तेज़ी से चलती है</style> और हवा में रहते हुए अतिरिक्त ऊँचाई के लिए <style=cIsUtility>अपने पंख दो बार फड़फड़ा सकती है</style>।",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "विधर्म का चिह्न",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "आँकड़ों में भारी बढ़ोतरी पाएँ... <color=#FF7F7F>लेकिन समय के साथ आपका स्वास्थ्य घटता जाता है।</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "<style=cIsHealing>स्वास्थ्य</style> को <style=cIsHealing>400%</style> और <style=cIsDamage>क्षति</style> को <style=cIsDamage>50%</style> बढ़ाता है। <style=cIsHealing>आधार स्वास्थ्य पुनर्जनन</style> को <style=cIsHealing>-6 HP/से.</style> तक घटाता है।",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "ब्लेड का एक गोला चार्ज करें जो बार-बार <style=cIsDamage>175% क्षति</style> पहुँचाता है। कुछ देर बाद यह फटता है और सभी शत्रुओं को <style=cIsDamage>जकड़कर</style> <style=cIsDamage>700% क्षति</style> पहुँचाता है।",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "क्षति पहुँचाने से <style=cIsDamage>विनाश</style> का एक स्टैक जुड़ता है। कौशल सक्रिय करने पर असीमित दूरी पर <style=cIsDamage>विनाश के सभी स्टैक विस्फोटित हो जाते हैं</style>, जिससे <style=cIsDamage>300% क्षति</style> के साथ अतिरिक्त <style=cIsDamage>120% क्षति</style> प्रति स्टैक <style=cIsDamage>विनाश</style> होती है।",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "अपरंपरा का उदय",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "गुप्त उत्तरजीवी के रूप में चंद्रमा से बच निकलें।",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "अपरंपरा का उदय"
+  }
+}

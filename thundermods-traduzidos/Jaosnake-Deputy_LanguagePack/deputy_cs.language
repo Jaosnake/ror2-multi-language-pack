@@ -1,0 +1,26 @@
+{
+  "cs": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy je hyperagresivní démonka rychlosti, která nastoluje spravedlnost pomocí svých dvou revolverů a smrtících kopů.<color=#CCD3E0>\n\n< ! > Klepnutí na spoušť má dokonalou přesnost a žádný pokles poškození se vzdáleností, ale jeho maximální dosah je ve srovnání s většinou ostatních střelných útoků dost omezený.\n\n< ! > Revolvery vržené schopností Hod revolvery vždy upřednostní nepřítele, který je k nim nejblíže.\n\n< ! > Padající hvězdu lze mírně naklonit nahoru pohledem vzhůru.\n\n< ! > Dopadající kometa dokáže při vysoké rychlosti pohybu způsobit drtivé nárazové poškození. Zbraněmi si nasbírej stupně Žhavého pronásledování a pak udeř na dorážku.\n\n\n<style=cShrine>Poznámka autora modu:</style> <style=cUserSetting>Děkujeme za zájem o <color=#e1c100>The Deputy</color>! Pro zpětnou vazbu a hlášení chyb kontaktujte <style=cIsUtility>Bog#4770</style> na Discordu.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "Rázná kráska",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..a tak odešla za bouřlivého potlesku.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..a tak zmizela, její vystoupení konečně skončilo.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Výchozí",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "Žhavé pronásledování",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy může sprintovat v libovolném směru. Zasahování nepřátel schopnostmi poskytuje stohovatelný bonus k <style=cIsUtility>rychlosti pohybu</style>.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Klepnutí na spoušť",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>Hbité</style>. Vystřel z revolverů středního dosahu za <style=cIsDamage>150% poškození</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Hod revolvery",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Hbité</style>. Hoď dva revolvery. Každý revolver vystřelí na blízkého nepřítele za <style=cIsDamage>6x100%</style> poškození</style> a poté exploduje za <style=cIsDamage>300% poškození</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Padající hvězda",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Omračující</style>. Skoč vpřed a vystřel na nepřítele pod sebou za <style=cIsDamage>4x150% poškození</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Dopadající kometa",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Těžké</style>. <style=cIsUtility>Vrhni se</style> vpřed a odraz se od nepřítele za <style=cIsDamage>800% poškození</style>. <style=cIsUtility>Zabití resetují dobu přebití tvé užitkové schopnosti</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Ráj kulek",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Vyskoč vysoko do vzduchu a zběsile pal kulky dolů za <style=cIsDamage>150% poškození</style> za každou. Počet výstřelů se odvíjí od rychlosti útoku.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Mistrovství",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Deputy dohraj hru nebo se nech vyhladit na obtížnost Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Mistrovství",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

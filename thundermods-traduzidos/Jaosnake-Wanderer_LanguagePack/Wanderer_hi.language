@@ -1,0 +1,25 @@
+{
+  "hi": {
+    "KENKO_UNFORGIVEN_NAME": "Wanderer",
+    "KENKO_UNFORGIVEN_DESCRIPTION": "Wanderer सीखने में आसान लेकिन महारत हासिल करने में कठिन सर्वाइवर है, जो उच्च क्षति बनाए रखने के लिए एनिमेशन कैंसल का उपयोग कर सकता है।<color=#CCD3E0>\n\n< ! > अपनी क्षति अधिकतम करने के लिए तीव्र प्रहार के बीच इस्पात तूफान का उपयोग करें।\n\n< ! > इस्पात तूफान के स्टैक पर नज़र रखें क्योंकि इसका बवंडर शत्रुओं को समाप्त करने के लिए विनाशकारी हो सकता है।\n\n< ! > झपटता ब्लेड के दौरान इस्पात तूफान का उपयोग करने से गोलाकार वार होता है, जिससे अधिक क्षेत्र क्षति मिलती है।\n\n< ! > Airblade: झपटता ब्लेड के दौरान इस्पात तूफान को पहले से बफर करें और फिर घुमाव लगने से पहले अंतिम सांस चलाएं ताकि उसकी क्षति आपके गंतव्य तक पहुंच सके। स्थानांतरित सामान्य घुमाव हिट होने पर भी उमड़ता तूफान प्रदान करता है।</color>",
+    "KENKO_UNFORGIVEN_SUBTITLE": "अक्षम्य",
+    "KENKO_UNFORGIVEN_LORE": "यदि आप yasuo से मरते हैं, तो आपको मात दी गई है — इसका मतलब है कि उसे अपनी सटीक योजना के अनुसार लड़ाई की गणना (और निष्पादन) करनी पड़ी, जिसमें आपके और उसके कूलडाउन, दोनों जंगलर्स की स्थिति, क्रीप वेव्स और लेन की सामान्य \"समझ\" को ध्यान में रखा गया (एक ऐसा कौशल जिसे वर्षों, शायद दशकों तक जिसे आप केवल \"गेमिंग\" कहते हैं, उसके माध्यम से निखारना पड़ता है)। वास्तव में, yasuo से हारने का अर्थ यह समझना है कि आपको अपने से बेहतर मिल गया है, एक खिलाड़ी के रूप में भी और एक इंसान के रूप में भी। आपका साहस जवाब दे गया, लेकिन yasuo का खिलाड़ी ठोस इस्पात है -कठोर, शांत, भरोसेमंद- और जब वह फर्स्ट ब्लड हासिल करता है और आप बेसब्री से सरेंडर वोट की प्रतीक्षा करते हैं, तब भी उसका दिमाग पूरी क्षमता से लगभग अनंत संभावनाओं के लिए रणनीतियाँ तैयार कर रहा होता है। अब मैं अपने LP ले रहा हूँ, अगली बार अपने बैन सही से करना सुनिश्चित करें।",
+    "KENKO_UNFORGIVEN_OUTRO_FLAVOR": "..और इस तरह वह चला गया, 10/0.",
+    "KENKO_UNFORGIVEN_OUTRO_FAILURE": "..और इस तरह वह गायब हो गया, 0/10.",
+    "KENKO_UNFORGIVEN_MASTERY_SKIN_NAME": "वैकल्पिक",
+    "KENKO_UNFORGIVEN_PASSIVE_NAME": "पवन का मार्ग",
+    "KENKO_UNFORGIVEN_PASSIVE_DESCRIPTION": "चलते समय एक निष्क्रिय <style=cIsHealing>शील्ड</style> बनाता है। अधिकतम स्टैक पर वार लगने पर <style=cIsHealing>शील्ड</style> टूट जाती है और एक <style=cIsHealing>बैरियर</style> प्रदान करती है। <style=cIsDamage>क्रिटिकल स्ट्राइक संभावना</style> <style=cIsDamage>1.5x</style> बढ़ जाती है।",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_NAME": "तीव्र प्रहार",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_DESCRIPTION": "सामने वार करके <style=cIsDamage>240% क्षति</style> पहुंचाता है।",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_NAME": "इस्पात तूफान",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_DESCRIPTION": "<style=cIsUtility>तीव्र</style>। सामने भोंककर <style=cIsDamage>260% क्षति</style> पहुंचाता है। हिट होने पर <color=#FFBF66>उमड़ता तूफान</color> का एक स्टैक मिलता है। 2 स्टैक पर आपका अगला <color=#FFBF66>इस्पात तूफान</color> एक बवंडर छोड़ेगा जो <style=cIsDamage>400% क्षति</style> पहुंचाता है।",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "झपटता ब्लेड",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_DESCRIPTION": "किसी शत्रु की ओर झपटकर <style=cIsDamage>150% क्षति</style> पहुंचाता है। प्रत्येक झपट्टे के बाद, आपका अगला झपट्टा अतिरिक्त <style=cIsDamage>25% क्षति</style> देगा, जो अधिकतम <style=cIsDamage>100% बोनस क्षति</style> तक हो सकती है।",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_NAME": "अंतिम सांस",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "लक्षित या पास के <style=cIsUtility>हवा में उछले</style> शत्रु तक तुरंत पहुंचकर <style=cIsDamage>2x250% + 800% क्षति</style> के लिए तेजी से हमला करता है। 6 सेकंड के लिए बोनस <style=cIsDamage>कवच भेदन</style> प्राप्त होता है।",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "प्रथम सांस",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "लक्षित या पास के <style=cIsUtility>हवा में उछले</style> शत्रु तक तुरंत पहुंचकर <style=cIsDamage>2x250% + 800% क्षति</style> के लिए तेजी से हमला करता है। 6 सेकंड के लिए बोनस <style=cIsDamage>कवच भेदन</style> प्राप्त होता है।\n<color=#d299ff>राजदंड: <style=cIsUtility>आपकी द्वितीयक क्षमता का कूलडाउन रीसेट करता है</style>। <color=#FFBF66>प्रथम सांस</color> से प्रभावित शत्रुओं को फिर से <color=#FFBF66>झपटता ब्लेड</color> से लक्षित किया जा सकता है।</color>",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: दक्षता",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Wanderer के रूप में, Monsoon कठिनाई पर गेम जीतें या स्वयं को नष्ट करें।"
+  }
+}

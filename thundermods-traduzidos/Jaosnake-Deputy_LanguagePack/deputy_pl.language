@@ -1,0 +1,26 @@
+{
+  "pl": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy to hiperagresywna demonica prędkości, która wymierza sprawiedliwość za pomocą bliźniaczych rewolwerów i zabójczych kopnięć.<color=#CCD3E0>\n\n< ! > Muśnięcie Spustu ma idealną celność i brak spadku obrażeń wraz z dystansem, ale jego maksymalny zasięg jest dość ograniczony w porównaniu z większością innych ataków z broni palnej.\n\n< ! > Rewolwery rzucone przez Rzut Rewolwerami zawsze priorytetowo wybierają najbliższego wroga.\n\n< ! > Spadającą Gwiazdę można lekko skierować w górę, patrząc w górę.\n\n< ! > Spadająca Kometa może zadawać niszczycielskie obrażenia błyskawiczne przy dużej szybkości ruchu. Używaj broni, aby gromadzić ładunki Gorącego Pościgu, a potem ruszaj po wykończenie.\n\n\n<style=cShrine>Notatka autora moda:</style> <style=cUserSetting>Dziękujemy za zainteresowanie <color=#e1c100>The Deputy</color>! W sprawie opinii i zgłoszeń błędów skontaktuj się z <style=cIsUtility>Bog#4770</style> na Discordzie.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "Porywcza Piękność",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..i tak odeszła przy akompaniamencie gromkich braw.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..i tak zniknęła, a jej występ wreszcie dobiegł końca.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Domyślna",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "Gorący Pościg",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy może biec sprintem w dowolnym kierunku. Trafianie wrogów umiejętnościami daje kumulującą się premię do <style=cIsUtility>szybkości ruchu</style>.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Muśnięcie Spustu",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>Zwinne</style>. Wystrzel z rewolwerów średniego zasięgu, zadając <style=cIsDamage>150% obrażeń</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Rzut Rewolwerami",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Zwinne</style>. Rzuć dwa rewolwery. Każdy rewolwer strzela do pobliskiego wroga za <style=cIsDamage>6x100%</style> obrażeń</style>, a następnie wybucha, zadając <style=cIsDamage>300% obrażeń</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Spadająca Gwiazda",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Ogłuszające</style>. Skocz naprzód i strzel do wroga pod sobą za <style=cIsDamage>4x150% obrażeń</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Spadająca Kometa",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Ciężkie</style>. <style=cIsUtility>Rzuć się</style> naprzód i odbij od wroga, zadając <style=cIsDamage>800% obrażeń</style>. <style=cIsUtility>Zabójstwa resetują czas odnowienia twojej umiejętności użytkowej</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Raj Pocisków",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Wyskocz wysoko w powietrze, a następnie szaleńczo strzelaj pociskami w dół za <style=cIsDamage>150% obrażeń</style> każdy. Liczba strzałów skaluje się z szybkością ataku.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Mistrzostwo",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Jako Deputy ukończ grę lub unicestwij się na poziomie Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Mistrzostwo",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

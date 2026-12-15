@@ -1,0 +1,13 @@
+{
+  "el": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Η Heretic <style=cIsUtility>κινείται πιο γρήγορα</style> και μπορεί να <style=cIsUtility>χτυπήσει τα φτερά της δύο φορές</style> για επιπλέον ύψος ενώ βρίσκεται στον αέρα.",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "Σημάδι της Αίρεσης",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "Κέρδισε μια τεράστια ενίσχυση στατιστικών... <color=#FF7F7F>ΑΛΛΑ η υγεία σου μειώνεται με την πάροδο του χρόνου.</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "Αυξάνει την <style=cIsHealing>υγεία</style> κατά <style=cIsHealing>400%</style> και τη <style=cIsDamage>ζημιά</style> κατά <style=cIsDamage>50%</style>. Μειώνει τη <style=cIsHealing>βασική αναγέννηση υγείας</style> σε <style=cIsHealing>-6 HP/δ</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "Φόρτισε μια σφαίρα από λεπίδες που προκαλεί επανειλημμένα <style=cIsDamage>175% ζημιά</style>. Μετά από μια καθυστέρηση, εκρήγνυται και <style=cIsDamage>ακινητοποιεί</style> όλους τους εχθρούς για <style=cIsDamage>700% ζημιά</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "Η πρόκληση ζημιάς προσθέτει μία στοίβα <style=cIsDamage>Καταστροφής</style>. Η ενεργοποίηση της ικανότητας <style=cIsDamage>πυροδοτεί όλες τις στοίβες Καταστροφής</style> σε απεριόριστη εμβέλεια, προκαλώντας <style=cIsDamage>300% ζημιά</style> συν <style=cIsDamage>120% ζημιά</style> ανά στοίβα <style=cIsDamage>Καταστροφής</style>.",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "Άνοδος της Ετεροδοξίας",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "Δραπέτευσε από το φεγγάρι ως ο μυστικός επιζών.",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "Άνοδος της Ετεροδοξίας"
+  }
+}

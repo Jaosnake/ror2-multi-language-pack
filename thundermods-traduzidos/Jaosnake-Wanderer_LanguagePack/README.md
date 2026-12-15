@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-Wanderer_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.6-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Wanderer** by **tsuyoikenko**.
@@ -8,10 +8,10 @@ Multi-language translation pack for **Wanderer** by **tsuyoikenko**.
 ---
 
 ### 🇧🇷 Recomendação do P.E.L.E
-Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo) e Latim (la), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+Para compatibilidade completa com todos os recursos e suporte a idiomas adicionais como Ucraniano (UA), Esperanto (eo), Latim (la), Árabe (`ar`), Tcheco (`cs`), Grego (`el`), Hindi (`hi`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`), Tailandês (`th`) e Vietnamita (`vi`), recomendamos a instalação do [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
 
 ### 🇺🇸 P.E.L.E Recommendation
-For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), and Latin (la), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
+For complete compatibility with all language features and support for Ukrainian (UA), Esperanto (eo), Latin (la), Arabic (`ar`), Czech (`cs`), Greek (`el`), Hindi (`hi`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`), Thai (`th`), and Vietnamese (`vi`), we recommend installing [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/).
 
 *If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
@@ -24,6 +24,10 @@ Here are some in-game screenshots in different languages:
 Seguem algumas screenshots in-game de línguas variadas:
 
 ![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Wanderer.jpg)
+
+New languages (Arabic, Thai, Greek, Czech) / Novos idiomas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Wanderer_2.jpg)
 
 ## 📦 Dependencies
 | Package | Version |
@@ -48,7 +52,7 @@ These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link
 
 ---
 
-## 🌐 Supported Languages (15)
+## 🌐 Supported Languages (24)
 | Flag | Language | Code | Tokens |
 |:---:|---|:---:|:---:|
 | 🇺🇸 | English | `en` | 21/21 |
@@ -66,6 +70,15 @@ These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link
 | 🇨🇳 | Chinese (Simplified) | `zh-CN` | 21/21 |
 | 🟩 | Esperanto | `eo` | 21/21 |
 | 🏛️ | Latin | `la` | 21/21 |
+| 🇸🇦 | Arabic ⚡ | `ar` | 21/21 |
+| 🇨🇿 | Czech ⚡ | `cs` | 21/21 |
+| 🇬🇷 | Greek ⚡ | `el` | 21/21 |
+| 🇮🇳 | Hindi ⚡ | `hi` | 21/21 |
+| 🇮🇩 | Indonesian ⚡ | `id` | 21/21 |
+| 🇵🇱 | Polish ⚡ | `pl` | 21/21 |
+| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 21/21 |
+| 🇹🇭 | Thai ⚡ | `th` | 21/21 |
+| 🇻🇳 | Vietnamese ⚡ | `vi` | 21/21 |
 
 ## 👤 Credits
 | Role | Name |

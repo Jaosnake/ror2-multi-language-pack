@@ -1,0 +1,25 @@
+{
+  "th": {
+    "KENKO_UNFORGIVEN_NAME": "Wanderer",
+    "KENKO_UNFORGIVEN_DESCRIPTION": "Wandererเป็นผู้รอดชีวิตที่เริ่มเล่นได้ง่ายแต่ฝึกให้ชำนาญได้ยากซึ่งสามารถยกเลิกแอนิเมชันเพื่อรักษาความเสียหายให้อยู่ในระดับสูงได้<color=#CCD3E0>\n\n< ! > ใช้พายุเหล็กกล้าระหว่างฟาดฟันฉับไวเพื่อสร้างความเสียหายสูงสุด\n\n< ! > คอยสังเกตจำนวนสะสมของพายุเหล็กกล้าเพราะพายุทอร์นาโดสามารถปิดฉากศัตรูได้อย่างรุนแรง\n\n< ! > การใช้พายุเหล็กกล้าระหว่างดาบกวาดล้างจะฟันเป็นวงกลมช่วยเพิ่มความเสียหายเป็นวงกว้าง\n\n< ! > Airblade: กดเตรียมพายุเหล็กกล้าระหว่างดาบกวาดล้างแล้วใช้ลมหายใจสุดท้ายก่อนที่การหมุนฟันจะโดนเป้าเพื่อนำความเสียหายไปยังปลายทาง การหมุนฟันปกติที่ถูกนำไปยังคงมอบพายุก่อตัวเมื่อโจมตีโดน</color>",
+    "KENKO_UNFORGIVEN_SUBTITLE": "ผู้มิอาจให้อภัย",
+    "KENKO_UNFORGIVEN_LORE": "ถ้าคุณตายให้yasuoแปลว่าคุณโดนเล่นงานอย่างเหนือชั้น นั่นหมายความว่าเขาต้องคำนวณ(และลงมือ)การต่อสู้ให้ตรงตามแผนอย่างแม่นยำโดยคำนึงถึงคูลดาวน์ของคุณและของเขา ตำแหน่งของจังเกิลทั้งสองฝ่าย ระลอกมินเนียน และ\"สัมผัส\"โดยรวมของเลน(ทักษะที่ต้องขัดเกลาผ่านหลายปีหรืออาจหลายทศวรรษของสิ่งที่คุณเรียกเพียงแค่\"การเล่นเกม\") แท้จริงแล้วการพ่ายแพ้ให้yasuoคือการตระหนักว่าคุณได้พบผู้ที่เหนือกว่าทั้งในฐานะผู้เล่นและในฐานะคนคนหนึ่ง ความกล้าของคุณพ่ายแพ้แต่ผู้เล่นyasuoคือเหล็กกล้าแข็งแกร่ง-แข็ง เย็นชา เชื่อถือได้-และขณะที่เขาคว้าเฟิร์สต์บลัดและคุณรอคอยการโหวตยอมแพ้อย่างกระวนกระวาย สมองของเขายังคงทำงานเต็มพิกัดเพื่อวางกลยุทธ์รับมือกับความเป็นไปได้อันแทบไร้ขีดจำกัด ผมขอรับLPไปก่อนนะ คราวหน้าก็อย่าลืมแบนให้ถูกด้วยล่ะ",
+    "KENKO_UNFORGIVEN_OUTRO_FLAVOR": "..และแล้วเขาก็จากไป, 10/0.",
+    "KENKO_UNFORGIVEN_OUTRO_FAILURE": "..และแล้วเขาก็หายไป, 0/10.",
+    "KENKO_UNFORGIVEN_MASTERY_SKIN_NAME": "ทางเลือก",
+    "KENKO_UNFORGIVEN_PASSIVE_NAME": "วิถีแห่งสายลม",
+    "KENKO_UNFORGIVEN_PASSIVE_DESCRIPTION": "สะสม<style=cIsHealing>โล่</style>ติดตัวขณะเคลื่อนที่ เมื่อถูกโจมตีขณะสะสมเต็ม<style=cIsHealing>โล่</style>จะแตกและมอบ<style=cIsHealing>บาเรีย</style> <style=cIsDamage>โอกาสคริติคอล</style>เพิ่มขึ้น<style=cIsDamage>1.5x</style>",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_NAME": "ฟาดฟันฉับไว",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_DESCRIPTION": "ฟันไปด้านหน้าสร้าง<style=cIsDamage>ความเสียหาย 240%</style>",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_NAME": "พายุเหล็กกล้า",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_DESCRIPTION": "<style=cIsUtility>ฉับไว</style> แทงไปด้านหน้าสร้าง<style=cIsDamage>ความเสียหาย 260%</style> เมื่อโจมตีโดนจะได้รับ<color=#FFBF66>พายุก่อตัว</color>หนึ่งขั้น ที่ 2 ขั้น <color=#FFBF66>พายุเหล็กกล้า</color>ครั้งถัดไปจะปล่อยพายุทอร์นาโดสร้าง<style=cIsDamage>ความเสียหาย 400%</style>",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "ดาบกวาดล้าง",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_DESCRIPTION": "พุ่งเข้าหาศัตรูสร้าง<style=cIsDamage>ความเสียหาย 150%</style> หลังพุ่งแต่ละครั้งการพุ่งครั้งถัดไปจะสร้าง<style=cIsDamage>ความเสียหายเพิ่มเติม 25%</style> สูงสุดถึง<style=cIsDamage>ความเสียหายโบนัส 100%</style>",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_NAME": "ลมหายใจสุดท้าย",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "วาร์ปไปยังศัตรูที่<style=cIsUtility>ลอยกลางอากาศ</style>ที่เล็งไว้หรือใกล้เคียงและโจมตีอย่างรวดเร็วสร้าง<style=cIsDamage>ความเสียหาย 2x250% + 800%</style> ได้รับ<style=cIsDamage>การเจาะเกราะ</style>โบนัสเป็นเวลา 6 วินาที",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "ลมหายใจแรก",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "วาร์ปไปยังศัตรูที่<style=cIsUtility>ลอยกลางอากาศ</style>ที่เล็งไว้หรือใกล้เคียงและโจมตีอย่างรวดเร็วสร้าง<style=cIsDamage>ความเสียหาย 2x250% + 800%</style> ได้รับ<style=cIsDamage>การเจาะเกราะ</style>โบนัสเป็นเวลา 6 วินาที\n<color=#d299ff>คทา: <style=cIsUtility>รีเซ็ตคูลดาวน์ทักษะรองของคุณ</style> ศัตรูที่ถูก<color=#FFBF66>ลมหายใจแรก</color>โจมตีสามารถตกเป็นเป้าหมายของ<color=#FFBF66>ดาบกวาดล้าง</color>ได้อีกครั้ง</color>",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: ความชำนาญ",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "ในฐานะ Wanderer เอาชนะเกมหรือทำลายตนเองในระดับ Monsoon"
+  }
+}

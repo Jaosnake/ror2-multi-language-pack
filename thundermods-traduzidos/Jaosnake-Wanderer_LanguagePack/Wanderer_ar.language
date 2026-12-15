@@ -1,0 +1,25 @@
+{
+  "ar": {
+    "KENKO_UNFORGIVEN_NAME": "Wanderer",
+    "KENKO_UNFORGIVEN_DESCRIPTION": "يُعد Wanderer ناجيًا سهل التعلم وصعب الإتقان يمكنه إلغاء الحركات للحفاظ على ضرر مرتفع.<color=#CCD3E0>\n\n< ! > استخدم عاصفة الفولاذ بين ضربات سريعة لزيادة ضررك إلى أقصى حد.\n\n< ! > راقب تكدسات عاصفة الفولاذ لأن إعصارها قد يكون أداة مدمرة للقضاء على الأعداء.\n\n< ! > استخدام عاصفة الفولاذ أثناء النصل الكاسح يوجه ضربة دائرية تتيح إلحاق ضرر أكبر في المنطقة.\n\n< ! > Airblade: حضّر عاصفة الفولاذ أثناء النصل الكاسح ثم أطلق النفس الأخير قبل أن يصيب الدوران لنقل ضرره إلى وجهتك. الدوران العادي المنقول ما زال يمنح تجمع العاصفة عند الإصابة.</color>",
+    "KENKO_UNFORGIVEN_SUBTITLE": "الذي لا يُغفر له",
+    "KENKO_UNFORGIVEN_LORE": "إذا مت أمام yasuo فقد تم التفوق عليك، وهذا يعني أنه اضطر لحساب القتال (وتنفيذه) وفق مواصفاته بدقة، مع أخذ أوقات تهدئتك وأوقات تهدئته في الحسبان، وموقع لاعبي الأدغال، وموجات الأتباع، والإحساس العام بالمسار (وهي مهارة يجب صقلها عبر سنوات، وربما عقود مما تسميه مجرد \"اللعب\"). في الواقع، أن تُهزم أمام yasuo يعني أن تدرك أنك وجدت من هو أفضل منك، سواء كلاعب أو كإنسان. لقد خذلتك شجاعتك، لكن لاعب yasuo فولاذ صلب -قاسٍ، بارد، موثوق- وبينما يحقق أول قتل وتنتظر أنت بقلق تصويت الاستسلام، لا يزال عقله يعمل بكامل طاقته ليجهز استراتيجيات لعدد يكاد يكون لا نهائيًا من الاحتمالات. سآخذ نقاط LP الخاصة بي الآن، وتأكد من تنفيذ الحظر بشكل صحيح في المرة القادمة.",
+    "KENKO_UNFORGIVEN_OUTRO_FLAVOR": "..وهكذا رحل، 10/0.",
+    "KENKO_UNFORGIVEN_OUTRO_FAILURE": "..وهكذا اختفى، 0/10.",
+    "KENKO_UNFORGIVEN_MASTERY_SKIN_NAME": "بديل",
+    "KENKO_UNFORGIVEN_PASSIVE_NAME": "طريق الريح",
+    "KENKO_UNFORGIVEN_PASSIVE_DESCRIPTION": "يكوّن <style=cIsHealing>درعًا</style> كامنًا أثناء الحركة. عند التعرض للإصابة مع أقصى التكدسات، ينكسر <style=cIsHealing>الدرع</style> ويمنح <style=cIsHealing>حاجزًا</style>. تزداد <style=cIsDamage>فرصة الضربة الحرجة</style> بمقدار <style=cIsDamage>1.5x</style>.",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_NAME": "ضربات سريعة",
+    "KENKO_UNFORGIVEN_PRIMARY_SWING_DESCRIPTION": "يقطع للأمام مسببًا <style=cIsDamage>240% ضررًا</style>.",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_NAME": "عاصفة الفولاذ",
+    "KENKO_UNFORGIVEN_SECONDARY_STEEL_DESCRIPTION": "<style=cIsUtility>سريع</style>. يطعن للأمام مسببًا <style=cIsDamage>260% ضررًا</style>. عند الإصابة، تكسب تكدسًا من <color=#FFBF66>تجمع العاصفة</color>. عند 2 تكدس، ستطلق <color=#FFBF66>عاصفة الفولاذ</color> التالية إعصارًا يسبب <style=cIsDamage>400% ضررًا</style>.",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "النصل الكاسح",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_DESCRIPTION": "يندفع نحو عدو مسببًا <style=cIsDamage>150% ضررًا</style>. بعد كل اندفاع، سيسبب اندفاعك التالي <style=cIsDamage>25% ضررًا</style> إضافيًا حتى حد أقصى يبلغ <style=cIsDamage>100% ضرر إضافي</style>.",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_NAME": "النفس الأخير",
+    "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "ينتقل آنيًا إلى عدو <style=cIsUtility>في الهواء</style> مستهدف أو قريب ويهاجم بسرعة ليسبب <style=cIsDamage>2x250% + 800% ضررًا</style>. يكسب <style=cIsDamage>اختراق دروع</style> إضافيًا لمدة 6 ثوانٍ.",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "النفس الأول",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "ينتقل آنيًا إلى عدو <style=cIsUtility>في الهواء</style> مستهدف أو قريب ويهاجم بسرعة ليسبب <style=cIsDamage>2x250% + 800% ضررًا</style>. يكسب <style=cIsDamage>اختراق دروع</style> إضافيًا لمدة 6 ثوانٍ.\n<color=#d299ff>الصولجان: <style=cIsUtility>يعيد تعيين وقت تهدئة مهارتك الثانوية</style>. الأعداء الذين يصيبهم <color=#FFBF66>النفس الأول</color> يمكن استهدافهم بواسطة <color=#FFBF66>النصل الكاسح</color> مجددًا.</color>",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: الإتقان",
+    "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "بشخصية Wanderer، اختم اللعبة أو تلاَشَ في صعوبة Monsoon."
+  }
+}

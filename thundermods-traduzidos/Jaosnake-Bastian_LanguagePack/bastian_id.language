@@ -1,0 +1,25 @@
+{
+  "id": {
+    "BASTIAN_NAME": "Translator",
+    "BASTIAN_SUBTITLE": "Model 4.I.N.K.",
+    "BASTIAN_DESCRIPTION": "Seorang penerjemah yang memberontak, model baru dan lebih baik ini berusaha melampaui pendahulunya dengan cara apa pun yang diperlukan.<style=cSub>\r\n\r\n< ! > Gunakan Ayunan Ion untuk menumpuk kerusakan Ledakan Arsitek.\r\n<style=cSub>\r\n\r\n< ! > Peluru Mikro memungkinkanmu tetap bertarung dengan melumpuhkan sumber bahaya yang mengancam.\r\n<style=cSub>\r\n\r\n< ! > Pegas Nano memungkinkanmu keluar dari kerumunan padat, melumpuhkan musuh untuk memberimu beberapa detik kelegaan.\r\n<style=cSub>\r\n\r\n< ! > HANYA UNTUK DARURAT! Semua Model Bastian dilengkapi dengan \"Muatan Ion Mandiri / Detonasi Internal untuk Darurat\", yang dijuluki \"Ledakan Arsitek\" yang akan meledakkan model dan apa pun di sekitarnya. Bertahan hidup dimungkinkan, tetapi hanya jika tindakan diambil SEGERA setelah penggunaan.",
+    "BASTIAN_NAME_EPIC": "Bastian",
+    "BASTIAN_ROO_DESCRIPTION": "Bastian, sang Penerjemah, Model 4.I.N.K.",
+    "BASTIAN_OUTRO": "..dan ia pun pergi, keyakinannya pada mereka yang ia wakili memudar, sementara jati dirinya mulai mekar.",
+    "BASTIAN_FAIL": "..dan ia pun lenyap, satu percikan tunggal di tengah arus perubahan.",
+    "BASTIAN_M1": "Ayunan Ion",
+    "BASTIAN_M1_DESCRIPTION": "Layangkan pukulan untuk <style=cIsDamage>250% kerusakan</style>. Menumpuk <style=cIsUtility>Muatan Ion</style>. Kerusakan berkurang <style=cIsHealth>setengah</style> saat <color=#E9AFEA>Elusif</color>.",
+    "BASTIAN_M2": "Peluru Mikro",
+    "BASTIAN_M2_DESCRIPTION": "Tembakkan hingga 5 peluru energi yang <style=cIsUtility>melumpuhkan</style>, masing-masing menghasilkan <style=cIsDamage>250% kerusakan</style>. Tidak memiliki waktu tunggu dan tidak <style=cIsUtility>melumpuhkan</style> saat <color=#E9AFEA>Elusif</color>.",
+    "BASTIAN_UTIL": "Pegas Nano",
+    "BASTIAN_UTIL_DESCRIPTION": "Lakukan serbuan cepat ke arah mana pun, <style=cIsUtility>melumpuhkan</style> musuh di jalurmu.",
+    "BASTIAN_SPEC": "Ledakan Arsitek",
+    "BASTIAN_SPEC_DESCRIPTION": "Gunakan <style=cIsHealth>33% kesehatan saat ini</style> dan <style=cIsUtility>semua Muatan Ion</style> untuk ledakan dahsyat sebesar <style=cIsDamage>500-3000% kerusakan</style>. Setelah itu, kamu menjadi <color=#E9AFEA>Elusif</color> selama 10 detik.",
+    "BASTIAN_SPEC_KEYWORD": "<style=cKeywordName>Elusif</style><style=cSub>Dapatkan <style=cIsUtility>35% kecepatan gerak</style> dan <style=cIsUtility>20% regenerasi</style>, serta memperkuat kemampuanmu.</style>",
+    "BASTIANBODY_DEFAULT_SKIN_NAME": "Bawaan",
+    "BASTIANBODY_MASTERY_SKIN_NAME": "Pencipta",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: Penguasaan",
+    "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Sebagai Translator, selesaikan permainan atau musnahkan diri di Monsoon.",
+    "BASTIAN_LORE": "Robot lokal yang dibuat untuk membantu menegosiasikan kesepakatan dengan entitas planet asing. Tujuan awalnya adalah berperan sebagai perantara, dirancang untuk bertahan hidup di planet dengan udara dan suhu yang tidak dapat ditahan manusia biasa. Ia dibawa ke atas kapal UES Contact Light sebagai bagian dari rencana cadangan, jika sewaktu-waktu diperlukan negosiasi demi keselamatan anggota kru lainnya. Namun, ia akhirnya diprogram ulang untuk pertempuran, meskipun ini hanyalah misi pengambilan sederhana."
+  }
+}

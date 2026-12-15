@@ -1,0 +1,26 @@
+{
+  "id": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy adalah iblis kecepatan hiper-agresif yang menegakkan keadilan dengan sepasang revolver dan tendangan mematikannya.<color=#CCD3E0>\n\n< ! > Ketukan Pelatuk memiliki akurasi sempurna dan tanpa penurunan kerusakan karena jarak, tetapi jangkauan maksimumnya cukup terbatas dibandingkan sebagian besar serangan senjata api lainnya.\n\n< ! > Revolver yang dilempar oleh Lemparan Revolver akan selalu memprioritaskan musuh terdekat.\n\n< ! > Bintang Jatuh dapat sedikit diarahkan ke atas dengan melihat ke atas.\n\n< ! > Komet Hantam dapat menghasilkan kerusakan ledakan dahsyat pada kecepatan gerak tinggi. Gunakan senjatamu untuk mengumpulkan tumpukan Pengejaran Panas, lalu serbu untuk menghabisi lawan.\n\n\n<style=cShrine>Catatan Modder:</style> <style=cUserSetting>Terima kasih telah tertarik pada <color=#e1c100>The Deputy</color>! Untuk masukan dan laporan bug, silakan hubungi <style=cIsUtility>Bog#4770</style> di Discord.</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "Keindahan Memukau",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..dan begitulah ia pergi, diiringi gemuruh tepuk tangan.",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..dan begitulah ia menghilang, pertunjukannya akhirnya berakhir.",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "Bawaan",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "Pengejaran Panas",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy dapat berlari cepat ke segala arah. Mengenai musuh dengan keahlianmu memberikan peningkatan <style=cIsUtility>kecepatan gerak</style> yang dapat ditumpuk.",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "Ketukan Pelatuk",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Tembakkan revolver jarak menengah untuk <style=cIsDamage>150% kerusakan</style>.",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Lemparan Revolver",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Lempar dua revolver. Setiap revolver akan menembak musuh di dekatnya untuk <style=cIsDamage>6x100%</style> kerusakan</style>, lalu meledak untuk <style=cIsDamage>300% kerusakan</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Bintang Jatuh",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Memingsankan</style>. Melompat maju dan tembak musuh di bawahmu untuk <style=cIsDamage>4x150% kerusakan</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Komet Hantam",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Berat</style>. <style=cIsUtility>Melesat</style> maju dan memantul dari musuh, menghasilkan <style=cIsDamage>800% kerusakan</style>. <style=cIsUtility>Membunuh musuh mereset waktu tunggu keahlian utilitasmu</style>.",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Surga Peluru",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "Melompat tinggi ke udara, lalu tembakkan peluru secara brutal ke bawah untuk <style=cIsDamage>150% kerusakan</style> per peluru. Jumlah tembakan meningkat sesuai kecepatan serangan.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: Penguasaan",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Sebagai Deputy, selesaikan permainan atau musnahkan diri pada tingkat Monsoon.",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: Penguasaan",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

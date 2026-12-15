@@ -1,0 +1,26 @@
+{
+  "th": {
+    "BOG_DEPUTY_BODY_NAME": "Deputy",
+    "BOG_DEPUTY_BODY_DESCRIPTION": "Deputy คือปีศาจแห่งความเร็วที่ดุดันสุดขีดซึ่งผดุงความยุติธรรมด้วยปืนลูกโม่คู่และลูกเตะสุดอันตรายของเธอ<color=#CCD3E0>\n\n< ! > แตะไกปืนมีความแม่นยำสมบูรณ์แบบและไม่มีการลดทอนความเสียหายตามระยะ แต่ระยะยิงสูงสุดค่อนข้างจำกัดเมื่อเทียบกับการโจมตีด้วยปืนส่วนใหญ่\n\n< ! > ปืนลูกโม่ที่ขว้างออกไปด้วยขว้างปืนลูกโม่จะเล็งศัตรูที่อยู่ใกล้ที่สุดเป็นอันดับแรกเสมอ\n\n< ! > ดาวตกสามารถเอียงขึ้นด้านบนได้เล็กน้อยโดยการเงยหน้าขึ้น\n\n< ! > ดาวหางพุ่งชนสามารถสร้างความเสียหายระเบิดรุนแรงเมื่อมีความเร็วเคลื่อนที่สูง ใช้ปืนของคุณสะสมแต้มไล่ล่าร้อนแรงแล้วพุ่งเข้าไปปิดฉาก\n\n\n<style=cShrine>บันทึกจากผู้สร้างม็อด:</style> <style=cUserSetting>ขอบคุณที่ให้ความสนใจใน <color=#e1c100>The Deputy</color>! หากต้องการแสดงความคิดเห็นหรือแจ้งบั๊ก โปรดติดต่อ <style=cIsUtility>Bog#4770</style> บน Discord</style>",
+    "BOG_DEPUTY_BODY_SUBTITLE": "โฉมงามปราดเปรียว",
+    "BOG_DEPUTY_BODY_OUTRO_FLAVOR": "..และแล้วเธอก็จากไปท่ามกลางเสียงปรบมือดังสนั่น",
+    "BOG_DEPUTY_BODY_OUTRO_FAILURE": "..และแล้วเธอก็หายลับไป การแสดงของเธอสิ้นสุดลงในที่สุด",
+    "BOG_DEPUTY_BODY_DEFAULT_SKIN_NAME": "ค่าเริ่มต้น",
+    "BOG_DEPUTY_BODY_PASSIVE_NAME": "ไล่ล่าร้อนแรง",
+    "BOG_DEPUTY_BODY_PASSIVE_DESCRIPTION": "Deputy สามารถวิ่งเร็วไปได้ทุกทิศทาง การโจมตีศัตรูด้วยทักษะของคุณจะมอบบัฟเพิ่ม<style=cIsUtility>ความเร็วเคลื่อนที่</style>ที่สะสมได้",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_NAME": "แตะไกปืน",
+    "BOG_DEPUTY_BODY_PRIMARY_SHOOT_DESCRIPTION": "<style=cIsUtility>คล่องแคล่ว</style> ยิงปืนลูกโม่ระยะกลางสร้าง<style=cIsDamage>ความเสียหาย 150%</style>",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "ขว้างปืนลูกโม่",
+    "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>คล่องแคล่ว</style> ขว้างปืนลูกโม่สองกระบอก ปืนแต่ละกระบอกจะยิงศัตรูใกล้เคียงสร้างความเสียหาย <style=cIsDamage>6x100%</style> </style> จากนั้นระเบิดสร้าง<style=cIsDamage>ความเสียหาย 300%</style>",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "ดาวตก",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>ทำให้มึนงง</style> กระโดดพุ่งไปข้างหน้าและยิงศัตรูที่อยู่ด้านล่างสร้าง<style=cIsDamage>ความเสียหาย 4x150%</style>",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "ดาวหางพุ่งชน",
+    "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>หนักหน่วง</style> <style=cIsUtility>พุ่งตัว</style>ไปข้างหน้าและกระดอนออกจากศัตรู สร้าง<style=cIsDamage>ความเสียหาย 800%</style> <style=cIsUtility>การสังหารจะรีเซ็ตคูลดาวน์ของทักษะเสริมของคุณ</style>",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "สวรรค์กระสุน",
+    "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "กระโดดขึ้นสูงกลางอากาศแล้วกราดยิงกระสุนลงด้านล่างอย่างบ้าคลั่ง นัดละ<style=cIsDamage>ความเสียหาย 150%</style> จำนวนกระสุนเพิ่มขึ้นตามความเร็วการโจมตี",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy: ความชำนาญ",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "ในฐานะ Deputy เอาชนะเกมหรือทำลายล้างตัวเองในระดับ Monsoon",
+    "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Deputy: ความชำนาญ",
+    "BOG_DEPUTY_BODY_LORE": ""
+  }
+}

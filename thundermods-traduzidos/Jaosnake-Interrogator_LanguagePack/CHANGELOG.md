@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
 ## 1.0.4
 
 - Restored the colored scepter line used by the original mod.

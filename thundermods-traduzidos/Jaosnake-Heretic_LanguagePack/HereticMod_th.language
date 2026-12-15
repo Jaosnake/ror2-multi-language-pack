@@ -1,0 +1,13 @@
+{
+  "th": {
+    "MOFFEINHERETIC_PASSIVE_DESCRIPTION": "Heretic <style=cIsUtility>เคลื่อนที่ได้เร็วขึ้น</style>และสามารถ<style=cIsUtility>กระพือปีกได้สองครั้ง</style>เพื่อเพิ่มความสูงขณะอยู่กลางอากาศ",
+    "MOFFEINHERETIC_STATBONUSITEM_NAME": "ตราสัญลักษณ์นอกรีต",
+    "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "ได้รับโบนัสค่าสถานะมหาศาล... <color=#FF7F7F>แต่พลังชีวิตของคุณจะลดลงเรื่อยๆ ตามเวลา</color>",
+    "MOFFEINHERETIC_STATBONUSITEM_DESC": "เพิ่ม<style=cIsHealing>พลังชีวิต</style><style=cIsHealing>400%</style>และ<style=cIsDamage>ความเสียหาย</style><style=cIsDamage>50%</style> ลด<style=cIsHealing>การฟื้นฟูพลังชีวิตพื้นฐาน</style>เหลือ<style=cIsHealing>-6 HP/วินาที</style>",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "ชาร์จลูกบอลใบมีดที่สร้าง<style=cIsDamage>ความเสียหาย 175%</style>อย่างต่อเนื่อง หลังจากหน่วงเวลาจะระเบิดและ<style=cIsDamage>ตรึง</style>ศัตรูทั้งหมดพร้อมสร้าง<style=cIsDamage>ความเสียหาย 700%</style>",
+    "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "การสร้างความเสียหายจะเพิ่มซ้อนทับ<style=cIsDamage>ความพินาศ</style> เมื่อเปิดใช้งานสกิลจะ<style=cIsDamage>จุดระเบิดความพินาศที่ซ้อนทับทั้งหมด</style>ในระยะไม่จำกัด สร้าง<style=cIsDamage>ความเสียหาย 300%</style>บวก<style=cIsDamage>ความเสียหาย 120%</style>ต่อหนึ่งซ้อนทับของ<style=cIsDamage>ความพินาศ</style>",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "การผงาดของนอกรีต",
+    "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "หลบหนีจากดวงจันทร์ในฐานะผู้รอดชีวิตลับ",
+    "ACHIEVEMENT_MOFFEINHERETIC_UNLOCK_NAME": "การผงาดของนอกรีต"
+  }
+}
