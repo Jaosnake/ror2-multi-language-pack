@@ -93,7 +93,7 @@ Versions checked on 10 December 2026. The package page always has the latest one
 Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>75 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>76 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
@@ -135,6 +135,7 @@ Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a 
 | [Lemurian](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lemurian_LanguagePack/) | `1.0.0` | [Tymmey-Lemurian 8.1.4](https://thunderstore.io/c/riskofrain2/p/Tymmey/Lemurian/v/8.1.4/) |
 | [LookingGlass](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LookingGlass_LanguagePack/) | `1.0.0` | [DropPod-LookingGlass 1.16.4](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/v/1.16.4/) |
 | [LunarDragon](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LunarDragon_LanguagePack/) | `1.0.2` | [mwmw-LunarDragon 1.2.5](https://thunderstore.io/c/riskofrain2/p/mwmw/LunarDragon/v/1.2.5/) |
+| [MegamanXMod](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MegamanXMod_LanguagePack/) | `1.0.0` | [BLKNeko-MegamanXMod 4.1.1](https://thunderstore.io/c/riskofrain2/p/BLKNeko/MegamanXMod/v/4.1.1/) |
 | [MinerUnearthed](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MinerUnearthed_LanguagePack/) | `1.0.5` | [EnforcerGang-MinerUnearthed 1.10.1](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/MinerUnearthed/v/1.10.1/) |
 | [Mortician](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Mortician_LanguagePack/) | `1.0.6` | [Bog-Mortician 0.1.6](https://thunderstore.io/c/riskofrain2/p/Bog/Mortician/v/0.1.6/) |
 | [Myst](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Myst_LanguagePack/) | `1.0.5` | [JavAngle-Myst 1.2.18](https://thunderstore.io/c/riskofrain2/p/JavAngle/Myst/v/1.2.18/) |
