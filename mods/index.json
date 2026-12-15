@@ -1,5 +1,5 @@
 {
-  "serial": 1797371426,
+  "serial": 1797371437,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -11,6 +11,18 @@
       "code": false,
       "for": [
         "TatertotticusSquad-Alloyed_Armorer"
+      ]
+    },
+    {
+      "mod": "BLKNeko-MegamanXMod",
+      "package": "Jaosnake-MegamanXMod_LanguagePack",
+      "version": "1.0.1",
+      "file": "BLKNeko-MegamanXMod/Jaosnake-MegamanXMod_LanguagePack-1.0.1.zip",
+      "sha256": "1bd32137c7d24e2fcfdb641263f76113dee0ebcb2b5157de45af4f8f659e64e2",
+      "size": 230296,
+      "code": false,
+      "for": [
+        "BLKNeko-MegamanXMod"
       ]
     },
     {
