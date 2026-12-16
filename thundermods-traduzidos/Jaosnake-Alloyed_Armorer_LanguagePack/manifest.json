@@ -1,10 +1,10 @@
 {
-    "name": "Alloyed_Armorer_LanguagePack",
-    "description": "Multi-language translation pack for Alloyed Armorer by TatertotticusSquad.",
-    "dependencies": [
-        "TatertotticusSquad-Alloyed_Armorer-1.3.3",
-        "RiskofThunder-R2API_Language-1.1.0"
-    ],
-    "version_number": "1.0.4",
-    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+  "name": "Alloyed_Armorer_LanguagePack",
+  "description": "Multi-language translation pack for Alloyed Armorer by TatertotticusSquad.",
+  "dependencies": [
+    "TatertotticusSquad-Alloyed_Armorer-1.3.3",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ],
+  "version_number": "1.0.5",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
 }

@@ -1,13 +1,13 @@
 {
-  "serial": 1797460452,
+  "serial": 1797460792,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
       "package": "Jaosnake-Alloyed_Armorer_LanguagePack",
-      "version": "1.0.4",
-      "file": "AlloyedTeam-Alloyed_Armorer/Jaosnake-Alloyed_Armorer_LanguagePack-1.0.4.zip",
-      "sha256": "4eaa8db0135d9d5acc19cb35154a76e50598e1a774f044514187db39231c0329",
-      "size": 139906,
+      "version": "1.0.5",
+      "file": "AlloyedTeam-Alloyed_Armorer/Jaosnake-Alloyed_Armorer_LanguagePack-1.0.5.zip",
+      "sha256": "0d0706f801f6df404585844067663d07cb7b3f360f5dfb1fed3df1485944379f",
+      "size": 140251,
       "code": false,
       "for": [
         "TatertotticusSquad-Alloyed_Armorer"
@@ -172,10 +172,10 @@
     {
       "mod": "EnforcerGang-HAND_OVERCLOCKED",
       "package": "Jaosnake-HAND_OVERCLOCKED_LanguagePack",
-      "version": "1.0.6",
-      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.6.zip",
-      "sha256": "3460cdf889e998851c03cedc735dafdd63c6f95432c467bbb11dfba2e6f98b9b",
-      "size": 168425,
+      "version": "1.0.7",
+      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.7.zip",
+      "sha256": "10ef86d65af60e2611d38842782d8469aff105bea53ec69803a2846fc883779c",
+      "size": 168849,
       "code": false,
       "for": [
         "EnforcerGang-HAND_OVERCLOCKED"
@@ -220,10 +220,10 @@
     {
       "mod": "EnforcerGang-SniperClassic",
       "package": "Jaosnake-SniperClassic_LanguagePack",
-      "version": "1.0.4",
-      "file": "EnforcerGang-SniperClassic/Jaosnake-SniperClassic_LanguagePack-1.0.4.zip",
-      "sha256": "940345ad70cdab2d92f915fbcdda98f1471cf1261351ff630d0017dff2f8f21c",
-      "size": 172521,
+      "version": "1.0.5",
+      "file": "EnforcerGang-SniperClassic/Jaosnake-SniperClassic_LanguagePack-1.0.5.zip",
+      "sha256": "123948b51375b248a9d171d3b961c8d035fff7ab05a6bc3c7a5b8f237144f53b",
+      "size": 173307,
       "code": false,
       "for": [
         "EnforcerGang-SniperClassic"
@@ -629,10 +629,10 @@
     {
       "mod": "SandsweptTeam-Sandswept",
       "package": "Jaosnake-Sandswept_LanguagePack",
-      "version": "1.0.10",
-      "file": "SandsweptTeam-Sandswept/Jaosnake-Sandswept_LanguagePack-1.0.10.zip",
-      "sha256": "c6c5aad9d5df662ec7707c5ebd109022875881e281bc5e45fa6c4d4e580ea98e",
-      "size": 1004302,
+      "version": "1.0.11",
+      "file": "SandsweptTeam-Sandswept/Jaosnake-Sandswept_LanguagePack-1.0.11.zip",
+      "sha256": "f12cbf277a87d6cc225e2474f0370b90a9d9aa9244e976b01257de5c30680a58",
+      "size": 1004647,
       "code": true,
       "for": [
         "SandsweptTeam-Sandswept"
@@ -699,10 +699,10 @@
     {
       "mod": "TeamMoonstorm-Starstorm2",
       "package": "Jaosnake-Starstorm2_LanguagePack",
-      "version": "2.0.11",
-      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.11.zip",
-      "sha256": "32b6284d1eb6c4f93b233ce00d478fe30e04bf807be5dd6653c15cad235821d0",
-      "size": 1451820,
+      "version": "2.0.12",
+      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.12.zip",
+      "sha256": "ef22368909811212cc716b915b6206fd0d46ec64c1c9d48bb41e9760acace827",
+      "size": 1452353,
       "code": true,
       "for": [
         "TeamMoonstorm-Starstorm2",
@@ -737,10 +737,10 @@
     {
       "mod": "The_Bozos-RobomandoMod",
       "package": "Jaosnake-Robomando_LanguagePack",
-      "version": "1.0.7",
-      "file": "The_Bozos-RobomandoMod/Jaosnake-Robomando_LanguagePack-1.0.7.zip",
-      "sha256": "106a0e7ae284baee4b8821c9df81504248f752768149b3f865543e166d9e008c",
-      "size": 185118,
+      "version": "1.0.8",
+      "file": "The_Bozos-RobomandoMod/Jaosnake-Robomando_LanguagePack-1.0.8.zip",
+      "sha256": "7374ed18232821b5f3c122843279111f6fe575ef25227ffe8565914dfd3cecff",
+      "size": 185505,
       "code": true,
       "for": [
         "The_Bozos-RobomandoMod"
@@ -749,10 +749,10 @@
     {
       "mod": "The_Constellate-Shock_Trooper",
       "package": "Jaosnake-Shock_Trooper_LanguagePack",
-      "version": "1.0.1",
-      "file": "The_Constellate-Shock_Trooper/Jaosnake-Shock_Trooper_LanguagePack-1.0.1.zip",
-      "sha256": "c8535a874fcb6b617c90fbef48aef80f64a17d5d0cbaed34a1315eb107766d0f",
-      "size": 172911,
+      "version": "1.0.2",
+      "file": "The_Constellate-Shock_Trooper/Jaosnake-Shock_Trooper_LanguagePack-1.0.2.zip",
+      "sha256": "601d7ff8460bc381ccb02196d2acb13eb5cbdb5457363c9d09067b59e7e8d843",
+      "size": 173261,
       "code": false,
       "for": [
         "The_Constellate-Shock_Trooper"
@@ -809,10 +809,10 @@
     {
       "mod": "tsuyoikenko-Banshee",
       "package": "Jaosnake-Banshee_LanguagePack",
-      "version": "1.0.5",
-      "file": "tsuyoikenko-Banshee/Jaosnake-Banshee_LanguagePack-1.0.5.zip",
-      "sha256": "5c90c5efbefaf25b0f836e73f38c5adbdd16938e5e21d741e49fc480ecacd682",
-      "size": 157343,
+      "version": "1.0.6",
+      "file": "tsuyoikenko-Banshee/Jaosnake-Banshee_LanguagePack-1.0.6.zip",
+      "sha256": "221781c9131f402ea98548dbaade8f875e3480d2c49711a839def38cc9b0bdd7",
+      "size": 157997,
       "code": false,
       "for": [
         "tsuyoikenko-Banshee"
@@ -845,10 +845,10 @@
     {
       "mod": "tsuyoikenko-Scout",
       "package": "Jaosnake-Scout_LanguagePack",
-      "version": "1.0.3",
-      "file": "tsuyoikenko-Scout/Jaosnake-Scout_LanguagePack-1.0.3.zip",
-      "sha256": "81d20b32fe3902a98eea8e27549774a1777be6e51f53aaa5fd9fe0c93512d5aa",
-      "size": 175247,
+      "version": "1.0.4",
+      "file": "tsuyoikenko-Scout/Jaosnake-Scout_LanguagePack-1.0.4.zip",
+      "sha256": "e9f4e44fcaba86caf21ef937e8e5ad6f55406a97477365aaab8f172aca454633",
+      "size": 175700,
       "code": false,
       "for": [
         "tsuyoikenko-Scout"

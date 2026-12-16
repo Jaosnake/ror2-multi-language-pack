@@ -1,8 +1,12 @@
 # Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/Version-2.0.11-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.12-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
 Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ## 📸 Screenshots
 

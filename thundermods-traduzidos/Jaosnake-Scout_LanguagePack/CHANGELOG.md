@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.3
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
@@ -12,9 +16,11 @@
 - Added a link to my other mods in the README.
 
 ## 1.0.1
+
 - Fixed raw `{0}` and `{1}` placeholders showing up in Scout's skill descriptions across all 15 languages, replacing them with the real default values (for example: Splattergun `12x65%`, Dastardly Dwarf `240%`, Toxic Cleaver `400%`, and Atomic Blast `100% - 1000%`).
 - Fixed Scout's Mastery achievement title and description so they appear translated properly in-game, and restored the purple Ancient Scepter upgrade highlight on Swap.
 - Simplified the pack to pure language files (no extra DLL required) and fixed minor typos in Esperanto, Italian, and Latin.
 
 ## 1.0.0
+
 - Initial release with 15 languages and Esperanto x-system font compatibility.

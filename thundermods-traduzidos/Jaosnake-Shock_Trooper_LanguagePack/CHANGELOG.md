@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.1
 
 - Compatible with Shock Trooper 1.2.8.

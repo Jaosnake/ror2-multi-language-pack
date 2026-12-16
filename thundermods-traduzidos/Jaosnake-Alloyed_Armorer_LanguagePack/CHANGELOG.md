@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.4
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
@@ -26,6 +30,7 @@
 - Updated the README and language list.
 
 ## 1.0.0
+
 - Added multi-language R2API.Language translation coverage for Alloyed Armorer.
 - Kept achievement names and descriptions in English.
 - Prepared package for manual Thunderstore upload.

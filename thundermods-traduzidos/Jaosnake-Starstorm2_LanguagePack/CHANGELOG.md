@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.12
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 2.0.11
 
 - Compatible with Starstorm 2 0.6.50.
