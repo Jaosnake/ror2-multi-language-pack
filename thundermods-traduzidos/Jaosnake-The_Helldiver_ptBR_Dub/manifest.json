@@ -1,0 +1,10 @@
+{
+  "name": "The_Helldiver_ptBR_Dub",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Brazilian Portuguese (pt-BR) voice dubbing for Gobo's The Helldiver (Helldiver, Mission Control and Eagle-1).",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2121",
+    "Gobo-The_Helldiver-1.0.4"
+  ]
+}
