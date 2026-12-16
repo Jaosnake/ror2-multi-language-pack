@@ -1,62 +1,65 @@
-# 🌍 Jaosnake-Pathfinder_LanguagePack
+# Pathfinder — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.4-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Pathfinder** (`Bog-Pathfinder`) by **Bog**.
+Translates [Pathfinder](https://thunderstore.io/c/riskofrain2/p/Bog/Pathfinder/), by Bog: skills, items, achievements and lore. Install it and play in your language.
 
----
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional** para este pacote e serve para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`) ou Latim (`la`). Os demais 12 idiomas oficiais do jogo funcionam normalmente apenas com `R2API.Language`.
+## 📸 Screenshots
 
-### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), or Latin (`la`). The other 12 official game languages work directly with `R2API.Language`.
+Here are some in-game screenshots in different languages:
 
----
+Seguem algumas screenshots in-game de línguas variadas:
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Bog-Pathfinder | `0.5.4` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Pathfinder.jpg)
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 55/55 |
-| 🇩🇪 | German | `de` | 55/55 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 55/55 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 55/55 |
-| 🇫🇷 | French | `FR` | 55/55 |
-| 🇮🇹 | Italian | `IT` | 55/55 |
-| 🇯🇵 | Japanese | `ja` | 55/55 |
-| 🇰🇷 | Korean | `ko` | 55/55 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 55/55 |
-| 🇷🇺 | Russian | `RU` | 55/55 |
-| 🇹🇷 | Turkish | `tr` | 55/55 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 55/55 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 55/55 |
-| 🟢 | Esperanto ⚡ | `eo` | 55/55 |
-| 🏛️ | Latin ⚡ | `la` | 55/55 |
+## Game languages
 
-> **Note:** Skill values in the translations reflect Pathfinder's default configuration settings and do not dynamically update if those settings are modified.
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
----
+## Extra languages with P.E.L.E
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [Bog](https://thunderstore.io/c/riskofrain2/p/Bog/Pathfinder/) |
-| Translations | Jaosnake |
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
+
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
+## Requirements
+
+- [Pathfinder](https://thunderstore.io/c/riskofrain2/p/Bog/Pathfinder/) `0.5.4`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

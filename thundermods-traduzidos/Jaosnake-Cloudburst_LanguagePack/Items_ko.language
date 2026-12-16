@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "수수께끼의 카드키",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "적중 시 일정 확률로 적을 추적하며 피해를 주는 구체를 생성합니다.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "적중 시 4% 확률로 주변의 적을 타격하는 <style=cIsDamage>추적 구체</style>를 생성하여 충돌 시 <style=cIsDamage>140% 기본 피해 <style=cStack>(중첩당 +140%)</style></style>를 줍니다.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "그 어떤 카드키로도 Enigma의 빌어먹을 머릿속은 열 수 없을 것이다",
+        "ITEM_ENIGMATICKEYCARD_LORE": "그 어떤 카드키로도 Enigma의 좆같은 머릿속은 열 수 없을 것이다",
         "ITEM_BLEEDCRIPPLE_NAME": "Fabinhoru의 단검",
         "ITEM_BLEEDCRIPPLE_PICKUP": "출혈 상태인 적을 타격하면 적의 방어력이 감소합니다.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "적중 시 <style=cIsDamage>5%</style> 확률로 적에게 <style=cIsDamage>출혈</style>을 일으킵니다. <style=cIsDamage>출혈</style> 상태인 적을 <style=cIsDamage>타격</style>하면 대상의 <style=cIsDamage>방어력</style>이 <style=cIsDamage>30</style> <style=cStack>(중첩당 +15)</style>만큼 감소합니다.",

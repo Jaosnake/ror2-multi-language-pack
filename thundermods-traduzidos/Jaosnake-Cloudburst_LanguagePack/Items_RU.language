@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Загадочная ключ-карта",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Шанс при ударе создать сферу, которая преследует и ранит врагов.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% шанс при ударе создать <style=cIsDamage>самонаводящуюся сферу</style>, которая поражает ближайших врагов, нанося <style=cIsDamage>140% базового урона <style=cStack>(+140% за шт.)</style></style> при столкновении.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Никакая ключ-карта никогда не сможет открыть чёртов мозг Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Никакая ключ-карта никогда не сможет открыть ёбаный мозг Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Кинжал Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Удары по истекающим кровью врагам снижают их броню.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Даёт <style=cIsDamage>5%</style> шанс вызвать <style=cIsDamage>кровотечение</style> у врага при ударе. <style=cIsDamage>Удары</style> по врагам, пока они <style=cIsDamage>истекают кровью</style>, снижают их <style=cIsDamage>броню</style> на <style=cIsDamage>30</style> <style=cStack>(+15 за шт.)</style>.",

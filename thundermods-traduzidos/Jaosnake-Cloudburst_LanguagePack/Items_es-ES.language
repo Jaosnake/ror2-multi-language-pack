@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Tarjeta de acceso enigmática",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Probabilidad al golpear de generar un orbe que persigue y daña a los enemigos.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "Un 4% de probabilidad al golpear de generar un <style=cIsDamage>orbe buscador</style> que golpea a los enemigos cercanos e inflige un <style=cIsDamage>140% de daño base <style=cStack>(+140% por acumulación)</style></style> al impactar.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Ninguna tarjeta de acceso podrá abrir jamás el maldito cerebro de Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Ninguna tarjeta de acceso podrá abrir jamás el puto cerebro de Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Daga de Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Golpear a enemigos sangrantes reduce su armadura.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Obtén un <style=cIsDamage>5%</style> de probabilidad de <style=cIsDamage>sangrar</style> a un enemigo al golpear. <style=cIsDamage>Golpear</style> enemigos mientras están <style=cIsDamage>sangrando</style> reduce su <style=cIsDamage>armadura</style> en <style=cIsDamage>30</style> <style=cStack>(+15 por acumulación)</style>.",

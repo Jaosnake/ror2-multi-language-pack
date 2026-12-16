@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Enigma Sxlosilkarto",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Sxanco krei globon dum trafado, kiu sekvas kaj vundas malamikojn.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% sxanco dum trafado krei <style=cIsDamage>sercxantan globon</style> kiu trafas proksimajn malamikojn por <style=cIsDamage>140% baza damagxo <style=cStack>(+140% po stako)</style></style> je kolizio.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Neniu sxlosilkarto iam povos malfermi la fekan cerbon de Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Neniu sxlosilkarto iam povos malfermi la fikan cerbon de Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Ponardo de Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Frapi sangantajn malamikojn reduktas ilian kirason.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Akiru <style=cIsDamage>5%</style> sxancon <style=cIsDamage>sangigi</style> malamikon dum trafado. <style=cIsDamage>Frapi</style> malamikojn dum ili <style=cIsDamage>sangas</style> reduktas ilian <style=cIsDamage>kirason</style> je <style=cIsDamage>30</style> <style=cStack>(+15 po stako)</style>.",

@@ -1,69 +1,65 @@
-# 🌍 Jaosnake-Aetherium_LanguagePack
+# Aetherium — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.2-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **Aetherium** by **KomradeSpectre**.
+Translates [Aetherium](https://thunderstore.io/c/riskofrain2/p/KomradeSpectre/Aetherium/), by KomradeSpectre: skills, items, achievements and lore. Install it and play in your language.
 
----
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-### 🇧🇷 Recomendação do P.E.L.E
-Recomendamos fortemente o [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) para compatibilidade com as traduções. Ele é opcional para os idiomas nativos do jogo e necessário para jogar em ucraniano (UA), esperanto (eo) ou latim (la).
+## 📸 Screenshots
 
-### 🇺🇸 P.E.L.E Recommendation
-We strongly recommend [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) for translation compatibility. It is optional for the game’s native languages and required to play in Ukrainian (UA), Esperanto (eo), or Latin (la).
+Here are some in-game screenshots in different languages:
 
----
+Seguem algumas screenshots in-game de línguas variadas:
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| KomradeSpectre-Aetherium | `0.9.23` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Aetherium.jpg)
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 109/109 |
-| 🇩🇪 | German | `de` | 109/109 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 109/109 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 109/109 |
-| 🇫🇷 | French | `FR` | 109/109 |
-| 🇮🇹 | Italian | `IT` | 109/109 |
-| 🇯🇵 | Japanese | `ja` | 109/109 |
-| 🇰🇷 | Korean | `ko` | 109/109 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 109/109 |
-| 🇷🇺 | Russian | `RU` | 109/109 |
-| 🇹🇷 | Turkish | `tr` | 109/109 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 109/109 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 109/109 |
-| 🟩 | Esperanto | `eo` | 109/109 |
-| 🏛️ | Latin | `la` | 109/109 |
+## Game languages
 
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-The 109 catalog keys include one intentionally empty Sanguine lore value, matching the original mod.
+## Extra languages with P.E.L.E
 
-## ✅ Covered Content
-- Items: Feathered Plume, Nail Bomb, Bloodthirsty Shield, Engineers Toolbelt, Shark Teeth, Shielding Core, Blaster Sword, Inspiring Drone, Witches Ring.
-- Lunar items: Accursed Potion, Alien Magnet, Heart of the Void, Unstable Design, Weighted Anklet, Zenith Accelerator.
-- Equipment: Bell Totem, Jar Of Reshaping.
-- Artifacts: Leonids, Progression, Regression, Journey, Nightmare, Tyrant.
-- Elite/interactable text: Bloody Fealty, Sanguine modifier, Buff Brazier, Bell Totem inspect/context.
-- Achievement names stay in English; unlock descriptions are localized.
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
 
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [KomradeSpectre](https://thunderstore.io/c/riskofrain2/p/KomradeSpectre/Aetherium/) |
-| Translations | Jaosnake |
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
+## Requirements
+
+- [Aetherium](https://thunderstore.io/c/riskofrain2/p/KomradeSpectre/Aetherium/) `0.9.23`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

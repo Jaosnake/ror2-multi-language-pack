@@ -1,6 +1,11 @@
 # Changelog
 
+## 1.0.4
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.3
+
 - Updated compatibility to `PopcornFactory-Arsonist_Mod 3.0.9` (`ArsonistMod.dll`) and expanded the catalog from 40 to all 77 canonical tokens directly from the official DLL.
 - Corrected subtitle (`Manic Incendiary`), gauge descriptions, and exact default `StaticValues`/`Config` numbers across all skills and keywords.
 - Added full Lore, `Supercritical Gauge`, Ancient Scepter skills (`Firestorm`, `Dante's Rebuke`), `Spite`, all skill/passive keywords, HUD overheat/cooling texts, and all 5 achievements/unlockables.
@@ -8,9 +13,11 @@
 - Removed duplicate legacy `*-Arsonist.language` files and standardized README, manifest, and icon.
 
 ## 1.0.2
+
 - Fix Arsonist Pyromania passive tokens in every supported language.
 - Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
 - Rebuilt the R2API.Language package for manual Thunderstore upload.
 
 ## 1.0.1
+
 - Fixed credits that were polluting the interface due to an error during file upload.

@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "神秘钥匙卡",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "命中时有几率生成一个追踪并伤害敌人的法球。",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "命中时有 4% 几率生成一个<style=cIsDamage>追踪法球</style>，撞击附近的敌人并造成 <style=cIsDamage>140% 基础伤害<style=cStack>（每层 +140%）</style></style>。",
-        "ITEM_ENIGMATICKEYCARD_LORE": "没有任何钥匙卡能打开 Enigma 那该死的脑袋",
+        "ITEM_ENIGMATICKEYCARD_LORE": "没有任何钥匙卡能打开 Enigma 那他妈的脑袋",
         "ITEM_BLEEDCRIPPLE_NAME": "Fabinhoru 的匕首",
         "ITEM_BLEEDCRIPPLE_PICKUP": "攻击处于出血状态的敌人会降低其护甲。",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "命中时有 <style=cIsDamage>5%</style> 几率使敌人<style=cIsDamage>出血</style>。<style=cIsDamage>攻击</style>处于<style=cIsDamage>出血</style>状态的敌人会使他们的<style=cIsDamage>护甲</style>降低 <style=cIsDamage>30</style><style=cStack>（每层 +15）</style>。",

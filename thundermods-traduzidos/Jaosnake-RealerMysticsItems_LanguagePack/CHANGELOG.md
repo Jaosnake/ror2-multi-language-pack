@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Translated the machine translator header of one lore entry in Latin.
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.2
 
 - Added a link to my other mods in the README.

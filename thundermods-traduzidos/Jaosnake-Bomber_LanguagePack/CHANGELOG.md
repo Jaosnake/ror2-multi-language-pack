@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.2
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).
@@ -12,5 +16,6 @@
 - Fixed a tip in Bomber's description in every language.
 
 ## 1.0.0
+
 - Updated the Esperanto text to use x-system for font compatibility.
 - Revised the translation against the Bomber 1.4.3 content.

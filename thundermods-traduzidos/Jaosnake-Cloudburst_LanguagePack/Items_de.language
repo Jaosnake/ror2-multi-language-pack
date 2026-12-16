@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Rätselhafte Schlüsselkarte",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Chance bei einem Treffer, eine Kugel zu erzeugen, die Gegner verfolgt und verletzt.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4 % Chance bei einem Treffer, eine <style=cIsDamage>zielsuchende Kugel</style> zu erzeugen, die Gegner in der Nähe trifft und beim Aufprall <style=cIsDamage>140 % Grundschaden <style=cStack>(+140 % pro Stapel)</style></style> verursacht.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Keine Schlüsselkarte wird jemals in der Lage sein, Enigmas verdammtes Gehirn zu öffnen",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Keine Schlüsselkarte wird jemals in der Lage sein, Enigmas verficktes Gehirn zu öffnen",
         "ITEM_BLEEDCRIPPLE_NAME": "Fabinhorus Dolch",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Treffer gegen blutende Gegner verringern deren Rüstung.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Erhalte eine Chance von <style=cIsDamage>5 %</style>, bei einem Treffer <style=cIsDamage>Blutung</style> zu verursachen. <style=cIsDamage>Treffer</style> gegen Gegner, während sie <style=cIsDamage>bluten</style>, verringern deren <style=cIsDamage>Rüstung</style> um <style=cIsDamage>30</style> <style=cStack>(+15 pro Stapel)</style>.",

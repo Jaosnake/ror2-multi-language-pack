@@ -1,73 +1,65 @@
-# 🌍 Jaosnake-RealerMysticsItems_LanguagePack
+# RealerMysticsItems — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.2-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **RealerMysticsItems** by **Phreel**.
+Translates [RealerMysticsItems](https://thunderstore.io/c/riskofrain2/p/Phreel/RealerMysticsItems/), by Phreel: skills, items, achievements and lore. Install it and play in your language.
 
----
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-### 🇧🇷 Recomendação do P.E.L.E
-Recomendamos fortemente o [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) para compatibilidade com as traduções. Ele é opcional para os idiomas nativos do jogo e necessário para jogar em ucraniano (UA), esperanto (eo) ou latim (la).
+## 📸 Screenshots
 
-### 🇺🇸 P.E.L.E Recommendation
-We strongly recommend [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) for translation compatibility. It is optional for the game’s native languages and required to play in Ukrainian (UA), Esperanto (eo), or Latin (la).
+Here are some in-game screenshots in different languages:
 
----
+Seguem algumas screenshots in-game de línguas variadas:
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Phreel-RealerMysticsItems | `2.1.32` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/RealerMysticsItems.jpg)
+
+## Game languages
+
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
+
+## Extra languages with P.E.L.E
+
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
+
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
+## Requirements
+
+- [RealerMysticsItems](https://thunderstore.io/c/riskofrain2/p/Phreel/RealerMysticsItems/) `2.1.32`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
-## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
-🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
-
-🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
+## 💬 Feedback
 
-## 🌐 Supported Languages (15)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇺🇸 | English | `en` | 333/333 |
-| 🇩🇪 | German | `de` | 333/333 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 333/333 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 333/333 |
-| 🇫🇷 | French | `FR` | 333/333 |
-| 🇮🇹 | Italian | `IT` | 333/333 |
-| 🇯🇵 | Japanese | `ja` | 333/333 |
-| 🇰🇷 | Korean | `ko` | 333/333 |
-| 🇧🇷 | Portuguese (BR) | `pt-BR` | 333/333 |
-| 🇷🇺 | Russian | `RU` | 333/333 |
-| 🇹🇷 | Turkish | `tr` | 333/333 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` | 333/333 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 333/333 |
-| 🟩 | Esperanto | `eo` | 333/333 |
-| 🏛️ | Latin | `la` | 333/333 |
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
 
-## ✅ Covered Content (50+ Items, Equipments & Achievements)
-- **Tier 1 (Common):** Donut, Scratch Ticket, Spine Implant, Manuscript, Star Book, Timepiece, Treasure Map, Voltmeter, and more.
-- **Tier 2 (Uncommon):** Dasher Disc, Coffee Boost, Crystallized, Spare Parts, Spotter, etc.
-- **Tier 3 (Legendary):** Backpack, Gachapon Bonus, Nanomachines, Thought Processor, Vyrael Commandments, etc.
-- **Boss / Lunar Items:** Archaic Mask, Fragile Mask, Gate Chalice, Moon Glasses, Rift Lens, etc.
-- **Equipment:** Mechanical Arm, Microphone, Omar Hack Tool, Printer Hacker, Siren Pole, Tuning Fork, Equipment Eater, etc.
-- **Lore, Objectives & Buffs:** Complete localization of all logbook lore entries, objective trackers, contextual interactions, and buffs.
-
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod | [Phreel](https://thunderstore.io/c/riskofrain2/p/Phreel/RealerMysticsItems/) |
-| Translations & Revisions | Jaosnake |
-
----
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

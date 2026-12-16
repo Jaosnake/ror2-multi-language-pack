@@ -1,5 +1,5 @@
 {
-  "serial": 1797371437,
+  "serial": 1797460452,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -52,10 +52,10 @@
     {
       "mod": "Bog-Pathfinder",
       "package": "Jaosnake-Pathfinder_LanguagePack",
-      "version": "1.0.4",
-      "file": "Bog-Pathfinder/Jaosnake-Pathfinder_LanguagePack-1.0.4.zip",
-      "sha256": "bd2ab2781040833fbe8a5fe161f8fe906d42aabeaf11e1b62d5db5b6a634f3c0",
-      "size": 154486,
+      "version": "1.0.5",
+      "file": "Bog-Pathfinder/Jaosnake-Pathfinder_LanguagePack-1.0.5.zip",
+      "sha256": "82fa9059763edead319ecdd9c4140cd7d467a1b9bc941546106e153032730789",
+      "size": 155494,
       "code": false,
       "for": [
         "Bog-Pathfinder"
@@ -131,6 +131,18 @@
       "code": false,
       "for": [
         "ds_gaming-SonicTheHedgehog"
+      ]
+    },
+    {
+      "mod": "duckduckgreyduck-ArtificerExtended",
+      "package": "Jaosnake-ArtificerExtended_LanguagePack",
+      "version": "1.0.0",
+      "file": "duckduckgreyduck-ArtificerExtended/Jaosnake-ArtificerExtended_LanguagePack-1.0.0.zip",
+      "sha256": "8ff28340eee92a852ab73d96fb649a2e57c124ea38e04e70ac53f7aa1cc71873",
+      "size": 191886,
+      "code": false,
+      "for": [
+        "duckduckgreyduck-ArtificerExtended"
       ]
     },
     {
@@ -364,10 +376,10 @@
     {
       "mod": "Komrad-Aetherium",
       "package": "Jaosnake-Aetherium_LanguagePack",
-      "version": "1.0.2",
-      "file": "Komrad-Aetherium/Jaosnake-Aetherium_LanguagePack-1.0.2.zip",
-      "sha256": "b02eaf74acdc161e8bd177523481de4870210da3259d6761309c60c813b8162c",
-      "size": 263157,
+      "version": "1.0.3",
+      "file": "Komrad-Aetherium/Jaosnake-Aetherium_LanguagePack-1.0.3.zip",
+      "sha256": "197d3d9c9df4b16fa5291e9a1f0694310333e8555ec6a503bff96f17ed40e868",
+      "size": 263807,
       "code": false,
       "for": [
         "KomradeSpectre-Aetherium"
@@ -448,10 +460,10 @@
     {
       "mod": "Phreel-RealerMysticsItems",
       "package": "Jaosnake-RealerMysticsItems_LanguagePack",
-      "version": "1.0.2",
-      "file": "Phreel-RealerMysticsItems/Jaosnake-RealerMysticsItems_LanguagePack-1.0.2.zip",
-      "sha256": "7eef986ce2921f82c063c857c231dc64b81ce7d58d67f1f84637d40b0779c289",
-      "size": 423913,
+      "version": "1.0.3",
+      "file": "Phreel-RealerMysticsItems/Jaosnake-RealerMysticsItems_LanguagePack-1.0.3.zip",
+      "sha256": "a2a2e4a147bb09fc75e5d5e8111af2672e437c696977839245e661a6d145ccaf",
+      "size": 424509,
       "code": false,
       "for": [
         "Phreel-RealerMysticsItems"
@@ -460,10 +472,10 @@
     {
       "mod": "PopcornFactory-Arsonist_Mod",
       "package": "Jaosnake-Arsonist_LanguagePack",
-      "version": "1.0.3",
-      "file": "PopcornFactory-Arsonist_Mod/Jaosnake-Arsonist_LanguagePack-1.0.3.zip",
-      "sha256": "e992bd87542628de443e169614da5f717e0fde9dce308d68bfd41e46b69a2eba",
-      "size": 166855,
+      "version": "1.0.4",
+      "file": "PopcornFactory-Arsonist_Mod/Jaosnake-Arsonist_LanguagePack-1.0.4.zip",
+      "sha256": "7f24b9c6199e3d59c9365e674d7f3ed8ed27b8ca9e611029b2e9ca830ee04ad9",
+      "size": 167965,
       "code": false,
       "for": [
         "PopcornFactory-Arsonist_Mod"
@@ -484,10 +496,10 @@
     {
       "mod": "public_ParticleSystem-Driver",
       "package": "Jaosnake-Driver_LanguagePack",
-      "version": "1.0.7",
-      "file": "public_ParticleSystem-Driver/Jaosnake-Driver_LanguagePack-1.0.7.zip",
-      "sha256": "b4ed8c9ff2a4c1e5b09eb4c197fe22c48b715be2395c700363a6f0030752fc69",
-      "size": 198819,
+      "version": "1.0.8",
+      "file": "public_ParticleSystem-Driver/Jaosnake-Driver_LanguagePack-1.0.8.zip",
+      "sha256": "59d4aaf8b33c744f0d633089287c2e53c9ced7f42eb67fcbae9c3f95361246a9",
+      "size": 199324,
       "code": false,
       "for": [
         "public_ParticleSystem-Driver"
@@ -508,10 +520,10 @@
     {
       "mod": "RiskOfBrainrot-SwanSongExtended",
       "package": "Jaosnake-SwanSongExtended_LanguagePack",
-      "version": "1.0.3",
-      "file": "RiskOfBrainrot-SwanSongExtended/Jaosnake-SwanSongExtended_LanguagePack-1.0.3.zip",
-      "sha256": "7b370f4981810730557eb5f31e0d393430d513f7237511d0d86c01c797511133",
-      "size": 392546,
+      "version": "1.0.4",
+      "file": "RiskOfBrainrot-SwanSongExtended/Jaosnake-SwanSongExtended_LanguagePack-1.0.4.zip",
+      "sha256": "80d1a2318d1a9e68a8887cee6e7bd9880f11081bdabbe5056d1e72a5212bb80a",
+      "size": 394398,
       "code": false,
       "for": [
         "RiskOfBrainrot-SwanSongExtended"
@@ -580,13 +592,25 @@
     {
       "mod": "rob-HUNK",
       "package": "Jaosnake-HUNK_LanguagePack",
-      "version": "1.0.5",
-      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.5.zip",
-      "sha256": "f4a3c7ed8cdf4328836f76478181688c407842b8f2c21fa7ffde7dc844b80b9e",
-      "size": 279482,
+      "version": "1.0.6",
+      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.6.zip",
+      "sha256": "e7953a71881c4b79a5b9f26403f2a17ab6eb072e0d6c2132eaaa88541309f20a",
+      "size": 302000,
       "code": false,
       "for": [
         "rob-HUNK"
+      ]
+    },
+    {
+      "mod": "rob-MonsterHunter",
+      "package": "Jaosnake-MonsterHunter_LanguagePack",
+      "version": "1.0.0",
+      "file": "rob-MonsterHunter/Jaosnake-MonsterHunter_LanguagePack-1.0.0.zip",
+      "sha256": "1b5318f6c2717941c7519ba09cc43e1eb9ac2047e848f59d700933c105e904e2",
+      "size": 195661,
+      "code": false,
+      "for": [
+        "rob-MonsterHunter"
       ]
     },
     {
@@ -651,10 +675,10 @@
     {
       "mod": "TeamCloudburst-Cloudburst",
       "package": "Jaosnake-Cloudburst_LanguagePack",
-      "version": "1.0.5",
-      "file": "TeamCloudburst-Cloudburst/Jaosnake-Cloudburst_LanguagePack-1.0.5.zip",
-      "sha256": "36b7e0b44e1e4e9d7c7a73ad28cfa1e8185d1f63d4464c783526c667c631b280",
-      "size": 204932,
+      "version": "1.0.6",
+      "file": "TeamCloudburst-Cloudburst/Jaosnake-Cloudburst_LanguagePack-1.0.6.zip",
+      "sha256": "dc19000f5f02e3341284ea098f65eb63ec222f34b50629809bde8273c3394498",
+      "size": 205409,
       "code": false,
       "for": [
         "TeamCloudburst-Cloudburst"
@@ -749,10 +773,10 @@
     {
       "mod": "TheTimesweeper-Bomber",
       "package": "Jaosnake-Bomber_LanguagePack",
-      "version": "1.0.2",
-      "file": "TheTimesweeper-Bomber/Jaosnake-Bomber_LanguagePack-1.0.2.zip",
-      "sha256": "f1ff93a92a35374724f87503b84625ff9f5900b63dd49d8ecc9db0f39095613c",
-      "size": 255618,
+      "version": "1.0.3",
+      "file": "TheTimesweeper-Bomber/Jaosnake-Bomber_LanguagePack-1.0.3.zip",
+      "sha256": "4e6382d5f3b0955aa58e247bbaba5d0a6cc38a214b07a32f8d8f5d8c9866c313",
+      "size": 256223,
       "code": false,
       "for": [
         "Dragonyck-Bomber"
@@ -912,6 +936,18 @@
       "code": false,
       "for": [
         "Wunt-Fisherman"
+      ]
+    },
+    {
+      "mod": "Zenithrium-VanillaVoid",
+      "package": "Jaosnake-VanillaVoid_LanguagePack",
+      "version": "1.0.0",
+      "file": "Zenithrium-VanillaVoid/Jaosnake-VanillaVoid_LanguagePack-1.0.0.zip",
+      "sha256": "ace34e060ebdbb38ca7fc21dd3bbfbf733bf243bf1192cba08d4c0770ce143a6",
+      "size": 288017,
+      "code": false,
+      "for": [
+        "Zenithrium-VanillaVoid"
       ]
     },
     {

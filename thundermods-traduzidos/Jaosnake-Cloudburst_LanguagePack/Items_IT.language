@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Tessera magnetica enigmatica",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Probabilità al colpo di generare una sfera che insegue e ferisce i nemici.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% di probabilità al colpo di generare una <style=cIsDamage>sfera a ricerca</style> che colpisce i nemici vicini infliggendo il <style=cIsDamage>140% del danno base <style=cStack>(+140% per accumulo)</style></style> all'impatto.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Nessuna tessera magnetica potrà mai aprire il dannato cervello di Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Nessuna tessera magnetica potrà mai aprire quel cazzo di cervello di Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Pugnale di Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Colpire i nemici sanguinanti riduce la loro armatura.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Ottieni il <style=cIsDamage>5%</style> di probabilità di far <style=cIsDamage>sanguinare</style> un nemico al colpo. <style=cIsDamage>Colpire</style> i nemici mentre <style=cIsDamage>sanguinano</style> riduce la loro <style=cIsDamage>armatura</style> di <style=cIsDamage>30</style> <style=cStack>(+15 per accumulo)</style>.",

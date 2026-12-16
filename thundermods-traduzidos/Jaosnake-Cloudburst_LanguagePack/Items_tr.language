@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Esrarengiz Anahtar Kart",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "İsabet halinde düşmanları takip edip hasar veren bir küre oluşturma şansı.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "İsabet halinde %4 şansla yakındaki düşmanlara çarpma anında <style=cIsDamage>%140 temel hasar <style=cStack>(yığın başına +%140)</style></style> veren bir <style=cIsDamage>güdümlü küre</style> oluşturur.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Hiçbir anahtar kart Enigma'nın lanet beynini asla açamayacak",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Hiçbir anahtar kart Enigma'nın siktiğimin beynini asla açamayacak",
         "ITEM_BLEEDCRIPPLE_NAME": "Fabinhoru'nun Hançeri",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Kanayan düşmanlara vurmak zırhlarını azaltır.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "İsabet halinde bir düşmanı <style=cIsDamage>kanatma</style> şansını <style=cIsDamage>%5</style> artırır. <style=cIsDamage>Kanayan</style> düşmanlara <style=cIsDamage>vurmak</style>, <style=cIsDamage>zırhlarını</style> <style=cIsDamage>30</style> <style=cStack>(yığın başına +15)</style> azaltır.",

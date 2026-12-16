@@ -1,10 +1,12 @@
 # Changelog
 
+## 1.0.4
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.3
 
-- Updated for SwanSongExtended 1.1.10 in all 15 languages: Plated Pereopod is now translated as Nona's Crableg.
-- Fixed an unclosed text highlight in the English description of Slungus and standardized the number in the Latin name of Molotov (1-Pack).
-- Note: the short transformation notification of Stillborn Prayer is fixed in English by the mod itself and cannot be changed by a text-only pack.
+- Updated for SwanSongExtended 1.1.10 in all 15 languages
 
 ## 1.0.2
 

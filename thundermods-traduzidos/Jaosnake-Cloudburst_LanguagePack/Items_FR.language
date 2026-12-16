@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Carte d'accès énigmatique",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Chance à l'impact de faire apparaître un orbe qui poursuit et blesse les ennemis.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4 % de chances à l'impact de faire apparaître un <style=cIsDamage>orbe chercheur</style> qui frappe les ennemis proches en infligeant <style=cIsDamage>140 % de dégâts de base <style=cStack>(+140 % par cumul)</style></style> à l'impact.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Aucune carte d'accès ne pourra jamais ouvrir le fichu cerveau d'Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Aucune carte d'accès ne pourra jamais ouvrir le putain de cerveau d'Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Dague de Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Frapper des ennemis qui saignent réduit leur armure.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Gagnez <style=cIsDamage>5 %</style> de chances de faire <style=cIsDamage>saigner</style> un ennemi à l'impact. <style=cIsDamage>Frapper</style> des ennemis pendant qu'ils <style=cIsDamage>saignent</style> réduit leur <style=cIsDamage>armure</style> de <style=cIsDamage>30</style> <style=cStack>(+15 par cumul)</style>.",

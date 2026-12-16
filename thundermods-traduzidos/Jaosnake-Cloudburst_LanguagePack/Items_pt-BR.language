@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Cartão de Acesso Enigmático",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Chance ao golpear de gerar um orbe que persegue e fere inimigos.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% de chance ao golpear de gerar um <style=cIsDamage>orbe perseguidor</style> que atinge inimigos próximos, causando <style=cIsDamage>140% de dano base <style=cStack>(+140% por acúmulo)</style></style> no impacto.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Nenhum cartão de acesso jamais conseguirá abrir a droga do cérebro do Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Nenhum cartão de acesso jamais conseguirá abrir a porra do cérebro do Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Adaga de Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Golpear inimigos sangrando reduz a armadura deles.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Ganhe <style=cIsDamage>5%</style> de chance de causar <style=cIsDamage>sangramento</style> a um inimigo ao golpear. <style=cIsDamage>Golpear</style> inimigos enquanto estiverem <style=cIsDamage>sangrando</style> reduz sua <style=cIsDamage>armadura</style> em <style=cIsDamage>30</style> <style=cStack>(+15 por acúmulo)</style>.",

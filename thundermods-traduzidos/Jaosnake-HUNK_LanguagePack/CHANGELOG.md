@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6
+
+- Restored the Umbrella color in Russian and Ukrainian.
+- Translated 43 texts that the mod writes directly in its code (weapon and perk descriptions, supply cases, virus objectives).
+- Virus names now follow the official Resident Evil forms of each language.
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.5
 
 - Works with HUNK 1.7.0: Combat Knife damage (200% to 90%) and the Perfect Parry tooltip (800% to 200%) updated in 14 languages.

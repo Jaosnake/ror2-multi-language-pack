@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "謎めいたキーカード",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "攻撃命中時、確率で敵を追尾してダメージを与えるオーブを生成する。",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "攻撃命中時、4% の確率で<style=cIsDamage>追尾オーブ</style>を生成し、近くの敵に命中すると <style=cIsDamage>140% の基礎ダメージ <style=cStack>(スタックごとに +140%)</style></style> を与える。",
-        "ITEM_ENIGMATICKEYCARD_LORE": "どんなキーカードだろうと Enigma のイカれた頭の中は開けられっこない",
+        "ITEM_ENIGMATICKEYCARD_LORE": "どんなキーカードだろうと Enigma のクソったれな頭の中は開けられっこない",
         "ITEM_BLEEDCRIPPLE_NAME": "Fabinhoru の短剣",
         "ITEM_BLEEDCRIPPLE_PICKUP": "出血状態の敵を攻撃するとアーマーを低下させる。",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "攻撃命中時、<style=cIsDamage>5%</style> の確率で敵を<style=cIsDamage>出血</style>させる。<style=cIsDamage>出血</style>状態の敵を<style=cIsDamage>攻撃</style>すると、対象の<style=cIsDamage>アーマー</style>を <style=cIsDamage>30</style> <style=cStack>(スタックごとに +15)</style> 低下させる。",

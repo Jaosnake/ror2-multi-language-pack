@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Tessera Clavis Enigmatica",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Occasio post ictum globum gignendi qui hostes sequitur et laedit.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% occasio post ictum gignendi <style=cIsDamage>globum quaerentem</style> qui hostes vicinos ferit pro <style=cIsDamage>140% damni basi <style=cStack>(+140% per acervum)</style></style> in impetu.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Nulla tessera clavis umquam cerebrum maledictum Enigma aperire poterit",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Nulla tessera clavis umquam cerebrum fututum Enigma aperire poterit",
         "ITEM_BLEEDCRIPPLE_NAME": "Pugio Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Ferire hostes sanguinantes loricam eorum minuit.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Accipe <style=cIsDamage>5%</style> occasionem <style=cIsDamage>sanguinem</style> hosti inferendi post ictum. <style=cIsDamage>Ferire</style> hostes dum <style=cIsDamage>sanguinant</style> <style=cIsDamage>loricam</style> eorum minuit per <style=cIsDamage>30</style> <style=cStack>(+15 per acervum)</style>.",

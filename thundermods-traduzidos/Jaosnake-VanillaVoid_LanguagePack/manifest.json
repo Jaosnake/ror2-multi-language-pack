@@ -1,0 +1,10 @@
+{
+  "name": "VanillaVoid_LanguagePack",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
+  "description": "Multi-language translation pack for VanillaVoid by Zenithrium.",
+  "dependencies": [
+    "Zenithrium-VanillaVoid-1.7.2",
+    "RiskofThunder-R2API_Language-1.1.0"
+  ]
+}

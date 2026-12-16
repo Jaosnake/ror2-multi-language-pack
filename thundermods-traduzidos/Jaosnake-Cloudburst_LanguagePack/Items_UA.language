@@ -7,7 +7,7 @@
         "ITEM_ENIGMATICKEYCARD_NAME": "Загадкова ключ-картка",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "Шанс при влучанні створити сферу, яка переслідує ворогів і завдає їм шкоди.",
         "ITEM_ENIGMATICKEYCARD_DESCRIPTION": "4% шанс при влучанні створити <style=cIsDamage>самонавідну сферу</style>, яка вражає ворогів поблизу, завдаючи <style=cIsDamage>140% базової шкоди <style=cStack>(+140% за стек)</style></style> під час зіткнення.",
-        "ITEM_ENIGMATICKEYCARD_LORE": "Жодна ключ-картка ніколи не зможе відкрити чортів мозок Enigma",
+        "ITEM_ENIGMATICKEYCARD_LORE": "Жодна ключ-картка ніколи не зможе відкрити йобаний мозок Enigma",
         "ITEM_BLEEDCRIPPLE_NAME": "Кинджал Fabinhoru",
         "ITEM_BLEEDCRIPPLE_PICKUP": "Удари по ворогах, що кровоточать, зменшують їхню броню.",
         "ITEM_BLEEDCRIPPLE_DESCRIPTION": "Дає <style=cIsDamage>5%</style> шанс викликати <style=cIsDamage>кровотечу</style> у ворога при влучанні. <style=cIsDamage>Удари</style> по ворогах, поки вони <style=cIsDamage>кровоточать</style>, зменшують їхню <style=cIsDamage>броню</style> на <style=cIsDamage>30</style> <style=cStack>(+15 за стек)</style>.",

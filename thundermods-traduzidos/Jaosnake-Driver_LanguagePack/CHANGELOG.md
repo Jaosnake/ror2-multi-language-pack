@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8
+
+- Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.
+
 ## 1.0.7
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).
