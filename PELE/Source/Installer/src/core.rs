@@ -1029,7 +1029,9 @@ pub fn read_pack(zip_bytes: &[u8], e: &IndexEntry) -> Result<Package, String> {
             .extension()
             .map(|x| x.to_string_lossy().to_lowercase())
             .unwrap_or_default();
-        let ok = PACK_TEXT_TYPES.contains(&ext.as_str()) || (ext == "dll" && e.code);
+        // Dubbed voices: audio data, and only in the pack's "voices" folder.
+        let voice = ext == "wav" && path.starts_with("voices");
+        let ok = PACK_TEXT_TYPES.contains(&ext.as_str()) || voice || (ext == "dll" && e.code);
         if !ok {
             return Err(format!(
                 "{}: file type not allowed in a translation pack: {}",
@@ -2104,6 +2106,13 @@ mod tests {
             ".dll needs code: true"
         );
         assert!(read_pack(&dll, &pack_entry(true)).unwrap().has_code());
+        let voice = make_zip(&[
+            ("manifest.json", PACK_MANIFEST),
+            ("voices/pt-BR/a.wav", b"RIFF"),
+        ]);
+        assert!(read_pack(&voice, &pack_entry(false)).is_ok(), "dubbed voices");
+        let loose = make_zip(&[("manifest.json", PACK_MANIFEST), ("a.wav", b"RIFF")]);
+        assert!(read_pack(&loose, &pack_entry(false)).is_err(), ".wav only in voices/");
         let patcher = make_zip(&[("manifest.json", PACK_MANIFEST), ("patchers/x.json", b"{}")]);
         assert!(read_pack(&patcher, &pack_entry(false)).is_err());
         let mut other = pack_entry(false);

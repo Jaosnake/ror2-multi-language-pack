@@ -2,6 +2,9 @@
 
 ## 1.0.2
 
+### Fixed
+- Translation packs with dubbed voices (The Helldiver) were refused; installing them works now.
+
 ### Improved
 - Translations step: one card per mod, with its icon, readable name, author and translation version.
 - The status now says it is about the translation ("translation installed", "translation not installed", "update").
