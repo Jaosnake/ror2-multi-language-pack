@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+### Improved
+- Translations step: one card per mod, with its icon, readable name, author and translation version.
+- The status now says it is about the translation ("translation installed", "translation not installed", "update").
+- What needs installing or updating comes first; mods that are already translated are folded away.
+
 ## 1.0.1
 
 ### Fixed

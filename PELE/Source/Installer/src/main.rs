@@ -148,6 +148,8 @@ struct App {
     deps_slot: Slot<Vec<DepPackage>>,
     /// Packs ticked in section 3, and the target the default ticks were made for.
     packs_sel: HashSet<String>,
+    /// icon.png of each installed mod, loaded once (None when it has none).
+    mod_icons: HashMap<PathBuf, Option<egui::TextureHandle>>,
     packs_sel_for: Option<usize>,
     /// Messages of the install/uninstall/restore thread, when it finishes.
     done_log: Arc<Mutex<Option<Vec<String>>>>,
@@ -437,6 +439,7 @@ impl App {
             logs_text: Vec::new(),
             deps_slot: Arc::new(Mutex::new(None)),
             packs_sel: HashSet::new(),
+            mod_icons: HashMap::new(),
             packs_sel_for: None,
             done_log: Arc::new(Mutex::new(None)),
             ctx: None,
@@ -1721,6 +1724,93 @@ impl App {
         }
     }
 
+    /// One mod of section 3: its icon and name, the state of its translation, the link.
+    fn pack_card(
+        &mut self,
+        ui: &mut egui::Ui,
+        rtl: bool,
+        plugins: &std::path::Path,
+        e: &IndexEntry,
+        mod_full: &str,
+        have: &Option<Option<String>>,
+    ) {
+        let green = egui::Color32::from_rgb(80, 170, 90);
+        let amber = egui::Color32::from_rgb(220, 165, 50);
+        let (name, author, variant) = pack_title(mod_full, &e.package);
+        let icon = self
+            .mod_icons
+            .entry(plugins.join(mod_full).join("icon.png"))
+            .or_insert_with_key(|path| {
+                let img = image_from_png(&std::fs::read(path).ok()?).ok()?;
+                let tex = egui::TextureOptions::LINEAR;
+                Some(ui.ctx().load_texture(path.to_string_lossy(), img, tex))
+            })
+            .clone();
+        let mut title = name;
+        if let Some(v) = variant {
+            title = format!("{title} ({v})");
+        }
+        let mut sub = format!("{} {}", self.t("pack_translation"), e.version);
+        if !author.is_empty() {
+            sub = format!("{author} · {sub}");
+        }
+        let (state, color) = match have {
+            None => (self.t("pack_not_installed"), Some(amber)),
+            Some(Some(v)) if is_newer(&e.version, v) => (
+                format!("{} {v} → {}", self.t("pack_update"), e.version),
+                Some(amber),
+            ),
+            Some(_) => (format!("✔ {}", self.t("pack_installed_same")), Some(green)),
+        };
+        let mut on = self.packs_sel.contains(&e.package);
+        egui::Frame::group(ui.style())
+            .fill(ui.visuals().faint_bg_color)
+            .inner_margin(egui::Margin::symmetric(10, 6))
+            .show(ui, |ui| {
+                ui.set_width(ui.available_width().min(680.0));
+                row(ui, rtl, |ui| {
+                    let size = egui::vec2(36.0, 36.0);
+                    match &icon {
+                        Some(t) => {
+                            ui.add(egui::Image::new(t).fit_to_exact_size(size).corner_radius(5.0));
+                        }
+                        None => {
+                            let (r, _) = ui.allocate_exact_size(size, egui::Sense::hover());
+                            ui.painter()
+                                .rect_filled(r, 5.0, ui.visuals().widgets.inactive.bg_fill);
+                        }
+                    }
+                    ui.add_space(4.0);
+                    let align = if rtl { egui::Align::Max } else { egui::Align::Min };
+                    ui.allocate_ui_with_layout(
+                        egui::vec2(330.0, 36.0),
+                        egui::Layout::top_down(align),
+                        |ui| {
+                            ui.set_min_width(330.0);
+                            let text = egui::RichText::new(title).strong().size(15.0);
+                            if ui.checkbox(&mut on, text).changed() {
+                                if on {
+                                    self.packs_sel.insert(e.package.clone());
+                                } else {
+                                    self.packs_sel.remove(&e.package);
+                                }
+                            }
+                            ui.label(egui::RichText::new(sub).size(12.0).weak())
+                                .on_hover_text(&e.package);
+                        },
+                    );
+                    row(ui, !rtl, |ui| {
+                        ui.hyperlink_to("GitHub", format!("{MIRROR_TREE_URL}{}", e.mod_name));
+                        ui.add_space(8.0);
+                        match color {
+                            Some(c) => ui.colored_label(c, state),
+                            None => ui.label(state),
+                        };
+                    });
+                });
+            });
+    }
+
     /// Section 3: translation packs on GitHub for the mods in the selected place.
     fn packs_section(
         &mut self,
@@ -1770,38 +1860,35 @@ impl App {
             self.packs_sel_for = Some(sel);
         }
         ui.label(self.t("packs_intro"));
-        let green = egui::Color32::from_rgb(80, 170, 90);
-        for (e, m, have) in &rows {
-            // Long names: the state and the link go to the next line instead of being cut.
-            wrapped_row(ui, rtl, |ui| {
-                let mut on = self.packs_sel.contains(&e.package);
-                if ui
-                    .checkbox(&mut on, format!("{m} → {} {}", e.package, e.version))
-                    .changed()
-                {
-                    if on {
-                        self.packs_sel.insert(e.package.clone());
-                    } else {
-                        self.packs_sel.remove(&e.package);
+        ui.add_space(6.0);
+        let mut rows = rows;
+        rows.sort_by_cached_key(|(e, m, _)| {
+            let (name, _, variant) = pack_title(m, &e.package);
+            (name.to_lowercase(), variant)
+        });
+        let plugins = self.targets[sel].plugins();
+        let (done, pending): (Vec<_>, Vec<_>) = rows.iter().partition(|(e, _, have)| match have {
+            None => false,
+            Some(v) => !v.as_deref().is_some_and(|v| is_newer(&e.version, v)),
+        });
+        if !pending.is_empty() {
+            ui.strong(format!("{} ({})", self.t("packs_pending"), pending.len()));
+            for (e, m, have) in &pending {
+                self.pack_card(ui, rtl, &plugins, e, m, have);
+            }
+            ui.add_space(8.0);
+        }
+        if !done.is_empty() {
+            // Folded while there is something to install, so that comes first.
+            egui::CollapsingHeader::new(format!("{} ({})", self.t("packs_done"), done.len()))
+                .id_salt(("packs_done", sel))
+                .default_open(pending.is_empty())
+                .show(ui, |ui| {
+                    for (e, m, have) in &done {
+                        self.pack_card(ui, rtl, &plugins, e, m, have);
                     }
-                }
-                match have {
-                    None => {
-                        ui.weak(self.t("pack_not_installed"));
-                    }
-                    Some(Some(v)) if is_newer(&e.version, v) => {
-                        ui.colored_label(
-                            green,
-                            format!("{} {v} → {}", self.t("pack_update"), e.version),
-                        );
-                    }
-                    Some(_) => {
-                        ui.weak(self.t("pack_installed_same"));
-                    }
-                }
-                ui.hyperlink_to("GitHub", format!("{MIRROR_TREE_URL}{}", e.mod_name));
-            });
-            ui.add_space(4.0);
+                });
+            ui.add_space(8.0);
         }
         let chosen: Vec<IndexEntry> = rows
             .iter()
@@ -1819,6 +1906,31 @@ impl App {
             self.start_packs(chosen);
         }
     }
+}
+
+/// How a pack is shown: mod name, its author, and what sets this pack apart from the
+/// main one of the same mod ("pt-BR", "SandGlass"), if anything.
+fn pack_title(mod_full: &str, package: &str) -> (String, String, Option<String>) {
+    let (author, name) = mod_full.rsplit_once('-').unwrap_or(("", mod_full));
+    let norm = |v: &str| {
+        v.chars()
+            .filter(char::is_ascii_alphanumeric)
+            .collect::<String>()
+            .to_lowercase()
+    };
+    let core = package.strip_prefix("Jaosnake-").unwrap_or(package);
+    let core = core.strip_suffix("_LanguagePack").unwrap_or(core);
+    let variant = if core.ends_with("_ptBR") {
+        Some("pt-BR".to_string())
+    } else if norm(name).contains(&norm(core)) {
+        None
+    } else {
+        Some(core.replace('_', " "))
+    };
+    // "AssassinMod" and "Arsonist_Mod" read as the character's name.
+    let shown = name.strip_suffix("Mod").unwrap_or(name).trim_end_matches('_');
+    let shown = if shown.is_empty() { name } else { shown };
+    (shown.replace('_', " "), author.to_string(), variant)
 }
 
 fn flag_bytes(code: &str) -> Option<&'static [u8]> {
@@ -2814,6 +2926,22 @@ mod ui_tests {
     }
 
     #[test]
+    fn pack_titles_are_readable() {
+        let t = pack_title("Gobo-The_Helldiver", "Jaosnake-The_Helldiver_LanguagePack");
+        assert_eq!(t, ("The Helldiver".into(), "Gobo".into(), None));
+        let variant = |m, p| pack_title(m, p).2;
+        assert_eq!(variant("HasteReapr-AssassinMod", "Jaosnake-Assassin_LanguagePack"), None);
+        assert_eq!(
+            variant("SandsweptTeam-Sandswept", "Jaosnake-Sandswept_ptBR_LanguagePack"),
+            Some("pt-BR".into())
+        );
+        assert_eq!(
+            variant("SandsweptTeam-Sandswept", "Jaosnake-SandGlass"),
+            Some("SandGlass".into())
+        );
+    }
+
+    #[test]
     fn packs_section_shows_only_packs_for_installed_mods() {
         let root = fake_game(
             "packs",
@@ -2840,19 +2968,15 @@ mod ui_tests {
             ]));
         }
         h.run();
-        h.get_by_label("Foo-Bar → Jaosnake-Bar_LanguagePack 1.0.4");
-        h.get_by_label("Some-Old → Jaosnake-Old_LanguagePack 1.0.1");
+        h.get_by_label("Bar");
+        h.get_by_label("Old");
         h.get_by_label("update: 1.0.0 → 1.0.1");
-        assert!(
-            h.query_by_label_contains("Jaosnake-Missing_LanguagePack")
-                .is_none()
-        );
+        assert!(h.query_by_label_contains("Here").is_none());
         let sel = &h.state().packs_sel;
         assert!(
             sel.contains("Jaosnake-Bar_LanguagePack") && sel.contains("Jaosnake-Old_LanguagePack")
         );
-        h.get_by_label("Foo-Bar → Jaosnake-Bar_LanguagePack 1.0.4")
-            .click();
+        h.get_by_label("Bar").click();
         h.run();
         assert!(!h.state().packs_sel.contains("Jaosnake-Bar_LanguagePack"));
         let _ = std::fs::remove_dir_all(root);
