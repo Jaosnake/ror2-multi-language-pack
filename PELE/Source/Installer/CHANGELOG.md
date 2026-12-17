@@ -2,6 +2,11 @@
 
 ## 1.0.2
 
+### Security
+- The check for open programs (game, r2modman, Thunderstore Mod Manager) reads the process list and window titles straight from Windows. It no longer runs PowerShell or tasklist in the background, which some antivirus heuristics flagged.
+- The window icon is stored as plain bitmaps and the file carries its full version information (original file name, product version) and a manifest that runs it as the current user.
+- With the music muted, the theme is no longer written to disk.
+
 ### Fixed
 - Translation packs with dubbed voices (The Helldiver) were refused; installing them works now.
 

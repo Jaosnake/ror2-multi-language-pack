@@ -381,56 +381,96 @@ pub fn installed_mods(t: &Target) -> std::collections::HashMap<String, Option<St
 
 // ---------------------------------------------------------------- processes
 
-/// Full path of a Windows program under System32, so a look-alike file next to the
-/// installer (for example in Downloads) is never run instead.
-#[cfg(windows)]
-fn system_exe(rel: &str) -> PathBuf {
-    let root = std::env::var("SystemRoot").unwrap_or_else(|_| "C:\\Windows".into());
-    PathBuf::from(root).join("System32").join(rel)
-}
-
-/// Names of running programs that must be closed first.
+/// Names of running programs that must be closed first. Read straight from Windows
+/// (process list and window titles): no other program is started and no other process
+/// is opened or read.
 pub fn blocking_processes() -> Vec<String> {
     let wanted = ["Risk of Rain 2.exe", "r2modman.exe"];
-    let mut found = Vec::new();
-    #[cfg(windows)]
+    let procs = running_processes();
+    let mut found: Vec<String> = wanted
+        .iter()
+        .filter(|w| procs.iter().any(|(_, n)| n.eq_ignore_ascii_case(w)))
+        .map(|w| w.to_string())
+        .collect();
+    // Thunderstore Mod Manager runs inside Overwolf: its window, "Thunderstore Mod Manager (1.128.0)",
+    // belongs to Overwolf.exe (or OverwolfBrowser.exe in some versions). Checking the owner
+    // keeps a browser tab with that title out.
+    let overwolf: Vec<u32> = procs
+        .iter()
+        .filter(|(_, n)| {
+            n.eq_ignore_ascii_case("Overwolf.exe") || n.eq_ignore_ascii_case("OverwolfBrowser.exe")
+        })
+        .map(|(p, _)| *p)
+        .collect();
+    if window_titles()
+        .iter()
+        .any(|(pid, t)| overwolf.contains(pid) && is_tmm_title(t))
     {
-        use std::os::windows::process::CommandExt;
-        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
-        if let Ok(out) = std::process::Command::new(system_exe("tasklist.exe"))
-            .args(["/fo", "csv", "/nh"])
-            .creation_flags(CREATE_NO_WINDOW)
-            .output()
-        {
-            let txt = String::from_utf8_lossy(&out.stdout).to_lowercase();
-            for w in wanted {
-                if txt.contains(&format!("\"{}\"", w.to_lowercase())) {
-                    found.push(w.to_string());
-                }
-            }
-            // Thunderstore Mod Manager runs inside Overwolf: look for its app id
-            // in the command lines of Overwolf's browser processes.
-            if txt.contains("\"overwolfbrowser.exe\"") {
-                let ps = "@(Get-CimInstance Win32_Process -Filter \"Name='OverwolfBrowser.exe'\" |                           Where-Object { ([string]$_.CommandLine) -match 'ahpflogoookodlegojjphcjpjaejgghjnfcdjdmi' }).Count";
-                if let Ok(o) = std::process::Command::new(system_exe(
-                    "WindowsPowerShell\\v1.0\\powershell.exe",
-                ))
-                .args(["-NoProfile", "-NonInteractive", "-Command", ps])
-                .creation_flags(CREATE_NO_WINDOW)
-                .output()
-                {
-                    let n: u32 = String::from_utf8_lossy(&o.stdout)
-                        .trim()
-                        .parse()
-                        .unwrap_or(0);
-                    if n > 0 {
-                        found.push("Thunderstore Mod Manager".to_string());
-                    }
-                }
-            }
-        }
+        found.push("Thunderstore Mod Manager".to_string());
     }
     found
+}
+
+fn is_tmm_title(t: &str) -> bool {
+    t.trim_start().starts_with("Thunderstore Mod Manager")
+}
+
+/// (process id, exe name) of every running process.
+#[cfg(windows)]
+pub fn running_processes() -> Vec<(u32, String)> {
+    use windows_sys::Win32::Foundation::{CloseHandle, INVALID_HANDLE_VALUE};
+    use windows_sys::Win32::System::Diagnostics::ToolHelp::*;
+    let mut out = Vec::new();
+    // SAFETY: plain Windows calls on a snapshot handle that is closed at the end.
+    unsafe {
+        let snap = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0);
+        if snap == INVALID_HANDLE_VALUE {
+            return out;
+        }
+        let mut e: PROCESSENTRY32W = std::mem::zeroed();
+        e.dwSize = std::mem::size_of::<PROCESSENTRY32W>() as u32;
+        let mut ok = Process32FirstW(snap, &mut e);
+        while ok != 0 {
+            let len = e.szExeFile.iter().position(|&c| c == 0).unwrap_or(e.szExeFile.len());
+            out.push((e.th32ProcessID, String::from_utf16_lossy(&e.szExeFile[..len])));
+            ok = Process32NextW(snap, &mut e);
+        }
+        CloseHandle(snap);
+    }
+    out
+}
+
+#[cfg(not(windows))]
+pub fn running_processes() -> Vec<(u32, String)> {
+    Vec::new()
+}
+
+/// (process id, title) of every top-level window that has a title.
+#[cfg(windows)]
+fn window_titles() -> Vec<(u32, String)> {
+    use windows_sys::Win32::Foundation::{HWND, LPARAM};
+    use windows_sys::Win32::UI::WindowsAndMessaging::*;
+    unsafe extern "system" fn each(h: HWND, l: LPARAM) -> windows_sys::core::BOOL {
+        // SAFETY: l is the &mut Vec passed below, alive for the whole EnumWindows call.
+        let out = unsafe { &mut *(l as *mut Vec<(u32, String)>) };
+        let mut buf = [0u16; 256];
+        let n = unsafe { GetWindowTextW(h, buf.as_mut_ptr(), buf.len() as i32) };
+        if n > 0 {
+            let mut pid = 0u32;
+            unsafe { GetWindowThreadProcessId(h, &mut pid) };
+            out.push((pid, String::from_utf16_lossy(&buf[..n as usize])));
+        }
+        1
+    }
+    let mut out: Vec<(u32, String)> = Vec::new();
+    // SAFETY: the callback only writes into `out`, which outlives the call.
+    unsafe { EnumWindows(Some(each), &mut out as *mut _ as LPARAM) };
+    out
+}
+
+#[cfg(not(windows))]
+fn window_titles() -> Vec<(u32, String)> {
+    Vec::new()
 }
 
 // ---------------------------------------------------------------- package
@@ -2575,6 +2615,32 @@ mod tests {
             assert!(verify_signature(data, bad, &vk).is_err(), "{bad}");
         }
         assert!(public_key().is_ok(), "the built-in public key is valid");
+    }
+
+    #[test]
+    fn process_list_and_windows_are_read_without_running_anything() {
+        let procs = running_processes();
+        let me = std::env::current_exe().unwrap();
+        let me = me.file_name().unwrap().to_string_lossy().to_string();
+        let pid = std::process::id();
+        assert!(
+            procs.iter().any(|(p, n)| *p == pid && n.eq_ignore_ascii_case(&me)),
+            "this test process is in the list"
+        );
+        assert!(procs.len() > 1, "other processes are listed too");
+        let _ = window_titles();
+        assert!(is_tmm_title("Thunderstore Mod Manager (1.128.0)"));
+        assert!(is_tmm_title("Thunderstore Mod Manager (2.0.0)"));
+        assert!(is_tmm_title("Thunderstore Mod Manager"));
+        assert!(!is_tmm_title("r2modman"));
+    }
+
+    /// With Thunderstore Mod Manager open: `cargo test -- --ignored open_tmm`.
+    #[test]
+    #[ignore]
+    fn open_tmm_is_detected() {
+        let found = blocking_processes();
+        assert!(found.iter().any(|f| f == "Thunderstore Mod Manager"), "{found:?}");
     }
 
     #[test]

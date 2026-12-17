@@ -32,6 +32,10 @@ pub fn start(muted: Arc<AtomicBool>) {
         else {
             return;
         };
+        // Muted: nothing is written or opened until the music is turned on.
+        while muted.load(Ordering::Relaxed) {
+            std::thread::sleep(std::time::Duration::from_millis(300));
+        }
         let _ = std::fs::create_dir_all(&dir);
         let file = dir.join("pele_tema.mid");
         if std::fs::read(&file).ok().as_deref() != Some(THEME)
