@@ -1,5 +1,5 @@
 {
-  "serial": 1797460792,
+  "serial": 1797482053,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -1009,8 +1009,12 @@
     }
   ],
   "installer": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "changes": [
+      {
+        "version": "1.0.2",
+        "notes": "### Security\n- The check for open programs (game, r2modman, Thunderstore Mod Manager) reads the process list and window titles straight from Windows. It no longer runs PowerShell or tasklist in the background, which some antivirus heuristics flagged.\n- The window icon is stored as plain bitmaps and the file carries its full version information (original file name, product version) and a manifest that runs it as the current user.\n- With the music muted, the theme is no longer written to disk.\n\n### Fixed\n- Translation packs with dubbed voices (The Helldiver) were refused; installing them works now.\n\n### Improved\n- Translations step: one card per mod, with its icon, readable name, author and translation version.\n- The status now says it is about the translation (\"translation installed\", \"translation not installed\", \"update\").\n- What needs installing or updating comes first; mods that are already translated are folded away."
+      },
       {
         "version": "1.0.1",
         "notes": "### Fixed\n- Translations step: long names no longer push the status and the GitHub link out of the window."
@@ -1020,7 +1024,7 @@
         "notes": "- First version: installs, updates, checks, uninstalls and restores P.E.L.E in Thunderstore Mod Manager and r2modman profiles, or in the game folder.\n- Installs the missing dependencies, pinned by SHA-256 in the signed index.\n- Finds the installed mods and installs their translation packs.\n- Signed index (Ed25519) and SHA-256 check of every download; a backup before every change.\n- Step-by-step window in 24 languages, with background music that can be muted.\n- Updates itself: downloads the new version, checks it and opens it."
       }
     ],
-    "size": 4850688,
-    "sha256": "3f94e6b6e891f3b0cc5a54f5c6c8315e37dcec900c075fb2fe716d90cae6d28d"
+    "size": 5029888,
+    "sha256": "0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd"
   }
 }
