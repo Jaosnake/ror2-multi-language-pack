@@ -77,6 +77,19 @@
 > **O Windows pode avisar na primeira vez**, porque o `.exe` ainda não é assinado.
 > Clique em **Mais informações** → **Executar assim mesmo**.
 
+<div align="center">
+
+### 🛡️ Checked by 69 antivirus engines · Verificado por 69 antivírus
+
+**Version 1.0.2: 0 / 69 detections on [VirusTotal](https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd).**<br>
+**Versão 1.0.2: 0 / 69 detecções no [VirusTotal](https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd).**
+
+<a href="https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd"><img src="screenshots/virustotal.png" width="620" alt="VirusTotal result for PELE-Installer.exe 1.0.2: 0 of 69 security vendors flagged it"></a>
+
+<sub>Result of the exact file published in the Release; its SHA-256 is written in the Release notes and in `index.json`. Each new version is checked again. · Resultado do arquivo exato publicado no Release; o SHA-256 está nas notas do Release e no `index.json`. Cada versão nova é conferida de novo.</sub>
+
+</div>
+
 ## English
 
 | Feature | What you get |
