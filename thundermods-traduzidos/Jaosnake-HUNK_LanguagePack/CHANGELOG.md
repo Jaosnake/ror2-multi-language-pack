@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).
+- Fixed a Polish typo in the passive description ("bronią boczną").
 ## 1.0.6
 
 - Restored the Umbrella color in Russian and Ukrainian.

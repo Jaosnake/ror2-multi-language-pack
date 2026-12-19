@@ -7,6 +7,12 @@
     "PRESTIGE_SETT_NAME": "<color=#ffa700>Draco Obsidianus Praestigiosus</color>",
     "MECHA_SETT_NAME": "<color=#ffa700>Regna Mechanica</color>",
     "FIRECRACKER_SETT_NAME": "<color=#ffa700>Ignis Festivus</color>",
+    "SETT_SKIN38_NAME": "<color=#ffa700>Flos Spiritalis</color>",
+    "SETT_SKIN45_NAME": "<color=#ffa700>Pugnator Animae</color>",
+    "SETT_SKIN56_NAME": "<color=#ffa700>HEARTSTEEL</color>",
+    "SETT_SKIN66_NAME": "<color=#ffa700>Serpens Fulgens</color>",
+    "SETT_SKIN67_NAME": "<color=#ffa700>Fontes Floris Spiritalis</color>",
+    "SETT_SKIN76_NAME": "<color=#ffa700>HEARTSTEEL: Live My Life</color>",
     "SETT_DESCRIPTION": "Sett est hic Dominus: negotiator pugilque suae fortunae faber, semi-Vastayanus, semi-Noxianus, qui harenas pugnandi clandestinas Ioniae regit.<color=#CCD3E0>\r\n\r\n< ! > Impetus primarii Sett inter pugnum sinistrum et dextrum alternant. Pugnus dexter paulo fortior ac velocior est. Sett quoque vinci odit, recreationem valetudinis additiciam secundum valetudinem amissam accipiens.\r\n\r\n< ! > Sett omnes hostes in contrariis lateribus ad se trahit, damnum infligens et eos obstupefaciens. Si hostes tantum in altero latere adsunt, tardantur potius quam obstupefiunt.\r\n\r\n< ! > Sett pugnatorem inimicum per auras tollit et in humum allidit, damnum infligens et omnes hostes prope lapsum tardans.\r\n\r\n< ! > Sett damnum acceptum passive sicut Virtutem accumulat. Cum conicitur, Sett omnem Virtutem consumit ut scutum capiat et aream percutiat, damnum verum in medio ac damnum physicum in lateribus infligens.</color>",
     "SETT_LORE": "Princeps crescentis societatis scelestae Ioniae, Sett post bellum cum Noxiis ad eminentiam pervenit. Quamquam ut humilis provocator in harenis pugnae Navori coepit, celeriter propter feram vim et facultatem poenae quasi infinitae tolerandae celebritatem adeptus est. Nunc, ordinibus bellatorum localium superatis, Sett viribus suis ad summum pervenit, ipsis harenis imperans in quibus olim decertavit.",
     "SETT_OUTRO_FLAVOR": "..atque ita discessit, novis viribus honorandis.",
@@ -23,7 +29,7 @@
     "SETT_SPECIAL_NAME": "<color=#ffa700>ICTUS DECISIVUS</color>",
     "SETT_SPECIAL_DESC": "Sett damnum acceptum passive sicut <color=#ffffff>Virtutem</color> accumulat. Cum conicitur, Sett omnem <color=#ffffff>Virtutem</color> expensam ad <color=#ffffff>Scutum</color> capiendum consumit et aream pugnat, <color=#f68835>2700%</color> <color=#d62d20>(+75% Virtutis consumptae +5% per 4 gradus)</color> damni <color=#ffffff>VERI</color> infligens.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sett: Magisterium",
-    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Ut Sett, vince ludum aut te dele in tempestate Monsoonia.",
+    "SETT_SETT_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "Ut Sett, vince ludum aut te dele in Monsoon.",
     "SETT_SETT_BODY_MASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sett: Magisterium"
   }
 }

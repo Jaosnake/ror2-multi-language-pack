@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Golpe de Pá",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Balance sua pá, causando <style=cIsDamage>800% de dano</style>. Acertar ghouls e lápides com a pá os <style=cIsUtility>lança</style>, causando <style=cIsDamage>350% de dano</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Levantar Mortos",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Vínculo Espiritual</style>. Invoque um ghoul no chão à sua frente. Ghouls mordem, causando <style=cIsDamage>150% de dano</style>, e cospem bile <style=cIsDamage>pestilenta</style>, causando <style=cIsDamage>100% de dano</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Vínculo Espiritual</style>. Invoque um ghoul no chão à sua frente. Ghouls mordem, causando <style=cIsDamage>150% de dano</style>, e cospem bile com <style=cIsDamage>Praga</style>, causando <style=cIsDamage>100% de dano</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Sacrifício",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Detone</style> o ghoul alvo, causando <style=cIsDamage>700% de dano</style>, e <style=cIsHealing>cure 15% da sua vida máxima</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Lápide",

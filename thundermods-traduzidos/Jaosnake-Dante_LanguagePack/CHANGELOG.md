@@ -1,3 +1,11 @@
+# Changelog
+
+## 1.0.6
+
+- Korean: fixed three texts so they match the original mod.
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
 ## 1.0.5
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).
@@ -13,6 +21,7 @@
 - Added a link to my other mods in the README.
 
 ## 1.0.3
+
 - Updated compatibility for rob-Dante-1.0.1.
 - Full catalog of 172 canonical tokens across all 15 languages.
 - Unified legacy files into standardized `dante_<lang>.language` format.
@@ -21,8 +30,10 @@
 - 100% tag balance, placeholder parity, and UTF-8 zero BOM.
 
 ## 1.0.2
+
 - Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
 - Rebuilt the R2API.Language package for manual Thunderstore upload.
 
 ## 1.0.1
+
 - Fixed credits that were polluting the interface due to an error during file upload.

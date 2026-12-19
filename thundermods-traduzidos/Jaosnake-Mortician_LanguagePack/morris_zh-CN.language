@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "铁锹猛击",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "挥动你的铁锹造成<style=cIsDamage>800%伤害</style>。用铁锹击中食尸鬼和墓碑会造成<style=cIsUtility>击飞</style>，造成<style=cIsDamage>350%伤害</style>。",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "唤起死者",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>灵魂链接</style>。在你面前的地面上召唤一个食尸鬼。食尸鬼撕咬造成<style=cIsDamage>150%伤害</style>，吐出<style=cIsDamage>瘟疫</style>胆汁造成<style=cIsDamage>100%伤害</style>。",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>灵魂链接</style>。在你面前的地面上召唤一个食尸鬼。食尸鬼撕咬造成<style=cIsDamage>150%伤害</style>，吐出<style=cIsDamage>枯萎</style>胆汁造成<style=cIsDamage>100%伤害</style>。",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "献祭",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>引爆</style>目标食尸鬼造成<style=cIsDamage>700%伤害</style>并<style=cIsHealing>恢复最大生命值的15%</style>。",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "墓碑",

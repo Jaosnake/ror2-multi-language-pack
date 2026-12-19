@@ -1,0 +1,24 @@
+{
+  "tr": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Ezeli Hükümdar",
+    "SKARNER_OUTRO": "..ve böylece ayrıldı.",
+    "SKARNER_FAIL": "..ve böylece yok oldu.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Varsayılan",
+    "SKARNERBODY_SKIN01_NAME": "Kumbelası",
+    "SKARNERBODY_SKIN02_NAME": "Rünlütaş",
+    "SKARNERBODY_SKIN03_NAME": "Savaş Makinesi",
+    "SKARNERBODY_SKIN04_NAME": "Kumların Muhafızı",
+    "SKARNERBODY_SKIN05_NAME": "Kozmik İğne",
+    "SKARNER_PASSIVE_NAME": "Titreşim Ağı",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarner'ın yetenekleri isabet alan düşmanlara <style=cIsUtility>4 sn.</style> boyunca bir Sarsıntı yükü uygular; sonraki isabetlerde süresi yenilenir ve en fazla <style=cIsDamage>3</style> kez birikir. <style=cIsDamage>3</style> yükten etkilenen düşmanlar saniyede <style=cIsDamage>%150 hasar</style> alır. <style=cIsDamage>Hasar</style> ve <style=cIsUtility>boyut</style>, <style=cIsHealth>ilave canla</style> artar.",
+    "SKARNER_M1": "Tektonik Zemin",
+    "SKARNER_M1_DESCRIPTION": "Skarner kıskaçlarıyla düşmanları sıkarak <style=cIsDamage>%285 hasar</style> verir ve üçüncü vuruşla <style=cIsDamage>%350 hasar</style> vererek bitirir. <style=cIsUtility>Yerdeyken</style>, her üçüncü vuruşta Skarner yerden bir kaya koparıp fırlatarak bunun yerine <style=cIsDamage>%360 hasar</style> verir.",
+    "SKARNER_M2": "Sismik Kalkan",
+    "SKARNER_M2_DESCRIPTION": "Skarner kıskaçlarını yere vurarak <style=cIsHealing>azami canının %20'si kadar bariyer</style> kazanır ve <style=cIsDamage>%420 hasar</style> verip <style=cIsDamage>yavaşlatan</style> bir şok dalgası yayar.",
+    "SKARNER_UTIL": "Ixtal Hücumu",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner ileri atılarak yakındaki düşmanları en fazla <style=cIsUtility>4 sn.</style> boyunca yanında taşır. Süre bittiğinde, yetenek yeniden kullanıldığında veya bir duvara çarptığında Skarner yere vurarak yakalanan her düşman için <style=cIsDamage>%240 hasar</style> verir ve <style=cIsDamage>sersemletir</style>.",
+    "SKARNER_SPEC": "Mıhla",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner iğnelerini gerip ileri savurarak <style=cIsDamage>%450 hasar</style> verir ve en fazla <style=cIsDamage>3</style> düşmanı mıhlar. En az biri mıhlanırsa <style=cIsUtility>%40 hareket hızı</style> kazanır. Mıhlananlar tüm kaynaklardan <style=cIsDamage>%20 fazla hasar</style> alır, <style=cIsUtility>3 sn.</style> bağlı kalır ve süre sonunda veya yeniden kullanımda fırlatılır. <style=cIsDamage>Elebaşları</style> <style=cIsDamage>iki kat</style> hasar alır."
+  }
+}

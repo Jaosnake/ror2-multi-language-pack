@@ -1,0 +1,11 @@
+{
+  "el": {
+    "EXPANSION_CLOUDBURST_NAME": "Cloudburst",
+    "EXPANSION_CLOUDBURST_DESCRIPTION": "Προσθέτει περιεχόμενο από το mod 'Cloudburst' στο παιχνίδι.",
+    "CLOUDBURST_GUARDSMAN_BODY_NAME": "Πήλινος Φρουρός",
+    "CLOUDBURST_GUARDSMAN_BODY_SUBTITLE": "",
+    "CLOUDBURST_GUARDSMAN_BODY_LORE": "",
+    "CLOUDBURST_GUARDSMAN_PRIMARY_NAME": "Χτύπημα με Αλέντι",
+    "CLOUDBURST_GUARDSMAN_SECONDARY_NAME": "Ποδοπάτημα"
+  }
+}

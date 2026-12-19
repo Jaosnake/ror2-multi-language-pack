@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Найбільше покупок за кров",
     "EQUIPMENT_AFFIXVOID_NAME": "Породжена Порожнечею цікавинка",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Станьте зараженим порожнечею.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Збільшує <style=cIsHealing>максимальне здоров'я</style> на <style=cIsHealing>50%</style>\nЗменшує <style=cIsDamage>базову шкоду</style> на <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> шанс викликати <style=cIsDamage>Колапс</style> у ворогів при влучанні.\n<style=cIsHealing>Блокує</style> вхідну шкоду раз на <style=cIsUtility>15 секунд</style>."
+    "EQUIPMENT_AFFIXVOID_DESC": "Збільшує <style=cIsHealing>максимальне здоров'я</style> на <style=cIsHealing>50%</style>\nЗменшує <style=cIsDamage>базову шкоду</style> на <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> шанс викликати <style=cIsDamage>Колапс</style> у ворогів при влучанні.\n<style=cIsHealing>Блокує</style> вхідну шкоду раз на <style=cIsUtility>15 секунд</style>.",
+    "ITEM_SCRAPYELLOW_PICKUP": "Нічого не робить. Має пріоритет при використанні із <style=cIsTierBoss>Зарослими 3D-принтерами</style>."
   }
 }

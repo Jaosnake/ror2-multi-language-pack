@@ -1,0 +1,24 @@
+{
+  "en": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Primordial Sovereign",
+    "SKARNER_OUTRO": "..and so he left.",
+    "SKARNER_FAIL": "..and so he vanished.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Default",
+    "SKARNERBODY_SKIN01_NAME": "Sandscourge",
+    "SKARNERBODY_SKIN02_NAME": "Earthrune",
+    "SKARNERBODY_SKIN03_NAME": "Battlecast",
+    "SKARNERBODY_SKIN04_NAME": "Guardian of the Sands",
+    "SKARNERBODY_SKIN05_NAME": "Cosmic Sting",
+    "SKARNER_PASSIVE_NAME": "Threads of Vibration",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarner's abilities apply a stack of Quaking to enemies hit for <style=cIsUtility>4s</style>, refreshing on subsequent applications and stacking up to <style=cIsDamage>3</style> times. Enemies afflicted with <style=cIsDamage>3</style> stacks take <style=cIsDamage>150% damage</style> per second. <style=cIsDamage>Damage</style> and <style=cIsUtility>size</style> scales with <style=cIsHealth>bonus health</style>.",
+    "SKARNER_M1": "Shattered Earth",
+    "SKARNER_M1_DESCRIPTION": "Skarner clenches enemies with his claws, dealing <style=cIsDamage>285% damage</style> and finishing with the third hit for <style=cIsDamage>350% damage</style>. While <style=cIsUtility>grounded</style>, every third hit, Skarner rips a boulder out of the ground and throws it for <style=cIsDamage>360% damage</style> instead.",
+    "SKARNER_M2": "Seismic Bastion",
+    "SKARNER_M2_DESCRIPTION": "Skarner slams his claws into the ground, granting <style=cIsHealing>20% max health as barrier</style>, and releasing a shockwave for <style=cIsDamage>420% damage</style> and <style=cIsDamage>slows</style>.",
+    "SKARNER_UTIL": "Ixtal's Impact",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner charges forward, carrying nearby enemies with him for up to <style=cIsUtility>4s</style>. At the end of its duration, recasting the ability or by slamming a wall, Skarner slams the ground dealing <style=cIsDamage>240% damage</style> for each enemy grabbed and <style=cIsDamage>stuns</style>.",
+    "SKARNER_SPEC": "Impale",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner winds up his stingers over the cast time, then lashes them forward, dealing <style=cIsDamage>450% damage</style> impaling up to <style=cIsDamage>3</style> enemies. Skarner gains <style=cIsUtility>40% movement speed</style> if at least one enemy is impaled. While impaled, they take an additional <style=cIsDamage>20% damage</style> from all sources and are attached to Skarner for up to <style=cIsUtility>3s</style>. At the end of its duration or by recasting the ability again, the enemies are thrown away. <style=cIsDamage>Bosses</style> take <style=cIsDamage>double</style> the damage instead."
+  }
+}

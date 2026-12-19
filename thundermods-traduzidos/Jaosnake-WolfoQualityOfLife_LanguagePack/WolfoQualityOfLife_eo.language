@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Plej multaj sangaj acxetoj",
     "EQUIPMENT_AFFIXVOID_NAME": "Scivolemo el la Malpleno",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Infestigxu per la malpleno.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Pliigas <style=cIsHealing>maksimuman sanon</style> je <style=cIsHealing>50%</style>\nMalpliigas <style=cIsDamage>bazan damagxon</style> je <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> sxanco <style=cIsDamage>Kolapsigi</style> malamikojn per trafo.\n<style=cIsHealing>Blokas</style> envenantan damagxon unufoje cxiujn <style=cIsUtility>15 sekundojn</style>."
+    "EQUIPMENT_AFFIXVOID_DESC": "Pliigas <style=cIsHealing>maksimuman sanon</style> je <style=cIsHealing>50%</style>\nMalpliigas <style=cIsDamage>bazan damagxon</style> je <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> sxanco <style=cIsDamage>Kolapsigi</style> malamikojn per trafo.\n<style=cIsHealing>Blokas</style> envenantan damagxon unufoje cxiujn <style=cIsUtility>15 sekundojn</style>.",
+    "ITEM_SCRAPYELLOW_PICKUP": "Faras nenion. Prioritatas kiam uzata kun <style=cIsTierBoss>Trokreskitaj 3D Printiloj</style>."
   }
 }

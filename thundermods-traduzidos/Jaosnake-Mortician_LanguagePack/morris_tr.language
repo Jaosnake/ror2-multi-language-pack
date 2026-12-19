@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Kürek Saldırısı",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Küreğini savurarak <style=cIsDamage>%800 hasar</style> ver. Kürekle gulyabanilere ve mezar taşlarına vurmak onları <style=cIsUtility>fırlatır</style> ve <style=cIsDamage>%350 hasar</style> verir.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Ölüleri Dirilt",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Ruh Bağı</style>. Önündeki zemine bir gulyabani çağır. Gulyabaniler ısırarak <style=cIsDamage>%150 hasar</style> verir ve <style=cIsDamage>vebalı</style> safra tükürerek <style=cIsDamage>%100 hasar</style> verir.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Ruh Bağı</style>. Önündeki zemine bir gulyabani çağır. Gulyabaniler ısırarak <style=cIsDamage>%150 hasar</style> verir ve <style=cIsDamage>Hastalıklı</style> safra tükürerek <style=cIsDamage>%100 hasar</style> verir.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Kurban",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "Hedef gulyabaniyi <style=cIsHealth>patlatarak</style> <style=cIsDamage>%700 hasar</style> ver ve <style=cIsHealing>azami canının %15’ini iyileştir</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Mezar taşı",

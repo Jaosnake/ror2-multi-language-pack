@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Nhiều lượt mua bằng máu nhất",
     "EQUIPMENT_AFFIXVOID_NAME": "Sự Tò Mò Sinh Ra Từ Hư Không",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Bị Hư Không xâm nhiễm.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Tăng <style=cIsHealing>máu tối đa</style> <style=cIsHealing>50%</style>\nGiảm <style=cIsDamage>sát thương cơ bản</style> <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> cơ hội gây <style=cIsDamage>Sụp Đổ</style> lên kẻ địch khi trúng đòn.\n<style=cIsHealing>Chặn</style> sát thương nhận vào mỗi <style=cIsUtility>15 giây</style> một lần. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Tăng <style=cIsHealing>máu tối đa</style> <style=cIsHealing>50%</style>\nGiảm <style=cIsDamage>sát thương cơ bản</style> <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> cơ hội gây <style=cIsDamage>Sụp Đổ</style> lên kẻ địch khi trúng đòn.\n<style=cIsHealing>Chặn</style> sát thương nhận vào mỗi <style=cIsUtility>15 giây</style> một lần. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Không có tác dụng gì. Được ưu tiên khi dùng với <style=cIsTierBoss>Máy in 3D Phủ rêu</style>."
   }
 }

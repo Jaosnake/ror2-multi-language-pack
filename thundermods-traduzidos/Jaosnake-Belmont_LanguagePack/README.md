@@ -1,8 +1,20 @@
 # Belmont — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/), by rob: skills, sub-weapons, skins, achievements and lore. Install it and play in your language.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
+
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Belmont.jpg)
 
 ## Game languages
 
@@ -10,11 +22,17 @@ Translates [Belmont](https://thunderstore.io/c/riskofrain2/p/rob/Belmont/), by r
 
 ## Extra languages with P.E.L.E
 
-![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt
 
-These three need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
 *If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
+## Languages that come with the original mod / Idiomas que já vêm com o mod original
+
+> **English:** the original mod already ships its own translations for: 简体中文. These stay exactly as the mod's author made them: this pack does not redo, improve or correct them. What this pack offers is support for the **other** languages. Where a language is marked "partial", only the texts the mod covers are the author's; the rest comes from this pack.
+>
+> **Português:** o mod original já traz traduções próprias para: 简体中文. Elas ficam exatamente como o autor do mod fez: este pack não as refaz, não as melhora nem as corrige. O que oferecemos é suporte aos **demais** idiomas. Onde o idioma está marcado como "parcial", só os textos que o mod cobre são do autor; o resto vem deste pack.
 
 ## Requirements
 

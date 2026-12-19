@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "फावड़े का वार",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "<style=cIsDamage>800% नुकसान</style> के लिए अपना फावड़ा घुमाएँ। Ghoul और समाधि-शिलाओं पर वार करके उन्हें <style=cIsUtility>उछालें</style> और <style=cIsDamage>350% नुकसान</style> दें।",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "मृतकों को जगाना",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>आत्मा-बद्ध</style>। अपने सामने ज़मीन पर एक Ghoul उत्पन्न करें। Ghoul <style=cIsDamage>150% नुकसान</style> के लिए काटते हैं और <style=cIsDamage>सड़नग्रस्त</style> पित्त थूकते हैं जो <style=cIsDamage>100% नुकसान</style> देता है।",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>आत्मा-बद्ध</style>। अपने सामने ज़मीन पर एक Ghoul उत्पन्न करें। Ghoul <style=cIsDamage>150% नुकसान</style> के लिए काटते हैं और <style=cIsDamage>झुलसा</style> वाला पित्त थूकते हैं जो <style=cIsDamage>100% नुकसान</style> देता है।",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "बलिदान",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "लक्षित Ghoul में <style=cIsHealth>विस्फोट करें</style> जिससे <style=cIsDamage>700% नुकसान</style> हो, और <style=cIsHealing>अपने अधिकतम स्वास्थ्य का 15% ठीक करें</style>।",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "समाधि-शिला",

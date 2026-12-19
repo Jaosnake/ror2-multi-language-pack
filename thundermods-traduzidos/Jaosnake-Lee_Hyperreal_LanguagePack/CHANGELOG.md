@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.7
+
+- Checked against Lee: Hyperreal 2.2.3 in the game in 24 languages: all texts match the mod.
+
+## 1.0.6
+
+- Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).
+- Spanish: fixed the conjunction in four achievement texts.
+- Added the unofficial fan translation notice to the README.
+
 ## 1.0.5
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).

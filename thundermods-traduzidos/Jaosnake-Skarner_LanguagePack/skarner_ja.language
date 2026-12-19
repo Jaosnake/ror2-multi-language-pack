@@ -1,0 +1,24 @@
+{
+  "ja": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "原始の守護者",
+    "SKARNER_OUTRO": "..かくして彼は去った。",
+    "SKARNER_FAIL": "..かくして彼は消えた。",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "デフォルト",
+    "SKARNERBODY_SKIN01_NAME": "砂漠の悪魔",
+    "SKARNERBODY_SKIN02_NAME": "アースルーン",
+    "SKARNERBODY_SKIN03_NAME": "バトルキャスト",
+    "SKARNERBODY_SKIN04_NAME": "砂漠の守護神",
+    "SKARNERBODY_SKIN05_NAME": "宇宙の尖針",
+    "SKARNER_PASSIVE_NAME": "響振動",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarnerのスキルが命中した敵に<style=cIsUtility>4秒間</style>「振動」を1スタック付与する。再付与で効果時間が更新され、最大<style=cIsDamage>3</style>回までスタックする。<style=cIsDamage>3</style>スタック付与された敵は毎秒<style=cIsDamage>150%のダメージ</style>を受ける。<style=cIsDamage>ダメージ</style>と<style=cIsUtility>サイズ</style>は<style=cIsHealth>増加体力</style>に応じて上昇する。",
+    "SKARNER_M1": "砕けし大地",
+    "SKARNER_M1_DESCRIPTION": "Skarnerは爪で敵を挟み込み、<style=cIsDamage>285%のダメージ</style>を与え、三撃目で<style=cIsDamage>350%のダメージ</style>で締めくくる。<style=cIsUtility>接地中</style>は三撃目ごとに地面から巨岩を引き抜いて投げつけ、代わりに<style=cIsDamage>360%のダメージ</style>を与える。",
+    "SKARNER_M2": "激震の砦",
+    "SKARNER_M2_DESCRIPTION": "Skarnerは爪を地面に叩きつけ、<style=cIsHealing>最大体力の20%のバリア</style>を獲得し、<style=cIsDamage>420%のダメージ</style>と<style=cIsDamage>スロウ</style>を与える衝撃波を放つ。",
+    "SKARNER_UTIL": "イシュタルの衝動",
+    "SKARNER_UTIL_DESCRIPTION": "Skarnerは前方へ突進し、周囲の敵を最大<style=cIsUtility>4秒間</style>運び続ける。効果時間の終了時、スキルの再発動時、または壁への衝突時に地面を叩きつけ、掴んだ敵1体につき<style=cIsDamage>240%のダメージ</style>を与えて<style=cIsDamage>スタン</style>させる。",
+    "SKARNER_SPEC": "インペイル",
+    "SKARNER_SPEC_DESCRIPTION": "詠唱中に尾針を構えて前方へ突き出し、<style=cIsDamage>450%のダメージ</style>で最大<style=cIsDamage>3</style>体を串刺しにする。一体以上命中すると<style=cIsUtility>移動速度が40%</style>上昇。串刺し中は全ダメージが<style=cIsDamage>20%</style>増加し最大<style=cIsUtility>3秒間</style>拘束、終了か再発動で投げ飛ばす。<style=cIsDamage>ボス</style>には<style=cIsDamage>二倍</style>のダメージ。"
+  }
+}

@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Schaufelschlag",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Schwinge deine Schaufel und verursache <style=cIsDamage>800 % Schaden</style>. Treffer auf Ghule und Grabsteine <style=cIsUtility>schleudern sie fort</style> und verursachen <style=cIsDamage>350 % Schaden</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Tote auferwecken",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Geisterbindung</style>. Beschwöre einen Ghul auf dem Boden vor dir. Ghule beißen für <style=cIsDamage>150 % Schaden</style> und spucken <style=cIsDamage>pestilente</style> Galle für <style=cIsDamage>100 % Schaden</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Geisterbindung</style>. Beschwöre einen Ghul auf dem Boden vor dir. Ghule beißen für <style=cIsDamage>150 % Schaden</style> und spucken Galle mit <style=cIsDamage>Fäulnis</style> für <style=cIsDamage>100 % Schaden</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Opfern",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Detoniere</style> den Ziel-Ghul für <style=cIsDamage>700 % Schaden</style> und <style=cIsHealing>heile 15 % deiner maximalen Gesundheit</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Grabstein",

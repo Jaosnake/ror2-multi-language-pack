@@ -1,0 +1,24 @@
+{
+  "cs": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Prapůvodní vladař",
+    "SKARNER_OUTRO": "..a tak odešel.",
+    "SKARNER_FAIL": "..a tak zmizel.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Výchozí",
+    "SKARNERBODY_SKIN01_NAME": "Písečná pohroma",
+    "SKARNERBODY_SKIN02_NAME": "Runový",
+    "SKARNERBODY_SKIN03_NAME": "Robotický",
+    "SKARNERBODY_SKIN04_NAME": "Strážce písků",
+    "SKARNERBODY_SKIN05_NAME": "Kosmické žihadlo",
+    "SKARNER_PASSIVE_NAME": "Vlákna chvění",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarnerovy schopnosti aplikují na zasažené nepřátele stupeň Otřesů na <style=cIsUtility>4 s</style>, jenž se při dalších zásazích obnovuje a sčítá se až <style=cIsDamage>3</style>krát. Nepřátelé se <style=cIsDamage>3</style> stupni utrpí <style=cIsDamage>150% poškození</style> za sekundu. <style=cIsDamage>Poškození</style> a <style=cIsUtility>velikost</style> se odvíjejí od <style=cIsHealth>bonusového zdraví</style>.",
+    "SKARNER_M1": "Rozervaná země",
+    "SKARNER_M1_DESCRIPTION": "Skarner svírá nepřátele klepety, způsobuje <style=cIsDamage>285% poškození</style> a zakončuje třetím zásahem za <style=cIsDamage>350% poškození</style>. Když je <style=cIsUtility>na zemi</style>, při každém třetím zásahu Skarner vyrve ze země balvan a hodí jej za <style=cIsDamage>360% poškození</style>.",
+    "SKARNER_M2": "Seismická bašta",
+    "SKARNER_M2_DESCRIPTION": "Skarner udeří klepety do země, čímž získá <style=cIsHealing>20% maximálního zdraví jako bariéru</style> a vyšle tlakovou vlnu, která způsobí <style=cIsDamage>420% poškození</style> a <style=cIsDamage>zpomalí</style>.",
+    "SKARNER_UTIL": "Náraz Ixtalu",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner se vrhne vpřed a unáší s sebou okolní nepřátele po dobu až <style=cIsUtility>4 s</style>. Na konci trvání, při opětovném seslání schopnosti nebo nárazu do zdi Skarner udeří do země, způsobí <style=cIsDamage>240% poškození</style> za každého chyceného nepřítele a <style=cIsDamage>omráčí</style>.",
+    "SKARNER_SPEC": "Nabodnout",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner při sesílání napřáhne žihadla a švihne vpřed, způsobí <style=cIsDamage>450% poškození</style> a nabodne až <style=cIsDamage>3</style> nepřátele. Získá <style=cIsUtility>40% rychlosti pohybu</style>, nabodne-li aspoň jednoho. Nabodnutí utrpí o <style=cIsDamage>20% více poškození</style> ze všech zdrojů, drží se ho až <style=cIsUtility>3 s</style> a na konci či při opakování jsou odhozeni. <style=cIsDamage>Bossové</style> utrpí <style=cIsDamage>dvojnásobné</style> poškození."
+  }
+}

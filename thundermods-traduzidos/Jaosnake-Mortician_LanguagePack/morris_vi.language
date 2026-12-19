@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Đập Xẻng",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Vung xẻng gây <style=cIsDamage>800% sát thương</style>. Đánh trúng ghoul và bia mộ để <style=cIsUtility>hất tung</style> chúng, gây <style=cIsDamage>350% sát thương</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Gọi Xác Sống",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Liên Kết Linh Hồn</style>. Triệu hồi một ghoul trên mặt đất ngay trước mặt bạn. Ghoul cắn gây <style=cIsDamage>150% sát thương</style>, và phun dịch mật <style=cIsDamage>Tàn Lụi</style> gây <style=cIsDamage>100% sát thương</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Liên Kết Linh Hồn</style>. Triệu hồi một ghoul trên mặt đất ngay trước mặt bạn. Ghoul cắn gây <style=cIsDamage>150% sát thương</style>, và phun dịch mật <style=cIsDamage>Dịch Hại</style> gây <style=cIsDamage>100% sát thương</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Hiến Tế",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Kích nổ</style> ghoul mục tiêu gây <style=cIsDamage>700% sát thương</style>, và <style=cIsHealing>hồi 15% máu tối đa của bạn</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Bia Mộ",

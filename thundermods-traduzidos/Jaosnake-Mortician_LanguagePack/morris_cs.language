@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Úder lopatou",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Máchneš lopatou za <style=cIsDamage>800% poškození</style>. Zásah Ghoulů a náhrobků je <style=cIsUtility>vymrští</style> za <style=cIsDamage>350% poškození</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Oživení mrtvých",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Spoutání duší</style>. Vyvolá Ghoula na zemi před tebou. Ghoulové koušou za <style=cIsDamage>150% poškození</style> a plivou <style=cIsDamage>nakažlivou</style> žluč za <style=cIsDamage>100% poškození</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Spoutání duší</style>. Vyvolá Ghoula na zemi před tebou. Ghoulové koušou za <style=cIsDamage>150% poškození</style> a plivou žluč s <style=cIsDamage>Plísní</style> za <style=cIsDamage>100% poškození</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Obětování",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Odpálí</style> vybraného Ghoula za <style=cIsDamage>700% poškození</style> a <style=cIsHealing>vyléčí ti 15% maximálního zdraví</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Náhrobek",

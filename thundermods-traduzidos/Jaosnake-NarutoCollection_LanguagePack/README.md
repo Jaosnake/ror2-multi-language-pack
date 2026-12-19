@@ -1,8 +1,12 @@
 # Naruto Collection — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/), by Zerneas: the descriptions, skills, transformations, skins, achievements and items of all twelve survivors, plus Kizuna (the Final Valley, its rivals and Ichiraku). Install it and play in your language.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ## Game languages
 
@@ -12,9 +16,9 @@ Translates [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/Na
 
 ## Extra languages with P.E.L.E
 
-![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย
 
-These nine need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
+These twelve need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
 If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.
 
@@ -33,19 +37,19 @@ Texts of mods you do not have are simply not used.
 
 | Character | Mod | Version |
 |---|---|---|
-| Naruto | [NarutoShippudenMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoShippudenMod/) | 0.41.2 |
-| Sage Naruto | [NarutoSageMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSageMod/) | 0.41.1 |
-| Six Paths Naruto | [NarutoSixPathsMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSixPathsMod/) | 0.24.2 |
-| Sasuke | [SasukeShippudenMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeShippudenMod/) | 0.39.1 |
-| Taka Sasuke | [SasukeMangekyouMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeMangekyouMod/) | 0.35.1 |
-| Rinnegan Sasuke | [SasukeRinneganMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeRinneganMod/) | 0.22.2 |
-| Minato | [MinatoMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/MinatoMod/) | 0.23.1 |
-| Haku | [HakuMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/HakuMod/) | 0.23.1 |
-| Zabuza | [ZabuzaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/ZabuzaMod/) | 0.10.1 |
-| Kabuto | [KabutoMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/KabutoMod/) | 0.14.1 |
-| Madara | [MadaraMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/MadaraMod/) | 0.8.0 |
-| Hashirama | [HashiramaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/HashiramaMod/) | 0.8.0 |
-| Kizuna (Final Valley, rivals, Ichiraku) | [KizunaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/KizunaMod/) | 0.40.1 |
+| Naruto | [NarutoShippudenMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoShippudenMod/) | 0.42.0 |
+| Sage Naruto | [NarutoSageMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSageMod/) | 0.43.0 |
+| Six Paths Naruto | [NarutoSixPathsMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSixPathsMod/) | 0.26.0 |
+| Sasuke | [SasukeShippudenMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeShippudenMod/) | 0.40.0 |
+| Taka Sasuke | [SasukeMangekyouMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeMangekyouMod/) | 0.36.0 |
+| Rinnegan Sasuke | [SasukeRinneganMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeRinneganMod/) | 0.24.0 |
+| Minato | [MinatoMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/MinatoMod/) | 0.24.0 |
+| Haku | [HakuMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/HakuMod/) | 0.24.0 |
+| Zabuza | [ZabuzaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/ZabuzaMod/) | 0.11.0 |
+| Kabuto | [KabutoMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/KabutoMod/) | 0.15.0 |
+| Madara | [MadaraMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/MadaraMod/) | 0.9.0 |
+| Hashirama | [HashiramaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/HashiramaMod/) | 0.9.0 |
+| Kizuna (Final Valley, rivals, Ichiraku) | [KizunaMod](https://thunderstore.io/c/riskofrain2/p/Zerneas/KizunaMod/) | 0.41.0 |
 
 ## KIZUNA panel
 
@@ -53,10 +57,18 @@ KizunaMod builds its KIZUNA panel (team gifts, team-ups, the shinobi scroll, the
 
 A few other texts are built inside the mods without a translation key (for example, the key names X and C shown in some descriptions), so they stay as the mod writes them.
 
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/NarutoCollection.jpg)
+
 ## Requirements
 
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0` (installed automatically).
-- [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) `1.9.1`, or any of its character mods listed above. They are not installed automatically, so you can choose the whole collection or only the characters you want.
+- [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) `1.11.0`, or any of its character mods listed above. They are not installed automatically, so you can choose the whole collection or only the characters you want.
 
 ## Credits
 

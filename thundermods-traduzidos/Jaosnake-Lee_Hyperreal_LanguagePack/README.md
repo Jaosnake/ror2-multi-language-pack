@@ -1,9 +1,13 @@
 # 🌍 Jaosnake-Lee_Hyperreal_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.7-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **Lee Hyperreal** by **PopcornFactory**.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ---
 
@@ -17,13 +21,21 @@ For complete compatibility with all language features and support for Ukrainian 
 
 ---
 
+## 📸 Screenshots
+
+Here are some in-game screenshots in different languages:
+
+Seguem algumas screenshots in-game de línguas variadas:
+
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Lee_Hyperreal.jpg)
+
 ## 📦 Dependencies
 | Package | Version |
 |---------|---------|
-| PopcornFactory-Lee_Hyperreal | `2.2.0` |
+| PopcornFactory-Lee_Hyperreal | `2.2.3` |
 | RiskofThunder-R2API_Language | `1.1.0` |
 
-## 🌐 Supported Languages (15)
+## 🌐 Supported Languages (24)
 | Flag | Language | Code |
 |:---:|---|:---:|
 | 🇺🇸 | English | `en` |
@@ -37,10 +49,19 @@ For complete compatibility with all language features and support for Ukrainian 
 | 🇧🇷 | Portuguese (BR) | `pt-BR` |
 | 🇷🇺 | Russian | `RU` |
 | 🇹🇷 | Turkish | `tr` |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` |
 | 🇨🇳 | Chinese (Simplified) | `zh-CN` |
-| 🟢 | Esperanto ⚡ | `eo` |
-| 🏛️ | Latin ⚡ | `la` |
+| 🇸🇦 | Arabic | `ar` |
+| 🇨🇿 | Czech | `cs` |
+| 🇬🇷 | Greek | `el` |
+| 🇮🇳 | Hindi | `hi` |
+| 🇮🇩 | Indonesian | `id` |
+| 🇵🇱 | Polish | `pl` |
+| 🇵🇹 | Portuguese (PT) | `pt-PT` |
+| 🇹🇭 | Thai | `th` |
+| 🇻🇳 | Vietnamese | `vi` |
+| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` |
+| 🟩 | Esperanto | `eo` |
+| 🏛️ | Latin | `la` |
 
 ---
 

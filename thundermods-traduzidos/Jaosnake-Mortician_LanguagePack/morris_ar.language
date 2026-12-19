@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "ضربة المجرفة",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "لوّح بمجرفتك لإلحاق <style=cIsDamage>800% ضرر</style>. اضرب Ghoul وشواهد القبور لـ<style=cIsUtility>قذفها</style> وإلحاق <style=cIsDamage>350% ضرر</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "إحياء الموتى",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>مرتبط بالروح</style>. استدعِ Ghoul على الأرض أمامك. تعضّ Ghoul لتلحق <style=cIsDamage>150% ضرر</style>، وتبصق مرارة <style=cIsDamage>موبوءة</style> تلحق <style=cIsDamage>100% ضرر</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>مرتبط بالروح</style>. استدعِ Ghoul على الأرض أمامك. تعضّ Ghoul لتلحق <style=cIsDamage>150% ضرر</style>، وتبصق مرارة <style=cIsDamage>اللفحة</style> تلحق <style=cIsDamage>100% ضرر</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "تضحية",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>فجّر</style> Ghoul المستهدف لإلحاق <style=cIsDamage>700% ضرر</style>، و<style=cIsHealing>استعد 15% من صحتك القصوى</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "شاهد القبر",

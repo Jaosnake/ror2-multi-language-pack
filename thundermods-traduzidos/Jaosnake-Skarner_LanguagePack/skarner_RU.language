@@ -1,0 +1,24 @@
+{
+  "RU": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Извечный владыка",
+    "SKARNER_OUTRO": "..и так он ушел.",
+    "SKARNER_FAIL": "..и так он исчез.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Стандартный",
+    "SKARNERBODY_SKIN01_NAME": "Гроза Песков",
+    "SKARNERBODY_SKIN02_NAME": "Руна Земли",
+    "SKARNERBODY_SKIN03_NAME": "Модифицированный",
+    "SKARNERBODY_SKIN04_NAME": "Страж песков",
+    "SKARNERBODY_SKIN05_NAME": "Космическое жало",
+    "SKARNER_PASSIVE_NAME": "Нити вибрации",
+    "SKARNER_PASSIVE_DESCRIPTION": "Способности Skarner накладывают на пораженных врагов заряд Дрожи на <style=cIsUtility>4 с</style>; эффект обновляется при повторных попаданиях и суммируется до <style=cIsDamage>3</style> раз. Враги с <style=cIsDamage>3</style> зарядами получают <style=cIsDamage>150% урона</style> в секунду. <style=cIsDamage>Урон</style> и <style=cIsUtility>размер</style> растут от <style=cIsHealth>дополнительного здоровья</style>.",
+    "SKARNER_M1": "Расколотая земля",
+    "SKARNER_M1_DESCRIPTION": "Skarner сжимает врагов клешнями, нанося <style=cIsDamage>285% урона</style> и завершая третьим ударом на <style=cIsDamage>350% урона</style>. Находясь <style=cIsUtility>на земле</style>, на каждый третий удар Skarner вырывает из земли валун и бросает его, нанося вместо этого <style=cIsDamage>360% урона</style>.",
+    "SKARNER_M2": "Сейсмический бастион",
+    "SKARNER_M2_DESCRIPTION": "Skarner обрушивает клешни на землю, получая <style=cIsHealing>20% от макс. здоровья в виде барьера</style> и выпуская ударную волну, которая наносит <style=cIsDamage>420% урона</style> и <style=cIsDamage>замедляет</style>.",
+    "SKARNER_UTIL": "Наступление Ишталя",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner бросается вперед, унося с собой ближайших врагов на срок до <style=cIsUtility>4 с</style>. По окончании действия, при повторном применении способности или при ударе о стену Skarner бьет по земле, нанося <style=cIsDamage>240% урона</style> за каждого схваченного врага и <style=cIsDamage>оглушая</style>.",
+    "SKARNER_SPEC": "Пронзание",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner готовит жала и бросает их вперед, нанося <style=cIsDamage>450% урона</style> и пронзая до <style=cIsDamage>3</style> врагов. Дает <style=cIsUtility>40% скорости</style>, пронзив цель. Пронзенные получают <style=cIsDamage>+20% урона</style> от всех источников, привязаны до <style=cIsUtility>3 с</style> и отбрасываются в конце или при повторе. <style=cIsDamage>Боссы</style> несут <style=cIsDamage>двойной</style> урон."
+  }
+}

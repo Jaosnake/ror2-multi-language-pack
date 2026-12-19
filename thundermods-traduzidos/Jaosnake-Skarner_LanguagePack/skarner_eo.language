@@ -1,0 +1,24 @@
+{
+  "eo": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Praa Suvereno",
+    "SKARNER_OUTRO": "..kaj tiel li foriris.",
+    "SKARNER_FAIL": "..kaj tiel li malaperis.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Defauxlta",
+    "SKARNERBODY_SKIN01_NAME": "Sabloplago",
+    "SKARNERBODY_SKIN02_NAME": "Terruno",
+    "SKARNERBODY_SKIN03_NAME": "Batalmasxino",
+    "SKARNERBODY_SKIN04_NAME": "Gardisto de la Sabloj",
+    "SKARNERBODY_SKIN05_NAME": "Kosma Pikilo",
+    "SKARNER_PASSIVE_NAME": "Fadenoj de Vibrado",
+    "SKARNER_PASSIVE_DESCRIPTION": "La kapabloj de Skarner aplikas stakon de Tremo al trafitaj malamikoj dum <style=cIsUtility>4s</style>, renovigxante cxe postaj aplikoj kaj stakigxante gxis <style=cIsDamage>3</style> fojojn. Malamikoj trafitaj de <style=cIsDamage>3</style> stakoj ricevas <style=cIsDamage>150% da damagxo</style> cxiusekunde. <style=cIsDamage>Damagxo</style> kaj <style=cIsUtility>grandeco</style> skalas laux <style=cIsHealth>kroma sano</style>.",
+    "SKARNER_M1": "Frakasita Tero",
+    "SKARNER_M1_DESCRIPTION": "Skarner premas malamikojn per siaj ungegoj, kauxzante <style=cIsDamage>285% da damagxo</style> kaj finante per la tria bato por <style=cIsDamage>350% da damagxo</style>. Estante <style=cIsUtility>surtere</style>, cxe cxiu tria bato, Skarner elsxiras rokon el la grundo kaj jxetas gxin por <style=cIsDamage>360% da damagxo</style> anstatauxe.",
+    "SKARNER_M2": "Sisma Bastiono",
+    "SKARNER_M2_DESCRIPTION": "Skarner batas la grundon per siaj ungegoj, donante <style=cIsHealing>20% de maksimuma sano kiel barieron</style>, kaj liberigante sxokondon por <style=cIsDamage>420% da damagxo</style> kaj <style=cIsDamage>malrapidigas</style>.",
+    "SKARNER_UTIL": "Impakto de Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner kuratakas antauxen, portante proksimajn malamikojn kun si dum gxis <style=cIsUtility>4s</style>. Cxe la fino de gxia dauxro, reaktivigante la kapablon aux koliziante kun muro, Skarner batas la grundon kauxzante <style=cIsDamage>240% da damagxo</style> por cxiu kaptita malamiko kaj <style=cIsDamage>svenigas</style>.",
+    "SKARNER_SPEC": "Palisumi",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner strecxas la pikilojn dum aktivigo kaj jxetas ilin antauxen, kauxzante <style=cIsDamage>450% da damagxo</style> kaj palisumante gxis <style=cIsDamage>3</style> malamikojn. Gajnas <style=cIsUtility>40% da movrapideco</style> se unu estas palisumita. Ili ricevas <style=cIsDamage>20% pli da damagxo</style> el cxiuj fontoj, ligitaj gxis <style=cIsUtility>3s</style>, kaj forjxetigxas fine aux je reaktivigo. <style=cIsDamage>Estroj</style> ricevas <style=cIsDamage>duoblan</style> damagxon."
+  }
+}

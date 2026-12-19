@@ -1,0 +1,24 @@
+{
+  "de": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Urherrscher",
+    "SKARNER_OUTRO": "..und so ging er fort.",
+    "SKARNER_FAIL": "..und so verschwand er.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Standard",
+    "SKARNERBODY_SKIN01_NAME": "Sandgeißel",
+    "SKARNERBODY_SKIN02_NAME": "Erdrunen",
+    "SKARNERBODY_SKIN03_NAME": "Stahlkrieger",
+    "SKARNERBODY_SKIN04_NAME": "Sandwächter",
+    "SKARNERBODY_SKIN05_NAME": "Kosmischer Stachel",
+    "SKARNER_PASSIVE_NAME": "Echos der Vibrationen",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarners Fähigkeiten belegen getroffene Gegner <style=cIsUtility>4 Sek.</style> lang mit einer Steigerung von Beben, die sich bei weiteren Treffern erneuert und bis zu <style=cIsDamage>3</style>-mal stapelbar ist. Gegner mit <style=cIsDamage>3</style> Steigerungen erleiden <style=cIsDamage>150% Schaden</style> pro Sekunde. <style=cIsDamage>Schaden</style> und <style=cIsUtility>Größe</style> skalieren mit <style=cIsHealth>zusätzlicher Gesundheit</style>.",
+    "SKARNER_M1": "Gesplitterte Erde",
+    "SKARNER_M1_DESCRIPTION": "Skarner packt Gegner mit seinen Scheren, verursacht <style=cIsDamage>285% Schaden</style> und schließt mit dem dritten Treffer für <style=cIsDamage>350% Schaden</style> ab. Solange er <style=cIsUtility>am Boden</style> ist, reißt Skarner bei jedem dritten Treffer einen Felsbrocken aus der Erde und wirft ihn stattdessen für <style=cIsDamage>360% Schaden</style>.",
+    "SKARNER_M2": "Seismische Bastion",
+    "SKARNER_M2_DESCRIPTION": "Skarner schlägt seine Scheren in den Boden, gewährt <style=cIsHealing>20% max. Gesundheit als Barriere</style> und löst eine Schockwelle aus, die <style=cIsDamage>420% Schaden</style> verursacht und <style=cIsDamage>verlangsamt</style>.",
+    "SKARNER_UTIL": "Ixtals Impuls",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner stürmt vorwärts und trägt nahe Gegner bis zu <style=cIsUtility>4 Sek.</style> lang mit sich. Am Ende der Dauer, bei erneuter Aktivierung oder beim Aufprall auf eine Wand schlägt Skarner auf den Boden, verursacht <style=cIsDamage>240% Schaden</style> pro gepacktem Gegner und <style=cIsDamage>betäubt</style>.",
+    "SKARNER_SPEC": "Aufspießen",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner holt beim Wirken aus und peitscht seine Stacheln vor, verursacht <style=cIsDamage>450% Schaden</style> und spießt bis zu <style=cIsDamage>3</style> Gegner auf. Erhält <style=cIsUtility>40% Bewegungstempo</style> ab einem Treffer. Aufgespießte erleiden <style=cIsDamage>20% mehr Schaden</style> aus allen Quellen, haften bis <style=cIsUtility>3 Sek.</style> an ihm und werden am Ende oder bei Neuauslösung weggeworfen. <style=cIsDamage>Bosse</style> erleiden <style=cIsDamage>doppelten</style> Schaden."
+  }
+}

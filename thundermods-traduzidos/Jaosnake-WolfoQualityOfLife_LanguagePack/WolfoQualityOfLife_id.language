@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Pembelian Darah Terbanyak",
     "EQUIPMENT_AFFIXVOID_NAME": "Rasa Penasaran Kelahiran Void",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Terinfestasi oleh void.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Meningkatkan <style=cIsHealing>health maksimum</style> sebesar <style=cIsHealing>50%</style>\nMengurangi <style=cIsDamage>damage dasar</style> sebesar <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> peluang untuk <style=cIsDamage>Meruntuhkan</style> musuh saat terkena.\n<style=cIsHealing>Memblokir</style> damage yang masuk sekali setiap <style=cIsUtility>15 detik</style>. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Meningkatkan <style=cIsHealing>health maksimum</style> sebesar <style=cIsHealing>50%</style>\nMengurangi <style=cIsDamage>damage dasar</style> sebesar <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> peluang untuk <style=cIsDamage>Meruntuhkan</style> musuh saat terkena.\n<style=cIsHealing>Memblokir</style> damage yang masuk sekali setiap <style=cIsUtility>15 detik</style>. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Tidak melakukan apa-apa. Diprioritaskan saat digunakan dengan <style=cIsTierBoss>Printer 3D Berlumut</style>."
   }
 }

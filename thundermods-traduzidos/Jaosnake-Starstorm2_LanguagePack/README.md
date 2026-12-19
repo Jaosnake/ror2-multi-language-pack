@@ -1,6 +1,6 @@
 # Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/Version-2.0.12-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.13-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
 Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
 
@@ -29,6 +29,14 @@ Brazilian Portuguese is in a separate pack: [Starstorm2_ptBR_LanguagePack](https
 These twelve need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above. For Greek and Vietnamese, P.E.L.E has only a sample of the base game texts.
 
 *If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
+
+
+
+## Languages that come with the original mod / Idiomas que já vêm com o mod original
+
+> **English:** the original mod already ships its own translations for: Español (Latinoamérica) (partial), Français (partial), Türkçe (partial), Русский (partial), 简体中文 (partial). These stay exactly as the mod's author made them: this pack does not redo, improve or correct them. What this pack offers is support for the **other** languages. Where a language is marked "partial", only the texts the mod covers are the author's; the rest comes from this pack.
+>
+> **Português:** o mod original já traz traduções próprias para: Español (Latinoamérica) (parcial), Français (parcial), Türkçe (parcial), Русский (parcial), 简体中文 (parcial). Elas ficam exatamente como o autor do mod fez: este pack não as refaz, não as melhora nem as corrige. O que oferecemos é suporte aos **demais** idiomas. Onde o idioma está marcado como "parcial", só os textos que o mod cobre são do autor; o resto vem deste pack.
 
 ## Requirements
 

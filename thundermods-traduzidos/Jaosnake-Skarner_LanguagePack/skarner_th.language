@@ -1,0 +1,24 @@
+{
+  "th": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "ราชันแห่งบรรพกาล",
+    "SKARNER_OUTRO": "..แล้วเขาก็จากไป",
+    "SKARNER_FAIL": "..แล้วเขาก็หายตัวไป",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "ค่าเริ่มต้น",
+    "SKARNERBODY_SKIN01_NAME": "Sandscourge",
+    "SKARNERBODY_SKIN02_NAME": "Earthrune",
+    "SKARNERBODY_SKIN03_NAME": "Battlecast",
+    "SKARNERBODY_SKIN04_NAME": "Guardian of the Sands",
+    "SKARNERBODY_SKIN05_NAME": "Cosmic Sting",
+    "SKARNER_PASSIVE_NAME": "Threads of Vibration",
+    "SKARNER_PASSIVE_DESCRIPTION": "สกิลของ Skarner จะติดสแตคสั่นไหวแก่ศัตรูที่ถูกโจมตีเป็นเวลา <style=cIsUtility>4 วินาที</style> โดยจะรีเฟรชระยะเวลาเมื่อโจมตีซ้ำและสะสมได้สูงสุด <style=cIsDamage>3</style> ครั้ง ศัตรูที่ติดครบ <style=cIsDamage>3</style> สแตคจะได้รับ<style=cIsDamage>ความเสียหาย 150%</style> ต่อวินาที <style=cIsDamage>ความเสียหาย</style>และ<style=cIsUtility>ขนาดตัว</style>จะเพิ่มขึ้นตาม<style=cIsHealth>พลังชีวิตโบนัส</style>",
+    "SKARNER_M1": "Shattered Earth",
+    "SKARNER_M1_DESCRIPTION": "Skarner หนีบศัตรูด้วยก้าม สร้าง<style=cIsDamage>ความเสียหาย 285%</style> และปิดท้ายด้วยการโจมตีครั้งที่สามที่สร้าง<style=cIsDamage>ความเสียหาย 350%</style> ขณะ<style=cIsUtility>อยู่บนพื้น</style> ทุกการโจมตีครั้งที่สาม Skarner จะงัดก้อนหินขึ้นมาจากพื้นแล้วขว้างออกไปเพื่อสร้าง<style=cIsDamage>ความเสียหาย 360%</style> แทน",
+    "SKARNER_M2": "Seismic Bastion",
+    "SKARNER_M2_DESCRIPTION": "Skarner ฟาดก้ามลงพื้น มอบ<style=cIsHealing>บาเรีย 20% ของพลังชีวิตสูงสุด</style> และปล่อยคลื่นกระแทกที่สร้าง<style=cIsDamage>ความเสียหาย 420%</style> พร้อม<style=cIsDamage>สโลว์</style>",
+    "SKARNER_UTIL": "Ixtal's Impact",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner พุ่งไปข้างหน้า พาศัตรูใกล้เคียงติดตัวไปด้วยนานสูงสุด <style=cIsUtility>4 วินาที</style> เมื่อหมดระยะเวลา กดใช้สกิลซ้ำ หรือชนกำแพง Skarner จะฟาดพื้นสร้าง<style=cIsDamage>ความเสียหาย 240%</style> ต่อศัตรูแต่ละตัวที่จับไว้และ<style=cIsDamage>สตัน</style>",
+    "SKARNER_SPEC": "Impale",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner ง้างเหล็กไนในช่วงร่ายแล้วฟาดไปข้างหน้า สร้าง<style=cIsDamage>ความเสียหาย 450%</style> พร้อมเสียบตรึงศัตรูสูงสุด <style=cIsDamage>3</style> ตัว Skarner ได้รับ<style=cIsUtility>ความเร็วเคลื่อนที่ 40%</style> หากเสียบตรึงศัตรูได้อย่างน้อยหนึ่งตัว ระหว่างถูกเสียบตรึง ศัตรูจะได้รับ<style=cIsDamage>ความเสียหายเพิ่มเติม 20%</style> จากทุกแหล่งและติดอยู่กับ Skarner นานสูงสุด <style=cIsUtility>3 วินาที</style> เมื่อหมดระยะเวลาหรือกดใช้สกิลซ้ำ ศัตรูจะถูกเหวี่ยงออกไป <style=cIsDamage>บอส</style>จะได้รับความเสียหายเป็น<style=cIsDamage>สองเท่า</style>แทน"
+  }
+}

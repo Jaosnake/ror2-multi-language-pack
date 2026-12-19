@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Ayunan Sekop",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Ayunkan sekopmu untuk <style=cIsDamage>800% damage</style>. Pukul ghoul dan batu nisan untuk <style=cIsUtility>meluncurkannya</style> sebesar <style=cIsDamage>350% damage</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Bangkitkan Orang Mati",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Terikat Jiwa</style>. Munculkan seekor ghoul di tanah di depanmu. Ghoul menggigit untuk <style=cIsDamage>150% damage</style>, dan meludahkan empedu <style=cIsDamage>Hawar</style> untuk <style=cIsDamage>100% damage</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Terikat Jiwa</style>. Munculkan seekor ghoul di tanah di depanmu. Ghoul menggigit untuk <style=cIsDamage>150% damage</style>, dan meludahkan empedu <style=cIsDamage>Wabah</style> untuk <style=cIsDamage>100% damage</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Pengorbanan",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Ledakkan</style> ghoul target untuk <style=cIsDamage>700% damage</style>, dan <style=cIsHealing>pulihkan 15% dari nyawa maksimummu</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Batu Nisan",

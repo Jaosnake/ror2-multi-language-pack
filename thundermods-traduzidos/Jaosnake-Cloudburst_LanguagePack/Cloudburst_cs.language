@@ -1,0 +1,11 @@
+{
+  "cs": {
+    "EXPANSION_CLOUDBURST_NAME": "Cloudburst",
+    "EXPANSION_CLOUDBURST_DESCRIPTION": "Přidává do hry obsah z modu 'Cloudburst'.",
+    "CLOUDBURST_GUARDSMAN_BODY_NAME": "Hliněný strážce",
+    "CLOUDBURST_GUARDSMAN_BODY_SUBTITLE": "",
+    "CLOUDBURST_GUARDSMAN_BODY_LORE": "",
+    "CLOUDBURST_GUARDSMAN_PRIMARY_NAME": "Švih halapartnou",
+    "CLOUDBURST_GUARDSMAN_SECONDARY_NAME": "Dupnutí"
+  }
+}

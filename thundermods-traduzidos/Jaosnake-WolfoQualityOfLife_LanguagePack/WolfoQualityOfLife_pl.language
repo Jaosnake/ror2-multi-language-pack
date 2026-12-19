@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Najwięcej zakupów za krew",
     "EQUIPMENT_AFFIXVOID_NAME": "Ciekawość zrodzona z Pustki",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Zostań zainfekowany Pustką.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Zwiększa <style=cIsHealing>maksymalne zdrowie</style> o <style=cIsHealing>50%</style>\nZmniejsza <style=cIsDamage>obrażenia bazowe</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> szansy na <style=cIsDamage>Zapaść</style> wroga przy trafieniu.\n<style=cIsHealing>Blokuje</style> nadchodzące obrażenia raz na <style=cIsUtility>15 sekund</style>. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Zwiększa <style=cIsHealing>maksymalne zdrowie</style> o <style=cIsHealing>50%</style>\nZmniejsza <style=cIsDamage>obrażenia bazowe</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> szansy na <style=cIsDamage>Zapaść</style> wroga przy trafieniu.\n<style=cIsHealing>Blokuje</style> nadchodzące obrażenia raz na <style=cIsUtility>15 sekund</style>. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Nic nie robi. Ma pierwszeństwo, gdy jest używany z <style=cIsTierBoss>Zarośniętymi drukarkami 3D</style>."
   }
 }

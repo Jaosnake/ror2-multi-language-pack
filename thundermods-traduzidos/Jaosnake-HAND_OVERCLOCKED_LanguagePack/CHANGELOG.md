@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Spanish: the SWARM_ARMOR passive now means swarm armor in both Spanish versions (one said "war armor", the other was half in English).
+- French: fixed a grammar error in the character description.
+
 ## 1.0.7
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

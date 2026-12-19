@@ -201,7 +201,7 @@
     "ROB_HUNK_NEMESIS_ACHIEVEMENT_DESC": "<color=#C80202>Nemesis T-Type</color> neca.",
     "ROB_NEMESIS_BODY_PASSIVE_NAME": "Forma Vitae Ultima",
     "ROB_NEMESIS_BODY_PASSIVE_DESCRIPTION": "<style=cIsDamage>Damnum inferre</style> <style=cIsHealth>Biomassam</style> recondit, <style=cIsDamage>damnum</style> tuum augens cum plena est. Saltus <style=cIsDamage>onerari</style> possunt pro <style=cIsUtility>ingentibus saltibus</style>.",
-    "ROB_NEMESIS_BODY_PASSIVE2_NAME": "Armatura Biologica",
+    "ROB_NEMESIS_BODY_PASSIVE2_NAME": "Arma Biologica",
     "ROB_NEMESIS_BODY_PASSIVE2_DESCRIPTION": "Nemesis T-Type <style=cIsHealth>mutari</style> potest <style=cIsDamage>personas magni momenti</style> devorando, <style=cIsDamage>artes novas et amplificatas</style> obtinens.",
     "ROB_NEMESIS_BODY_PASSIVE22_NAME": "Augmentum Massae Muscularis",
     "ROB_NEMESIS_BODY_PASSIVE22_DESCRIPTION": "<style=cIsUtility>Impetus comminus</style> <style=cIsDamage>20%</style> plus damni inferunt, <style=cIsHealth>SED socii damnum accipere possunt</style>.",

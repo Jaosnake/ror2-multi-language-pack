@@ -37,7 +37,7 @@
     "ITEM_TREASURECACHEVOIDCONSUMED_DESC": "Uma chave gasta? Para lembrar um item conquistado.",
     "REMINDER_KEYVOID": "Destrave a <color=#FF9EEC>Caixa Incrustada</color>",
     "REMINDER_KEYVOID_MANY": "Destrave as <color=#FF9EEC>Caixas Incrustadas</color> ({0}/{0})",
-    "ITEM_SCRAPYELLOW_PICKUP": "Não faz nada. Prioritário quando usado com <style=cIsTierBoss>Impressoras 3D Selvagens.</style>.",
+    "ITEM_SCRAPYELLOW_PICKUP": "Não faz nada. Tem prioridade quando usado com <style=cIsTierBoss>Impressoras 3D Selvagens</style>.",
     "ITEM_SCRAPYELLOW_DESC": "Não faz nada. Prioritário quando usado com <style=cIsTierBoss>Impressoras 3D Selvagens</style>.",
     "LUNARWISP_BODY_NAME_": "Quimera Lunar Espírito",
     "UNLOCKABLE_LOG_LUNARWISP": "Registro de Monstro: Quimera Lunar Golem",
@@ -70,6 +70,11 @@
     "REMINDER_PORTAL_VOID": "Prossiga pelo <style=cIsVoid>Portal do Vazio</style>",
     "REMINDER_PORTAL_GREEN": "Prossiga pelo <style=cRebirth>Portal Verde</color>",
     "REMINDER_PORTAL_AC": "Prossiga pelo <color=#c6d5ff>Portal Criptografado</color>",
-    "REMINDER_PORTAL_SOLUSWEB": "Prossiga pelo <color=#FF269C>Portal Descriptografado</color>"
+    "REMINDER_PORTAL_SOLUSWEB": "Prossiga pelo <color=#FF269C>Portal Descriptografado</color>",
+    "BEETLEGUARDALLY_SKILL_DESCRIPTION": "Golpeia os inimigos próximos causando <style=cIsDamage>440%</style> de dano.\nDispara fissuras na terra que causam <style=cIsDamage>300%</style> de dano.",
+    "SHRINE_REVIVE_MESSAGE_DEAD_YOUAND": "<style=cShrine>Os corpos de você{0} foram remodelados.</color>",
+    "SKILL_VOIDFIEND_CORRUPT_M2": "Dispara uma bomba de plasma em arco que causa <style=cisDamage>1100% de dano.</style>",
+    "STAT_BUFFS_RECIEVED": "Buffs recebidos",
+    "STAT_MINION_HEALTHHEALED": "Cura recebida por lacaios"
   }
 }

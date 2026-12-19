@@ -1,6 +1,6 @@
 {
   "name": "EclipsedShores_LanguagePack",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack",
   "description": "Brazilian Portuguese for texts of Eclipsed Shores modpack mods that had no pt-BR translation.",
   "dependencies": [

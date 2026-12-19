@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: الإتقان",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "بشخصية Rifter، اختم اللعبة أو امحُ نفسك على صعوبة Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "انقل 10 أعداء أو أكثر آنيًا دفعة واحدة!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>ساحق</style><style=cSub>يزداد الضرر بنسبة <style=cIsDamage>120%</style> لكل عدو يُصاب.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>ساحق</style><style=cSub>يزداد الضرر بنسبة <style=cIsDamage>120%</style> لكل عدو يُصاب.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: تشابك الواقع"
   }
 }

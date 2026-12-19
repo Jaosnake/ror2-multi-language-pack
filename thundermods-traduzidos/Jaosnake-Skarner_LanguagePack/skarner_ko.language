@@ -1,0 +1,24 @@
+{
+  "ko": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "태고의 군주",
+    "SKARNER_OUTRO": "..그리하여 그는 떠났다.",
+    "SKARNER_FAIL": "..그리하여 그는 사라졌다.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "기본",
+    "SKARNERBODY_SKIN01_NAME": "사막의 재앙",
+    "SKARNERBODY_SKIN02_NAME": "대지룬",
+    "SKARNERBODY_SKIN03_NAME": "전투 기계",
+    "SKARNERBODY_SKIN04_NAME": "사막의 수호자",
+    "SKARNERBODY_SKIN05_NAME": "우주 전갈",
+    "SKARNER_PASSIVE_NAME": "진동의 가닥",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarner의 스킬이 적중한 적에게 <style=cIsUtility>4초</style> 동안 전율 중첩을 적용하며, 다시 적중하면 지속시간이 초기화되고 최대 <style=cIsDamage>3</style>회까지 중첩됩니다. <style=cIsDamage>3</style>중첩에 걸린 적은 초당 <style=cIsDamage>150%의 피해</style>를 입습니다. <style=cIsDamage>피해량</style>과 <style=cIsUtility>크기</style>는 <style=cIsHealth>추가 체력</style>에 비례합니다.",
+    "SKARNER_M1": "부서진 대지",
+    "SKARNER_M1_DESCRIPTION": "Skarner가 집게발로 적을 움켜쥐어 <style=cIsDamage>285%의 피해</style>를 입히고 세 번째 타격으로 <style=cIsDamage>350%의 피해</style>를 주며 마무리합니다. <style=cIsUtility>지면에 닿아 있는</style> 동안에는 매 세 번째 타격마다 Skarner가 땅에서 바위를 뜯어 던져 대신 <style=cIsDamage>360%의 피해</style>를 입힙니다.",
+    "SKARNER_M2": "대지의 수호자",
+    "SKARNER_M2_DESCRIPTION": "Skarner가 집게발로 땅을 내리쳐 <style=cIsHealing>최대 체력의 20%만큼 보호막</style>을 얻고, <style=cIsDamage>420%의 피해</style>를 입히며 <style=cIsDamage>둔화</style>시키는 충격파를 방출합니다.",
+    "SKARNER_UTIL": "이쉬탈의 격돌",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner가 앞으로 돌진하며 주변의 적들을 최대 <style=cIsUtility>4초</style> 동안 끌고 갑니다. 지속시간이 끝나거나 스킬을 다시 사용하거나 벽에 부딪히면 Skarner가 땅을 내리쳐 붙잡은 적 하나당 <style=cIsDamage>240%의 피해</style>를 입히고 <style=cIsDamage>기절</style>시킵니다.",
+    "SKARNER_SPEC": "꿰뚫기",
+    "SKARNER_SPEC_DESCRIPTION": "시전 중 꼬리침을 모아 앞으로 내질러 <style=cIsDamage>450%의 피해</style>를 주고 최대 <style=cIsDamage>3</style>명을 꿰뚫습니다. 하나 이상 적중 시 <style=cIsUtility>이동 속도 40%</style> 증가. 꿰뚫린 적은 모든 <style=cIsDamage>피해가 20%</style> 증가하며 최대 <style=cIsUtility>3초</style>간 붙잡혔다가 종료 또는 재사용 시 던져집니다. <style=cIsDamage>보스</style>는 <style=cIsDamage>두 배</style>의 피해를 입습니다."
+  }
+}

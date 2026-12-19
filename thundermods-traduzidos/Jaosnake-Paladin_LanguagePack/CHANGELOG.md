@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.8
+
+- Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).
+- Latin: skill, skin and subtitle names were still in English; they are now translated, and Beads of Fealty, Gnarled Woodsprite and the Stunning, Shocking and Agile keywords use the P.E.L.E Latin names.
+- The "A Paladin's Vow" achievement is now translated in French, Italian, German, Esperanto, Spanish, Japanese, Korean, Russian, Turkish and Ukrainian.
+- Beads of Fealty and Gnarled Woodsprite now use the official game names in the achievement texts.
+- Skill names quoted inside descriptions and tips now match the translated skill names (Ukrainian, German, Turkish, Korean and Latin).
+- Korean: the character name is now spelled the same way everywhere. Turkish: the character is called Paladin, as in every description, and Spinning Slash no longer means a spinning "/" sign.
+- Japanese: the words "blessed" (Slash, Curse Slash and Spinning Slash) and "slow" (Torpor) were left in English; they are now translated.
+- Royal Capacitor now uses the official game name in Portuguese (Brazil), Japanese, Korean and Turkish, and the P.E.L.E name in Latin.
+- Added the unofficial fan translation notice to the README.
+- Fixed the Japanese and Korean "Agile" keyword left in English; Esperanto "barrier" spelling; Latin keywords Stunning/Shocking/Ignite/Freezing/Slayer.
+
 ## 1.0.7
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).

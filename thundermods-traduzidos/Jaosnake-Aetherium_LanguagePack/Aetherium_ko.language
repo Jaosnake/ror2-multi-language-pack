@@ -7,7 +7,7 @@
     "ITEM_ACCURSED_POTION_DESCRIPTION": "30초마다(중첩당 25% 감소) 이상한 물약을 마시고 반경 20m(중첩당 +5m) 안의 적과 효과를 공유합니다.",
     "ITEM_ALIEN_MAGNET_NAME": "외계 자석",
     "ITEM_ALIEN_MAGNET_PICKUP": "공격 시 적을 자신 쪽으로 끌어당깁니다.",
-    "ITEM_ALIEN_MAGNET_DESCRIPTION": "공격에 적중한 적을 20배의 힘(중첩당 힘 +5배)으로 자신에게 끌어당깁니다.",
+    "ITEM_ALIEN_MAGNET_DESCRIPTION": "공격에 적중한 적을 20배의 힘(중첩당 힘 +5배)로 자신에게 끌어당깁니다.",
     "ITEM_UNSTABLE_DESIGN_NAME": "불안정한 설계",
     "ITEM_UNSTABLE_DESIGN_PICKUP": "30초마다 매우 '친화적인' 달의 키메라를 생성합니다.",
     "ITEM_UNSTABLE_DESIGN_DESCRIPTION": "자신의 창조물이 존재하지 않으면 30초마다 매우 ‘친절한’ 달 키메라를 생성합니다. 키메라는 피해 +400%(중첩당 +100%), 체력 +100%(중첩당 +100%), 공격 속도 +300%, 이동 속도 +28%(중첩당 +28%)를 얻습니다. 적을 처치해 레벨을 올릴 수 있습니다.",

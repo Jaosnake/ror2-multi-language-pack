@@ -1,77 +1,33 @@
-# 🌍 Jaosnake-WolfoQualityOfLife_LanguagePack
+# WolfoQualityOfLife — Translations
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.1-blue)
-![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
-Multi-language translation pack for **WolfoQualityOfLife** (`Wolfo-WolfoQualityOfLife`) by **Wolfo** (v5.2.7).
+Translates [WolfoQualityOfLife](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/), by Wolfo: skills, skins, achievements and lore. Install it and play in your language.
 
-It translates the death and results screen, chat messages, objective reminders, drone info and the item and map texts the mod changes.
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-English, Brazilian Portuguese, Russian, Simplified Chinese and a few German names already come with the original mod. This pack also completes the missing lines and fixes mistakes in them; every other line of those languages stays as the author wrote it.
+## Game languages
 
----
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-### 🇧🇷 Recomendação do P.E.L.E
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) é **opcional**, mas **necessário** para quem deseja jogar em Ucraniano (`UA`/`uk`), Esperanto (`eo`), Latim (`la`), Árabe (`ar`), Hindi (`hi`), Tailandês (`th`), Tcheco (`cs`), Grego (`el`), Indonésio (`id`), Polonês (`pl`), Português de Portugal (`pt-PT`) ou Vietnamita (`vi`), que o jogo não oferece. Os outros 8 idiomas funcionam apenas com `R2API.Language`.
+## Extra languages with P.E.L.E
 
-### 🇺🇸 P.E.L.E Recommendation
-[P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional**, but **required** if you want to play in Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Hindi (`hi`), Thai (`th`), Czech (`cs`), Greek (`el`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`) or Vietnamese (`vi`), which the game does not offer. The other 8 languages work with `R2API.Language` alone.
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt
 
----
+These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
-## 📦 Dependencies
-| Package | Version |
-|---------|---------|
-| Wolfo-WolfoQualityOfLife | `5.2.7` |
-| RiskofThunder-R2API_Language | `1.1.0` |
+*If the P.E.L.E page is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/PELE) and add it in your mod manager with **Import local mod**.*
 
-## 🌐 Added Languages (20)
-| Flag | Language | Code | Tokens |
-|:---:|---|:---:|:---:|
-| 🇩🇪 | German ¹ | `de` | 297 |
-| 🇪🇸 | Spanish (LATAM) | `es-419` | 297 |
-| 🇪🇸 | Spanish (Spain) | `es-ES` | 297 |
-| 🇫🇷 | French | `FR` | 297 |
-| 🇮🇹 | Italian | `IT` | 297 |
-| 🇯🇵 | Japanese | `ja` | 297 |
-| 🇰🇷 | Korean | `ko` | 297 |
-| 🇹🇷 | Turkish | `tr` | 297 |
-| 🇺🇦 | Ukrainian ⚡ | `UA` / `uk` | 235 |
-| 🟢 | Esperanto ⚡ | `eo` | 235 |
-| 🏛️ | Latin ⚡ | `la` | 235 |
-| 🇸🇦 | Arabic ⚡ | `ar` | 235 |
-| 🇮🇳 | Hindi ⚡ | `hi` | 235 |
-| 🇹🇭 | Thai ⚡ | `th` | 235 |
-| 🇨🇿 | Czech ⚡ | `cs` | 235 |
-| 🇬🇷 | Greek ⚡ | `el` | 235 |
-| 🇮🇩 | Indonesian ⚡ | `id` | 235 |
-| 🇵🇱 | Polish ⚡ | `pl` | 235 |
-| 🇵🇹 | Portuguese (Portugal) ⚡ | `pt-PT` | 235 |
-| 🇻🇳 | Vietnamese ⚡ | `vi` | 235 |
+## Requirements
 
-⚡ Needs P.E.L.E. For these languages, base game texts that the mod only recolours or extends keep the P.E.L.E translation.
+- [WolfoQualityOfLife](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/) `5.2.7`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
-¹ The original mod already includes a few German names; they are kept, except for one spelling fix.
+## Found a mistake?
 
-## 🛠️ Completed and Fixed Languages
-| Flag | Language | Code | Added | Fixed |
-|:---:|---|:---:|:---:|:---:|
-| 🇧🇷 | Portuguese (Brazil) | `pt-BR` | 30 | 41 |
-| 🇨🇳 | Chinese (Simplified) | `zh-CN` | 31 | 40 |
-| 🇷🇺 | Russian | `RU` | 195 | 19 |
-| 🇺🇸 | English | `en` | 0 | 6 |
-
-Unused and hidden items or equipment that the mod names for fun are not translated.
-
----
-
-## 👤 Credits
-| Role | Name |
-|------|------|
-| Original Mod and its original translations | [Wolfo](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/) and the mod's translators |
-| Translations | Jaosnake (AI assisted) |
-
----
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
 
 ## License
 
@@ -79,16 +35,23 @@ These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link
 
 **⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
 
-## 🐍 More mods by Jaosnake · Mais mods do Jaosnake
-🇺🇸 Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
-
-🇧🇷 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
----
+## 💬 Feedback
+
+Did this pack help you? [Tell me on GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Praise, complaints, questions or ideas are all welcome, and every one of them helps me make the packs better.
+
+Este pack te ajudou? [Conta pra mim no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues). Elogio, crítica, dúvida ou sugestão: tudo é bem-vindo, e cada retorno me ajuda a melhorar os packs.
 
 ## ☕ Support
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?logo=ko-fi)](https://ko-fi.com/jaosnake)
+
+These translations are free. If this one helped you play in your language, consider buying me a coffee: it helps pay for the tools that keep the packs updated.
+
+Estas traduções são gratuitas. Se esta te ajudou a jogar na sua língua, me paga um café? Ajuda a bancar as ferramentas que mantêm os pacotes atualizados.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)

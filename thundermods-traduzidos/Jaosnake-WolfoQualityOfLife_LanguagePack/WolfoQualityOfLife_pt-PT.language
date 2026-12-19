@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Mais Compras de Sangue",
     "EQUIPMENT_AFFIXVOID_NAME": "Curiosidade Nascida do Vazio",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Fica infestado pelo Vazio.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Aumenta a <style=cIsHealing>vida máxima</style> em <style=cIsHealing>50%</style>.\nDiminui o <style=cIsDamage>dano base</style> em <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> de probabilidade de <style=cIsDamage>Colapsar</style> os inimigos ao atingir.\n<style=cIsHealing>Bloqueia</style> o dano recebido uma vez a cada <style=cIsUtility>15 segundos</style>. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Aumenta a <style=cIsHealing>vida máxima</style> em <style=cIsHealing>50%</style>.\nDiminui o <style=cIsDamage>dano base</style> em <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> de probabilidade de <style=cIsDamage>Colapsar</style> os inimigos ao atingir.\n<style=cIsHealing>Bloqueia</style> o dano recebido uma vez a cada <style=cIsUtility>15 segundos</style>. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Não faz nada. Tem prioridade quando usado com <style=cIsTierBoss>Impressoras 3D Invadidas pela Vegetação</style>."
   }
 }

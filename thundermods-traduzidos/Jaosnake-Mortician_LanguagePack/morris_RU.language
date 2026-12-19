@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Удар Лопатой",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Ударьте лопатой, нанеся <style=cIsDamage>800% урона</style>. Удары по гулям и надгробиям <style=cIsUtility>запускают их</style> и наносят <style=cIsDamage>350% урона</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Поднять Мёртвых",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Духовная связь</style>. Призовите гуля на землю перед собой. Гули кусают, нанося <style=cIsDamage>150% урона</style>, и плюются <style=cIsDamage>чумной</style> желчью, нанося <style=cIsDamage>100% урона</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Духовная связь</style>. Призовите гуля на землю перед собой. Гули кусают, нанося <style=cIsDamage>150% урона</style>, и плюются желчью с <style=cIsDamage>Увяданием</style>, нанося <style=cIsDamage>100% урона</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Жертвоприношение",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Подорвите</style> выбранного гуля, нанеся <style=cIsDamage>700% урона</style>, и <style=cIsHealing>восстановите 15% максимального здоровья</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Надгробие",

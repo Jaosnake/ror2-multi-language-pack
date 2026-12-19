@@ -1,0 +1,24 @@
+{
+  "id": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Primordial Sovereign",
+    "SKARNER_OUTRO": "..dan ia pun pergi.",
+    "SKARNER_FAIL": "..dan ia pun menghilang.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Bawaan",
+    "SKARNERBODY_SKIN01_NAME": "Sandscourge",
+    "SKARNERBODY_SKIN02_NAME": "Earthrune",
+    "SKARNERBODY_SKIN03_NAME": "Battlecast",
+    "SKARNERBODY_SKIN04_NAME": "Penjaga Pasir",
+    "SKARNERBODY_SKIN05_NAME": "Cosmic Sting",
+    "SKARNER_PASSIVE_NAME": "Benang Getaran",
+    "SKARNER_PASSIVE_DESCRIPTION": "Kemampuan Skarner menerapkan satu tumpukan Gempa pada musuh yang terkena selama <style=cIsUtility>4 dtk</style>, diperbarui pada penerapan berikutnya dan menumpuk hingga <style=cIsDamage>3</style> kali. Musuh yang terkena <style=cIsDamage>3</style> tumpukan menerima <style=cIsDamage>150% kerusakan</style> per detik. <style=cIsDamage>Kerusakan</style> dan <style=cIsUtility>ukuran</style> meningkat seiring <style=cIsHealth>kesehatan bonus</style>.",
+    "SKARNER_M1": "Shattered Earth",
+    "SKARNER_M1_DESCRIPTION": "Skarner mencengkeram musuh dengan cakarnya, memberikan <style=cIsDamage>285% kerusakan</style> dan mengakhiri dengan pukulan ketiga sebesar <style=cIsDamage>350% kerusakan</style>. Saat <style=cIsUtility>berada di tanah</style>, setiap pukulan ketiga, Skarner mencabut batu besar dari tanah dan melemparkannya untuk memberikan <style=cIsDamage>360% kerusakan</style> sebagai gantinya.",
+    "SKARNER_M2": "Seismic Bastion",
+    "SKARNER_M2_DESCRIPTION": "Skarner menghantamkan cakarnya ke tanah, memberikan <style=cIsHealing>20% kesehatan maks sebagai penghalang</style>, dan melepaskan gelombang kejut sebesar <style=cIsDamage>420% kerusakan</style> serta <style=cIsDamage>memperlambat</style>.",
+    "SKARNER_UTIL": "Ixtal's Impact",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner menerjang maju, membawa musuh di sekitarnya bersamanya hingga <style=cIsUtility>4 dtk</style>. Di akhir durasi, saat mengaktifkan ulang kemampuan atau menabrak dinding, Skarner menghantam tanah memberikan <style=cIsDamage>240% kerusakan</style> untuk setiap musuh yang tertangkap dan <style=cIsDamage>melumpuhkan</style>.",
+    "SKARNER_SPEC": "Impale",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner menyiapkan sengatnya saat digunakan lalu menyabetkannya ke depan, memberi <style=cIsDamage>450% kerusakan</style> dan menusuk hingga <style=cIsDamage>3</style> musuh. Dapat <style=cIsUtility>40% kecepatan gerak</style> jika minimal satu tertusuk. Selama tertusuk, mereka menerima <style=cIsDamage>20% kerusakan</style> ekstra dari semua sumber, menempel hingga <style=cIsUtility>3 dtk</style>, lalu dilempar di akhir atau aktivasi ulang. <style=cIsDamage>Bos</style> terkena <style=cIsDamage>dua kali</style> lipat."
+  }
+}

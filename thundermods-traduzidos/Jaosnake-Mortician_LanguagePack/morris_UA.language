@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Удар лопатою",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Замахніться лопатою, завдаючи <style=cIsDamage>800% шкоди</style>. Удар лопатою по упирях і надгробках <style=cIsUtility>запускає їх</style>, завдаючи <style=cIsDamage>350% шкоди</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Воскресити мертвих",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Духовний зв’язок</style>. Викличте упиря на землі перед собою. Упирі кусають, завдаючи <style=cIsDamage>150% шкоди</style>, та плюють <style=cIsDamage>чумною</style> жовчю, завдаючи <style=cIsDamage>100% шкоди</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Духовний зв’язок</style>. Викличте упиря на землі перед собою. Упирі кусають, завдаючи <style=cIsDamage>150% шкоди</style>, та плюють жовчю з <style=cIsDamage>Блайтом</style>, завдаючи <style=cIsDamage>100% шкоди</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Жертвоприношення",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Підірвіть</style> вибраного упиря, завдавши <style=cIsDamage>700% шкоди</style>, і <style=cIsHealing>відновіть 15% максимального здоров’я</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Надгробок",

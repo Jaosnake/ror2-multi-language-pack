@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2
+
+- Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
+- Adds Arabic, Hindi and Thai. These need P.E.L.E.
+- Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
+- Adds Arabic, Hindi and Thai. These need P.E.L.E.
+- Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
+- Adds Arabic, Hindi and Thai. These need P.E.L.E.
+- Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.
+
 ## 1.0.1
 
 - Fixed texts that did not match the original mod (descriptions, titles and missing lines).

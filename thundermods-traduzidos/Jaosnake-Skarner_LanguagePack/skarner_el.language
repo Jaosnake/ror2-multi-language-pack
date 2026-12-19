@@ -1,0 +1,24 @@
+{
+  "el": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Αρχέγονος Άρχοντας",
+    "SKARNER_OUTRO": "..και έτσι έφυγε.",
+    "SKARNER_FAIL": "..και έτσι εξαφανίστηκε.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Προεπιλογή",
+    "SKARNERBODY_SKIN01_NAME": "Μάστιγα της Άμμου",
+    "SKARNERBODY_SKIN02_NAME": "Ρούνος της Γης",
+    "SKARNERBODY_SKIN03_NAME": "Μηχανή Πολέμου",
+    "SKARNERBODY_SKIN04_NAME": "Φύλακας της Άμμου",
+    "SKARNERBODY_SKIN05_NAME": "Κοσμικό Κεντρί",
+    "SKARNER_PASSIVE_NAME": "Νήματα δονήσεων",
+    "SKARNER_PASSIVE_DESCRIPTION": "Οι ικανότητες του Skarner εφαρμόζουν μια στοίβα Σεισμού στους εχθρούς που χτυπιούνται για <style=cIsUtility>4 δευτ.</style>, ανανεώνοντας τη διάρκεια σε επόμενες εφαρμογές και συσσωρεύοντας έως <style=cIsDamage>3</style> φορές. Οι εχθροί με <style=cIsDamage>3</style> στοίβες δέχονται <style=cIsDamage>150% ζημιά</style> ανά δευτερόλεπτο. Η <style=cIsDamage>ζημιά</style> και το <style=cIsUtility>μέγεθος</style> αυξάνονται με τη <style=cIsHealth>μπόνους υγεία</style>.",
+    "SKARNER_M1": "Θρυμματισμένη Γη",
+    "SKARNER_M1_DESCRIPTION": "Ο Skarner σφίγγει τους εχθρούς με τις δαγκάνες του, προκαλώντας <style=cIsDamage>285% ζημιά</style> και ολοκληρώνοντας με το τρίτο χτύπημα για <style=cIsDamage>350% ζημιά</style>. Όσο βρίσκεται <style=cIsUtility>στο έδαφος</style>, κάθε τρίτο χτύπημα ο Skarner ξεριζώνει έναν ογκόλιθο από το έδαφος και τον πετάει προκαλώντας αντ' αυτού <style=cIsDamage>360% ζημιά</style>.",
+    "SKARNER_M2": "Σεισμικό Προτείχισμα",
+    "SKARNER_M2_DESCRIPTION": "Ο Skarner χτυπά τις δαγκάνες του στο έδαφος, παρέχοντας <style=cIsHealing>20% μέγιστης υγείας ως φράγμα</style> και απελευθερώνοντας ένα ωστικό κύμα που προκαλεί <style=cIsDamage>420% ζημιά</style> και <style=cIsDamage>επιβραδύνει</style>.",
+    "SKARNER_UTIL": "Πρόσκρουση της Ιστάλ",
+    "SKARNER_UTIL_DESCRIPTION": "Ο Skarner εφορμά προς τα εμπρός, παρασύροντας κοντινούς εχθρούς μαζί του για έως <style=cIsUtility>4 δευτ.</style> Στο τέλος της διάρκειας, με επανενεργοποίηση της ικανότητας ή με πρόσκρουση σε τοίχο, ο Skarner χτυπά το έδαφος προκαλώντας <style=cIsDamage>240% ζημιά</style> για κάθε εχθρό που άρπαξε και τους <style=cIsDamage>ζαλίζει</style>.",
+    "SKARNER_SPEC": "Σούβλισμα",
+    "SKARNER_SPEC_DESCRIPTION": "Ετοιμάζει τα κεντριά και τα ρίχνει μπροστά, κάνοντας <style=cIsDamage>450% ζημιά</style> και σουβλίζοντας έως <style=cIsDamage>3</style> εχθρούς. Δίνει <style=cIsUtility>40% ταχύτητα</style> αν χτυπήσει έναν. Δέχονται <style=cIsDamage>+20% ζημιά</style>, μένουν πάνω του έως <style=cIsUtility>3 δευτ.</style> και πετιούνται στο τέλος ή με επανενεργοποίηση. <style=cIsDamage>Αρχηγοί</style> παίρνουν <style=cIsDamage>διπλάσια</style>."
+  }
+}

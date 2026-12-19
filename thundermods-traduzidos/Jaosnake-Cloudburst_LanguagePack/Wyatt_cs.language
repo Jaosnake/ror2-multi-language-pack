@@ -1,0 +1,26 @@
+{
+  "cs": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "Štíhlé, zlé úklidové stroje",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...a tak odešli, s dobře odvedenou prací",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...a tak zmizeli a zanechali ještě větší nepořádek, než když začínali.",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian je mistr úklidového válčení, který využívá gravitaci svých nepřátel ve svůj prospěch<color=#CCD3E0>\n\n< ! > Řetězové kombinace s Grav-Koštětem zvedají nepřátele výš a výš.\n\n< ! > Poté, co nepřátele zvedneš do vzduchu pomocí Grav-Koštěte a MAID, je napíchni Vynesením smetí, abys způsobil velké poškození!\n\n< ! > Použij dvojitý skok z Proudu, abys mohl kombinovat nepřátele ve vzduchu, nebo použij brnění, abys unikl ze svízelné situace.\n\n< ! > Použij MAID ke zvednutí nepřátel do vzduchu a k přemístění, abys mohl nepřátele dál kombinovat.\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "Nemůžu přestat. Nemůžu přestat. Každý krok, který udělám, je krok, který nemůžu vzít zpět. Ať se děje co chce, najdu to.\n\nTo všechno je rytmus, jenom rytmus. Každé vybočení z řady je trest. Budu poslouchat groove. Nic mě teď nemůže zastavit.\n\nKaždá jizva stojí za to. Cítím to, dostávám se k tomu blíž. Budu to mít a bude to moje.\n\nI přes tu krev to stojí za to. Najdu, co chci, a vrátím se domů.\n\nBez ohledu na to, kolik jich pobiju, bude to moje... Nemůže se přede mnou přede mnou skrývat navěky.\n\nJe to tady, cítím to. Tahle bezpečnostní truhla to má. Vypáčím ji a najdu to.\n\nJe to... konečně moje. Držím to v pohmožděných rukou. Opravdu už to jsou roky? \n\nBude to milovat, to vím.\n\n\"",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>Beztížnost</style><style=cSub><style=cIsUtility>Odstraní gravitaci</style> z cíle a <style=cIsUtility>zpomalí pohyb a rychlost útoku</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>Sražení</style><style=cSub>Přinutí nepřítele padat dolů, což způsobí <style=cIsDamage>rázovou vlnu</style>, pokud dopadne na terén, a udělí <style=cIsDamage>200% poškození</style> + <style=cIsDamage>30% poškození</style> za každý metr pádu.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>Proud</style><style=cSub>Získáš <style=cIsDamage>30 brnění</style> + <style=cIsDamage>5 brnění</style> za každou vrstvu <style=cIsUtility>Rytmu</style>.\nZískáš <style=cIsUtility>dvojitý skok</style>.\nZískáš <style=cIsUtility>+30% snížení časovače.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Při zásahu získáš vrstvu <style=cIsUtility>Rytmu</style>, což ti poskytne <style=cIsUtility>20% rychlosti pohybu</style> za vrstvu. Mimo boj slábne.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Gravitační koště",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Obratný</style>. Švihni koštětem za <style=cIsDamage>100% poškození</style>. Každý třetí zásah udělí <style=cIsDamage>200% poškození</style> a aplikuje <style=cIsUtility>beztížnost</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Vynesení smetí",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Nasadit naviják</s> Magicky letíš k nepříteli, zasáhneš ho za <style=cIsDamage>300%</style> poškození a <style=cIsDamage>srazíš</style> ho.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Proud",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "Aktivuj <style=cIsDamage>Proud</style> na <style=cIsUtility>4 sekundy</style> + <style=cIsUtility>0.4 sekundy</style> za každou vrstvu <style=cIsUtility>Rytmu</style>, čímž získáš <style=cIsDamage>brnění, dvojitý skok a snížení časovače</style>. Během <style=cIsDamage>Proudu</style> nemůžeš ztratit ani získat <style=cIsUtility>Rytmus</style>. Poté, co <style=cIsDamage>Proud</style> skončí, ztratíš všechny vrstvy <style=cIsUtility>Rytmu</style>.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Pošli svou jednotku <style=cIsUtility>MAID</style>, aby se řítila skrz nepřátele za <style=cIsDamage>300% poškození</style>, než se krátce zastaví a vrátí se k tobě. Aktivuj znovu, abys se přitáhl k <style=cIsUtility>MAID</style> a explodoval za <style=cIsDamage>500% poškození</style> a aplikoval <style=cIsUtility>Beztížnost</style>.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "Klasika",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Mistrovství",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Jako Custodian dokonči hru nebo obliteruj na Monsoon."
+  }
+}

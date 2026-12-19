@@ -1,0 +1,26 @@
+{
+  "hi": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "चुस्त, दमदार, सफ़ाई मशीनें",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...और इस तरह वे चले गए, काम बखूबी हो गया",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...और इस तरह वे गायब हो गए, शुरू करने से पहले की तुलना में भी बड़ी गंदगी छोड़कर",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian सफ़ाई युद्ध का माहिर है जो अपने दुश्मनों के गुरुत्वाकर्षण को अपने फ़ायदे के लिए नियंत्रित करता है<color=#CCD3E0>\n\n< ! > दुश्मनों को और ऊँचा उठाने के लिए Grav-Broom के कॉम्बो को श्रृंखलाबद्ध करें।\n\n< ! > Grav-Broom और MAID से दुश्मनों को हवा में उठाने के बाद उन्हें ट्रैश आउट से स्पाइक करें, बड़ी क्षति के लिए!\n\n< ! > हवा में दुश्मनों को कॉम्बो करने के लिए फ्लो से डबल जंप का उपयोग करें, या मुश्किल स्थिति से बाहर निकलने के लिए आर्मर का उपयोग करें।\n\n< ! > दुश्मनों को हवा में उठाने के लिए MAID का उपयोग करें, और आगे दुश्मनों को कॉम्बो करने के लिए खुद को नई जगह पर ले जाएं।\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "अब रुक नहीं सकता। अब रुक नहीं सकता। मेरा हर कदम ऐसा कदम है जिसे मैं वापस नहीं ले सकता। चाहे कुछ भी हो जाए, मैं इसे ढूँढ़कर रहूँगा।\n\nयह सब एक लय है, बस एक लय। जब भी मैं लाइन से बाहर निकलता हूँ, यह एक सज़ा है। मैं ताल का पालन करूँगा। अब मुझे कोई नहीं रोक सकता।\n\nहर निशान इसके लायक है। मैं इसे महसूस कर सकता हूँ, मैं इसके और करीब आ रहा हूँ। मैं इसे पा लूँगा, और यह मेरा होगा।\n\nचाहे कितना भी खून बहे, यह इसके लायक है। मैं जो चाहता हूँ उसे ढूँढ़ लूँगा, और मैं घर लौटूँगा।\n\nमैं चाहे कितनों को कत्ल करूँ, यह मेरा होगा... यह हमेशा के लिए मुझसे मुझसे छिप नहीं सकता।\n\nयह यहीं है, मैं इसे महसूस कर सकता हूँ। इस सुरक्षा संदूक में यह है। मैं इसे तोड़कर खोलता हूँ, और मुझे यह मिल जाता है।\n\nयह... आख़िरकार मेरा है। मैं इसे अपने चोटिल हाथों में थामे हुए हूँ। क्या सच में कई साल बीत गए हैं? \n\nउसे यह बहुत पसंद आएगा, मुझे पता है।\n\n\"",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>भारहीन</style><style=cSub>लक्ष्य से <style=cIsUtility>गुरुत्व हटाता है</style> और <style=cIsUtility>गति तथा हमले की गति धीमी करता है</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>स्पाइकिंग</style><style=cSub>किसी शत्रु को नीचे की ओर गिरने के लिए विवश करता है, जिससे यदि वे भूभाग से टकराते हैं तो <style=cIsDamage>शॉकवेव</style> उत्पन्न होती है, और गिरे हुए प्रत्येक मीटर के लिए <style=cIsDamage>200% क्षति</style> + <style=cIsDamage>30% क्षति</style> होती है.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>फ्लो</style><style=cSub>प्राप्त करें <style=cIsDamage>30 आर्मर</style> + <style=cIsDamage>5 आर्मर</style> प्रति <style=cIsUtility>ग्रूव</style> स्टैक.\nएक <style=cIsUtility>डबल जंप</style> प्राप्त करें.\nप्राप्त करें <style=cIsUtility>+30% कूलडाउन में कमी.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "हिट करने पर, <style=cIsUtility>ग्रूव</style> का एक स्टैक प्राप्त करें, जो प्रति स्टैक <style=cIsUtility>20% चलने की गति</style> प्रदान करता है. युद्ध से बाहर घटता जाता है.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 ग्रैव-ब्रूम",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>फुर्तीला</style>. अपनी झाड़ू घुमाकर <style=cIsDamage>100% क्षति</style> करें. प्रत्येक तीसरा हमला <style=cIsDamage>200% क्षति</style> करता है और <style=cIsUtility>भारहीन</style> लागू करता है.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "ट्रैश आउट",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>विंच तैनात करें</s> जादुई रूप से किसी शत्रु की ओर उड़ें, उन्हें <style=cIsDamage>300%</style> क्षति पहुँचाएँ और उन्हें <style=cIsDamage>स्पाइक</style> करें.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "फ्लो",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "<style=cIsDamage>फ्लो</style> को <style=cIsUtility>4 सेकंड</style> + <style=cIsUtility>ग्रूव</style> के प्रत्येक स्टैक के लिए <style=cIsUtility>0.4 सेकंड</style> की अवधि के लिए सक्रिय करें, <style=cIsDamage>कवच, डबल जंप और कूलडाउन कमी</style> प्राप्त करते हुए. <style=cIsDamage>फ्लो</style> के दौरान, आप <style=cIsUtility>ग्रूव</style> खो या प्राप्त नहीं कर सकते. <style=cIsDamage>फ्लो</style> समाप्त होने के बाद, <style=cIsUtility>ग्रूव</style> के सभी स्टैक खो दें.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "अपनी <style=cIsUtility>MAID</style> यूनिट को शत्रुओं से टकराते हुए <style=cIsDamage>300% क्षति</style> करने के लिए भेजें, इससे पहले कि वह थोड़ी देर रुककर आपके पास लौट आए. <style=cIsUtility>MAID</style> की ओर खिंचने और <style=cIsDamage>500% क्षति</style> के साथ विस्फोट करने के लिए फिर से सक्रिय करें, <style=cIsUtility>भारहीन</style> लागू करते हुए.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "क्लासिक",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: मास्टरी",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Custodian के रूप में, Monsoon पर गेम पूरा करें या विखंडित करें."
+  }
+}

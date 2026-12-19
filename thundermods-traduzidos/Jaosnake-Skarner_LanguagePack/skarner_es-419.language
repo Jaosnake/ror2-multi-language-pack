@@ -1,0 +1,24 @@
+{
+  "es-419": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Soberano Primordial",
+    "SKARNER_OUTRO": "..y así se marchó.",
+    "SKARNER_FAIL": "..y así se desvaneció.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Predeterminado",
+    "SKARNERBODY_SKIN01_NAME": "Azote de las Arenas",
+    "SKARNERBODY_SKIN02_NAME": "Runaterrestre",
+    "SKARNERBODY_SKIN03_NAME": "Blindaje",
+    "SKARNERBODY_SKIN04_NAME": "Guardián de las Arenas",
+    "SKARNERBODY_SKIN05_NAME": "Aguijón Cósmico",
+    "SKARNER_PASSIVE_NAME": "Hilos del Movimiento",
+    "SKARNER_PASSIVE_DESCRIPTION": "Las habilidades de Skarner aplican una acumulación de Temblor a los enemigos alcanzados durante <style=cIsUtility>4 s</style>, la cual se renueva con aplicaciones posteriores y se acumula hasta <style=cIsDamage>3</style> veces. Los enemigos afectados por <style=cIsDamage>3</style> acumulaciones reciben <style=cIsDamage>150% de daño</style> por segundo. El <style=cIsDamage>daño</style> y el <style=cIsUtility>tamaño</style> escalan con la <style=cIsHealth>vida adicional</style>.",
+    "SKARNER_M1": "Tierra Desgarrada",
+    "SKARNER_M1_DESCRIPTION": "Skarner atrapa a los enemigos con sus pinzas, infligiendo <style=cIsDamage>285% de daño</style> y rematando en el tercer golpe con <style=cIsDamage>350% de daño</style>. Mientras está <style=cIsUtility>en tierra</style>, cada tercer golpe, Skarner arranca una roca del suelo y la arroja para infligir <style=cIsDamage>360% de daño</style> en su lugar.",
+    "SKARNER_M2": "Bastión Sísmico",
+    "SKARNER_M2_DESCRIPTION": "Skarner golpea el suelo con sus pinzas, otorgando un <style=cIsHealing>20% de vida máxima como barrera</style> y liberando una onda de choque que inflige <style=cIsDamage>420% de daño</style> y <style=cIsDamage>ralentiza</style>.",
+    "SKARNER_UTIL": "Impacto Ixtalí",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner embiste hacia adelante, arrastrando a los enemigos cercanos consigo hasta por <style=cIsUtility>4 s</style>. Al final de su duración, al volver a lanzar la habilidad o al estrellarse contra una pared, Skarner golpea el suelo infligiendo <style=cIsDamage>240% de daño</style> por cada enemigo atrapado y los <style=cIsDamage>aturde</style>.",
+    "SKARNER_SPEC": "Empalar",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner prepara sus aguijones al lanzar y los arroja adelante, infligiendo <style=cIsDamage>450% de daño</style> y empalando hasta <style=cIsDamage>3</style> enemigos. Obtiene <style=cIsUtility>40% de velocidad de movimiento</style> si empala a alguno. Empalados, reciben <style=cIsDamage>20% de daño</style> extra de toda fuente, unidos a él hasta <style=cIsUtility>3 s</style>, y son arrojados al acabar o relanzar. Los <style=cIsDamage>jefes</style> sufren el <style=cIsDamage>doble</style> de daño."
+  }
+}

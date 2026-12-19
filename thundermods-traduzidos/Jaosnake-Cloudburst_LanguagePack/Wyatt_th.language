@@ -1,0 +1,26 @@
+{
+  "th": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "เครื่องจักรทำความสะอาดที่กระชับและดุดัน",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...และแล้วพวกเขาก็จากไป งานสำเร็จลุล่วงด้วยดี",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...และแล้วพวกเขาก็หายตัวไป ทิ้งความเละเทะไว้มากกว่าตอนที่พวกเขาเริ่มต้น",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian เป็นปรมาจารย์แห่งสงครามงานภารโรงที่บงการแรงโน้มถ่วงของศัตรูให้เป็นประโยชน์<color=#CCD3E0>\n\n< ! > ใช้คอมโบต่อเนื่องของ Grav-Broom เพื่อยกศัตรูให้สูงขึ้นเรื่อย ๆ\n\n< ! > ใช้ทิ้งขยะเสียบศัตรูหลังจากที่พวกมันถูกยกขึ้นกลางอากาศด้วย Grav-Broom และ MAID เพื่อสร้างความเสียหายมหาศาล!\n\n< ! > ใช้การกระโดดสองชั้นจากการไหลเพื่อคอมโบศัตรูกลางอากาศ หรือใช้เกราะเพื่อหลบหนีจากสถานการณ์คับขัน\n\n< ! > ใช้ MAID ยกศัตรูขึ้นกลางอากาศ และจัดตำแหน่งตัวเองใหม่เพื่อคอมโบศัตรูต่อไป\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "หยุดไม่ได้แล้ว หยุดไม่ได้แล้ว ทุกย่างก้าวที่ฉันก้าวไปคือก้าวที่ฉันย้อนกลับไม่ได้ ไม่ว่าจะเจออะไร ฉันจะพบมันให้ได้\n\nมันคือจังหวะทั้งหมด แค่จังหวะหนึ่ง ทุกครั้งที่ฉันก้าวออกนอกเส้นคือการลงโทษ ฉันจะเชื่อฟังจังหวะนี้ ไม่มีอะไรหยุดฉันได้แล้ว\n\nทุกแผลเป็นคุ้มค่า ฉันรู้สึกได้ ฉันเข้าใกล้มันมากขึ้นเรื่อย ๆ ฉันจะได้มัน และมันจะเป็นของฉัน\n\nไม่ว่าจะต้องหลั่งเลือดเท่าไร มันก็คุ้มค่า ฉันจะพบสิ่งที่ต้องการ และฉันจะกลับบ้าน\n\nไม่ว่าฉันจะสังหารไปกี่คน มันก็จะเป็นของฉัน... มันหนีจากฉัน จากฉัน ไปตลอดกาลไม่ได้หรอก\n\nมันอยู่ที่นี่ ฉันรู้สึกได้ หีบนิรภัยนี้มีมันอยู่ ฉันงัดมันเปิดออก และฉันก็พบมัน\n\nในที่สุดมันก็...เป็นของฉัน ฉันถือมันไว้ในมือที่มีรอยช้ำ มันผ่านมาหลายปีแล้วจริง ๆ หรือ? \n\nเธอจะต้องชอบสิ่งนี้ ฉันรู้\n\n",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>ไร้น้ำหนัก</style><style=cSub><style=cIsUtility>ขจัดแรงโน้มถ่วง</style> ออกจากเป้าหมายและ <style=cIsUtility>ลดความเร็วในการเคลื่อนที่และความเร็วโจมตี</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>การกระแทก</style><style=cSub>บังคับให้ศัตรูตกลงด้านล่าง ก่อให้เกิด<style=cIsDamage>คลื่นกระแทก</style> หากพวกเขากระทบภูมิประเทศ สร้าง<style=cIsDamage>ความเสียหาย 200%</style> + <style=cIsDamage>ความเสียหาย 30%</style> ต่อเมตรที่ตกลงมา.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>การไหล</style><style=cSub>รับ<style=cIsDamage>เกราะ 30</style> + <style=cIsDamage>เกราะ 5</style> สำหรับแต่ละชั้นของ<style=cIsUtility>จังหวะ</style>.\nรับ<style=cIsUtility>การกระโดดสองครั้ง</style>.\nรับ<style=cIsUtility>+30% การลดเวลาคูลดาวน์.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "เมื่อโจมตีโดน ได้รับ<style=cIsUtility>จังหวะ</style>หนึ่งชั้น ซึ่งมอบ<style=cIsUtility>ความเร็วในการเคลื่อนที่ 20%</style> ต่อชั้น จะลดลงเมื่ออยู่นอกการต่อสู้.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "ไม้กวาดแรงโน้มถ่วง G22",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>ว่องไว</style>. ฟาดไม้กวาดของคุณเพื่อสร้าง<style=cIsDamage>ความเสียหาย 100%</style>. ทุก ๆ การโจมตีครั้งที่สามจะสร้าง<style=cIsDamage>ความเสียหาย 200%</style> และมอบ<style=cIsUtility>ไร้น้ำหนัก</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "ทิ้งขยะ",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>ติดตั้งกว้าน</s> บินเข้าหาศัตรูอย่างมหัศจรรย์, โจมตีพวกเขาสร้างความเสียหาย <style=cIsDamage>300%</style> และ<style=cIsDamage>กระแทก</style>พวกเขา.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "การไหล",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "เปิดใช้<style=cIsDamage>การไหล</style>เป็นเวลา<style=cIsUtility>4 วินาที</style> + <style=cIsUtility>0.4 วินาที</style> ต่อหนึ่งชั้นของ<style=cIsUtility>จังหวะ</style>, โดยได้รับ<style=cIsDamage>เกราะ การกระโดดสองครั้ง และการลดเวลาคูลดาวน์</style>. ระหว่าง<style=cIsDamage>การไหล</style> คุณไม่สามารถสูญเสียหรือได้รับ<style=cIsUtility>จังหวะ</style>. หลังจาก<style=cIsDamage>การไหล</style>สิ้นสุด ให้สูญเสีย<style=cIsUtility>จังหวะ</style>ทุกชั้น.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "ส่งยูนิต<style=cIsUtility>MAID</style>ของคุณพุ่งทะลวงศัตรูเพื่อสร้าง<style=cIsDamage>ความเสียหาย 300%</style> ก่อนหยุดชั่วครู่และกลับมาหาคุณ. เปิดใช้อีกครั้งเพื่อดึงตัวเองเข้าหา<style=cIsUtility>MAID</style>และระเบิดสร้าง<style=cIsDamage>ความเสียหาย 500%</style> พร้อมมอบ<style=cIsUtility>ไร้น้ำหนัก</style>.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "คลาสสิก",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: ความเชี่ยวชาญ",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "ในฐานะ Custodian ผ่านเกมหรือทำลายล้างบน Monsoon."
+  }
+}

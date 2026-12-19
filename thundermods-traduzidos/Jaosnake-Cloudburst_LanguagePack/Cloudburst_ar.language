@@ -1,0 +1,11 @@
+{
+  "ar": {
+    "EXPANSION_CLOUDBURST_NAME": "Cloudburst",
+    "EXPANSION_CLOUDBURST_DESCRIPTION": "يضيف محتوى من المود 'Cloudburst' إلى اللعبة.",
+    "CLOUDBURST_GUARDSMAN_BODY_NAME": "حارس الطين",
+    "CLOUDBURST_GUARDSMAN_BODY_SUBTITLE": "",
+    "CLOUDBURST_GUARDSMAN_BODY_LORE": "",
+    "CLOUDBURST_GUARDSMAN_PRIMARY_NAME": "ضربة الحربة",
+    "CLOUDBURST_GUARDSMAN_SECONDARY_NAME": "الدوس"
+  }
+}

@@ -26,7 +26,7 @@
     "ACHIEVEMENT_POCKET_RADAR_DESCRIPTION": "위장 상자를 여세요.",
     "ITEM_SANDSWEPT_SILVER_CORD_NAME": "실버 코드",
     "ITEM_SANDSWEPT_SILVER_CORD_PICKUP": "충격 드론을 얻으세요. 드론 공격은 주변 적들에게 충격을 줄 확률이 있습니다.",
-    "ITEM_SANDSWEPT_SILVER_CORD_DESCRIPTION": "<style=cIsUtility>충격 드론</style>를 획득하세요. 드론이 최대 2(스택당 +1) 300% <style=cIsDamage>TOTAL DAMAGE</style>를 처리하는 대상에게 7%의 확률로 <style=cIsUtility>충격</style>를 발생시킵니다.",
+    "ITEM_SANDSWEPT_SILVER_CORD_DESCRIPTION": "<style=cIsUtility>충격 드론</style>을 획득하세요. 드론이 최대 2(스택당 +1) 300% <style=cIsDamage>TOTAL DAMAGE</style>를 처리하는 대상에게 7%의 확률로 <style=cIsUtility>충격</style>을 발생시킵니다.",
     "ITEM_SANDSWEPT_SILVER_CORD_LORE": "UES의 CEO가 HDTF Inc.에 각 드론의 10,000개 유닛 손실에 대해 고함을 지르는 통화 녹취록입니다.",
     "ITEM_SANDSWEPT_DISSONANT_VEIL_NAME": "불협화음의 베일",
     "ITEM_SANDSWEPT_DISSONANT_VEIL_PICKUP": "장비를 사용할 때 투명해집니다. 투명해지면 즉시 전투와 위험이 사라집니다. 시간이 지나면 재충전됩니다.",
@@ -284,7 +284,7 @@
     "SANDSWEPT_INFERNO_DESC": "네이팜탄 웅덩이를 생성하는 대상에게 초당 300%의 피해를 주는 로켓을 발사합니다.",
     "SANDSWEPT_INFERNO_PICKUP": "네이팜탄 웅덩이를 벗어나는 목표물에 로켓을 발사합니다.",
     "SANDSWEPT_OBJECTIVE_CHARGE_TP_EARLY": "<style=cDeath>{0}s!</style>에서 <style=cDeath>텔레포터 <sprite name=\"TP\" tint=1></style>를 찾아 활성화하세요.",
-    "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "최대 <style=cIsUtility>{0} 아이템</style>를 얻으세요.",
+    "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "최대 <style=cIsUtility>{0} 아이템</style>을 얻으세요.",
     "SANDSWEPT_INPUT_FEATHER": "찢어진 깃털 질주",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "위장된 상자를 여세요."

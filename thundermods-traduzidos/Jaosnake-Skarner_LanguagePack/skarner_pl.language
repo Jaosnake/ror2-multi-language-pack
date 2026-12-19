@@ -1,0 +1,24 @@
+{
+  "pl": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Przedwieczny Suweren",
+    "SKARNER_OUTRO": "..i tak odszedł.",
+    "SKARNER_FAIL": "..i tak zniknął.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Domyślna",
+    "SKARNERBODY_SKIN01_NAME": "Zmora Pustyni",
+    "SKARNERBODY_SKIN02_NAME": "Runy Ziemi",
+    "SKARNERBODY_SKIN03_NAME": "Machina Wojenna",
+    "SKARNERBODY_SKIN04_NAME": "Strażnik Pustyni",
+    "SKARNERBODY_SKIN05_NAME": "Kosmiczne Żądło",
+    "SKARNER_PASSIVE_NAME": "Nici Wibracji",
+    "SKARNER_PASSIVE_DESCRIPTION": "Umiejętności Skarnera nakładają na trafionych wrogów ładunek Trzęsienia na <style=cIsUtility>4 s</style>, odświeżany przy kolejnych trafieniach i kumulujący się do <style=cIsDamage>3</style> razy. Wrogowie z <style=cIsDamage>3</style> ładunkami otrzymują <style=cIsDamage>150% obrażeń</style> na sekundę. <style=cIsDamage>Obrażenia</style> i <style=cIsUtility>rozmiar</style> skalują się z <style=cIsHealth>dodatkowym zdrowiem</style>.",
+    "SKARNER_M1": "Roztrzaskana Ziemia",
+    "SKARNER_M1_DESCRIPTION": "Skarner ściska wrogów szczypcami, zadając <style=cIsDamage>285% obrażeń</style> i kończąc trzecim uderzeniem za <style=cIsDamage>350% obrażeń</style>. Będąc <style=cIsUtility>na ziemi</style>, przy co trzecim uderzeniu Skarner wyrywa z ziemi głaz i rzuca nim, zadając zamiast tego <style=cIsDamage>360% obrażeń</style>.",
+    "SKARNER_M2": "Sejsmiczny Bastion",
+    "SKARNER_M2_DESCRIPTION": "Skarner uderza szczypcami o ziemię, zyskując <style=cIsHealing>20% maks. zdrowia jako barierę</style> i wyzwalając falę uderzeniową, która zadaje <style=cIsDamage>420% obrażeń</style> oraz <style=cIsDamage>spowalnia</style>.",
+    "SKARNER_UTIL": "Uderzenie Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner szarżuje naprzód, niosąc ze sobą pobliskich wrogów przez maksymalnie <style=cIsUtility>4 s</style>. Pod koniec czasu trwania, po ponownym użyciu umiejętności lub po uderzeniu w ścianę, Skarner uderza o ziemię, zadając <style=cIsDamage>240% obrażeń</style> za każdego pochwyconego wroga i <style=cIsDamage>ogłusza</style>.",
+    "SKARNER_SPEC": "Nadzianie",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner napina żądła podczas rzucania i wyrzuca je naprzód, zadając <style=cIsDamage>450% obrażeń</style> i nadziewając do <style=cIsDamage>3</style> wrogów. Zyskuje <style=cIsUtility>40% prędkości ruchu</style>, jeśli nadzieje choć jednego. Nadziani otrzymują <style=cIsDamage>20% więcej obrażeń</style> ze wszystkich źródeł, trzymani do <style=cIsUtility>3 s</style>, po czym na koniec lub przy ponownym użyciu są odrzucani. <style=cIsDamage>Bossowie</style> otrzymują <style=cIsDamage>podwójne</style> obrażenia."
+  }
+}

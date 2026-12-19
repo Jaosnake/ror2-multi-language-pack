@@ -1,0 +1,24 @@
+{
+  "zh-CN": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "上古领主",
+    "SKARNER_OUTRO": "..于是他离开了。",
+    "SKARNER_FAIL": "..于是他消失了。",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "默认",
+    "SKARNERBODY_SKIN01_NAME": "沙暴巨蝎",
+    "SKARNERBODY_SKIN02_NAME": "远土之灵",
+    "SKARNERBODY_SKIN03_NAME": "战地机甲",
+    "SKARNERBODY_SKIN04_NAME": "沙之守护",
+    "SKARNERBODY_SKIN05_NAME": "天蝎星神",
+    "SKARNER_PASSIVE_NAME": "战栗",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarner的技能会对命中的敌人施加一层持续<style=cIsUtility>4秒</style>的战栗，后续命中会刷新持续时间，最多可叠加<style=cIsDamage>3</style>层。带有<style=cIsDamage>3</style>层效果的敌人每秒受到<style=cIsDamage>150%伤害</style>。<style=cIsDamage>伤害</style>和<style=cIsUtility>体型</style>随<style=cIsHealth>额外生命值</style>提升。",
+    "SKARNER_M1": "撼地",
+    "SKARNER_M1_DESCRIPTION": "Skarner用双钳夹击敌人，造成<style=cIsDamage>285%伤害</style>，并以第三次攻击收尾，造成<style=cIsDamage>350%伤害</style>。<style=cIsUtility>处于地面</style>时，每第三次攻击Skarner会从地面扯起一块巨石掷出，改为造成<style=cIsDamage>360%伤害</style>。",
+    "SKARNER_M2": "震地壁垒",
+    "SKARNER_M2_DESCRIPTION": "Skarner用双钳猛击地面，获得<style=cIsHealing>相当于20%最大生命值的屏障</style>，并释放一道冲击波，造成<style=cIsDamage>420%伤害</style>并<style=cIsDamage>减速</style>。",
+    "SKARNER_UTIL": "以绪塔尔冲击",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner向前冲锋，携带着附近的敌人移动最多<style=cIsUtility>4秒</style>。持续时间结束、再次施放该技能或撞到墙壁时，Skarner猛击地面，每抓住一名敌人造成<style=cIsDamage>240%伤害</style>并<style=cIsDamage>眩晕</style>。",
+    "SKARNER_SPEC": "毒刺贯体",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner在施法时间内蓄力毒刺，随后向前猛刺，造成<style=cIsDamage>450%伤害</style>并穿刺最多<style=cIsDamage>3</style>名敌人。只要穿刺至少一名敌人，Skarner就会获得<style=cIsUtility>40%移动速度</style>。被穿刺期间，敌人受到来自所有来源的额外<style=cIsDamage>20%伤害</style>，并附着在Skarner身上最多<style=cIsUtility>3秒</style>。持续时间结束或再次施放该技能时，敌人会被甩飞。<style=cIsDamage>头目</style>改为受到<style=cIsDamage>双倍</style>伤害。"
+  }
+}

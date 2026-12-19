@@ -1,0 +1,24 @@
+{
+  "UA": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Споконвічний володар",
+    "SKARNER_OUTRO": "..і так він пішов.",
+    "SKARNER_FAIL": "..і так він зник.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Стандартний",
+    "SKARNERBODY_SKIN01_NAME": "Бич пісків",
+    "SKARNERBODY_SKIN02_NAME": "Руна землі",
+    "SKARNERBODY_SKIN03_NAME": "Бойова машина",
+    "SKARNERBODY_SKIN04_NAME": "Вартовий пісків",
+    "SKARNERBODY_SKIN05_NAME": "Космічне жало",
+    "SKARNER_PASSIVE_NAME": "Нитки вібрації",
+    "SKARNER_PASSIVE_DESCRIPTION": "Здібності Skarner накладають на уражених ворогів заряд Тремтіння на <style=cIsUtility>4 с</style>, оновлюючи тривалість при повторних влучаннях і накопичуючись до <style=cIsDamage>3</style> разів. Вороги з <style=cIsDamage>3</style> зарядами отримують <style=cIsDamage>150% шкоди</style> за секунду. <style=cIsDamage>Шкода</style> та <style=cIsUtility>розмір</style> зростають від <style=cIsHealth>додаткового здоров'я</style>.",
+    "SKARNER_M1": "Розколота земля",
+    "SKARNER_M1_DESCRIPTION": "Skarner стискає ворогів клешнями, завдаючи <style=cIsDamage>285% шкоди</style> та завершуючи третім ударом на <style=cIsDamage>350% шкоди</style>. Перебуваючи <style=cIsUtility>на землі</style>, на кожен третій удар Skarner вириває валун із землі та жбурляє його, завдаючи натомість <style=cIsDamage>360% шкоди</style>.",
+    "SKARNER_M2": "Сейсмічний бастіон",
+    "SKARNER_M2_DESCRIPTION": "Skarner б'є клешнями по землі, надаючи <style=cIsHealing>20% макс. здоров'я у вигляді бар'єра</style> та випускаючи ударну хвилю, що завдає <style=cIsDamage>420% шкоди</style> й <style=cIsDamage>уповільнює</style>.",
+    "SKARNER_UTIL": "Удар Ішталю",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner кидається вперед, несучи найближчих ворогів із собою до <style=cIsUtility>4 с</style>. Наприкінці дії, при повторному застосуванні здібності або при ударі об стіну Skarner б'є по землі, завдаючи <style=cIsDamage>240% шкоди</style> за кожного схопленого ворога та <style=cIsDamage>оглушуючи</style>.",
+    "SKARNER_SPEC": "Пронизування",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner готує жала й викидає їх уперед, завдаючи <style=cIsDamage>450% шкоди</style> й пронизуючи до <style=cIsDamage>3</style> ворогів. Отримує <style=cIsUtility>40% швидкості руху</style>, пронизавши хоча б одного. Пронизані отримують на <style=cIsDamage>20% більше шкоди</style> з усіх джерел, прикріплені до <style=cIsUtility>3 с</style> й відкидаються в кінці або при повторі. <style=cIsDamage>Боси</style> отримують <style=cIsDamage>подвійну</style> шкоду."
+  }
+}

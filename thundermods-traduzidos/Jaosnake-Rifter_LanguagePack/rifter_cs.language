@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mistrovství",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Rifter vyhraj hru nebo se nech vymazat na obtížnosti Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teleportuj 10 nebo více nepřátel najednou!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Drtivý</style><style=cSub>Poškození zvýšeno o <style=cIsDamage>120%</style> za každého zasaženého nepřítele.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Drtivý</style><style=cSub>Poškození zvýšeno o <style=cIsDamage>120%</style> za každého zasaženého nepřítele.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: Zaplétání reality"
   }
 }

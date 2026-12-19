@@ -1,0 +1,11 @@
+{
+  "hi": {
+    "EXPANSION_CLOUDBURST_NAME": "Cloudburst",
+    "EXPANSION_CLOUDBURST_DESCRIPTION": "'Cloudburst' मॉड से सामग्री को गेम में जोड़ता है।",
+    "CLOUDBURST_GUARDSMAN_BODY_NAME": "मिट्टी का रक्षक",
+    "CLOUDBURST_GUARDSMAN_BODY_SUBTITLE": "",
+    "CLOUDBURST_GUARDSMAN_BODY_LORE": "",
+    "CLOUDBURST_GUARDSMAN_PRIMARY_NAME": "हैल्बर्ड प्रहार",
+    "CLOUDBURST_GUARDSMAN_SECONDARY_NAME": "पदाघात"
+  }
+}

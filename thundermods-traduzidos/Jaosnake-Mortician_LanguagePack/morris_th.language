@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "ฟาดพลั่ว",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "เหวี่ยงพลั่วเพื่อสร้าง<style=cIsDamage>ความเสียหาย 800%</style> ตี Ghoul และป้ายหลุมศพเพื่อ<style=cIsUtility>ซัด</style>พวกมันออกไปสร้าง<style=cIsDamage>ความเสียหาย 350%</style>",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "ปลุกคนตาย",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>ผูกวิญญาณ</style> เรียก Ghoul ขึ้นมาจากพื้นตรงหน้าคุณ Ghoul จะกัดเพื่อสร้าง<style=cIsDamage>ความเสียหาย 150%</style> และพ่นน้ำดี<style=cIsDamage>เน่าเปื่อย</style>เพื่อสร้าง<style=cIsDamage>ความเสียหาย 100%</style>",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>ผูกวิญญาณ</style> เรียก Ghoul ขึ้นมาจากพื้นตรงหน้าคุณ Ghoul จะกัดเพื่อสร้าง<style=cIsDamage>ความเสียหาย 150%</style> และพ่นน้ำดี<style=cIsDamage>โรคเน่า</style>เพื่อสร้าง<style=cIsDamage>ความเสียหาย 100%</style>",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "สังเวย",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>ระเบิด</style>Ghoul เป้าหมายเพื่อสร้าง<style=cIsDamage>ความเสียหาย 700%</style> และ<style=cIsHealing>ฟื้นฟูพลังชีวิต 15% ของพลังชีวิตสูงสุดของคุณ</style>",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "ป้ายหลุมศพ",

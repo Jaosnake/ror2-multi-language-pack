@@ -1,0 +1,24 @@
+{
+  "pt-BR": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Soberano Primordial",
+    "SKARNER_OUTRO": "..e então ele partiu.",
+    "SKARNER_FAIL": "..e então ele desapareceu.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Padrão",
+    "SKARNERBODY_SKIN01_NAME": "Escorpião do Deserto",
+    "SKARNERBODY_SKIN02_NAME": "Runas da Terra",
+    "SKARNERBODY_SKIN03_NAME": "Máquina de Combate",
+    "SKARNERBODY_SKIN04_NAME": "Guardião das Areias",
+    "SKARNERBODY_SKIN05_NAME": "Ferrão Cósmico",
+    "SKARNER_PASSIVE_NAME": "Linhas de Vibração",
+    "SKARNER_PASSIVE_DESCRIPTION": "As habilidades de Skarner aplicam um acúmulo de Tremor aos inimigos atingidos por <style=cIsUtility>4s</style>, reiniciando a duração em aplicações seguintes e acumulando até <style=cIsDamage>3</style> vezes. Inimigos afetados por <style=cIsDamage>3</style> acúmulos sofrem <style=cIsDamage>150% de dano</style> por segundo. <style=cIsDamage>Dano</style> e <style=cIsUtility>tamanho</style> escalam com <style=cIsHealth>vida bônus</style>.",
+    "SKARNER_M1": "Terra Arrasada",
+    "SKARNER_M1_DESCRIPTION": "Skarner golpeia inimigos com suas garras, causando <style=cIsDamage>285% de dano</style> e finalizando no terceiro golpe com <style=cIsDamage>350% de dano</style>. Enquanto estiver <style=cIsUtility>no chão</style>, a cada terceiro golpe, Skarner arranca uma rocha do solo e a arremessa causando <style=cIsDamage>360% de dano</style> em vez disso.",
+    "SKARNER_M2": "Bastião Sísmico",
+    "SKARNER_M2_DESCRIPTION": "Skarner golpeia o chão com suas garras, concedendo <style=cIsHealing>20% da vida máxima como barreira</style> e liberando uma onda de choque que causa <style=cIsDamage>420% de dano</style> e <style=cIsDamage>lentidão</style>.",
+    "SKARNER_UTIL": "Impacto de Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner avança para frente, carregando inimigos próximos consigo por até <style=cIsUtility>4s</style>. Ao fim da duração, ao reconjurar a habilidade ou ao colidir com uma parede, Skarner golpeia o chão causando <style=cIsDamage>240% de dano</style> para cada inimigo agarrado e <style=cIsDamage>atordoa</style>.",
+    "SKARNER_SPEC": "Empalar",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner prepara os ferrões na conjuração e os lança à frente, causando <style=cIsDamage>450% de dano</style> e empalando até <style=cIsDamage>3</style> inimigos. Ganha <style=cIsUtility>40% de velocidade de movimento</style> ao empalar alguém. Empalados sofrem <style=cIsDamage>20% de dano</style> extra de todas as fontes e ficam presos a ele por até <style=cIsUtility>3s</style>, sendo arremessados ao fim ou ao reconjurar. <style=cIsDamage>Chefes</style> sofrem o <style=cIsDamage>dobro</style> do dano."
+  }
+}

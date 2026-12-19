@@ -1,12 +1,12 @@
 # Eclipsed Shores — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
 
 Traduz para o português mods do modpack [Eclipsed Shores](https://thunderstore.io/c/riskofrain2/p/Smxrez/Eclipsed_Shores/), de Smxrez, que não tinham o idioma: 1841 textos de 33 mods (itens, habilidades, histórias, estágios e mensagens). Tradução de Jaosnake com auxílio de IA.
 
-O pacote só traduz: não instala o modpack nem os mods, e cada tradução vale quando o mod está instalado. Textos escritos direto no código de um mod continuam em inglês.
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-> ⚠️ **Tradução não oficial, feita por um fã.** Este pacote **não** é feito, aprovado nem suportado pelo Smxrez (autor do modpack Eclipsed Shores) nem pelos autores dos mods traduzidos, que não têm nada a ver com ele. É feito por um fã, com auxílio de IA. **Não** reporte problemas dele a eles. Reclamações, erros e sugestões somente pelo [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+O pacote só traduz: não instala o modpack nem os mods, e cada tradução vale quando o mod está instalado. Textos escritos direto no código de um mod continuam em inglês.
 
 ## Idioma do jogo
 
@@ -58,8 +58,12 @@ O pacote só traduz: não instala o modpack nem os mods, e cada tradução vale 
 
 [Abra um chamado](https://github.com/Jaosnake/ror2-multi-language-pack/issues) com uma captura de tela.
 
+**⏳ IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+
 ## 🐍 Mais mods do Jaosnake
 Gostou deste mod? [Veja meus outros mods na Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 ## ☕ Apoie
 

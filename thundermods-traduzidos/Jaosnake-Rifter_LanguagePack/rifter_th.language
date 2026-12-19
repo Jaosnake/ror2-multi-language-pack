@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: ความชำนาญ",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "ในฐานะ Rifter พิชิตเกมหรือลบตัวตนในระดับ Monsoon",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "เทเลพอร์ตศัตรู 10 ตัวขึ้นไปพร้อมกันในครั้งเดียว!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>บดขยี้</style><style=cSub>ความเสียหายเพิ่มขึ้น <style=cIsDamage>120%</style> ต่อศัตรูที่โดนแต่ละตัว</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>บดขยี้</style><style=cSub>ความเสียหายเพิ่มขึ้น <style=cIsDamage>120%</style> ต่อศัตรูที่โดนแต่ละตัว</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: ความจริงที่พันกัน"
   }
 }

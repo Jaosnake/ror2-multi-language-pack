@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Κυριαρχία",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Ως Rifter, νικήστε το παιχνίδι ή εξαφανίστε τον εαυτό σας στη δυσκολία Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Τηλεμεταφέρετε 10 ή περισσότερους εχθρούς ταυτόχρονα!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Συνθλιπτικό</style><style=cSub>Η ζημιά αυξάνεται κατά <style=cIsDamage>120%</style> ανά εχθρό που χτυπιέται.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Συνθλιπτικό</style><style=cSub>Η ζημιά αυξάνεται κατά <style=cIsDamage>120%</style> ανά εχθρό που χτυπιέται.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: Μπλέκοντας την Πραγματικότητα"
   }
 }

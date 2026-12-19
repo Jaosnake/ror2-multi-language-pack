@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.13
+
+- The Security Chest theft message now names the item and the player in the right order in Spanish, Italian, French, Ukrainian and Russian (Russian and Ukrainian no longer show the English "'s").
+- Russian: the "Lord of Lightning" achievement name now matches the original; French: "Lord of Lightning" and "I Am The Storm" are now translated.
+- Monsoon, Typhoon and Super Typhoon stay in English: fixed the Italian name of Super Typhoon and two Russian achievements that said Monsoon where the original says Typhoon.
+- Russian: the two Nemesis Mercenary mastery achievements now name the character, as in the original.
+- French: fixed four grammar errors in lore and item texts.
+- Spanish (Latin America): the Coffee Bag pickup now matches the original (it drops coffee beans).
+- Fixed texts that did not match the original: Ukrainian keywords Agile/Shocking/Stunning, Latin and Turkish keywords left in English, the Japanese "planet redoubles its efforts" warning, Thai "Duplicator Drone" achievement, "Baby Toys" and "Relic of Termination" pickups (Spanish, French, Italian, Japanese) and the "Needles" pickup (Esperanto, Latin); Esperanto laser spelling.
+
 ## 2.0.12
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

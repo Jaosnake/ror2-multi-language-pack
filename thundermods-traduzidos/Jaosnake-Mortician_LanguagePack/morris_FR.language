@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Coup de Pelle",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Frappez avec votre pelle pour infliger <style=cIsDamage>800 % de dégâts</style>. Frapper des goules ou des pierres tombales avec la pelle les <style=cIsUtility>projette</style> et inflige <style=cIsDamage>350 % de dégâts</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Lever les Morts",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Lien spirituel</style>. Invoquez une goule au sol devant vous. Les goules mordent pour <style=cIsDamage>150 % de dégâts</style> et crachent de la bile <style=cIsDamage>pestilentielle</style> infligeant <style=cIsDamage>100 % de dégâts</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Lien spirituel</style>. Invoquez une goule au sol devant vous. Les goules mordent pour <style=cIsDamage>150 % de dégâts</style> et crachent de la bile de <style=cIsDamage>Fléau</style> infligeant <style=cIsDamage>100 % de dégâts</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Sacrifice",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Faites exploser</style> la goule ciblée pour infliger <style=cIsDamage>700 % de dégâts</style> et <style=cIsHealing>récupérer 15 % de votre vie maximale</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Pierre tombale",

@@ -1,0 +1,24 @@
+{
+  "la": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Princeps Primordialis",
+    "SKARNER_OUTRO": "..atque ita discessit.",
+    "SKARNER_FAIL": "..atque ita evanuit.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Defalta",
+    "SKARNERBODY_SKIN01_NAME": "Flagellum Harenae",
+    "SKARNERBODY_SKIN02_NAME": "Runa Terrae",
+    "SKARNERBODY_SKIN03_NAME": "Machina Belli",
+    "SKARNERBODY_SKIN04_NAME": "Custos Harenarum",
+    "SKARNERBODY_SKIN05_NAME": "Aculeus Cosmicus",
+    "SKARNER_PASSIVE_NAME": "Fila Vibrationis",
+    "SKARNER_PASSIVE_DESCRIPTION": "Facultates Skarner hostibus ictis cumulum Tremoris per <style=cIsUtility>4s</style> imponunt, sequentibus ictibus renovatum et usque ad <style=cIsDamage>3</style> vices cumulatum. Hostes <style=cIsDamage>3</style> cumulis affecti <style=cIsDamage>150% damni</style> singulis secundis accipiunt. <style=cIsDamage>Damnum</style> et <style=cIsUtility>magnitudo</style> cum <style=cIsHealth>salute addita</style> crescunt.",
+    "SKARNER_M1": "Terra Fracta",
+    "SKARNER_M1_DESCRIPTION": "Skarner hostes chelis constringit, <style=cIsDamage>285% damni</style> inferens et tertio ictu <style=cIsDamage>350% damni</style> perficiens. Dum <style=cIsUtility>humi</style> stat, omni tertio ictu Skarner saxum e terra evellit et pro eo <style=cIsDamage>360% damni</style> iacit.",
+    "SKARNER_M2": "Propugnaculum Seismicum",
+    "SKARNER_M2_DESCRIPTION": "Skarner chelas in terram illidit, <style=cIsHealing>20% maximae salutis ut obicem</style> praebens, atque undam concussivam emittens quae <style=cIsDamage>420% damni</style> infert et <style=cIsDamage>tardat</style>.",
+    "SKARNER_UTIL": "Impetus Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner prorsus irruit, hostes proximos secum usque ad <style=cIsUtility>4s</style> portans. Fine temporis, facultate iterum acta vel muro illiso, Skarner humum ferit, <style=cIsDamage>240% damni</style> pro quoque hoste capto inferens et <style=cIsDamage>stupefacit</style>.",
+    "SKARNER_SPEC": "Transfigere",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner aculeos suos per tempus iactus parat, deinde prorsus vibrat, <style=cIsDamage>450% damni</style> inferens et usque ad <style=cIsDamage>3</style> hostes transfigens. Skarner <style=cIsUtility>40% celeritatis motus</style> adipiscitur si saltem unus hostis transfixus est. Dum transfixi sunt, <style=cIsDamage>20% damni</style> additi ex omnibus fontibus accipiunt et usque ad <style=cIsUtility>3s</style> ad Skarner haerent. Fine temporis vel facultate iterum acta hostes proiciuntur. <style=cIsDamage>Duces</style> pro eo <style=cIsDamage>duplum</style> damni accipiunt."
+  }
+}

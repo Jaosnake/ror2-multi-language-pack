@@ -1,0 +1,26 @@
+{
+  "vi": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "Những Cỗ Máy Lau Dọn Gọn Gàng, Lợi Hại",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...và thế là họ rời đi, một công việc đã hoàn thành tốt đẹp",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...và thế là họ biến mất, để lại một đống hỗn độn còn lớn hơn lúc họ bắt đầu",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian là một bậc thầy của chiến tranh vệ sinh, kẻ thao túng trọng lực của kẻ thù để tạo lợi thế cho mình<color=#CCD3E0>\n\n< ! > Tạo chuỗi đòn kết hợp bằng Grav-Broom để nâng kẻ địch lên ngày càng cao.\n\n< ! > Đập kẻ địch bằng Đổ Rác sau khi chúng đã được hất lên không trung bằng Grav-Broom và MAID để gây sát thương lớn!\n\n< ! > Sử dụng nhảy kép từ Dòng Chảy để combo kẻ địch trên không, hoặc dùng giáp để thoát khỏi tình huống khó khăn.\n\n< ! > Sử dụng MAID để hất kẻ địch lên không trung và tái định vị bản thân để combo kẻ địch thêm nữa.\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "Không thể dừng lại được. Không thể dừng lại được. Mỗi bước tôi đi là một bước tôi không thể quay lại. Dù trời long đất lở, tôi sẽ tìm ra nó.\n\nTất cả chỉ là một nhịp điệu, chỉ là một nhịp điệu. Mỗi lần tôi bước ra khỏi hàng là một hình phạt. Tôi sẽ tuân theo nhịp điệu. Không gì có thể ngăn tôi lại lúc này.\n\nMỗi vết sẹo đều xứng đáng. Tôi có thể cảm nhận được nó, tôi đang đến gần nó hơn. Tôi sẽ có được nó, và nó sẽ là của tôi.\n\nDù phải đổ bao nhiêu máu, điều đó cũng xứng đáng. Tôi sẽ tìm được thứ tôi muốn, và tôi sẽ trở về nhà.\n\nDù tôi có tàn sát bao nhiêu, nó sẽ là của tôi... Nó không thể trốn khỏi tôi khỏi tôi mãi mãi.\n\nNó ở đây, tôi có thể cảm nhận được. Cái rương an ninh này, nó có thứ đó. Tôi bẻ nó ra, và tôi tìm thấy nó.\n\nNó... cuối cùng cũng là của tôi. Tôi giữ nó trong đôi bàn tay bầm tím của mình. Thật sự đã nhiều năm trôi qua rồi sao? \n\nCô ấy sẽ thích thứ này, tôi biết mà.\n\n",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>Không Trọng Lượng</style><style=cSub><style=cIsUtility>Loại bỏ trọng lực</style> khỏi mục tiêu và <style=cIsUtility>Làm chậm tốc độ di chuyển và tốc độ tấn công</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>Đâm Xuống</style><style=cSub>Buộc kẻ địch rơi xuống, tạo ra một <style=cIsDamage>sóng xung kích</style> nếu chúng va vào địa hình, gây <style=cIsDamage>200% sát thương</style> + <style=cIsDamage>30% sát thương</style> cho mỗi mét đã rơi.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>Dòng Chảy</style><style=cSub>Nhận <style=cIsDamage>30 giáp</style> + <style=cIsDamage>5 giáp</style> cho mỗi tầng <style=cIsUtility>Nhịp Điệu</style>.\nNhận khả năng <style=cIsUtility>Nhảy Đôi</style>.\nNhận <style=cIsUtility>+30% Giảm Hồi Chiêu.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Khi trúng đích, nhận một tầng <style=cIsUtility>Nhịp Điệu</style>, cho <style=cIsUtility>20% tốc độ di chuyển</style> mỗi tầng. Giảm dần khi ngoài giao tranh.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Chổi Trọng Lực",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Nhanh Nhẹn</style>. Vung chổi của bạn gây <style=cIsDamage>100% sát thương</style>. Mỗi đòn thứ ba gây <style=cIsDamage>200% sát thương</style> và áp dụng <style=cIsUtility>không trọng lượng</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Đổ Rác",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Triển khai tời</s> Bay kỳ diệu về phía kẻ địch, đánh chúng gây <style=cIsDamage>300%</style> sát thương và <style=cIsDamage>đâm xuống</style> chúng.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Dòng Chảy",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "Kích hoạt <style=cIsDamage>Dòng Chảy</style> trong <style=cIsUtility>4 giây</style> + <style=cIsUtility>0.4 giây</style> cho mỗi tầng <style=cIsUtility>Nhịp Điệu</style>, nhận <style=cIsDamage>giáp, một lần nhảy đôi và giảm hồi chiêu</style>. Trong thời gian <style=cIsDamage>Dòng Chảy</style>, bạn không thể mất hoặc nhận <style=cIsUtility>Nhịp Điệu</style>. Sau khi <style=cIsDamage>Dòng Chảy</style> kết thúc, mất tất cả các tầng <style=cIsUtility>Nhịp Điệu</style>.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Phóng đơn vị <style=cIsUtility>MAID</style> của bạn lao xuyên qua kẻ địch gây <style=cIsDamage>300% sát thương</style> trước khi dừng lại một chút và quay về với bạn. Kích hoạt lần nữa để kéo về phía <style=cIsUtility>MAID</style> và phát nổ gây <style=cIsDamage>500% sát thương</style>, áp dụng <style=cIsUtility>Không Trọng Lượng</style>.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "Cổ Điển",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Thành Thạo",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Trong vai Custodian, hoàn thành trò chơi hoặc xóa sổ trên Monsoon."
+  }
+}

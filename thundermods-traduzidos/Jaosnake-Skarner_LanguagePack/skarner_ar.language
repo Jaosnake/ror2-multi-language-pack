@@ -1,0 +1,24 @@
+{
+  "ar": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "المتسيد الأزلي",
+    "SKARNER_OUTRO": "..وهكذا رحل.",
+    "SKARNER_FAIL": "..وهكذا اختفى.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "افتراضي",
+    "SKARNERBODY_SKIN01_NAME": "بلاء الرمال",
+    "SKARNERBODY_SKIN02_NAME": "رون الأرض",
+    "SKARNERBODY_SKIN03_NAME": "باتل كاست",
+    "SKARNERBODY_SKIN04_NAME": "حارس الرمال",
+    "SKARNERBODY_SKIN05_NAME": "اللسعة الكونية",
+    "SKARNER_PASSIVE_NAME": "خسف الأرض",
+    "SKARNER_PASSIVE_DESCRIPTION": "تطبق قدرات Skarner تكدسا من زلزلة الأرض على الأعداء المصابين لمدة <style=cIsUtility>4 ثوان</style>، ويتجدد مع الإصابات اللاحقة ويتكدس حتى <style=cIsDamage>3</style> مرات. يتلقى الأعداء المصابون بـ <style=cIsDamage>3</style> تكدسات <style=cIsDamage>150% ضرر</style> في الثانية. يزداد <style=cIsDamage>الضرر</style> و<style=cIsUtility>الحجم</style> مع <style=cIsHealth>الصحة الإضافية</style>.",
+    "SKARNER_M1": "الأرض المحطمة",
+    "SKARNER_M1_DESCRIPTION": "يطبق Skarner بمخالبه على الأعداء، مسببا <style=cIsDamage>285% ضرر</style> ويختتم بالضربة الثالثة مسببا <style=cIsDamage>350% ضرر</style>. أثناء <style=cIsUtility>الوقوف على الأرض</style>، في كل ضربة ثالثة، ينتزع Skarner صخرة من الأرض ويرميها مسببا <style=cIsDamage>360% ضرر</style> بدلا من ذلك.",
+    "SKARNER_M2": "الحصن الزلزالي",
+    "SKARNER_M2_DESCRIPTION": "يضرب Skarner مخالبه في الأرض، مانحا <style=cIsHealing>20% من الصحة القصوى كحاجز</style>، ويطلق موجة صدمة تسبب <style=cIsDamage>420% ضرر</style> و<style=cIsDamage>تبطئ</style>.",
+    "SKARNER_UTIL": "صدمة إشتال",
+    "SKARNER_UTIL_DESCRIPTION": "يندفع Skarner للأمام حاملا الأعداء القريبين معه لمدة تصل إلى <style=cIsUtility>4 ثوان</style>. عند انتهاء المدة، أو إعادة تفعيل القدرة أو الاصطدام بجدار، يضرب Skarner الأرض مسببا <style=cIsDamage>240% ضرر</style> عن كل عدو تم الإمساك به و<style=cIsDamage>يصعق</style>.",
+    "SKARNER_SPEC": "الاختراق",
+    "SKARNER_SPEC_DESCRIPTION": "يجهز Skarner لواسعه خلال وقت الإلقاء، ثم يطلقها للأمام مسببا <style=cIsDamage>450% ضرر</style> ومخترقا ما يصل إلى <style=cIsDamage>3</style> أعداء. يكتسب Skarner <style=cIsUtility>40% سرعة حركة</style> إذا تم اختراق عدو واحد على الأقل. أثناء اختراقهم، يتلقون <style=cIsDamage>20% ضرر</style> إضافي من جميع المصادر ويبقون ملتصقين بـ Skarner لمدة تصل إلى <style=cIsUtility>3 ثوان</style>. عند انتهاء المدة أو إعادة تفعيل القدرة، يتم قذف الأعداء بعيدا. يتلقى <style=cIsDamage>الزعماء</style> <style=cIsDamage>ضعف</style> الضرر بدلا من ذلك."
+  }
+}

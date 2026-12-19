@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Fixed Esperanto spelling to the x-system (two descriptions).
+
 ## 1.0.3
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.

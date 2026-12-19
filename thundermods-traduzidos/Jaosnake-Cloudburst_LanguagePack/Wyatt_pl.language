@@ -1,0 +1,26 @@
+{
+  "pl": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "Szczupłe, Wredne Maszyny Sprzątające",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...i tak odeszli, z dobrze wykonaną robotą",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...i tak zniknęli, zostawiając większy bałagan, niż gdy zaczynali",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian jest mistrzem wojny sprzątającej, który manipuluje grawitacją swoich wrogów dla własnej korzyści<color=#CCD3E0>\n\n< ! > Łącz kombinacje ciosów Graw-Miotłą, aby unosić wrogów coraz wyżej.\n\n< ! > Przebij wrogów Wywozem śmieci, gdy zostali już uniesieni w powietrze za pomocą Graw-Miotły i MAID, aby zadać ogromne obrażenia!\n\n< ! > Wykorzystaj podwójny skok z Przepływu, aby kombinować wrogów w powietrzu, lub użyj pancerza, aby wydostać się z trudnej sytuacji.\n\n< ! > Użyj MAID, aby unieść wrogów w powietrze i zmienić swoją pozycję, by dalej kombinować wrogów.\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "Nie mogę teraz przestać. Nie mogę teraz przestać. Każdy krok, który stawiam, to krok, którego nie mogę cofnąć. Choćby się waliło i paliło, znajdę to.\n\nTo wszystko rytm, tylko rytm. Za każdym razem, gdy wypadam z rytmu, to kara. Będę posłuszny rytmowi. Nic nie może mnie teraz powstrzymać.\n\nKażda blizna jest tego warta. Czuję to, zbliżam się do tego. Będę to mieć i to będzie moje.\n\nNieważna jest krew, warto. Znajdę to, czego chcę, i wrócę do domu.\n\nChoćbym nie wiem ilu wyrżnął, to będzie moje... Nie może ukrywać się przede mną przede mną na zawsze.\n\nJest tu, czuję to. Ta skrzynia bezpieczeństwa, ona to ma. Rozłupuję ją i znajduję to.\n\nTo... w końcu moje. Trzymam to w swoich posiniaczonych dłoniach. Czy naprawdę minęły lata? \n\nOna to pokocha, wiem.\n\n",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>Nieważkość</style><style=cSub><style=cIsUtility>Usuwa grawitację</style> z celu i <style=cIsUtility>spowalnia szybkość ruchu i ataku</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>Wbijanie</style><style=cSub>Zmusza wroga do spadania w dół, powodując <style=cIsDamage>falę uderzeniową</style>, jeśli uderzy w teren, zadając <style=cIsDamage>200% obrażeń</style> + <style=cIsDamage>30% obrażeń</style> za każdy metr upadku.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>Przepływ</style><style=cSub>Zyskaj <style=cIsDamage>30 pancerza</style> + <style=cIsDamage>5 pancerza</style> za każdy stos <style=cIsUtility>Rytmu</style>.\nZyskaj <style=cIsUtility>podwójny skok</style>.\nZyskaj <style=cIsUtility>+30% skrócenia odnowienia.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Po trafieniu zyskaj stos <style=cIsUtility>Rytmu</style>, dający <style=cIsUtility>20% szybkości ruchu</style> za każdy stos. Maleje poza walką.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Grawmiotła",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Zwinny</style>. Zamachnij się miotłą, zadając <style=cIsDamage>100% obrażeń</style>. Co trzecie trafienie zadaje <style=cIsDamage>200% obrażeń</style> i nakłada <style=cIsUtility>nieważkość</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Wywóz śmieci",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Rozstaw wciągarkę</s> Magicznie leć w stronę wroga, uderz go, zadając <style=cIsDamage>300%</style> obrażeń i <style=cIsDamage>wbij</style> go.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Przepływ",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "Aktywuj <style=cIsDamage>Przepływ</style> na <style=cIsUtility>4 sekundy</style> + <style=cIsUtility>0.4 sekundy</style> za każdy stos <style=cIsUtility>Rytmu</style>, zyskując <style=cIsDamage>pancerz, podwójny skok i skrócenie odnowienia</style>. Podczas <style=cIsDamage>Przepływu</style> nie możesz tracić ani zyskiwać <style=cIsUtility>Rytmu</style>. Po zakończeniu <style=cIsDamage>Przepływu</style> strać wszystkie stosy <style=cIsUtility>Rytmu</style>.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Wyślij swoją jednostkę <style=cIsUtility>MAID</style>, aby przemknęła przez wrogów, zadając <style=cIsDamage>300% obrażeń</style>, zanim na chwilę się zatrzyma i wróci do ciebie. Aktywuj ponownie, aby przyciągnąć się do <style=cIsUtility>MAID</style> i wybuchnąć, zadając <style=cIsDamage>500% obrażeń</style>, nakładając <style=cIsUtility>Nieważkość</style>.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "Klasyczny",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Mistrzostwo",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Jako Custodian ukończ grę lub dokonaj obliteracji na Monsoon."
+  }
+}

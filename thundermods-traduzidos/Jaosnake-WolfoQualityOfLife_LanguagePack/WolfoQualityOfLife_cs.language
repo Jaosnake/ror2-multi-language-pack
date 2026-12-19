@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Nejvíce krvavých nákupů",
     "EQUIPMENT_AFFIXVOID_NAME": "Zvědavost zrozená z Prázdnoty",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Nech se zamořit Prázdnotou.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Zvyšuje <style=cIsHealing>maximální zdraví</style> o <style=cIsHealing>50%</style>\nSnižuje <style=cIsDamage>základní poškození</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> šance, že při zásahu nepřátele <style=cIsDamage>zhroutí</style>.\nJednou za <style=cIsUtility>15 sekund</style> <style=cIsHealing>zablokuje</style> příchozí poškození. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Zvyšuje <style=cIsHealing>maximální zdraví</style> o <style=cIsHealing>50%</style>\nSnižuje <style=cIsDamage>základní poškození</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> šance, že při zásahu nepřátele <style=cIsDamage>zhroutí</style>.\nJednou za <style=cIsUtility>15 sekund</style> <style=cIsHealing>zablokuje</style> příchozí poškození. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Nedělá nic. Má přednost při použití se <style=cIsTierBoss>Zarostlými 3D tiskárnami</style>."
   }
 }

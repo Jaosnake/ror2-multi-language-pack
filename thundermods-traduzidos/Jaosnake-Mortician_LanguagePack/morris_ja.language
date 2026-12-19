@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "シャベルストライク",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "シャベルを振り回して<style=cIsDamage>800%のダメージ</style>を与える。シャベルでグールや墓石に命中すると<style=cIsUtility>打ち上げ</style>が発生し、<style=cIsDamage>350%のダメージ</style>を与える。",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "死者を蘇らせよ",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>霊的絆</style>。前方の地面にグールを召喚する。グールは噛みつきで<style=cIsDamage>150%のダメージ</style>、<style=cIsDamage>ペスト</style>の胆汁を吐き出して<style=cIsDamage>100%のダメージ</style>を与える。",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>霊的絆</style>。前方の地面にグールを召喚する。グールは噛みつきで<style=cIsDamage>150%のダメージ</style>、<style=cIsDamage>疫病</style>の胆汁を吐き出して<style=cIsDamage>100%のダメージ</style>を与える。",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "生贄",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>標的のグールを爆発</style>させ、<style=cIsDamage>700%のダメージ</style>を与え、<style=cIsHealing>最大HPの15%を回復</style>する。",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "墓石",

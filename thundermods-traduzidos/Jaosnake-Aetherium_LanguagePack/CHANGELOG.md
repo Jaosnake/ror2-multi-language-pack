@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.5
+
+- Checked against Aetherium 0.9.24 in the game in 24 languages: no text changed, so the translations stay as they were.
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
+## 1.0.4
+
+- Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.
+
 ## 1.0.3
 
 - Achievement and unlock names that were still in English in Japanese, Korean and Chinese are now translated.

@@ -19,7 +19,7 @@
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Golpe de Pala",
         "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Golpea con tu pala e inflige <style=cIsDamage>800 % de daño</style>. Golpear ghouls y lápidas con la pala los <style=cIsUtility>lanza</style> e inflige <style=cIsDamage>350 % de daño</style>.",
         "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Levantar Muertos",
-        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Vínculo espiritual</style>. Invoca un ghoul en el suelo frente a ti. Los ghouls muerden e infligen <style=cIsDamage>150 % de daño</style>, y escupen bilis <style=cIsDamage>pestilente</style> que inflige <style=cIsDamage>100 % de daño</style>.",
+        "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Vínculo espiritual</style>. Invoca un ghoul en el suelo frente a ti. Los ghouls muerden e infligen <style=cIsDamage>150 % de daño</style>, y escupen bilis con <style=cIsDamage>Plaga</style> que inflige <style=cIsDamage>100 % de daño</style>.",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Sacrificio",
         "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Detona</style> al ghoul seleccionado, inflige <style=cIsDamage>700 % de daño</style> y <style=cIsHealing>recupera el 15 % de tu salud máxima</style>.",
         "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Lápida",

@@ -1,0 +1,24 @@
+{
+  "vi": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Thần Quyền Cổ Đại",
+    "SKARNER_OUTRO": "..và thế là hắn rời đi.",
+    "SKARNER_FAIL": "..và thế là hắn biến mất.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Mặc định",
+    "SKARNERBODY_SKIN01_NAME": "Sa Mạc",
+    "SKARNERBODY_SKIN02_NAME": "Cổ Ngữ",
+    "SKARNERBODY_SKIN03_NAME": "Cỗ Máy Chiến Đấu",
+    "SKARNERBODY_SKIN04_NAME": "Vệ Binh Sa Mạc",
+    "SKARNERBODY_SKIN05_NAME": "Cung Bọ Cạp",
+    "SKARNER_PASSIVE_NAME": "Chuỗi Rung Chấn",
+    "SKARNER_PASSIVE_DESCRIPTION": "Kỹ năng của Skarner đặt một cộng dồn Rung Chấn lên kẻ địch trúng đòn trong <style=cIsUtility>4 giây</style>, làm mới thời gian ở các lần áp dụng tiếp theo và cộng dồn tối đa <style=cIsDamage>3</style> lần. Kẻ địch chịu <style=cIsDamage>3</style> cộng dồn nhận <style=cIsDamage>150% sát thương</style> mỗi giây. <style=cIsDamage>Sát thương</style> và <style=cIsUtility>kích thước</style> tăng theo <style=cIsHealth>máu cộng thêm</style>.",
+    "SKARNER_M1": "Mặt Đất Vụn Vỡ",
+    "SKARNER_M1_DESCRIPTION": "Skarner kẹp kẻ địch bằng cặp càng, gây <style=cIsDamage>285% sát thương</style> và kết thúc ở đòn thứ ba với <style=cIsDamage>350% sát thương</style>. Khi <style=cIsUtility>ở trên mặt đất</style>, mỗi đòn thứ ba, Skarner sẽ nhổ một tảng đá từ mặt đất và ném đi để gây <style=cIsDamage>360% sát thương</style> thay thế.",
+    "SKARNER_M2": "Pháo Đài Địa Chấn",
+    "SKARNER_M2_DESCRIPTION": "Skarner đập càng xuống đất, nhận <style=cIsHealing>20% máu tối đa làm lá chắn</style>, đồng thời giải phóng sóng xung kích gây <style=cIsDamage>420% sát thương</style> và <style=cIsDamage>làm chậm</style>.",
+    "SKARNER_UTIL": "Động Đất Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner lao về phía trước, mang theo kẻ địch gần đó tối đa <style=cIsUtility>4 giây</style>. Khi hết thời gian, tái kích hoạt kỹ năng hoặc đâm vào tường, Skarner đập mạnh xuống đất gây <style=cIsDamage>240% sát thương</style> cho mỗi kẻ địch bị tóm và <style=cIsDamage>làm choáng</style>.",
+    "SKARNER_SPEC": "Giam Cầm",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner tụ lực đuôi rồi quật tới, gây <style=cIsDamage>450% sát thương</style> và giam cầm tối đa <style=cIsDamage>3</style> địch. Nhận <style=cIsUtility>40% tốc chạy</style> nếu trúng ít nhất một mục tiêu. Kẻ bị giam chịu thêm <style=cIsDamage>20% sát thương</style> từ mọi nguồn, dính vào hắn tối đa <style=cIsUtility>3 giây</style>, rồi bị ném xa khi hết giờ hay tái kích hoạt. <style=cIsDamage>Trùm</style> chịu <style=cIsDamage>gấp đôi</style> sát thương."
+  }
+}

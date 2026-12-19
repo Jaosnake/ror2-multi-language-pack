@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Χτύπημα με φτυάρι",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Χτύπησε με το φτυάρι σου για <style=cIsDamage>800% ζημιά</style>. Χτύπησε Ghoul και ταφόπλακες για να τα <style=cIsUtility>εκτοξεύσεις</style> προκαλώντας <style=cIsDamage>350% ζημιά</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Ανάσταση νεκρών",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Δεσμός ψυχής</style>. Δημιουργεί ένα Ghoul στο έδαφος μπροστά σου. Τα Ghoul δαγκώνουν για <style=cIsDamage>150% ζημιά</style> και φτύνουν <style=cIsDamage>μολυσμένη</style> χολή για <style=cIsDamage>100% ζημιά</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Δεσμός ψυχής</style>. Δημιουργεί ένα Ghoul στο έδαφος μπροστά σου. Τα Ghoul δαγκώνουν για <style=cIsDamage>150% ζημιά</style> και φτύνουν χολή με <style=cIsDamage>Μάστιγα</style> για <style=cIsDamage>100% ζημιά</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Θυσία",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Ανατινάζει</style> το στοχευμένο Ghoul για <style=cIsDamage>700% ζημιά</style> και <style=cIsHealing>θεραπεύει 15% της μέγιστης υγείας σου</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Ταφόπλακα",

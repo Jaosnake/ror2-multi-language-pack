@@ -1,0 +1,24 @@
+{
+  "hi": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "आदिम सम्राट",
+    "SKARNER_OUTRO": "..और इस प्रकार वह निकल पड़ा।",
+    "SKARNER_FAIL": "..और इस प्रकार वह गायब हो गया।",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "डिफ़ॉल्ट",
+    "SKARNERBODY_SKIN01_NAME": "रेत का कहर",
+    "SKARNERBODY_SKIN02_NAME": "धरती रून",
+    "SKARNERBODY_SKIN03_NAME": "बैटलकास्ट",
+    "SKARNERBODY_SKIN04_NAME": "रेत का रक्षक",
+    "SKARNERBODY_SKIN05_NAME": "ब्रह्मांडीय डंक",
+    "SKARNER_PASSIVE_NAME": "कंपन के धागे",
+    "SKARNER_PASSIVE_DESCRIPTION": "Skarner की क्षमताएं प्रभावित दुश्मनों पर <style=cIsUtility>4 सेकंड</style> के लिए कंपन का एक स्टैक लगाती हैं, जो अगले प्रहारों पर रीफ्रेश होता है और <style=cIsDamage>3</style> बार तक जमा होता है। <style=cIsDamage>3</style> स्टैक से प्रभावित दुश्मन प्रति सेकंड <style=cIsDamage>150% नुकसान</style> झेलते हैं। <style=cIsDamage>नुकसान</style> और <style=cIsUtility>आकार</style> <style=cIsHealth>बोनस स्वास्थ्य</style> के साथ बढ़ते हैं।",
+    "SKARNER_M1": "बिखरी धरती",
+    "SKARNER_M1_DESCRIPTION": "Skarner अपने पंजों से दुश्मनों को जकड़ता है, <style=cIsDamage>285% नुकसान</style> देता है और तीसरे प्रहार पर <style=cIsDamage>350% नुकसान</style> के साथ समाप्त करता है। <style=cIsUtility>ज़मीन पर</style> रहते हुए, हर तीसरे प्रहार पर Skarner ज़मीन से एक चट्टान उखाड़कर फेंकता है और इसके बजाय <style=cIsDamage>360% नुकसान</style> देता है।",
+    "SKARNER_M2": "भूकंपीय गढ़",
+    "SKARNER_M2_DESCRIPTION": "Skarner अपने पंजे ज़मीन पर पटकता है, <style=cIsHealing>अधिकतम स्वास्थ्य का 20% बैरियर के रूप में</style> प्राप्त करता है, और एक झटके की लहर छोड़ता है जो <style=cIsDamage>420% नुकसान</style> देती है और <style=cIsDamage>धीमा</style> करती है।",
+    "SKARNER_UTIL": "Ixtal का प्रहार",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner आगे की ओर दौड़ता है और पास के दुश्मनों को <style=cIsUtility>4 सेकंड</style> तक अपने साथ ले जाता है। अवधि समाप्त होने पर, क्षमता को दोबारा चलाने पर या दीवार से टकराने पर Skarner ज़मीन पर प्रहार करता है, पकड़े गए प्रत्येक दुश्मन के लिए <style=cIsDamage>240% नुकसान</style> देता है और <style=cIsDamage>स्तब्ध</style> करता है।",
+    "SKARNER_SPEC": "छेदना",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner कास्ट समय के दौरान अपने डंक तैयार करता है और फिर उन्हें आगे की ओर चलाता है, <style=cIsDamage>450% नुकसान</style> देते हुए <style=cIsDamage>3</style> तक दुश्मनों को छेद देता है। यदि कम से कम एक दुश्मन छिद जाता है तो Skarner को <style=cIsUtility>40% चाल गति</style> मिलती है। छिदे रहने के दौरान वे सभी स्रोतों से अतिरिक्त <style=cIsDamage>20% नुकसान</style> झेलते हैं और <style=cIsUtility>3 सेकंड</style> तक Skarner से जुड़े रहते हैं। अवधि समाप्त होने या क्षमता दोबारा चलाने पर दुश्मन दूर फेंक दिए जाते हैं। इसके बजाय <style=cIsDamage>बॉस</style> <style=cIsDamage>दोगुना</style> नुकसान झेलते हैं।"
+  }
+}

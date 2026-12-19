@@ -1,0 +1,24 @@
+{
+  "FR": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Souverain originel",
+    "SKARNER_OUTRO": "..et c'est ainsi qu'il partit.",
+    "SKARNER_FAIL": "..et c'est ainsi qu'il disparut.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Par défaut",
+    "SKARNERBODY_SKIN01_NAME": "Fléau des sables",
+    "SKARNERBODY_SKIN02_NAME": "Tellurique",
+    "SKARNERBODY_SKIN03_NAME": "Proto",
+    "SKARNERBODY_SKIN04_NAME": "Gardien des sables",
+    "SKARNERBODY_SKIN05_NAME": "Dard cosmique",
+    "SKARNER_PASSIVE_NAME": "Échos des vibrations",
+    "SKARNER_PASSIVE_DESCRIPTION": "Les compétences de Skarner appliquent un effet Tectonique aux ennemis touchés pendant <style=cIsUtility>4 s</style>, actualisé à chaque nouvelle application et cumulable jusqu'à <style=cIsDamage>3</style> fois. Les ennemis affectés par <style=cIsDamage>3</style> effets subissent <style=cIsDamage>150% de dégâts</style> par seconde. Les <style=cIsDamage>dégâts</style> et la <style=cIsUtility>taille</style> augmentent avec les <style=cIsHealth>PV bonus</style>.",
+    "SKARNER_M1": "Terre brisée",
+    "SKARNER_M1_DESCRIPTION": "Skarner broie les ennemis avec ses pinces, infligeant <style=cIsDamage>285% de dégâts</style> et terminant au troisième coup pour <style=cIsDamage>350% de dégâts</style>. Lorsqu'il est <style=cIsUtility>au sol</style>, à chaque troisième coup, Skarner arrache un rocher du sol et le lance pour <style=cIsDamage>360% de dégâts</style> à la place.",
+    "SKARNER_M2": "Bastion sismique",
+    "SKARNER_M2_DESCRIPTION": "Skarner frappe le sol de ses pinces, conférant <style=cIsHealing>20% des PV max en barrière</style> et libérant une onde de choc infligeant <style=cIsDamage>420% de dégâts</style> et <style=cIsDamage>ralentissant</style>.",
+    "SKARNER_UTIL": "Impact d'Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner charge vers l'avant en emportant les ennemis proches pendant un maximum de <style=cIsUtility>4 s</style>. À la fin de la durée, en relançant la compétence ou en percutant un mur, Skarner frappe le sol en infligeant <style=cIsDamage>240% de dégâts</style> par ennemi saisi et les <style=cIsDamage>étourdit</style>.",
+    "SKARNER_SPEC": "Empalement",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner prépare ses dards à l'incantation puis les projette, infligeant <style=cIsDamage>450% de dégâts</style> et empalant jusqu'à <style=cIsDamage>3</style> ennemis. Gagne <style=cIsUtility>40% de vitesse de déplacement</style> s'il en empale un. Empalés, ils subissent <style=cIsDamage>20% de dégâts</style> en plus de toute source, attachés jusqu'à <style=cIsUtility>3 s</style>, puis projetés à la fin ou en relançant. Les <style=cIsDamage>boss</style> subissent le <style=cIsDamage>double</style>."
+  }
+}

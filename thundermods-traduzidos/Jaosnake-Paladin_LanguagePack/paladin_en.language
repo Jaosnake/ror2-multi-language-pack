@@ -29,6 +29,8 @@
     "PALADIN_SECONDARY_LIGHTNING_DESCRIPTION": "<style=cIsUtility>Shocking.</style> <style=cIsUtility>Agile.</style> Charge up and throw a <style=cIsUtility>lightning bolt</style>, dealing up to <style=cIsDamage>700% damage</style>. Throw at your feet to coat your blade in <style=cIsUtility>lightning</style> for <style=cIsUtility>4 seconds</style>.",
     "PALADIN_SECONDARY_LUNARSHARD_NAME": "Lunar Shards",
     "PALADIN_SECONDARY_LUNARSHARD_DESCRIPTION": "<style=cIsUtility>Agile.</style> Fire a volley of <style=cIsUtility>lunar shards</style>, dealing <style=cIsDamage>75% damage</style> each. Hold up to <style=cIsDamage>12</style> shards.",
+    "PALADIN_SECONDARY_LUNARSHARDLEGACY_NAME": "Lunar Shards",
+    "PALADIN_SECONDARY_LUNARSHARDLEGACY_DESCRIPTION": "<style=cIsUtility>Agile.</style> Fire a volley of <style=cIsUtility>lunar shards</style>, dealing <style=cIsDamage>75% damage</style> each. Hold up to <style=cIsDamage>12</style> shards.",
     "PALADIN_UTILITY_DASH_NAME": "Quickstep",
     "PALADIN_UTILITY_DASH_DESCRIPTION": "<style=cIsUtility>Dash</style> a short distance and gain <style=cIsHealing>15% barrier</style>. Successful hits from <style=cIsDamage>Divine Blade</style> <style=cIsUtility>lower cooldown</style> by <style=cIsDamage>1 second</style>. <style=cIsUtility>Store up to 2 dashes.</style>",
     "PALADIN_UTILITY_HEAL_NAME": "Replenish",

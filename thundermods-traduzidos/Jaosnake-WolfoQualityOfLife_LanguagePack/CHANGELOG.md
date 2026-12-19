@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Added missing translations: the Overgrown 3D Printers pickup text and five Portuguese (Brazil) texts. Languages the mod itself ships (Russian, Chinese) were left as the author made them.
+
 ## 1.0.1
 
 - Adds 6 languages: Czech, Greek, Indonesian, Polish, Portuguese (Portugal) and Vietnamese.

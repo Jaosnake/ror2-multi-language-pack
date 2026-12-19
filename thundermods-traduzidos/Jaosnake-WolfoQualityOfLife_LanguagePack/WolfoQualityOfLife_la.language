@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "Plurimae emptiones sanguinis",
     "EQUIPMENT_AFFIXVOID_NAME": "Curiositas ex Vacuo",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Vacuo infestare.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Auget <style=cIsHealing>salutem maximam</style> per <style=cIsHealing>50%</style>\nMinuit <style=cIsDamage>damnum basale</style> per <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> probabilitas ut ictu <style=cIsDamage>Collapsum</style> hostibus inferas.\n<style=cIsHealing>Prohibe</style> damnum semel per <style=cIsUtility>15 secunda</style>."
+    "EQUIPMENT_AFFIXVOID_DESC": "Auget <style=cIsHealing>salutem maximam</style> per <style=cIsHealing>50%</style>\nMinuit <style=cIsDamage>damnum basale</style> per <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> probabilitas ut ictu <style=cIsDamage>Collapsum</style> hostibus inferas.\n<style=cIsHealing>Prohibe</style> damnum semel per <style=cIsUtility>15 secunda</style>.",
+    "ITEM_SCRAPYELLOW_PICKUP": "Nihil agit. Praeponitur cum <style=cIsTierBoss>Typographis 3D Obsitis</style> adhibetur."
   }
 }

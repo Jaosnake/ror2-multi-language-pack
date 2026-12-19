@@ -1,0 +1,26 @@
+{
+  "id": {
+    "CLOUDBURST_WYATT_NAME": "Custodian",
+    "CLOUDBURST_WYATT_SUBTITLE": "Mesin Pembersih yang Ramping dan Ganas",
+    "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...dan begitu mereka pergi, pekerjaan selesai dengan baik",
+    "CLOUDBURST_WYATT_OUTRO_FAILURE": "...dan begitu mereka menghilang, meninggalkan kekacauan yang lebih besar daripada saat mereka mulai",
+    "CLOUDBURST_WYATT_DESCRIPTION": "The Custodian adalah ahli perang kebersihan yang memanipulasi gravitasi musuhnya untuk keuntungannya<color=#CCD3E0>\n\n< ! > Rangkai kombo Grav-Broom untuk mengangkat musuh lebih tinggi dan lebih tinggi.\n\n< ! > Tusuk musuh dengan Buang Sampah setelah mereka terangkat ke udara dengan Grav-Broom dan MAID untuk kerusakan besar!\n\n< ! > Gunakan lompatan ganda dari Aliran untuk mengombinasikan musuh di udara, atau gunakan armornya untuk keluar dari situasi sulit.\n\n< ! > Gunakan MAID untuk mengangkat musuh ke udara, dan untuk mengatur posisi diri agar bisa mengombinasikan musuh lebih jauh.\n\n</color>",
+    "CLOUDBURST_WYATT_LORE": "Tak bisa berhenti sekarang. Tak bisa berhenti sekarang. Setiap langkah yang kuambil adalah langkah yang tak bisa kukembalikan. Apa pun yang terjadi, aku akan menemukannya.\n\nIni semua ritme, hanya sebuah ritme. Setiap kali aku keluar dari jalur, itu adalah hukuman. Aku akan mematuhi iramanya. Tak ada yang bisa menghentikanku sekarang.\n\nSetiap bekas luka itu layak. Aku bisa merasakannya, aku semakin dekat dengannya. Aku akan memilikinya, dan itu akan menjadi milikku.\n\nTak peduli berapa banyak darah, itu layak. Aku akan menemukan apa yang kuinginkan, dan aku akan pulang.\n\nTak peduli berapa banyak yang kubantai, itu akan menjadi milikku... Ia tak bisa bersembunyi dariku dariku selamanya.\n\nIa ada di sini, aku bisa merasakannya. Peti keamanan ini, ia memilikinya. Aku membukanya, dan aku menemukannya.\n\nAkhirnya... milikku. Kupegang di tanganku yang lebam. Apakah ini benar-benar sudah bertahun-tahun? \n\nDia akan menyukai ini, aku tahu.\n\n\"",
+    "KEYWORD_WEIGHTLESS": "<style=cKeywordName>Tanpa Bobot</style><style=cSub><style=cIsUtility>Menghilangkan gravitasi</style> dari target dan <style=cIsUtility>Memperlambat kecepatan gerak dan serangan</style>.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>Penancapan</style><style=cSub>Memaksa musuh jatuh ke bawah, menciptakan <style=cIsDamage>gelombang kejut</style> jika mereka menghantam medan, menyebabkan <style=cIsDamage>200% kerusakan</style> + <style=cIsDamage>30% kerusakan</style> per meter jatuh.</style>",
+    "KEYWORD_FLOW": "<style=cKeywordName>Aliran</style><style=cSub>Dapatkan <style=cIsDamage>30 armor</style> + <style=cIsDamage>5 armor</style> untuk setiap tumpukan <style=cIsUtility>Irama</style>.\nDapatkan <style=cIsUtility>Lompatan Ganda</style>.\nDapatkan <style=cIsUtility>+30% Pengurangan Cooldown.</style></style>",
+    "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
+    "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Saat mengenai, dapatkan satu tumpukan <style=cIsUtility>Irama</style>, memberikan <style=cIsUtility>20% kecepatan gerak</style> per tumpukan. Berkurang di luar pertempuran.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "Sapu Gravitasi G22",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Lincah</style>. Ayunkan sapu Anda untuk <style=cIsDamage>100% kerusakan</style>. Setiap pukulan ketiga menyebabkan <style=cIsDamage>200% kerusakan</style> dan menerapkan <style=cIsUtility>tanpa bobot</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Buang Sampah",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Pasang derek</s> Terbang secara magis menuju musuh, pukul mereka untuk <style=cIsDamage>300%</style> kerusakan dan <style=cIsDamage>tancapkan</style> mereka.",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Aliran",
+    "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "Aktifkan <style=cIsDamage>Aliran</style> selama <style=cIsUtility>4 detik</style> + <style=cIsUtility>0.4 detik</style> untuk setiap tumpukan <style=cIsUtility>Irama</style>, mendapatkan <style=cIsDamage>armor, lompatan ganda, dan pengurangan cooldown</style>. Selama <style=cIsDamage>Aliran</style>, Anda tidak dapat kehilangan atau mendapatkan <style=cIsUtility>Irama</style>. Setelah <style=cIsDamage>Aliran</style> berakhir, kehilangan semua tumpukan <style=cIsUtility>Irama</style>.",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
+    "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Kirim unit <style=cIsUtility>MAID</style> Anda menerjang musuh untuk <style=cIsDamage>300% kerusakan</style> sebelum berhenti sebentar dan kembali kepada Anda. Aktifkan lagi untuk menarik diri menuju <style=cIsUtility>MAID</style> dan meledak untuk <style=cIsDamage>500% kerusakan</style>, menerapkan <style=cIsUtility>Tanpa Bobot</style>.",
+    "CLOUDBURST_WYATT_CLASSIC_SKIN": "Klasik",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Penguasaan",
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Sebagai Custodian, tamatkan permainan atau lakukan obliterasi pada Monsoon."
+  }
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.
+- Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+
 ## 1.0.5
 
 - Fixed achievement and difficulty texts: Monsoon, Typhoon and Eclipse are now kept in English in every language, and sentences where "obliterate" had been translated as destroying something else were rewritten.

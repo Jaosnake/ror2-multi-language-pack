@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.12
+
+- Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.
+
 ## 1.0.11
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

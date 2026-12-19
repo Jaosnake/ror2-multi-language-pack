@@ -19,7 +19,7 @@
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_NAME": "Uderzenie łopatą",
     "BOG_MORRIS_BODY_PRIMARY_SHOVEL_DESCRIPTION": "Zamachnij się łopatą, zadając <style=cIsDamage>800% obrażeń</style>. Uderz w Ghoule i nagrobki, aby je <style=cIsUtility>wystrzelić</style>, zadając <style=cIsDamage>350% obrażeń</style>.",
     "BOG_MORRIS_BODY_SECONDARY_GHOUL_NAME": "Wskrzeszenie umarłych",
-    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Więź dusz</style>. Przywołaj Ghoula na ziemi przed sobą. Ghoule gryzą za <style=cIsDamage>150% obrażeń</style> i plują <style=cIsDamage>skażoną</style> żółcią za <style=cIsDamage>100% obrażeń</style>.",
+    "BOG_MORRIS_BODY_SECONDARY_GHOUL_DESCRIPTION": "<style=cIsUtility>Więź dusz</style>. Przywołaj Ghoula na ziemi przed sobą. Ghoule gryzą za <style=cIsDamage>150% obrażeń</style> i plują żółcią z <style=cIsDamage>Zarazą</style> za <style=cIsDamage>100% obrażeń</style>.",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_NAME": "Poświęcenie",
     "BOG_MORRIS_BODY_UTILITY_LANTERN_DESCRIPTION": "<style=cIsHealth>Zdetonuj</style> wybranego Ghoula za <style=cIsDamage>700% obrażeń</style> i <style=cIsHealing>ulecz 15% swojego maksymalnego zdrowia</style>.",
     "BOG_MORRIS_BODY_SPECIAL_TOMBSTONE_NAME": "Nagrobek",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).
+- Spanish: fixed the conjunction before "Icor" in five item texts.
+- French: "seconde" in the singular for values under 2 seconds; Latin keywords left in English now use the P.E.L.E names.
+
 ## 1.0.4
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

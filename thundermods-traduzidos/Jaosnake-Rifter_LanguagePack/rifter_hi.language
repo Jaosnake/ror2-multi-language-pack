@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: महारत",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Rifter के रूप में, Monsoon पर गेम जीतें या खुद को अस्तित्व से मिटा दें।",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "एक ही बार में 10 या अधिक दुश्मनों को टेलीपोर्ट करें!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>कुचलने वाला</style><style=cSub>प्रत्येक प्रहार किए गए दुश्मन के लिए क्षति <style=cIsDamage>120%</style> बढ़ जाती है।</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>कुचलने वाला</style><style=cSub>प्रत्येक प्रहार किए गए दुश्मन के लिए क्षति <style=cIsDamage>120%</style> बढ़ जाती है।</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: वास्तविकता को उलझाना"
   }
 }

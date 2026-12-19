@@ -1,0 +1,24 @@
+{
+  "IT": {
+    "SKARNER_NAME": "Skarner",
+    "SKARNER_SUBTITLE": "Sovrano primordiale",
+    "SKARNER_OUTRO": "..e così se ne andò.",
+    "SKARNER_FAIL": "..e così svanì.",
+    "SKARNERBODY_DEFAULT_SKIN_NAME": "Predefinito",
+    "SKARNERBODY_SKIN01_NAME": "Flagello delle Sabbie",
+    "SKARNERBODY_SKIN02_NAME": "Terra Runica",
+    "SKARNERBODY_SKIN03_NAME": "Macchina da Guerra",
+    "SKARNERBODY_SKIN04_NAME": "Guardiano delle Sabbie",
+    "SKARNERBODY_SKIN05_NAME": "Aculeo Cosmico",
+    "SKARNER_PASSIVE_NAME": "Trama delle vibrazioni",
+    "SKARNER_PASSIVE_DESCRIPTION": "Le abilità di Skarner applicano una carica di Tremore ai nemici colpiti per <style=cIsUtility>4 s</style>, che si rinnova alle applicazioni successive e si accumula fino a <style=cIsDamage>3</style> volte. I nemici afflitti da <style=cIsDamage>3</style> cariche subiscono <style=cIsDamage>150% di danni</style> al secondo. <style=cIsDamage>Danni</style> e <style=cIsUtility>dimensioni</style> scalano con la <style=cIsHealth>salute bonus</style>.",
+    "SKARNER_M1": "Terra frantumata",
+    "SKARNER_M1_DESCRIPTION": "Skarner stringe i nemici con le chele, infliggendo <style=cIsDamage>285% di danni</style> e concludendo con il terzo colpo per <style=cIsDamage>350% di danni</style>. Mentre è <style=cIsUtility>a terra</style>, ogni terzo colpo Skarner strappa un macigno dal terreno e lo scaglia infliggendo invece <style=cIsDamage>360% di danni</style>.",
+    "SKARNER_M2": "Bastione sismico",
+    "SKARNER_M2_DESCRIPTION": "Skarner sbatte le chele al suolo, conferendo il <style=cIsHealing>20% della salute massima come barriera</style> e rilasciando un'onda d'urto che infligge <style=cIsDamage>420% di danni</style> e <style=cIsDamage>rallenta</style>.",
+    "SKARNER_UTIL": "Carica di Ixtal",
+    "SKARNER_UTIL_DESCRIPTION": "Skarner carica in avanti, trascinando con sé i nemici vicini fino a <style=cIsUtility>4 s</style>. Al termine della durata, rilanciando l'abilità o schiantandosi contro un muro, Skarner colpisce il terreno infliggendo <style=cIsDamage>240% di danni</style> per ogni nemico afferrato e li <style=cIsDamage>stordisce</style>.",
+    "SKARNER_SPEC": "Impalamento",
+    "SKARNER_SPEC_DESCRIPTION": "Skarner carica i pungiglioni al lancio e li scaglia avanti, infliggendo <style=cIsDamage>450% di danni</style> e impalando fino a <style=cIsDamage>3</style> nemici. Ottiene <style=cIsUtility>40% di velocità di movimento</style> se ne impala uno. Impalati, subiscono <style=cIsDamage>20% di danni</style> extra da ogni fonte, attaccati fino a <style=cIsUtility>3 s</style>, poi scagliati via a fine durata o rilancio. I <style=cIsDamage>boss</style> subiscono il <style=cIsDamage>doppio</style>."
+  }
+}

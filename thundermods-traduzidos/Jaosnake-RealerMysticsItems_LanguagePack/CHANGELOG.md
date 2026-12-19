@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+- Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).
+- Spanish: fixed grammar errors in two lore entries.
+- Chinese: the two burn effects now say you lose a fraction of your health, as in the original.
+- Italian: the Dasher Disc pickup now matches the original (short invincibility that recharges over time).
+- Portuguese (Brazil and Portugal) and Spanish (Latin America): the Coffee Boost pickup now says it increases attack and movement speed, as in the original.
+
 ## 1.0.3
 
 - Translated the machine translator header of one lore entry in Latin.

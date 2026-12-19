@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "การซื้อด้วยเลือดมากที่สุด",
     "EQUIPMENT_AFFIXVOID_NAME": "ของพิศวงจากความว่างเปล่า",
     "EQUIPMENT_AFFIXVOID_PICKUP": "กลายเป็นผู้ติดเชื้อความว่างเปล่า",
-    "EQUIPMENT_AFFIXVOID_DESC": "เพิ่ม<style=cIsHealing>พลังชีวิตสูงสุด</style> <style=cIsHealing>50%</style>\nลด<style=cIsDamage>ความเสียหายพื้นฐาน</style> <style=cIsDamage>30%</style>\nมีโอกาส <style=cIsDamage>100%</style> ทำให้ศัตรู<style=cIsDamage>ยุบทลาย</style>เมื่อโจมตีโดน\n<style=cIsHealing>ป้องกัน</style>ความเสียหายหนึ่งครั้งทุก <style=cIsUtility>15 วินาที</style>"
+    "EQUIPMENT_AFFIXVOID_DESC": "เพิ่ม<style=cIsHealing>พลังชีวิตสูงสุด</style> <style=cIsHealing>50%</style>\nลด<style=cIsDamage>ความเสียหายพื้นฐาน</style> <style=cIsDamage>30%</style>\nมีโอกาส <style=cIsDamage>100%</style> ทำให้ศัตรู<style=cIsDamage>ยุบทลาย</style>เมื่อโจมตีโดน\n<style=cIsHealing>ป้องกัน</style>ความเสียหายหนึ่งครั้งทุก <style=cIsUtility>15 วินาที</style>",
+    "ITEM_SCRAPYELLOW_PICKUP": "ไม่มีผลใด ๆ จะได้รับลำดับความสำคัญเมื่อใช้กับ <style=cIsTierBoss>เครื่องพิมพ์ 3 มิติรกครึ้ม</style>"
   }
 }

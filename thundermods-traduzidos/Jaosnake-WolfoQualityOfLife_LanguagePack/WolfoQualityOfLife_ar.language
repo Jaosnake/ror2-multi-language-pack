@@ -234,6 +234,7 @@
     "STATNAME_HIGHESTBLOODPURCHASES": "أكثر مشتريات الدم",
     "EQUIPMENT_AFFIXVOID_NAME": "فضول وليد الفراغ",
     "EQUIPMENT_AFFIXVOID_PICKUP": "تصبح موبوءًا بالفراغ.",
-    "EQUIPMENT_AFFIXVOID_DESC": "يزيد <style=cIsHealing>أقصى صحة</style> بنسبة <style=cIsHealing>50%</style>\nيقلل <style=cIsDamage>الضرر الأساسي</style> بنسبة <style=cIsDamage>30%</style>.\nفرصة <style=cIsDamage>100%</style> لإصابة الأعداء بـ<style=cIsDamage>الانهيار</style> عند الضرب.\n<style=cIsHealing>يصدّ</style> الضرر القادم مرة كل <style=cIsUtility>15 ثانية</style>."
+    "EQUIPMENT_AFFIXVOID_DESC": "يزيد <style=cIsHealing>أقصى صحة</style> بنسبة <style=cIsHealing>50%</style>\nيقلل <style=cIsDamage>الضرر الأساسي</style> بنسبة <style=cIsDamage>30%</style>.\nفرصة <style=cIsDamage>100%</style> لإصابة الأعداء بـ<style=cIsDamage>الانهيار</style> عند الضرب.\n<style=cIsHealing>يصدّ</style> الضرر القادم مرة كل <style=cIsUtility>15 ثانية</style>.",
+    "ITEM_SCRAPYELLOW_PICKUP": "لا يفعل شيئًا. يُعطى الأولوية عند استخدامه مع <style=cIsTierBoss>الطابعات ثلاثية الأبعاد المتوحّشة</style>."
   }
 }

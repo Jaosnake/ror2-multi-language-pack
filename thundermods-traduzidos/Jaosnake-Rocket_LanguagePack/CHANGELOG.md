@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7
+
+- German: the HG4 SAM Launcher name is now translated, as in the other languages.
+- Spanish: fixed a grammar error in the lore.
+- Chinese: removed a translator's note that is not in the original.
+- Added the unofficial fan translation notice to the README.
+
 ## 1.0.6
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.
@@ -13,16 +20,20 @@
 - Fixed tips, endings and skill descriptions in several languages. This page now has credits and license sections.
 
 ## 1.0.4
+
 - Closed the survivor description style tag in every language to prevent formatting from leaking into other interface text.
 
 ## 1.0.3
+
 - Reviewed Rocket's name, abilities, unlock requirements, and lore across all 13 included languages.
 - Restored incomplete lore and corrected mistranslations of rocket jumps and obliteration requirements.
 - Compared English token keys and text with Rocket 1.1.3 and 1.1.6; checked JSON, UTF-8, placeholders, and formatting.
 
 ## 1.0.2
+
 - Fixed mojibake, accent issues, language tokens, and untranslated English fallbacks.
 - Rebuilt the R2API.Language package for manual Thunderstore upload.
 
 ## 1.0.1
+
 - Fixed credits that were polluting the interface due to an error during file upload.
