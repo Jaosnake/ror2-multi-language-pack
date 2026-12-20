@@ -1,10 +1,14 @@
 # LookingGlass — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![LookingGlass](https://img.shields.io/badge/LookingGlass-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![LookingGlass](https://img.shields.io/badge/LookingGlass-required-ff69b4)
 
 Translates the texts of [LookingGlass](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/), by DropPod, that the mod keeps outside the game's language system: the **Stats panel** (Damage, Attack Speed, Crit Chance, Combo and the other labels, including the portal names) and the **name and description of every buff** you see when you hover a buff icon. Install it and play in your language.
 
 It does not change any LookingGlass file and does not touch your settings: your own Stats text and layout stay as you configured them. The Stats panel text is translated as it is shown, and only the labels the mod itself writes in English.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ## 📸 Screenshots
 
@@ -20,7 +24,7 @@ Seguem algumas screenshots in-game de línguas variadas:
 
 ## Extra languages with P.E.L.E
 
-![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![TH](https://flagcdn.com/20x15/th.png) ไทย
 
 These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 
@@ -29,8 +33,6 @@ These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), wh
 ## Requirements
 
 - [LookingGlass](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/) `1.16.4`
-
-Arabic, Hindi and Thai are not included: the font of the LookingGlass panel has no letters for them (they would show as question marks), so those three keep the English text.
 
 If a language has no translation here, LookingGlass keeps its English text. Buffs without a translation show the English description instead of an empty tooltip.
 

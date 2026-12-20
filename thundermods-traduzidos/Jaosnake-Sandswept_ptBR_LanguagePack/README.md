@@ -1,12 +1,18 @@
 # Sandswept — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
 
 Traduz [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), de SandsweptTeam, para o português: itens, equipamentos, habilidades, santuários, drones, conquistas e histórias do Diário de Bordo.
 
 Para outros idiomas além do português, use o [Sandswept_LanguagePack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/). Instale só um dos dois pacotes.
 
-> ⚠️ **Tradução não oficial, feita por um fã.** Este pacote **não** é feito, aprovado nem suportado pela equipe do Sandswept, que não tem nada a ver com ele. É feito por um fã, com auxílio de IA. **Não** reporte problemas dele à equipe do Sandswept. Reclamações, erros e sugestões somente pelo [GitHub Issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues).
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
+
+## 📸 Capturas de tela
+
+Seguem algumas capturas de tela in-game:
+
+![Capturas de tela](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Sandswept_ptBR.jpg)
 
 ## Idioma do jogo
 
@@ -26,7 +32,7 @@ Para outros idiomas além do português, use o [Sandswept_LanguagePack](https://
 
 O Sandswept 1.4.6 usa a GPL-3.0, então estas traduções também. Vai usar? Dê os créditos ao **Jaosnake** e coloque o link da fonte: https://github.com/Jaosnake/ror2-multi-language-pack
 
-**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
 
 ## Achou um erro?
 

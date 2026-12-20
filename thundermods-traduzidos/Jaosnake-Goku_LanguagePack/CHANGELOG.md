@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Adds 8 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Thai, Vietnamese.
+- These languages need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), installed separately.
+- README updated: unofficial-translation notice, license, screenshots and installer link.
+
 ## 1.0.2
 
 - Added European Portuguese and the messages shown when tutorials are turned on or off; now 16 languages.

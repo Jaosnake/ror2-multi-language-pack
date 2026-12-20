@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 1.0.5
+
+- README atualizado: aviso de tradução não oficial, capturas de tela e link do instalador. As traduções não mudaram.
+
 ## 1.0.4
 
 - Seções de créditos e licença nesta página.

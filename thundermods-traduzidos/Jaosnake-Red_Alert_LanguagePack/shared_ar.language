@@ -1,0 +1,16 @@
+{
+  "ar": {
+    "LOADOUT_SKILL_COLOR": "اللون",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "أحمر",
+    "HABIBI_RECOLOR_BLUE_NAME": "أزرق",
+    "HABIBI_RECOLOR_GREEN_NAME": "أخضر",
+    "HABIBI_RECOLOR_YELLOW_NAME": "أصفر",
+    "HABIBI_RECOLOR_ORANGE_NAME": "برتقالي",
+    "HABIBI_RECOLOR_CYAN_NAME": "سماوي",
+    "HABIBI_RECOLOR_PURPLE_NAME": "بنفسجي",
+    "HABIBI_RECOLOR_PINK_NAME": "وردي",
+    "HABIBI_RECOLOR_BLACK_NAME": "أسود",
+    "HABIBI_RECOLOR_WHITE_NAME": "أبيض"
+  }
+}

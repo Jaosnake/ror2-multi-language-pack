@@ -1,6 +1,6 @@
 # Arsonist — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Arsonist](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Arsonist_Mod/), by PopcornFactory: skills, items, achievements and lore. Install it and play in your language.
 
@@ -22,7 +22,7 @@ Seguem algumas screenshots in-game de línguas variadas:
 
 ## Extra languages with P.E.L.E
 
-![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt
 
 These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), which is **not** required for the game languages above.
 

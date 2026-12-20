@@ -1,0 +1,16 @@
+{
+  "id": {
+    "LOADOUT_SKILL_COLOR": "Warna",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "Merah",
+    "HABIBI_RECOLOR_BLUE_NAME": "Biru",
+    "HABIBI_RECOLOR_GREEN_NAME": "Hijau",
+    "HABIBI_RECOLOR_YELLOW_NAME": "Kuning",
+    "HABIBI_RECOLOR_ORANGE_NAME": "Oranye",
+    "HABIBI_RECOLOR_CYAN_NAME": "Sian",
+    "HABIBI_RECOLOR_PURPLE_NAME": "Ungu",
+    "HABIBI_RECOLOR_PINK_NAME": "Merah Muda",
+    "HABIBI_RECOLOR_BLACK_NAME": "Hitam",
+    "HABIBI_RECOLOR_WHITE_NAME": "Putih"
+  }
+}

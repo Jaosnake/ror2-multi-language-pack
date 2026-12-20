@@ -1,0 +1,694 @@
+{
+  "language": "th",
+  "panel": {
+    "Stats": "สถิติ",
+    "Damage": "ความเสียหาย",
+    "Attack Speed": "ความเร็วโจมตี",
+    "Crit Chance": "โอกาสคริติคอล",
+    "Crit Stats": "สถิติคริติคอล",
+    "Bleed Chance": "โอกาสเลือดออก",
+    "Regen": "ฟื้นฟู",
+    "Armor": "เกราะ",
+    "Speed": "ความเร็ว",
+    "Jumps": "กระโดด",
+    "Kills": "สังหาร",
+    "Total Kills": "สังหารทั้งหมด",
+    "DPS": "DPS",
+    "Combo": "คอมโบ",
+    "Combo Timer": "ตัวจับเวลาคอมโบ",
+    "Max Combo": "คอมโบสูงสุด",
+    "Mountain Shrines": "ศาลาภูเขา",
+    "Portals": "พอร์ทัล",
+    "Portal": "พอร์ทัล",
+    "Luck": "โชค",
+    "Max Hp": "HP สูงสุด",
+    "Ehp": "Ehp",
+    "Ping": "ปิง",
+    "Gold": "ทอง",
+    "Shop": "ร้านค้า",
+    "Celestial": "สวรรค์",
+    "Void": "วอยด์",
+    "Curse": "คำสาป"
+  },
+  "portals": {
+    "Bazaar": "Bazaar",
+    "Gold": "ทอง",
+    "Node": "โหนด",
+    "Encrypted": "เข้ารหัส",
+    "Storm": "พายุ",
+    "Void": "วอยด์",
+    "Celestial": "เซเลสเชียล",
+    "Artifact": "อาร์ติแฟกต์",
+    "None": "ไม่มี"
+  },
+  "buffs": {
+    "RoR2Content.Buffs.AffixRed": {
+      "name": "ลุกไหม้",
+      "description": "ทิ้งรอยไฟที่ทำร้ายศัตรู และเมื่อโจมตีถูกจะติด <style=\"cIsDamage>เผาไหม้</style> 50% ของความเสียหายรวม."
+    },
+    "RoR2Content.Buffs.AffixBlue": {
+      "name": "โอเวอร์โหลด",
+      "description": "การโจมตีจะทิ้งลูกบอลโอเวอร์โหลดไว้ ซึ่งจะระเบิดสร้างความเสียหาย 50% ของความเสียหายรวมในรัศมี 3m หลังจากหน่วงเวลาสั้น ๆ 50% ของ <style=\"cIsHealing>พลังชีวิต</style> จะถูกแทนที่ด้วย <style=\"cIsUtility>โล่</style>."
+    },
+    "RoR2Content.Buffs.AffixWhite": {
+      "name": "เยือกแข็ง",
+      "description": "ทิ้งการระเบิดน้ำแข็งไว้เมื่อตาย และเมื่อโจมตีถูกจะทำให้เกิด <style=\"cIsUtility>ช้า</style> 80%"
+    },
+    "RoR2Content.Buffs.AffixPoison": {
+      "name": "มาลาไคต์",
+      "description": "ยิงเม่นทะเลเป็นครั้งคราว และเมื่อโจมตีถูกจะทำให้ <style=\"cIsHealth>ปิดการรักษาเป็นเวลา 8s</style>"
+    },
+    "RoR2Content.Buffs.AffixHaunted": {
+      "name": "เซเลสไทน์",
+      "description": "<style=\"cIsUtility>พรางตัว</style>พันธมิตรใกล้เคียง และเมื่อโจมตีถูกจะทำให้เกิด <style=\"cIsUtility>ช้า</style> 80%"
+    },
+    "RoR2Content.Buffs.AffixLunar": {
+      "name": "สมบูรณ์แบบ",
+      "description": "<style=\"cIsUtility>ทำให้พิการ</style>เมื่อโจมตีถูก ยิงโพรเจกไทล์ระเบิด 4 ลูกใส่ศัตรูเป็นครั้งคราว รับ <style=\"cIsUtility>ความเร็วเคลื่อนที่</style>เพิ่มขึ้น 30% และรับ <style=\"cIsHealth>พลังชีวิตสูงสุด</style> 25% พลังชีวิตทั้งหมดจะถูกแทนที่ด้วย <style=\"cIsUtility>โล่</style>"
+    },
+    "RoR2Content.Buffs.HealingDisabled": {
+      "name": "พิษมาลาไคต์",
+      "description": "ปิดการรักษาทั้งหมด รวมถึงการฟื้นฟูพลังชีวิต "
+    },
+    "RoR2Content.Buffs.AffixHauntedRecipient": {
+      "name": "ผ้าคลุมเซเลสไทน์",
+      "description": "คุณกำลัง <style=\"cIsUtility>พรางตัว</style> เนื่องจากพันธมิตรเซเลสไทน์"
+    },
+    "RoR2Content.Buffs.BanditSkull": {
+      "name": "กะโหลก Bandit",
+      "description": "Desperado ได้รับ <style=\"cIsDamage>ความเสียหาย 10%</style> ต่อสแต็ก"
+    },
+    "RoR2Content.Buffs.ArmorBoost": {
+      "name": "บัฟเกราะแข็งแกร่ง",
+      "description": "รับ <style=\"cIsUtility>+200 เกราะ</style> "
+    },
+    "RoR2Content.Buffs.SmallArmorBoost": {
+      "name": "เพิ่มเกราะเล็กน้อย",
+      "description": "รับ <style=\"cIsUtility>+100 เกราะ</style> "
+    },
+    "RoR2Content.Buffs.CrocoRegen": {
+      "name": "ฟื้นฟู",
+      "description": "รับ<style=\"cIsHealing>การฟื้นฟูพลังชีวิต</style>เท่ากับ 5% ของ<style=\"cIsHealing>พลังชีวิตสูงสุด</style>ของคุณ "
+    },
+    "RoR2Content.Buffs.Weak": {
+      "name": "อ่อนแอ",
+      "description": "ลด<style=\"cIsUtility>เกราะ</style>ลง 30% ลด<style=\"cIsUtility>ความเร็วเคลื่อนที่และความเสียหาย</style>ลง 40% "
+    },
+    "RoR2Content.Buffs.Entangle": {
+      "name": "พัวพัน",
+      "description": "ปิด<style=\"cIsUtility>การเคลื่อนที่</style>"
+    },
+    "RoR2Content.Buffs.Fruiting": {
+      "name": "ออกผล",
+      "description": "เกิดผล<style=\"cIsHealing>ฟื้นฟู</style> 2-8 ผลเมื่อตาย "
+    },
+    "RoR2Content.Buffs.MercExpose": {
+      "name": "เปิดเผย",
+      "description": "จะรับ<style=\"cIsDamage>ความเสียหาย 350%</style>จากการโจมตีครั้งถัดไป"
+    },
+    "RoR2Content.Buffs.MedkitHeal": {
+      "name": "ชุดปฐมพยาบาลรักษา",
+      "description": "ได้รับ <style=\"cIsHealing>พลังชีวิต</style> หลังจากผ่านไป 2 วินาที. "
+    },
+    "RoR2Content.Buffs.Warbanner": {
+      "name": "ธงสงคราม",
+      "description": "ได้รับ <style=\"cIsUtility>+30% พลังโจมตี</style> และ <style=\"cIsUtility>ความเร็วการเคลื่อนที่</style>. "
+    },
+    "RoR2Content.Buffs.ElementalRingsReady": {
+      "name": "แหวนธาตุพร้อม",
+      "description": "สามารถเปิดใช้งานแหวนธาตุได้."
+    },
+    "RoR2Content.Buffs.ElementalRingsCooldown": {
+      "name": "คูลดาวน์แหวนธาตุ",
+      "description": "แหวนธาตุอยู่ในคูลดาวน์"
+    },
+    "RoR2Content.Buffs.WhipBoost": {
+      "name": "บูสต์แส้",
+      "description": "ได้รับ <style=\"cIsUtility>+30% ความเร็วการเคลื่อนที่</style> สำหรับแส้แดงแต่ละอัน. "
+    },
+    "RoR2Content.Buffs.AttackSpeedOnCrit": {
+      "name": "ความเร็วโจมตีเมื่อคริ",
+      "description": "ได้รับ <style=\"cIsUtility>+12% ความเร็วโจมตี</style> ต่อสแตก."
+    },
+    "RoR2Content.Buffs.Cloak": {
+      "name": "พรางตัว",
+      "description": "<style=\"cIsUtility>หายตัว</style>. ศัตรูไม่สามารถกำหนดเป้าหมายพันธมิตรที่ล่องหนได้"
+    },
+    "RoR2Content.Buffs.CloakSpeed": {
+      "name": "ความเร็วพรางตัว",
+      "description": "รับ <style=\"cIsUtility>+40% ความเร็วการเคลื่อนที่</style> ขณะล่องหน "
+    },
+    "RoR2Content.Buffs.Energized": {
+      "name": "ชาร์จพลัง",
+      "description": "รับ <style=\"cIsUtility>+70% ความเร็วโจมตี</style>."
+    },
+    "RoR2Content.Buffs.DeathMark": {
+      "name": "ตรามรณะ",
+      "description": "เพิ่ม <style=\"cIsDamage>ความเสียหายที่ได้รับ</style> จาก <style=\"cIsHealth>ทุกแหล่งที่มา</style> ขึ้น 50% เป็นเวลา 7 (+7 ต่อกอง) วินาที "
+    },
+    "RoR2Content.Buffs.NoCooldowns": {
+      "name": "ไร้คูลดาวน์",
+      "description": "คูลดาวน์ของความสามารถลดลงเหลือ 0.5 วินาที "
+    },
+    "RoR2Content.Buffs.LaserTurbineKillCharge": {
+      "name": "ชาร์จการสังหารจานเรโซแนนซ์",
+      "description": "รับหนึ่งกองต่อการสังหารซึ่งคงอยู่ 7 วินาที ที่ 4 กอง จานเรโซแนนซ์จะยิงออก รีเซ็ตทุกกอง "
+    },
+    "RoR2Content.Buffs.TeslaField": {
+      "name": "สนามเทสลา",
+      "description": "ช็อตศัตรูใกล้เคียงด้วย <style=\"cIsDamage>ความเสียหาย 200%</style> ทุก 0.5 วินาที"
+    },
+    "RoR2Content.Buffs.Pulverized": {
+      "name": "ถูกบดขยี้",
+      "description": "ลด <style=\"cIsUtility>เกราะ</style> ลง 60"
+    },
+    "RoR2Content.Buffs.PulverizeBuildup": {
+      "name": "สะสมการบดขยี้",
+      "description": "เมื่อได้รับ 5 สแต็ก รีเซ็ตสแต็กทั้งหมดและติดดีบัฟ Pulverized "
+    },
+    "RoR2Content.Buffs.PowerBuff": {
+      "name": "แกนกระดูกปรอท",
+      "description": "รับ <style=\"cIsDamage>+50% ความเสียหาย</style> "
+    },
+    "RoR2Content.Buffs.LunarSecondaryRoot": {
+      "name": "รากจันทรา",
+      "description": "ปิดใช้งาน<style=\"cIsUtility>การเคลื่อนที่</style> "
+    },
+    "RoR2Content.Buffs.LunarDetonationCharge": {
+      "name": "หายนะ",
+      "description": "ใช้สแต็ก Ruin เพื่อสร้าง <style=\"cIsDamage>ความเสียหาย</style> 300% บวก <style=\"cIsDamage>ความเสียหาย</style> 120% ต่อสแต็ก Ruin "
+    },
+    "RoR2Content.Buffs.ElephantArmorBoost": {
+      "name": "เพิ่มเกราะช้าง",
+      "description": "รับ <style=\"cShrine>+500 เกราะ</style> ป้องกันการโจมตีส่วนใหญ่ "
+    },
+    "RoR2Content.Buffs.FullCrit": {
+      "name": "คริเต็ม",
+      "description": "เพิ่มโอกาส<style=\"cIsDamage>คริติคอล 100%</style> "
+    },
+    "RoR2Content.Buffs.LifeSteal": {
+      "name": "ดูดเลือด",
+      "description": "<style=\"cIsHealing>รักษา</style> 20% ของ<style=\"cIsDamage>ความเสียหาย</style>ที่สร้าง"
+    },
+    "RoR2Content.Buffs.TeamWarCry": {
+      "name": "คำรามศึกทีม",
+      "description": "ได้รับ <style=\"cIsUtility>+50% ความเร็วเคลื่อนที่</style> และ <style=\"cIsUtility>+100% ความเร็วโจมตี</style>. "
+    },
+    "RoR2Content.Buffs.WarCryBuff": {
+      "name": "เสียงร้องสงคราม",
+      "description": "ได้รับ <style=\"cIsUtility>+50% ความเร็วเคลื่อนที่</style> และ <style=\"cIsUtility>+100% ความเร็วโจมตี</style>. "
+    },
+    "RoR2Content.Buffs.TonicBuff": {
+      "name": "ยาบำรุงสปิเนล",
+      "description": "รับการเสริมพลังต่อไปนี้:\n<style=\"cIsHealing>+150% พลังชีวิตสูงสุด</style>\n<style=\"cIsHealing>+400% การฟื้นฟูพลังชีวิต</style>\n<style=\"cIsUtility>+170% ความเร็วโจมตี</style>\n<style=\"cIsUtility>+130% ความเร็วเคลื่อนที่</style>\n<style=\"cIsUtility>+20 เกราะ</style>\n<style=\"cIsDamage>+200% ความเสียหายพื้นฐาน</style>"
+    },
+    "RoR2Content.Buffs.Immune": {
+      "name": "ภูมิคุ้มกัน",
+      "description": "ได้รับภูมิคุ้มกันต่อการโจมตีทั้งหมด"
+    },
+    "RoR2Content.Buffs.HiddenInvincibility": {
+      "name": "ความอมตะที่ซ่อนอยู่",
+      "description": "ได้รับภูมิคุ้มกันต่อการโจมตีทั้งหมด"
+    },
+    "RoR2Content.Buffs.PermanentCurse": {
+      "name": "คำสาปถาวร",
+      "description": "พลังชีวิตสูงสุดลดลง"
+    },
+    "RoR2Content.Buffs.Bleeding": {
+      "name": "เลือดออก",
+      "description": "สร้าง <style=\"cIsDamage>240% ความเสียหาย</style> เมื่อเวลาผ่านไป รีเฟรชระยะเวลาเมื่อได้รับผล"
+    },
+    "RoR2Content.Buffs.SuperBleed": {
+      "name": "ตกเลือด",
+      "description": "<style=\"cIsDamage>ความเสียหายพื้นฐาน 2000%</style> เป็นเวลา 15 วินาที รีเฟรชระยะเวลาเมื่อถูกใช้"
+    },
+    "RoR2Content.Buffs.Poisoned": {
+      "name": "เป็นพิษ",
+      "description": "สร้างความเสียหาย 1% ของ<style=\"cIsDamage>พลังชีวิตสูงสุด</style>ของเหยื่อต่อวินาที"
+    },
+    "RoR2Content.Buffs.Blight": {
+      "name": "โรคเน่า",
+      "description": "สร้าง<style=\"cIsDamage>ค่าสถานะความเสียหายพื้นฐาน 20%</style>ต่อทิก"
+    },
+    "RoR2Content.Buffs.OnFire": {
+      "name": "ติดไฟ",
+      "description": "ทำให้เกิด<style=\"cIsDamage>ความเสียหาย</style>เป็นเปอร์เซ็นต์เมื่อเวลาผ่านไป และ<style=\"cIsHealth>ปิดการฟื้นฟูพลังชีวิต.</style> "
+    },
+    "DLC1Content.Buffs.StrongerBurn": {
+      "name": "เผาไหม้แรงขึ้น",
+      "description": "การเผาไหม้ที่มีประสิทธิภาพอย่างน้อย 4x ของการติดไฟปกติ ปิดการฟื้นฟูพลังชีวิต "
+    },
+    "JunkContent.Buffs.Slow30": {
+      "name": "ช้า 30%",
+      "description": "ลด<style=\"cIsUtility>ความเร็วเคลื่อนที่</style>ลง 30% "
+    },
+    "RoR2Content.Buffs.Slow50": {
+      "name": "ช้า 50%",
+      "description": "ลด<style=\"cIsUtility>ความเร็วเคลื่อนที่</style>ลง 50% "
+    },
+    "RoR2Content.Buffs.Slow60": {
+      "name": "ช้า 60%",
+      "description": "ลด <style=\"cIsUtility>ความเร็วเคลื่อนที่</style> ลง 60% "
+    },
+    "RoR2Content.Buffs.Slow80": {
+      "name": "ช้าลง 80%",
+      "description": "ลด <style=\"cIsUtility>ความเร็วเคลื่อนที่</style> ลง 80% "
+    },
+    "RoR2Content.Buffs.BeetleJuice": {
+      "name": "น้ำด้วง",
+      "description": "ลด <style=\"cIsDamage>ความเร็วเคลื่อนที่</style>, <style=\"cIsHealing>ความเสียหายตัวละคร</style>, และ <style=\"cIsDamage>ความเร็วโจมตี</style> ลง 5% "
+    },
+    "RoR2Content.Buffs.Cripple": {
+      "name": "พิการ",
+      "description": "ลด <style=\"cIsUtility>เกราะ</style> ลง 20. ลด <style=\"cIsUtility>ความเร็วเคลื่อนที่</style> ลง 50% "
+    },
+    "RoR2Content.Buffs.Nullified": {
+      "name": "เป็นโมฆะ ",
+      "description": "ปิดใช้งาน <style=\"cIsUtility>การเคลื่อนที่</style>."
+    },
+    "RoR2Content.Buffs.NullifyStack": {
+      "name": "สะสมความเป็นโมฆะ",
+      "description": "เมื่อได้รับ 3 สแต็ก รีเซ็ตสแต็กทั้งหมดและติดดีบัฟเป็นโมฆะ "
+    },
+    "RoR2Content.Buffs.Overheat": {
+      "name": "ร้อนเกินไป",
+      "description": "เพิ่มระยะเวลาของความเสียหายจากการเผาไหม้จากการโจมตีด้วยดวงอาทิตย์ของ Grandparent "
+    },
+    "RoR2Content.Buffs.ClayGoo": {
+      "name": "น้ำมันดิน",
+      "description": "ลด<style=\"cIsUtility>ความเร็วในการเคลื่อนที่</style>ลง 50%. "
+    },
+    "RoR2Content.Buffs.VoidFogMild": {
+      "name": "หมอกวอยด์",
+      "description": "สร้าง<style=\"cIsDamage>ความเสียหาย</style>เล็กน้อยหลายครั้งต่อวินาที <style=\"cIsHealth>เพิ่มขึ้นในแต่ละครั้ง</style>. "
+    },
+    "RoR2Content.Buffs.VoidFogStrong": {
+      "name": "หมอกวอยด์",
+      "description": "สร้าง<style=\"cIsDamage>ความเสียหาย</style>ปานกลางหลายครั้งต่อวินาที <style=\"cIsHealth>เพิ่มขึ้นในแต่ละครั้ง</style>."
+    },
+    "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+      "name": "วอยด์คอร์รัปชัน",
+      "description": "+100 เกราะ และสกิลของคุณ <style=\"cIsVoid>ถูกคอร์รัปต์.</style>"
+    },
+    "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+      "name": "เกราะโอปอล",
+      "description": "ได้รับ<style=\"cShrine>+100 เกราะ</style> จะถูกลบออกเมื่อถูกโจมตี."
+    },
+    "DLC1Content.Buffs.KillMoveSpeed": {
+      "name": "สังหารด้วยฉมวก",
+      "description": "ได้รับ<style=\"cIsUtility>+25% ความเร็วในการเคลื่อนที่</style>."
+    },
+    "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+      "name": "ชูริเคน",
+      "description": "การโจมตีหลักครั้งต่อไปของคุณจะปล่อยชูริเคนที่สร้างความเสียหายสูง."
+    },
+    "DLC1Content.Buffs.PermanentDebuff": {
+      "name": "ลดเกราะแมงป่อง",
+      "description": "ลด <style=\"cIsUtility>เกราะ</style> ลง 2 ต่อสแต็กจนกว่าจะจบด่าน หรือจนกว่าจะถูกสังหาร "
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffReady": {
+      "name": "ต้านดีบัฟ",
+      "description": "จะ<style=\"cIsUtility>ป้องกัน</style>ดีบัฟถัดไปและเพิ่มบาเรีย 10%"
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+      "name": "คูลดาวน์ต้านดีบัฟ",
+      "description": "Ben's Raincoat กำลังคูลดาวน์"
+    },
+    "DLC1Content.Buffs.Fracture": {
+      "name": "ล่มสลาย",
+      "description": "3 วินาทีหลังจากใช้สแต็กแรก จะสร้าง<style=\"cIsDamage>ความเสียหาย</style> 400% ต่อสแต็ก และล้างสแต็กทั้งหมด "
+    },
+    "DLC1Content.Buffs.MushroomVoidActive": {
+      "name": "การฟื้นฟู Weeping Fungus",
+      "description": "<style=\"cIsHealing>ฟื้นฟู</style>ขณะวิ่ง"
+    },
+    "DLC1Content.Buffs.BearVoidReady": {
+      "name": "Safer Spaces พร้อม",
+      "description": "ยกเลิกแหล่งความเสียหายถัดไป จากนั้นเข้าสู่คูลดาวน์"
+    },
+    "DLC1Content.Buffs.BearVoidCooldown": {
+      "name": "คูลดาวน์ Safer Spaces",
+      "description": "การยกเลิกความเสียหายกำลังคูลดาวน์"
+    },
+    "DLC1Content.Buffs.ElementalRingVoidReady": {
+      "name": "Singularity Band พร้อม",
+      "description": "Singularity Band สามารถเปิดใช้งานได้"
+    },
+    "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+      "name": "คูลดาวน์ Singularity Band",
+      "description": "Singularity Band กำลังคูลดาวน์"
+    },
+    "DLC1Content.Buffs.EliteEarth": {
+      "name": "การสมาน",
+      "description": "<style=\"cIsHealing>รักษา</style> พันธมิตรใกล้เคียงที่ไม่ได้อยู่ระหว่างการสมาน สร้าง <style=\"cIsHealing>แกนรักษา</style> เมื่อตาย ซึ่งจะระเบิดและรักษาพันธมิตรใกล้เคียงทั้งหมด "
+    },
+    "DLC1Content.Buffs.EliteVoid": {
+      "name": "สัมผัสแห่งวอยด์",
+      "description": "<style=\"cIsDamage>ยุบตัว</style> เมื่อโจมตีถูก และ <style=\"cIsUtility>บล็อกการโจมตีหนึ่งครั้ง</style> ทุก 15 วินาที"
+    },
+    "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+      "name": "หมอกวอยด์ลิง",
+      "description": "สร้าง<style=\"cIsDamage>ความเสียหาย</style>เล็กน้อยหลายครั้งต่อวินาที <style=\"cIsHealth>เพิ่มขึ้นในแต่ละครั้ง</style> จนกว่าคุณจะกลับไปหา Voidling "
+    },
+    "DLC2Content.Buffs.ChakraBuff": {
+      "name": "ความสงบ",
+      "description": "ปรับปรุงทักษะของ Seekers ในรูปแบบต่างๆ"
+    },
+    "DLC2Content.Buffs.RevitalizeBuff": {
+      "name": "พระคุณช่วยชีวิต",
+      "description": "เพิ่มสถิติของคุณ 7% Seeker สามารถชุบชีวิตคุณได้โดยใช้ Meditate"
+    },
+    "DLC2Content.Buffs.SeekerRevivedOnce": {
+      "name": "พระคุณที่ถูกใช้หมด",
+      "description": "คุณถูก Seeker ชุบชีวิตและไม่สามารถถูกเธอชุบชีวิตได้อีกจนกว่าจะถึงด่านถัดไป"
+    },
+    "DLC2Content.Buffs.Boosted": {
+      "name": "ครับ CHEF!",
+      "description": "การโจมตีครั้งถัดไปของ CHEF จะถูกอัปเกรด"
+    },
+    "DLC2Content.Buffs.Oiled": {
+      "name": "เปื้อนน้ำมัน",
+      "description": "คุณได้รับความเสียหาย Burn เพิ่มขึ้น +300%"
+    },
+    "DLC2Content.Buffs.Frost": {
+      "name": "น้ำค้างแข็ง",
+      "description": "ทำให้คุณช้าลงตามจำนวนสแต็กที่ซ้อนทับ จะแข็งตัวเมื่อได้รับ 6 สแต็ก หรือหากเปื้อนน้ำมัน"
+    },
+    "DLC2Content.Buffs.CookingChopped": {
+      "name": "การปรุงอาหาร",
+      "description": "ศัตรูที่มีบัฟการปรุงอาหาร 2 ชั้นจะดรอปอาหาร อาหารฟื้นฟู 2hp + 4% พลังชีวิตสูงสุดต่อบัฟการปรุงอาหารแต่ละชนิดที่ไม่ซ้ำกัน"
+    },
+    "DLC2Content.Buffs.CookingRoasted": {
+      "name": "การปรุงอาหาร",
+      "description": "ศัตรูที่มีบัฟการปรุงอาหาร 2 ชั้นจะดรอปอาหาร อาหารฟื้นฟู 2hp + 4% พลังชีวิตสูงสุดต่อบัฟการปรุงอาหารแต่ละชนิดที่ไม่ซ้ำกัน"
+    },
+    "DLC2Content.Buffs.CookingChilled": {
+      "name": "การปรุงอาหาร",
+      "description": "ศัตรูที่มีบัฟการปรุงอาหาร 2 ชั้นจะดรอปอาหาร อาหารฟื้นฟู 2hp + 4% พลังชีวิตสูงสุดต่อบัฟการปรุงอาหารแต่ละชนิดที่ไม่ซ้ำกัน"
+    },
+    "DLC2Content.Buffs.CookingRolled": {
+      "name": "การปรุงอาหาร",
+      "description": "ศัตรูที่มีบัฟการทำอาหาร 2 ชั้นจะดรอปอาหาร อาหารฟื้นฟู 2hp + 4% ของพลังชีวิตสูงสุดต่อบัฟการทำอาหารที่ไม่ซ้ำกันแต่ละอัน"
+    },
+    "DLC2Content.Buffs.CookingOiled": {
+      "name": "การทำอาหาร",
+      "description": "ศัตรูที่มีบัฟการทำอาหาร 2 ชั้นจะดรอปอาหาร อาหารฟื้นฟู 2hp + 4% ของพลังชีวิตสูงสุดต่อบัฟการทำอาหารที่ไม่ซ้ำกันแต่ละอัน"
+    },
+    "DLC2Content.Buffs.EnergizedCore": {
+      "name": "แกนพลังงาน",
+      "description": "การเปลี่ยนแปลงค่าสถานะจากการแทรกแซงจันทราจะมีผลเป็นสามเท่า"
+    },
+    "DLC2Content.Buffs.lunarruin": {
+      "name": "หายนะจันทรา",
+      "description": "เพิ่มความเสียหายที่ได้รับ 10% ต่อบัฟ ลดการรักษา 20%"
+    },
+    "DLC2Content.Buffs.DisableAllSkills": {
+      "name": "ปิดใช้งานสกิล",
+      "description": "สกิลและอุปกรณ์ของคุณถูกปิดใช้งาน"
+    },
+    "DLC2Content.Buffs.ExtraLifeBuff": {
+      "name": "ชีวิตพิเศษ",
+      "description": "ฟื้นคืนชีพหากคุณตายในด่านนี้"
+    },
+    "DLC2Content.Buffs.SoulCost": {
+      "name": "ค่าวิญญาณ",
+      "description": "ลดพลังชีวิตลง 10%"
+    },
+    "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+      "name": "โคมไฟเสริมกำลัง",
+      "description": "ได้รับโบนัสความเร็วโจมตีเพราะมีพันธมิตรอยู่ใกล้"
+    },
+    "DLC2Content.Buffs.DelayedDamageBuff": {
+      "name": "เสียงสะท้อนบิดเบี้ยว",
+      "description": "เสียงสะท้อนบิดเบี้ยวพร้อมแบ่งความเสียหายแล้ว"
+    },
+    "DLC2Content.Buffs.DelayedDamageDebuff": {
+      "name": "เสียงสะท้อนความเสียหาย",
+      "description": "จำนวนครั้งของความเสียหายที่ถูกแบ่งโดยเสียงสะท้อน"
+    },
+    "DLC2Content.Buffs.ElusiveAntlersBuff": {
+      "name": "เขากวางหลบเลี่ยง",
+      "description": "เพิ่มความเร็วชั่วคราว 12% เป็นเวลา 12 วินาที รีเฟรชระยะเวลาซ้อนทับเมื่อใช้ซ้ำ"
+    },
+    "DLC2Content.Buffs.IncreaseDamageBuff": {
+      "name": "การขยายตัวเรื้อรัง",
+      "description": "เพิ่มความเสียหายของคุณ"
+    },
+    "DLC2Content.Buffs.KnockBackAvailable": {
+      "name": "ครีบเจาะทะลุพร้อม",
+      "description": "ครีบเจาะทะลุพร้อมแล้ว"
+    },
+    "DLC2Content.Buffs.KnockBackUnavailable": {
+      "name": "คูลดาวน์ครีบเจาะทะลุ",
+      "description": "ครีบเจาะทะลุกำลังคูลดาวน์ 15 วินาที"
+    },
+    "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+      "name": "XP ลูกประคำอธิษฐาน",
+      "description": "ประสบการณ์ที่เก็บสะสมไว้ซึ่งจะมอบค่าสถิติเท่ากับเลเวล 0.2 (+0.05 ต่อลูกประคำอธิษฐาน) เมื่อถอดลูกประคำอธิษฐานออก"
+    },
+    "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+      "name": "ประจุเรืองแสง",
+      "description": "สายฟ้าที่เก็บไว้สำหรับการโจมตีหลักครั้งถัดไปของคุณ ใช้ได้ที่ 3 สแต็กขึ้นไปเท่านั้น"
+    },
+    "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+      "name": "ออร่ามิติ",
+      "description": "เครื่องส่งสัญญาณไม่เสถียรได้เปิดใช้งานออร่ามิติแล้ว ศัตรูที่สัมผัสมันและตายจะเพิ่มระยะเวลาขึ้น 1s"
+    },
+    "DLC2Content.Buffs.BoostAllStatsBuff": {
+      "name": "น้ำหวานแห่งการเติบโต",
+      "description": "เพิ่มค่าสถิติทั้งหมดขึ้น 4%"
+    },
+    "DLC2Content.Buffs.ExtraBossMissile": {
+      "name": "ขีปนาวุธพันธบัตรสงคราม",
+      "description": "ขีปนาวุธที่เก็บไว้สร้างความเสียหาย 2.5% ของ Hp สูงสุด สำหรับการปะทะกับบอสหรือ Scavenger ครั้งถัดไป"
+    },
+    "DLC2Content.Buffs.FreeUnlocks": {
+      "name": "ซื้อฟรี",
+      "description": "การซื้อครั้งถัดไปของคุณฟรี"
+    },
+    "DLC2Content.Buffs.EliteAurelionite": {
+      "name": "ชุบทอง",
+      "description": "ยิงหนามชุบทองออกทุก 10-15s การสร้างความเสียหายมีโอกาสผลิตทองคำพิเศษ"
+    },
+    "DLC2Content.Buffs.EliteBead": {
+      "name": "บิดเบี้ยว",
+      "description": "ให้เกราะ 300 แก่พันธมิตรใกล้เคียง ปล่อยหนามบิดเบี้ยวหลังจากพันธมิตรใกล้เคียงได้รับความเสียหาย 10 ครั้ง ความสามารถนี้มีคูลดาวน์ 10 วินาที"
+    },
+    "DLC2Content.Buffs.BeadArmor": {
+      "name": "เกราะบิดเบี้ยว",
+      "description": "รับเกราะ 300"
+    },
+    "DLC3Content.Buffs.StimShot": {
+      "name": "เข็มกระตุ้น",
+      "description": "เพิ่ม <style=cIsDamage>ความเร็วโจมตี</style> และ <style=cIsDamage>ความเร็วเคลื่อนที่</style> ขึ้น <style=cIsDamage>25%</style>"
+    },
+    "DLC3Content.Buffs.NanoBug": {
+      "name": "นาโนบั๊ก",
+      "description": "นาโนบั๊ก"
+    },
+    "DLC3Content.Buffs.EliteCollective": {
+      "name": "กลุ่มรวม",
+      "description": "รับโดม 30 เมตรที่ปกป้องคุณจากการโจมตีจากภายนอก พันธมิตรทั้งหมดภายในได้รับการลดคูลดาวน์ 25%"
+    },
+    "DLC3Content.Buffs.CollectiveShareBuff": {
+      "name": "ส่วนกลุ่มรวม",
+      "description": "ได้รับการลดคูลดาวน์ 25%"
+    },
+    "DLC3Content.Buffs.InventoryDisable": {
+      "name": "ไอเทมถูกปิดใช้งาน",
+      "description": "ไอเทมทั้งหมดของคุณถูกปิดใช้งานชั่วคราว"
+    },
+    "DLC3Content.Buffs.Accelerant": {
+      "name": "หล่อลื่น",
+      "description": "การติดไฟหรือถูกโจมตีด้วยการโจมตีคล้ายไฟจะทำให้คุณระเบิด"
+    },
+    "DLC3Content.Buffs.PowerCubeBuff": {
+      "name": "เมทริกซ์เรือนจำ",
+      "description": "เพิ่มเกราะพื้นฐาน 50%"
+    },
+    "DLC3Content.Buffs.PowerPyramidBuff": {
+      "name": "กุญแจยาม",
+      "description": "เพิ่มความเร็วเคลื่อนที่ 15%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureWhite": {
+      "name": "ขยะสู่สมบัติทั่วไป",
+      "description": "เพิ่มความเร็วเคลื่อนที่ 6%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureGreen": {
+      "name": "ขยะสู่สมบัติไม่ธรรมดา",
+      "description": "เพิ่มความเร็วการฟื้นฟูพลังชีวิตพื้นฐาน 3 hp/s."
+    },
+    "DLC3Content.Buffs.TrashToTreasureRed": {
+      "name": "ขยะสู่สมบัติระดับตำนาน",
+      "description": "เพิ่มความเร็วโจมตี 30%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureYellow": {
+      "name": "ขยะสู่สมบัติบอส",
+      "description": "ลดคูลดาวน์สกิล 15%"
+    },
+    "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+      "name": "ประจุฟาราเดย์",
+      "description": "เพิ่มความเร็วการเคลื่อนที่ 1.6% และความสูงการกระโดด 2%"
+    },
+    "DLC3Content.Buffs.SpeedOnPickup": {
+      "name": "แรงอยากสะสม",
+      "description": "เพิ่มค่าสถิติทั้งหมด 3%"
+    },
+    "DLC3Content.Buffs.SharedSuffering": {
+      "name": "เครือข่ายความทุกข์",
+      "description": "ความทุกข์ของคุณถูกเชื่อมโยงเป็นเครือข่าย"
+    },
+    "DLC3Content.Buffs.SharedSufferingStock": {
+      "name": "ความจุความทุกข์ในเครือข่าย",
+      "description": "เครือข่ายความทุกข์ของคุณถึงความจุสูงสุดแล้ว"
+    },
+    "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+      "name": "ความทุกข์ในเครือข่ายเต็ม",
+      "description": "เครือข่ายความทุกข์ของคุณถึงความจุสูงสุดแล้ว"
+    },
+    "DLC3Content.Buffs.ShockDamageEnergized": {
+      "name": "ตัวนำมีพลังงาน",
+      "description": "เพิ่มความเร็วโจมตีและการเคลื่อนที่ 30% การโจมตีไฟฟ้าทั้งหมดสร้างความเสียหายคริติคอล"
+    },
+    "DLC3Content.Buffs.Brittle": {
+      "name": "เย็นลง",
+      "description": "ลบเอฟเฟกต์ความร้อนเกินและเผาไหม้ทั้งหมดในทันที"
+    },
+    "DLC3Content.Buffs.UltimateMealBoost": {
+      "name": "มื้อสุดยอด",
+      "description": "+2 โชคต่อมื้ออาหารสูงสุด"
+    },
+    "DLC3Content.Buffs.CritChanceAndDamage": {
+      "name": "รองเท้านักเดินป่า",
+      "description": "+1% โอกาสคริติคอลและความเสียหาย"
+    },
+    "DLC3Content.Buffs.Parrying": {
+      "name": "การปัดป้อง",
+      "description": "ป้องกันความเสียหายที่เข้ามาหนึ่งครั้งและเปลี่ยนให้เป็นพร"
+    },
+    "DLC3Content.Buffs.SureProc": {
+      "name": "พร Deus Ex Machina",
+      "description": "การโจมตีครั้งต่อไปของคุณจะกระตุ้นเอฟเฟกต์ตามโอกาสทั้งหมดเมื่อโจมตีถูกและเมื่อสังหาร"
+    },
+    "DLC3Content.Buffs.Slow10Stacking": {
+      "name": "ช้าลง 10%",
+      "description": "ลดความเร็วในการเคลื่อนที่ลง 10%"
+    },
+    "DLC3Content.Buffs.HealNovaRegen": {
+      "name": "การฟื้นฟู Nova ฉุกเฉิน",
+      "description": "รับ<style=\"cIsHealing>การฟื้นฟูพลังชีวิต</style>เท่ากับ 2.5% ของ<style=\"cIsHealing>พลังชีวิตสูงสุด</style>ของคุณ "
+    },
+    "DLC3Content.Buffs.TransferDebuffOnHit": {
+      "name": "น้ำหนัก Netronium",
+      "description": "น้ำหนัก Netronium กำลังลดค่าสถิติทั้งหมดของคุณ"
+    },
+    "DLC3Content.Buffs.Jailed": {
+      "name": "ถูกคุมขัง",
+      "description": "ถูกตรึงให้อยู่กับที่."
+    },
+    "DLC4Content.Buffs.BogSlow": {
+      "name": "บึงชะลอ",
+      "description": "ลดความเร็วการเคลื่อนที่ลง -50% ขณะยืนอยู่บนพื้นผิวนี้."
+    },
+    "DLC4Content.Buffs.EliteDeath": {
+      "name": "Stygian",
+      "description": "พันธมิตรที่ถูกสังหารในรัศมี 60m ฟื้นคืนชีพเป็นผีที่ไม่อาจได้รับความเสียหาย โดยมีความเร็วการเคลื่อนที่ +45 และลดคูลดาวน์สกิล 70% ผีอยู่ได้ 15 วินาที จำกัด 3 ผี."
+    },
+    "DLC4Content.Buffs.WispOnKillCounter": {
+      "name": "ตัวนับเศษเสี้ยวกระซิบ",
+      "description": "เมื่อค่านี้ถึง 5 จะได้รับวิญญาณที่โคจรจากเศษเสี้ยวกระซิบ."
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+      "name": "เบ้าหลอมความฝันพร้อมแล้ว",
+      "description": "เบ้าหลอมความฝันสามารถป้องกันไม่ให้ไอเทมเข้าสู่คูลดาวน์."
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+      "name": "คูลดาวน์เบ้าหลอมความฝัน",
+      "description": "เบ้าหลอมความฝันกำลังชาร์จใหม่."
+    },
+    "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+      "name": "กระโดดภาชนะแห่งปฐพี",
+      "description": "กระโดดเพิ่มอีกหนึ่งครั้ง เพิ่มเกราะ 5 แบบพาสซีฟจนกว่าจะลงพื้นหลังจากใช้."
+    },
+    "DLC4Content.Buffs.MalignantAttraction": {
+      "name": "การสะสมตราวิญญาณ",
+      "description": "เมื่อสะสมครบ 10 สแต็ก จะกลายเป็น Soul-Branded"
+    },
+    "DLC4Content.Buffs.MalignantAttractionActive": {
+      "name": "Soul-Branded",
+      "description": "สมาชิกทีมเดียวกันสามารถโจมตีคุณและจะมุ่งเป้ามาที่คุณ"
+    },
+    "DLC4Content.Buffs.PheromoneExhaustion": {
+      "name": "คูลดาวน์ Infernal Mark",
+      "description": ""
+    },
+    "DLC4Content.Buffs.MidasTouchCooldown": {
+      "name": "คูลดาวน์ Totem of Averice",
+      "description": "Totem of Averice อยู่ในคูลดาวน์"
+    },
+    "DLC4Content.Buffs.MidasTouchReady": {
+      "name": "Totem of Averice พร้อมใช้งาน",
+      "description": "สามารถใช้ Totem of Averice ได้"
+    },
+    "DLC4Content.Buffs.MidasTouchFrozen": {
+      "name": "Midas",
+      "description": "ถูกตรึงให้อยู่กับที่"
+    },
+    "DLC4Content.Buffs.SprintDamageCooldown": {
+      "name": "คูลดาวน์ Ritual Helmet",
+      "description": "Ritual Helmet ต้องชาร์จใหม่ด้วยการวิ่ง"
+    },
+    "DLC4Content.Buffs.SprintDamageReady": {
+      "name": "Ritual Helmet พร้อมใช้งาน",
+      "description": "สามารถใช้ Ritual Helmet ได้"
+    },
+    "DLC4Content.Buffs.SprintDamageSpeed": {
+      "name": "ความเร็วหมวกพิธีกรรม",
+      "description": "เพิ่มความเร็วการเคลื่อนที่ +5%"
+    },
+    "DLC4Content.Buffs.VengefulRage": {
+      "name": "วิญญาณพยาบาท",
+      "description": "เพิ่มความเร็วโจมตี +40% และลดคูลดาวน์สกิล 20%"
+    },
+    "DLC4Content.Buffs.OutOfTPRadius": {
+      "name": "คำสาปแห่งความอดทน",
+      "description": "รับความเสียหาย ปริมาณความเสียหายเพิ่มขึ้นทุก ๆ 10 วินาที"
+    },
+    "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+      "name": "คำสาปแห่งการกระโดด",
+      "description": "ลดความสูงการกระโดดลง 0.5%"
+    },
+    "DLC4Content.Buffs.Clarity": {
+      "name": "ความชัดเจน",
+      "description": "ลดคูลดาวน์สกิลและอุปกรณ์ 75%"
+    },
+    "DLC4Content.Buffs.DisableDefenses": {
+      "name": "การสังเวย",
+      "description": "รับความเสียหาย"
+    },
+    "DLC4Content.Buffs.CrowdControlBuff": {
+      "name": "จุดรวมพล",
+      "description": "ได้รับบาเรียเท่ากับ 10% ของพลังชีวิตสูงสุดเมื่อสังหาร"
+    },
+    "DLC4Content.Buffs.TearGasBerserk": {
+      "name": "ถูกยั่วยุ",
+      "description": "ลดเกราะลง 10 ตัวละครที่ควบคุมโดย AI จะเคลื่อนที่อย่างดุดันขึ้น"
+    },
+    "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+      "name": "N'kuhana's Grace",
+      "description": "เพิ่มความเร็วโจมตี 1%"
+    },
+    "DLC4Content.Buffs.AcoAttackSpeed": {
+      "name": "N'kuhana's Favor",
+      "description": "เพิ่มความเร็วโจมตี 1%"
+    },
+    "DLC4Content.Buffs.Haunted": {
+      "name": "ถูกหลอกหลอน",
+      "description": "รับความเสียหาย 50% ต่อวินาที และปล่อยวิญญาณที่ตามล่าเมื่อตาย"
+    },
+    "DLC4Content.Buffs.LynxPoison": {
+      "name": "พิษลิงซ์",
+      "description": "รับความเสียหาย 45% ต่อวินาที"
+    }
+  }
+}

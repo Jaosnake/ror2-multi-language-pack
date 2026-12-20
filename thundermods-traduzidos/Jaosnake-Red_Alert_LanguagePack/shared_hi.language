@@ -1,0 +1,16 @@
+{
+  "hi": {
+    "LOADOUT_SKILL_COLOR": "रंग",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "लाल",
+    "HABIBI_RECOLOR_BLUE_NAME": "नीला",
+    "HABIBI_RECOLOR_GREEN_NAME": "हरा",
+    "HABIBI_RECOLOR_YELLOW_NAME": "पीला",
+    "HABIBI_RECOLOR_ORANGE_NAME": "नारंगी",
+    "HABIBI_RECOLOR_CYAN_NAME": "सियान",
+    "HABIBI_RECOLOR_PURPLE_NAME": "बैंगनी",
+    "HABIBI_RECOLOR_PINK_NAME": "गुलाबी",
+    "HABIBI_RECOLOR_BLACK_NAME": "काला",
+    "HABIBI_RECOLOR_WHITE_NAME": "सफ़ेद"
+  }
+}

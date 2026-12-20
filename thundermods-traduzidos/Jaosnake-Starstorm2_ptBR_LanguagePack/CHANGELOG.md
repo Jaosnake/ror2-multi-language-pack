@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## 1.0.11
+
+- Sete descrições que o Starstorm 2 0.6.50 deixa de registrar (como a Pistola de Serviço do Executioner) agora aparecem em português. As demais descrições com valores calculados dependem de uma correção do próprio mod.
+- Seção de capturas de tela no README.
+
+## 1.0.10
+
+- README atualizado: aviso de tradução não oficial, capturas de tela e link do instalador. As traduções não mudaram.
+
 ## 1.0.9
 
 - Compatível com o Starstorm 2 0.6.50.

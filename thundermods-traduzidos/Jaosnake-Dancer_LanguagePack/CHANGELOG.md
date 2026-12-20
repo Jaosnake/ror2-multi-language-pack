@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.5
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai and Vietnamese.

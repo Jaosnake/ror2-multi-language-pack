@@ -1,0 +1,16 @@
+{
+  "th": {
+    "LOADOUT_SKILL_COLOR": "สี",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "แดง",
+    "HABIBI_RECOLOR_BLUE_NAME": "น้ำเงิน",
+    "HABIBI_RECOLOR_GREEN_NAME": "เขียว",
+    "HABIBI_RECOLOR_YELLOW_NAME": "เหลือง",
+    "HABIBI_RECOLOR_ORANGE_NAME": "ส้ม",
+    "HABIBI_RECOLOR_CYAN_NAME": "ฟ้า",
+    "HABIBI_RECOLOR_PURPLE_NAME": "ม่วง",
+    "HABIBI_RECOLOR_PINK_NAME": "ชมพู",
+    "HABIBI_RECOLOR_BLACK_NAME": "ดำ",
+    "HABIBI_RECOLOR_WHITE_NAME": "ขาว"
+  }
+}

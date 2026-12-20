@@ -1,0 +1,694 @@
+{
+  "language": "ar",
+  "panel": {
+    "Stats": "الإحصائيات",
+    "Damage": "الضرر",
+    "Attack Speed": "سرعة الهجوم",
+    "Crit Chance": "فرصة الضربة الحرجة",
+    "Crit Stats": "إحصائيات الضربات الحرجة",
+    "Bleed Chance": "فرصة النزيف",
+    "Regen": "التجدد",
+    "Armor": "الدرع",
+    "Speed": "السرعة",
+    "Jumps": "القفزات",
+    "Kills": "القتلات",
+    "Total Kills": "إجمالي القتلات",
+    "DPS": "الضرر/ث",
+    "Combo": "كومبو",
+    "Combo Timer": "مؤقت السلسلة",
+    "Max Combo": "أقصى سلسلة",
+    "Mountain Shrines": "أضرحة الجبل",
+    "Portals": "البوابات",
+    "Portal": "بوابة",
+    "Luck": "الحظ",
+    "Max Hp": "أقصى صحة",
+    "Ehp": "صحة فعّالة",
+    "Ping": "بينغ",
+    "Gold": "الذهب",
+    "Shop": "المتجر",
+    "Celestial": "السماوي",
+    "Void": "الفراغ",
+    "Curse": "اللعنة"
+  },
+  "portals": {
+    "Bazaar": "Bazaar",
+    "Gold": "ذهب",
+    "Node": "عقدة",
+    "Encrypted": "مشفّر",
+    "Storm": "عاصفة",
+    "Void": "الفراغ",
+    "Celestial": "سماوي",
+    "Artifact": "أثر",
+    "None": "لا شيء"
+  },
+  "buffs": {
+    "RoR2Content.Buffs.AffixRed": {
+      "name": "ملتهب",
+      "description": "اترك أثرًا من النار يؤذي الأعداء، وطبّق <style=\"cIsDamage>حرق</style> بضرر إجمالي 50% عند الإصابة."
+    },
+    "RoR2Content.Buffs.AffixBlue": {
+      "name": "مفرط الشحن",
+      "description": "تترك الهجمات كرات مفرطة الشحن تنفجر بضرر إجمالي 50% في نطاق 3m بعد تأخير قصير. يُستبدل 50% من <style=\"cIsHealing>الصحة</style> بـ<style=\"cIsUtility>الدرع</style>."
+    },
+    "RoR2Content.Buffs.AffixWhite": {
+      "name": "جليدي",
+      "description": "اترك انفجارًا جليديًا عند الموت، وطبّق <style=\"cIsUtility>إبطاء</style> بنسبة 80% عند الإصابة."
+    },
+    "RoR2Content.Buffs.AffixPoison": {
+      "name": "الملاكيت",
+      "description": "أطلق قنافذ من حين لآخر وعطّل <style=\"cIsHealth>العلاج لمدة 8s</style> عند الإصابة."
+    },
+    "RoR2Content.Buffs.AffixHaunted": {
+      "name": "السليستين",
+      "description": "<style=\"cIsUtility>أخفِ</style> الحلفاء القريبين، وطبّق <style=\"cIsUtility>إبطاء</style> بنسبة 80% عند الإصابة."
+    },
+    "RoR2Content.Buffs.AffixLunar": {
+      "name": "المتقن",
+      "description": "<style=\"cIsUtility>أعطب</style> عند الإصابة. أطلق أحيانًا 4 قذائف قنابل على الأعداء. اكتسب زيادة 30% في <style=\"cIsUtility>سرعة الحركة</style>، واكتسب 25% <style=\"cIsHealth>أقصى صحة</style>. ستُستبدل كل الصحة بـ<style=\"cIsUtility>دروع</style>."
+    },
+    "RoR2Content.Buffs.HealingDisabled": {
+      "name": "تسمم الملاكيت",
+      "description": "يعطّل كل العلاج، بما في ذلك تجديد الصحة. "
+    },
+    "RoR2Content.Buffs.AffixHauntedRecipient": {
+      "name": "عباءة السليستين",
+      "description": "أنت <style=\"cIsUtility>متخفٍ</style> بسبب حليف سليستين."
+    },
+    "RoR2Content.Buffs.BanditSkull": {
+      "name": "جمجمة Bandit",
+      "description": "يحصل Desperado على <style=\"cIsDamage>10% ضرر</style> لكل تكديس."
+    },
+    "RoR2Content.Buffs.ArmorBoost": {
+      "name": "تعزيز درع قوي",
+      "description": "احصل على <style=\"cIsUtility>+200 درع.</style> "
+    },
+    "RoR2Content.Buffs.SmallArmorBoost": {
+      "name": "تعزيز درع صغير",
+      "description": "احصل على <style=\"cIsUtility>+100 درع</style>. "
+    },
+    "RoR2Content.Buffs.CrocoRegen": {
+      "name": "تجديدي",
+      "description": "احصل على <style=\"cIsHealing>تجديد صحة</style> يساوي 5% من <style=\"cIsHealing>أقصى صحة لديك</style>. "
+    },
+    "RoR2Content.Buffs.Weak": {
+      "name": "ضعيف",
+      "description": "يقلل <style=\"cIsUtility>الدرع</style> بنسبة 30%، ويقلل <style=\"cIsUtility>سرعة الحركة والضرر</style> بنسبة 40%. "
+    },
+    "RoR2Content.Buffs.Entangle": {
+      "name": "تشابك",
+      "description": "يعطل <style=\"cIsUtility>الحركة.</style>"
+    },
+    "RoR2Content.Buffs.Fruiting": {
+      "name": "إثمار",
+      "description": "أنشئ 2-8 من الفواكه <style=\"cIsHealing>الشافية</style> عند الموت. "
+    },
+    "RoR2Content.Buffs.MercExpose": {
+      "name": "كشف",
+      "description": "سيتلقى <style=\"cIsDamage>350% ضرر</style> من الهجوم التالي."
+    },
+    "RoR2Content.Buffs.MedkitHeal": {
+      "name": "شفاء العدة الطبية",
+      "description": "احصل على <style=\"cIsHealing>صحة</style> بعد تأخير مدته 2 ثانية. "
+    },
+    "RoR2Content.Buffs.Warbanner": {
+      "name": "راية الحرب",
+      "description": "احصل على <style=\"cIsUtility>+30% هجوم</style> و<style=\"cIsUtility>سرعة الحركة</style>. "
+    },
+    "RoR2Content.Buffs.ElementalRingsReady": {
+      "name": "أطواق العناصر جاهزة",
+      "description": "يمكن تفعيل أطواق العناصر."
+    },
+    "RoR2Content.Buffs.ElementalRingsCooldown": {
+      "name": "تبريد أطواق العناصر",
+      "description": "أطواق العناصر قيد التبريد"
+    },
+    "RoR2Content.Buffs.WhipBoost": {
+      "name": "تعزيز السوط",
+      "description": "احصل على <style=\"cIsUtility>+30% سرعة الحركة</style> لكل سوط أحمر. "
+    },
+    "RoR2Content.Buffs.AttackSpeedOnCrit": {
+      "name": "سرعة الهجوم عند الضربة الحاسمة",
+      "description": "احصل على <style=\"cIsUtility>+12% سرعة الهجوم</style> لكل طبقة."
+    },
+    "RoR2Content.Buffs.Cloak": {
+      "name": "التخفّي",
+      "description": "<style=\"cIsUtility>اختفِ</style>. لا يمكن للأعداء استهداف الحلفاء غير المرئيين."
+    },
+    "RoR2Content.Buffs.CloakSpeed": {
+      "name": "سرعة التخفّي",
+      "description": "اكسب <style=\"cIsUtility>+40% سرعة الحركة</style> أثناء الاختفاء. "
+    },
+    "RoR2Content.Buffs.Energized": {
+      "name": "مُشحَن",
+      "description": "اكسب <style=\"cIsUtility>+70% سرعة الهجوم</style>."
+    },
+    "RoR2Content.Buffs.DeathMark": {
+      "name": "علامة الموت",
+      "description": "يزيد <style=\"cIsDamage>الضرر المتلقى</style> من <style=\"cIsHealth>جميع المصادر</style> بنسبة 50% لمدة 7 (+7 لكل تكديس) ثوانٍ. "
+    },
+    "RoR2Content.Buffs.NoCooldowns": {
+      "name": "بدون تهدئة",
+      "description": "تُخفَّض فترات تهدئة القدرات إلى 0.5 ث. "
+    },
+    "RoR2Content.Buffs.LaserTurbineKillCharge": {
+      "name": "شحنة قتل قرص الرنين",
+      "description": "اكسب تكديسًا لكل قتل يدوم 7 ثوانٍ. عند 4 تكديسات، يُطلق قرص الرنين، مع إعادة تعيين جميع التكديسات. "
+    },
+    "RoR2Content.Buffs.TeslaField": {
+      "name": "حقل Tesla",
+      "description": "اصعق الأعداء القريبين بـ<style=\"cIsDamage>200% ضرر</style> كل 0.5 ث."
+    },
+    "RoR2Content.Buffs.Pulverized": {
+      "name": "مَسحوق",
+      "description": "يقلل <style=\"cIsUtility>الدرع</style> بمقدار 60."
+    },
+    "RoR2Content.Buffs.PulverizeBuildup": {
+      "name": "تراكم السحق",
+      "description": "عند الوصول إلى 5 شحنات، أعد تعيين كل الشحنات وطبّق تأثير Pulverized السلبي."
+    },
+    "RoR2Content.Buffs.PowerBuff": {
+      "name": "ميركيوريال راكيس",
+      "description": "احصل على <style=\"cIsDamage>+50% ضرر</style>."
+    },
+    "RoR2Content.Buffs.LunarSecondaryRoot": {
+      "name": "الجذر القمري",
+      "description": "يعطّل <style=\"cIsUtility>الحركة</style>."
+    },
+    "RoR2Content.Buffs.LunarDetonationCharge": {
+      "name": "الخراب",
+      "description": "يستهلك شحنات Ruin لإلحاق 300% <style=\"cIsDamage>ضرر</style> بالإضافة إلى 120% <style=\"cIsDamage>ضرر</style> لكل شحنة Ruin"
+    },
+    "RoR2Content.Buffs.ElephantArmorBoost": {
+      "name": "تعزيز درع الفيل",
+      "description": "احصل على <style=\"cShrine>+500 درع</style>، مع إبطال معظم الهجمات."
+    },
+    "RoR2Content.Buffs.FullCrit": {
+      "name": "ضربة حاسمة كاملة",
+      "description": "احصل على فرصة <style=\"cIsDamage>100% ضربة حاسمة</style>."
+    },
+    "RoR2Content.Buffs.LifeSteal": {
+      "name": "سرقة الحياة",
+      "description": "<style=\"cIsHealing>اشفِ</style> بنسبة 20% من <style=\"cIsDamage>الضرر</style> الذي ألحقته."
+    },
+    "RoR2Content.Buffs.TeamWarCry": {
+      "name": "صرخة الحرب الجماعية",
+      "description": "تحصل على <style=\"cIsUtility>+50% سرعة الحركة</style> و<style=\"cIsUtility>+100% سرعة الهجوم</style>. "
+    },
+    "RoR2Content.Buffs.WarCryBuff": {
+      "name": "صرخة الحرب",
+      "description": "تحصل على <style=\"cIsUtility>+50% سرعة الحركة</style> و<style=\"cIsUtility>+100% سرعة الهجوم</style>. "
+    },
+    "RoR2Content.Buffs.TonicBuff": {
+      "name": "تونيك الإسبينيل",
+      "description": "تحصل على التعزيزات التالية:\n<style=\"cIsHealing>+150% الصحة القصوى</style>\n<style=\"cIsHealing>+400% تجديد الصحة</style>\n<style=\"cIsUtility>+170% سرعة الهجوم</style>\n<style=\"cIsUtility>+130% سرعة الحركة</style>\n<style=\"cIsUtility>+20 درع</style>\n<style=\"cIsDamage>+200% الضرر الأساسي</style>"
+    },
+    "RoR2Content.Buffs.Immune": {
+      "name": "مناعة",
+      "description": "تصبح محصنًا ضد جميع الهجمات."
+    },
+    "RoR2Content.Buffs.HiddenInvincibility": {
+      "name": "حصانة خفية",
+      "description": "تصبح محصنًا ضد جميع الهجمات."
+    },
+    "RoR2Content.Buffs.PermanentCurse": {
+      "name": "لعنة دائمة",
+      "description": "الصحة القصوى منخفضة"
+    },
+    "RoR2Content.Buffs.Bleeding": {
+      "name": "نزيف",
+      "description": "يُلحق <style=\"cIsDamage>240% ضرر</style> بمرور الوقت. تتجدد المدة عند تطبيقه."
+    },
+    "RoR2Content.Buffs.SuperBleed": {
+      "name": "نزيف حاد",
+      "description": "<style=\"cIsDamage>2000% ضرر أساسي</style> خلال 15 ثانية. يُجدّد المدة عند التطبيق."
+    },
+    "RoR2Content.Buffs.Poisoned": {
+      "name": "مسموم",
+      "description": "يسبب 1% من <style=\"cIsDamage>أقصى صحة</style> الضحية في الثانية"
+    },
+    "RoR2Content.Buffs.Blight": {
+      "name": "آفة",
+      "description": "يسبب <style=\"cIsDamage>20% من إحصاء الضرر الأساسي</style> لكل نبضة"
+    },
+    "RoR2Content.Buffs.OnFire": {
+      "name": "مشتعل",
+      "description": "يطبّق نسبة من <style=\"cIsDamage>الضرر</style> مع مرور الوقت، و<style=\"cIsHealth>يعطّل تجديد الصحة.</style> "
+    },
+    "DLC1Content.Buffs.StrongerBurn": {
+      "name": "حرق أقوى",
+      "description": "حرق بفعالية لا تقل عن 4 أضعاف الاشتعال العادي. تجديد الصحة معطّل. "
+    },
+    "JunkContent.Buffs.Slow30": {
+      "name": "تباطؤ 30%",
+      "description": "يقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 30% "
+    },
+    "RoR2Content.Buffs.Slow50": {
+      "name": "تباطؤ 50%",
+      "description": "يقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 50% "
+    },
+    "RoR2Content.Buffs.Slow60": {
+      "name": "تباطؤ 60%",
+      "description": "تقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 60% "
+    },
+    "RoR2Content.Buffs.Slow80": {
+      "name": "بطء 80%",
+      "description": "تقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 80% "
+    },
+    "RoR2Content.Buffs.BeetleJuice": {
+      "name": "عصير الخنفساء",
+      "description": "تقلل <style=\"cIsDamage>سرعة الحركة</style> و<style=\"cIsHealing>ضرر الشخصية</style> و<style=\"cIsDamage>سرعة الهجوم</style> بنسبة 5%. "
+    },
+    "RoR2Content.Buffs.Cripple": {
+      "name": "إعاقة",
+      "description": "تقلل <style=\"cIsUtility>الدرع</style> بمقدار 20. تقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 50%. "
+    },
+    "RoR2Content.Buffs.Nullified": {
+      "name": "مُبطل ",
+      "description": "تعطّل <style=\"cIsUtility>الحركة</style>."
+    },
+    "RoR2Content.Buffs.NullifyStack": {
+      "name": "تراكم الإبطال",
+      "description": "عند الوصول إلى 3 تراكمات، تُعاد جميع التراكمات إلى الصفر ويُطبَّق تأثير الإبطال السلبي. "
+    },
+    "RoR2Content.Buffs.Overheat": {
+      "name": "فرط السخونة",
+      "description": "تزيد مدة ضرر الحرق الناتج عن هجوم شمس Grandparent. "
+    },
+    "RoR2Content.Buffs.ClayGoo": {
+      "name": "قطران",
+      "description": "يقلل <style=\"cIsUtility>سرعة الحركة</style> بنسبة 50%. "
+    },
+    "RoR2Content.Buffs.VoidFogMild": {
+      "name": "ضباب الفراغ",
+      "description": "يلحق كمية صغيرة من <style=\"cIsDamage>الضرر</style> عدة مرات في الثانية، <style=\"cIsHealth>تزداد مع كل نبضة</style>. "
+    },
+    "RoR2Content.Buffs.VoidFogStrong": {
+      "name": "ضباب الفراغ",
+      "description": "يلحق كمية متوسطة من <style=\"cIsDamage>الضرر</style> عدة مرات في الثانية، <style=\"cIsHealth>تزداد مع كل نبضة</style>."
+    },
+    "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+      "name": "فساد الفراغ",
+      "description": "+100 درع وتصبح مهاراتك <style=\"cIsVoid>مفسَدة.</style>"
+    },
+    "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+      "name": "درع أوبال",
+      "description": "تكسب <style=\"cShrine>+100 درع</style>. يُزال عند الإصابة."
+    },
+    "DLC1Content.Buffs.KillMoveSpeed": {
+      "name": "قتل بالرمح",
+      "description": "تكسب <style=\"cIsUtility>+25% سرعة الحركة</style>."
+    },
+    "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+      "name": "شوريكن",
+      "description": "يهجم هجومك الأساسي التالي بشوريكن عالي الضرر."
+    },
+    "DLC1Content.Buffs.PermanentDebuff": {
+      "name": "تخفيض درع العقرب",
+      "description": "يقلل <style=\"cIsUtility>الدرع</style> بمقدار 2 لكل تراكم لبقية المرحلة، أو حتى يُقتل. "
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffReady": {
+      "name": "مناعة ضد التضعيف",
+      "description": "سوف <style=\"cIsUtility>يمنع</style> التضعيف التالي ويضيف حاجزًا بنسبة 10%."
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+      "name": "تبريد مناعة التضعيف",
+      "description": "معطف Ben المطري في فترة التهدئة"
+    },
+    "DLC1Content.Buffs.Fracture": {
+      "name": "انهيار",
+      "description": "بعد 3 ثوانٍ من تطبيق أول تراكم، يلحق 400% <style=\"cIsDamage>ضرر</style> لكل تراكم ويزيل جميع التراكمات. "
+    },
+    "DLC1Content.Buffs.MushroomVoidActive": {
+      "name": "تجديد الفطر الباكي",
+      "description": "<style=\"cIsHealing>استشفِ</style> أثناء الركض."
+    },
+    "DLC1Content.Buffs.BearVoidReady": {
+      "name": "المساحات الآمنة جاهزة",
+      "description": "يلغي مصدر الضرر التالي، ثم يدخل في فترة التهدئة."
+    },
+    "DLC1Content.Buffs.BearVoidCooldown": {
+      "name": "تبريد المساحات الآمنة",
+      "description": "إلغاء الضرر في فترة التهدئة."
+    },
+    "DLC1Content.Buffs.ElementalRingVoidReady": {
+      "name": "حلقة التفرد جاهزة",
+      "description": "يمكن تفعيل طوق التفرد."
+    },
+    "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+      "name": "تبريد طوق التفرد",
+      "description": "طوق التفرد قيد التبريد"
+    },
+    "DLC1Content.Buffs.EliteEarth": {
+      "name": "المداواة",
+      "description": "<style=\"cIsHealing>اشفِ</style> الحلفاء القريبين غير المتأثرين بالمداواة. أنتج <style=\"cIsHealing>نواة شفاء</style> عند الموت، تنفجر وتشفي جميع الحلفاء القريبين. "
+    },
+    "DLC1Content.Buffs.EliteVoid": {
+      "name": "لمسة الفراغ",
+      "description": "<style=\"cIsDamage>انهيار</style> عند الإصابة و<style=\"cIsUtility>صد ضربة واحدة</style> كل 15 ثانية."
+    },
+    "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+      "name": "ضباب Voidling",
+      "description": "يسبب قدرًا صغيرًا من <style=\"cIsDamage>الضرر</style> عدة مرات في الثانية، <style=\"cIsHealth>ويزداد مع كل نبضة</style>. حتى تعود إلى Voidling. "
+    },
+    "DLC2Content.Buffs.ChakraBuff": {
+      "name": "الطمأنينة",
+      "description": "يحسّن مهارات Seekers بطرق متعددة."
+    },
+    "DLC2Content.Buffs.RevitalizeBuff": {
+      "name": "نعمة النجاة",
+      "description": "زد إحصاءاتك بنسبة 7%. يمكن لـ Seeker إحياؤك باستخدام التأمل."
+    },
+    "DLC2Content.Buffs.SeekerRevivedOnce": {
+      "name": "نعمة مستهلكة",
+      "description": "تم إحياؤك بواسطة Seeker ولا يمكنها إحياؤك مرة أخرى حتى المرحلة التالية."
+    },
+    "DLC2Content.Buffs.Boosted": {
+      "name": "حاضر، CHEF!",
+      "description": "سيتم ترقية الهجوم التالي لـ CHEF."
+    },
+    "DLC2Content.Buffs.Oiled": {
+      "name": "زيتي",
+      "description": "تتلقى +300% من ضرر الحرق"
+    },
+    "DLC2Content.Buffs.Frost": {
+      "name": "صقيع",
+      "description": "يبطئك بمقادير متراكمة. يتجمد عند الحصول على 6 طبقات أو إذا كنت زيتيًا."
+    },
+    "DLC2Content.Buffs.CookingChopped": {
+      "name": "طهي",
+      "description": "الأعداء المصابون بـ 2 تعزيزات طبخ يُسقطون الطعام. الطعام يشفي 2 نقطة صحة + 4% من الحد الأقصى للصحة لكل تعزيز طبخ فريد"
+    },
+    "DLC2Content.Buffs.CookingRoasted": {
+      "name": "طهي",
+      "description": "الأعداء المصابون بـ 2 تعزيزات طبخ يُسقطون الطعام. الطعام يشفي 2 نقطة صحة + 4% من الحد الأقصى للصحة لكل تعزيز طبخ فريد"
+    },
+    "DLC2Content.Buffs.CookingChilled": {
+      "name": "طهي",
+      "description": "الأعداء المصابون بـ 2 تعزيزات طبخ يُسقطون الطعام. الطعام يشفي 2 نقطة صحة + 4% من الحد الأقصى للصحة لكل تعزيز طبخ فريد"
+    },
+    "DLC2Content.Buffs.CookingRolled": {
+      "name": "طهي",
+      "description": "الأعداء الذين لديهم 2 من تعزيزات الطهي يُسقطون الطعام. الطعام يشفي 2hp + 4% من الحد الأقصى للصحة لكل تعزيز طهي فريد"
+    },
+    "DLC2Content.Buffs.CookingOiled": {
+      "name": "الطهي",
+      "description": "الأعداء الذين لديهم 2 من تعزيزات الطهي يُسقطون الطعام. الطعام يشفي 2hp + 4% من الحد الأقصى للصحة لكل تعزيز طهي فريد"
+    },
+    "DLC2Content.Buffs.EnergizedCore": {
+      "name": "النواة المشحونة",
+      "description": "ستكون تغييرات إحصاءات العبث القمري فعّالة ثلاثة أضعاف."
+    },
+    "DLC2Content.Buffs.lunarruin": {
+      "name": "الخراب القمري",
+      "description": "زيادة الضرر المتلقى بنسبة 10% لكل تعزيز. تقليل الشفاء بنسبة 20%"
+    },
+    "DLC2Content.Buffs.DisableAllSkills": {
+      "name": "المهارات معطلة",
+      "description": "مهاراتك ومعداتك معطلة."
+    },
+    "DLC2Content.Buffs.ExtraLifeBuff": {
+      "name": "حياة إضافية",
+      "description": "أعد إحياءك إذا مت في هذه المرحلة."
+    },
+    "DLC2Content.Buffs.SoulCost": {
+      "name": "تكلفة الروح",
+      "description": "تقليل الصحة بنسبة 10%"
+    },
+    "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+      "name": "الفانوس المعزز",
+      "description": "احصل على زيادة في سرعة الهجوم لوجود حليف قريب"
+    },
+    "DLC2Content.Buffs.DelayedDamageBuff": {
+      "name": "صدى مشوّه",
+      "description": "صدى مشوّه جاهز لتقسيم الضرر."
+    },
+    "DLC2Content.Buffs.DelayedDamageDebuff": {
+      "name": "صدى الضرر",
+      "description": "حالات الضرر المقسّم المصدّى."
+    },
+    "DLC2Content.Buffs.ElusiveAntlersBuff": {
+      "name": "قرن مراوغ",
+      "description": "زد السرعة مؤقتًا بنسبة 12% لمدة 12s. يُجدّد مدة التراكم عند إعادة التطبيق."
+    },
+    "DLC2Content.Buffs.IncreaseDamageBuff": {
+      "name": "توسّع مزمن",
+      "description": "زد الضرر الذي تلحقه."
+    },
+    "DLC2Content.Buffs.KnockBackAvailable": {
+      "name": "زعنفة الاختراق جاهزة",
+      "description": "زعنفة الاختراق جاهزة"
+    },
+    "DLC2Content.Buffs.KnockBackUnavailable": {
+      "name": "تهدئة زعنفة الاختراق",
+      "description": "زعنفة الاختراق في فترة تهدئة لمدة 15s"
+    },
+    "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+      "name": "خبرة خرز الصلاة",
+      "description": "خبرة مخزنة تمنح إحصاءات 0.2 (+0.05 لكل حبة صلاة) مستوى عند إزالة حبة صلاة"
+    },
+    "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+      "name": "شحنة مضيئة",
+      "description": "برق مخزّن لهجومك الأساسي التالي. لا يمكن استخدامه إلا عند 3 تراكمات أو أكثر."
+    },
+    "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+      "name": "هالة بُعدية",
+      "description": "فعّل Unstable Transmitter هالة بُعدية. الأعداء الذين يلمسونها ويموتون سيزيدون المدة بمقدار 1s."
+    },
+    "DLC2Content.Buffs.BoostAllStatsBuff": {
+      "name": "رحيق النمو",
+      "description": "زيادة جميع الإحصاءات بنسبة 4%"
+    },
+    "DLC2Content.Buffs.ExtraBossMissile": {
+      "name": "صاروخ سندات الحرب",
+      "description": "صواريخ مخزنة تلحق ضررًا بنسبة 2.5% من الحد الأقصى للصحة، لمواجهة الزعيم أو Scavenger التالية"
+    },
+    "DLC2Content.Buffs.FreeUnlocks": {
+      "name": "شراء مجاني",
+      "description": "شراؤك التالي مجاني"
+    },
+    "DLC2Content.Buffs.EliteAurelionite": {
+      "name": "مذهّب",
+      "description": "أطلق شوكة مذهّبة كل 10-15s. إلحاق الضرر يمنح فرصة لإنتاج ذهب إضافي."
+    },
+    "DLC2Content.Buffs.EliteBead": {
+      "name": "ملتوٍ",
+      "description": "امنح الحلفاء القريبين 300 درع. أطلق شوكة ملتوية بعد أن يتعرض الحلفاء القريبون للأذى 10 مرات. لهذه القدرة مهلة 10s."
+    },
+    "DLC2Content.Buffs.BeadArmor": {
+      "name": "درع ملتوٍ",
+      "description": "اكسب 300 درع"
+    },
+    "DLC3Content.Buffs.StimShot": {
+      "name": "طلقة منشطة",
+      "description": "زد <style=cIsDamage>سرعة الهجوم</style> و<style=cIsDamage>سرعة الحركة</style> بنسبة <style=cIsDamage>25%</style>."
+    },
+    "DLC3Content.Buffs.NanoBug": {
+      "name": "نانو معطوب",
+      "description": "نانو معطوب"
+    },
+    "DLC3Content.Buffs.EliteCollective": {
+      "name": "تجمّع",
+      "description": "اكسب قبة 30m تحميك من الهجمات الخارجية. يحصل جميع الحلفاء بداخلها على تخفيض 25% لمهلة القدرات."
+    },
+    "DLC3Content.Buffs.CollectiveShareBuff": {
+      "name": "تجمّع جزئي",
+      "description": "اكسب تخفيضًا لمهلة القدرات بنسبة 25%."
+    },
+    "DLC3Content.Buffs.InventoryDisable": {
+      "name": "العناصر معطّلة",
+      "description": "جميع عناصرك معطّلة مؤقتًا."
+    },
+    "DLC3Content.Buffs.Accelerant": {
+      "name": "مشحّم",
+      "description": "إشعال النار بك أو ضربك بهجمات شبيهة بالنار يجعلك تنفجر."
+    },
+    "DLC3Content.Buffs.PowerCubeBuff": {
+      "name": "مصفوفة السجن",
+      "description": "زيادة الدرع الأساسي بنسبة 50%"
+    },
+    "DLC3Content.Buffs.PowerPyramidBuff": {
+      "name": "مفتاح الحارس",
+      "description": "زيادة سرعة الحركة بنسبة 15%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureWhite": {
+      "name": "من القمامة إلى الكنز الشائع",
+      "description": "زيادة سرعة الحركة بنسبة 6%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureGreen": {
+      "name": "من القمامة إلى الكنز غير الشائع",
+      "description": "زيادة سرعة تجديد الصحة الأساسية بمقدار 3 hp/s."
+    },
+    "DLC3Content.Buffs.TrashToTreasureRed": {
+      "name": "من القمامة إلى الكنز الأسطوري",
+      "description": "زيادة سرعة الهجوم بنسبة 30%"
+    },
+    "DLC3Content.Buffs.TrashToTreasureYellow": {
+      "name": "من القمامة إلى كنز الزعيم",
+      "description": "تقليل فترات انتظار المهارات بنسبة 15%"
+    },
+    "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+      "name": "شحنة Faraday",
+      "description": "زيادة سرعة الحركة بنسبة 1.6% وارتفاع القفز بنسبة 2%"
+    },
+    "DLC3Content.Buffs.SpeedOnPickup": {
+      "name": "إكراه الجامع",
+      "description": "يزيد جميع الإحصائيات بنسبة 3%"
+    },
+    "DLC3Content.Buffs.SharedSuffering": {
+      "name": "المعاناة المتشابكة",
+      "description": "معاناتك متشابكة."
+    },
+    "DLC3Content.Buffs.SharedSufferingStock": {
+      "name": "سعة شبكة المعاناة",
+      "description": "شبكة معاناتك عند أقصى سعة"
+    },
+    "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+      "name": "شبكة المعاناة ممتلئة",
+      "description": "شبكة معاناتك عند أقصى سعة"
+    },
+    "DLC3Content.Buffs.ShockDamageEnergized": {
+      "name": "الموصّل مشحون",
+      "description": "زيادة سرعة الهجوم والحركة بنسبة 30%. جميع الهجمات الكهربائية تسبب ضررًا حرجًا."
+    },
+    "DLC3Content.Buffs.Brittle": {
+      "name": "مُبرَّد",
+      "description": "إزالة جميع تأثيرات السخونة الزائدة والاحتراق فورًا"
+    },
+    "DLC3Content.Buffs.UltimateMealBoost": {
+      "name": "الوجبة القصوى",
+      "description": "+2 حظ لكل وجبة نهائية"
+    },
+    "DLC3Content.Buffs.CritChanceAndDamage": {
+      "name": "أحذية المتنزه",
+      "description": "+1% فرصة ومقدار الضربة الحاسمة"
+    },
+    "DLC3Content.Buffs.Parrying": {
+      "name": "الصدّ",
+      "description": "يصد الضرر الوارد مرة واحدة ويحوله إلى بركة."
+    },
+    "DLC3Content.Buffs.SureProc": {
+      "name": "بركة Deus Ex Machina",
+      "description": "هجومك التالي يفعل جميع تأثيرات الإصابة والقتل المعتمدة على الفرصة."
+    },
+    "DLC3Content.Buffs.Slow10Stacking": {
+      "name": "10% إبطاء",
+      "description": "خفض سرعة الحركة بنسبة 10%"
+    },
+    "DLC3Content.Buffs.HealNovaRegen": {
+      "name": "تجدد نوفا الطارئ",
+      "description": "اكتسب <style=\"cIsHealing>تجدد الصحة</style> بمقدار 2.5% من <style=\"cIsHealing>أقصى صحة</style> لديك. "
+    },
+    "DLC3Content.Buffs.TransferDebuffOnHit": {
+      "name": "وزن النيترونيوم",
+      "description": "وزن النيترونيوم يخفض جميع إحصائياتك."
+    },
+    "DLC3Content.Buffs.Jailed": {
+      "name": "مسجون",
+      "description": "مُقيَّد الحركة."
+    },
+    "DLC4Content.Buffs.BogSlow": {
+      "name": "تباطؤ المستنقع",
+      "description": "يقلل سرعة الحركة بنسبة -50% أثناء الوقوف على هذا السطح."
+    },
+    "DLC4Content.Buffs.EliteDeath": {
+      "name": "ستيجيان",
+      "description": "يُبعث الحلفاء الذين قُتلوا في نطاق 60م أرواحًا غير قابلة للتأثر بسرعة حركة +45 وتقليل زمن انتظار المهارات بنسبة 70%. تستمر الأرواح 15 ثانية. الحد الأقصى 3 أرواح."
+    },
+    "DLC4Content.Buffs.WispOnKillCounter": {
+      "name": "عداد شظايا الهمس",
+      "description": "عندما يصل هذا إلى 5، تحصل على روح دائمة الدوران من شظية الهمس."
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+      "name": "بوتقة الأحلام جاهزة",
+      "description": "يمكن لبوتقة الأحلام منع عنصر من الدخول في فترة انتظار."
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+      "name": "فترة انتظار بوتقة الأحلام",
+      "description": "بوتقة الأحلام قيد إعادة الشحن."
+    },
+    "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+      "name": "قفزة إناء الأرض",
+      "description": "قفزة إضافية. تزيد الدرع بمقدار 5 بشكل سلبي حتى الهبوط بعد استخدامها."
+    },
+    "DLC4Content.Buffs.MalignantAttraction": {
+      "name": "تراكم وسم الروح",
+      "description": "عند الحصول على 10 تكدسات، تصبح موسومًا بالروح."
+    },
+    "DLC4Content.Buffs.MalignantAttractionActive": {
+      "name": "موسوم بالروح",
+      "description": "يمكن لأعضاء الفريق نفسه إلحاق الضرر بك وسيستهدفونك."
+    },
+    "DLC4Content.Buffs.PheromoneExhaustion": {
+      "name": "مدة تبريد علامة الجحيم",
+      "description": ""
+    },
+    "DLC4Content.Buffs.MidasTouchCooldown": {
+      "name": "مدة تبريد Totem of Averice",
+      "description": "Totem of Averice في فترة التبريد."
+    },
+    "DLC4Content.Buffs.MidasTouchReady": {
+      "name": "Totem of Averice جاهز",
+      "description": "يمكن استخدام Totem of Averice."
+    },
+    "DLC4Content.Buffs.MidasTouchFrozen": {
+      "name": "Midas",
+      "description": "مقيّد."
+    },
+    "DLC4Content.Buffs.SprintDamageCooldown": {
+      "name": "مدة تبريد خوذة الطقوس",
+      "description": "تحتاج خوذة الطقوس إلى إعادة الشحن عبر الركض."
+    },
+    "DLC4Content.Buffs.SprintDamageReady": {
+      "name": "خوذة الطقوس جاهزة",
+      "description": "يمكن استخدام خوذة الطقوس."
+    },
+    "DLC4Content.Buffs.SprintDamageSpeed": {
+      "name": "سرعة خوذة الطقوس",
+      "description": "تزيد سرعة الحركة بنسبة +5%."
+    },
+    "DLC4Content.Buffs.VengefulRage": {
+      "name": "الروح المنتقمة",
+      "description": "تزيد سرعة الهجوم بنسبة +40% وتقلل مدة انتظار المهارات بنسبة 20%."
+    },
+    "DLC4Content.Buffs.OutOfTPRadius": {
+      "name": "لعنة الصبر",
+      "description": "تتلقى ضررًا. يزداد مقدار الضرر بعد كل 10 ثوانٍ."
+    },
+    "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+      "name": "لعنة القفز",
+      "description": "تخفيض ارتفاع القفز بنسبة 0.5%"
+    },
+    "DLC4Content.Buffs.Clarity": {
+      "name": "الوضوح",
+      "description": "تقلل مدة انتظار المهارات والمعدات بنسبة 75%"
+    },
+    "DLC4Content.Buffs.DisableDefenses": {
+      "name": "التضحية",
+      "description": "تتلقى ضررًا"
+    },
+    "DLC4Content.Buffs.CrowdControlBuff": {
+      "name": "نقطة التجمع",
+      "description": "تحصل على حاجز يساوي 10% من صحتك القصوى عند القتل."
+    },
+    "DLC4Content.Buffs.TearGasBerserk": {
+      "name": "مُستفَزّ",
+      "description": "يقلل الدرع بمقدار 10. تُجعل الشخصيات التي يتحكم بها الذكاء الاصطناعي تتحرك بعدوانية أكبر."
+    },
+    "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+      "name": "نعمة نكوهانا",
+      "description": "يزيد سرعة الهجوم بنسبة 1%"
+    },
+    "DLC4Content.Buffs.AcoAttackSpeed": {
+      "name": "حظوة نكوهانا",
+      "description": "يزيد سرعة الهجوم بنسبة 1%"
+    },
+    "DLC4Content.Buffs.Haunted": {
+      "name": "مُسكون",
+      "description": "تتلقى ضررًا بمقدار 50% في الثانية وتُطلق شبحًا متعقبًا عند الموت."
+    },
+    "DLC4Content.Buffs.LynxPoison": {
+      "name": "سم Lynx",
+      "description": "تتلقى ضررًا بمقدار 45% في الثانية."
+    }
+  }
+}

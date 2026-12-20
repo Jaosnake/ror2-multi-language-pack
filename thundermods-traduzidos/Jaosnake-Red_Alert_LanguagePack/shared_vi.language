@@ -1,0 +1,16 @@
+{
+  "vi": {
+    "LOADOUT_SKILL_COLOR": "Màu",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "Đỏ",
+    "HABIBI_RECOLOR_BLUE_NAME": "Xanh dương",
+    "HABIBI_RECOLOR_GREEN_NAME": "Xanh lá",
+    "HABIBI_RECOLOR_YELLOW_NAME": "Vàng",
+    "HABIBI_RECOLOR_ORANGE_NAME": "Cam",
+    "HABIBI_RECOLOR_CYAN_NAME": "Lam",
+    "HABIBI_RECOLOR_PURPLE_NAME": "Tím",
+    "HABIBI_RECOLOR_PINK_NAME": "Hồng",
+    "HABIBI_RECOLOR_BLACK_NAME": "Đen",
+    "HABIBI_RECOLOR_WHITE_NAME": "Trắng"
+  }
+}

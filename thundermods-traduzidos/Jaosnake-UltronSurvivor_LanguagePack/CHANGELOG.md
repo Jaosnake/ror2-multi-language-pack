@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.3
 
 - README now shows in-game screenshots in different languages. No text changes.

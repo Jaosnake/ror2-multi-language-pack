@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.1
 
 - Ukrainian and Russian: Nova Dash and Nova Strike names now agree grammatically; Ukrainian and Russian "obliterate" wording improved.

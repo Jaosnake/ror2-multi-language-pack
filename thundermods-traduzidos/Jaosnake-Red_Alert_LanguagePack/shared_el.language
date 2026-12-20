@@ -1,0 +1,16 @@
+{
+  "el": {
+    "LOADOUT_SKILL_COLOR": "Χρώμα",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "Κόκκινο",
+    "HABIBI_RECOLOR_BLUE_NAME": "Μπλε",
+    "HABIBI_RECOLOR_GREEN_NAME": "Πράσινο",
+    "HABIBI_RECOLOR_YELLOW_NAME": "Κίτρινο",
+    "HABIBI_RECOLOR_ORANGE_NAME": "Πορτοκαλί",
+    "HABIBI_RECOLOR_CYAN_NAME": "Κυανό",
+    "HABIBI_RECOLOR_PURPLE_NAME": "Μωβ",
+    "HABIBI_RECOLOR_PINK_NAME": "Ροζ",
+    "HABIBI_RECOLOR_BLACK_NAME": "Μαύρο",
+    "HABIBI_RECOLOR_WHITE_NAME": "Λευκό"
+  }
+}

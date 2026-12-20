@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-RiskyTweaks_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.5-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.6-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **RiskyTweaks** (`Risky_Lives-RiskyTweaks`) by **Risky_Lives**.
@@ -14,6 +14,10 @@ Multi-language translation pack for **RiskyTweaks** (`Risky_Lives-RiskyTweaks`) 
 [P.E.L.E (Language System)](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is **optional** for this pack and is intended for players who want Ukrainian (`UA`/`uk`), Esperanto (`eo`), Latin (`la`), Arabic (`ar`), Czech (`cs`), Greek (`el`), Hindi (`hi`), Indonesian (`id`), Polish (`pl`), Portuguese (Portugal) (`pt-PT`), Thai (`th`), and Vietnamese (`vi`). The other 12 official game languages work directly with `R2API.Language`.
 
 ---
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ## 📦 Dependencies
 | Package | Version |

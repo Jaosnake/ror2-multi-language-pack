@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.2
 
 - Fixed old translation errors found in a full pass: wrong or incomplete descriptions, achievement names left in English and typos.

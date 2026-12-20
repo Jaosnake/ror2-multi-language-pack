@@ -1,0 +1,16 @@
+{
+  "cs": {
+    "LOADOUT_SKILL_COLOR": "Barva",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "Červená",
+    "HABIBI_RECOLOR_BLUE_NAME": "Modrá",
+    "HABIBI_RECOLOR_GREEN_NAME": "Zelená",
+    "HABIBI_RECOLOR_YELLOW_NAME": "Žlutá",
+    "HABIBI_RECOLOR_ORANGE_NAME": "Oranžová",
+    "HABIBI_RECOLOR_CYAN_NAME": "Tyrkysová",
+    "HABIBI_RECOLOR_PURPLE_NAME": "Fialová",
+    "HABIBI_RECOLOR_PINK_NAME": "Růžová",
+    "HABIBI_RECOLOR_BLACK_NAME": "Černá",
+    "HABIBI_RECOLOR_WHITE_NAME": "Bílá"
+  }
+}

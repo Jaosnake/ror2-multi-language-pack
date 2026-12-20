@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.1.0
 
 - Added a Brazilian Portuguese voice-over for the Helldiver, Mission Control and Eagle-1. It plays automatically when the game is in Portuguese.

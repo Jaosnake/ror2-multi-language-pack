@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.2
 
 - Added Darth Vader's story text in Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian; it was empty in those languages.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+- Now requires HedgehogUtils Language Pack 1.0.4 (covers HedgehogUtils 2.0.4). The translations are unchanged.
+
+## 1.0.3
+
+- README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.
+
 ## 1.0.2
 
 - Added Portuguese (Portugal), Greek, Vietnamese, Arabic, Hindi, Thai, Polish, Czech and Indonesian (these need P.E.L.E).

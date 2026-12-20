@@ -1,0 +1,16 @@
+{
+  "pl": {
+    "LOADOUT_SKILL_COLOR": "Kolor",
+    "HABIBI_MC_SKIN_NAME": "Minecraft",
+    "HABIBI_RECOLOR_RED_NAME": "Czerwony",
+    "HABIBI_RECOLOR_BLUE_NAME": "Niebieski",
+    "HABIBI_RECOLOR_GREEN_NAME": "Zielony",
+    "HABIBI_RECOLOR_YELLOW_NAME": "Żółty",
+    "HABIBI_RECOLOR_ORANGE_NAME": "Pomarańczowy",
+    "HABIBI_RECOLOR_CYAN_NAME": "Cyjan",
+    "HABIBI_RECOLOR_PURPLE_NAME": "Fioletowy",
+    "HABIBI_RECOLOR_PINK_NAME": "Różowy",
+    "HABIBI_RECOLOR_BLACK_NAME": "Czarny",
+    "HABIBI_RECOLOR_WHITE_NAME": "Biały"
+  }
+}

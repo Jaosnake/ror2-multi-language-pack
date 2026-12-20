@@ -1,0 +1,694 @@
+{
+  "language": "hi",
+  "panel": {
+    "Stats": "आँकड़े",
+    "Damage": "क्षति",
+    "Attack Speed": "हमला गति",
+    "Crit Chance": "क्रिट संभावना",
+    "Crit Stats": "क्रिट आँकड़े",
+    "Bleed Chance": "रक्तस्राव संभावना",
+    "Regen": "पुनर्जनन",
+    "Armor": "कवच",
+    "Speed": "गति",
+    "Jumps": "कूद",
+    "Kills": "हत्याएँ",
+    "Total Kills": "कुल हत्याएँ",
+    "DPS": "DPS",
+    "Combo": "कॉम्बो",
+    "Combo Timer": "कॉम्बो टाइमर",
+    "Max Combo": "अधिकतम कॉम्बो",
+    "Mountain Shrines": "माउंटेन श्राइन",
+    "Portals": "पोर्टल",
+    "Portal": "पोर्टल",
+    "Luck": "भाग्य",
+    "Max Hp": "अधिकतम HP",
+    "Ehp": "EHP",
+    "Ping": "पिंग",
+    "Gold": "सोना",
+    "Shop": "दुकान",
+    "Celestial": "Celestial",
+    "Void": "Void",
+    "Curse": "श्राप"
+  },
+  "portals": {
+    "Bazaar": "बाज़ार",
+    "Gold": "सोना",
+    "Node": "नोड",
+    "Encrypted": "एन्क्रिप्टेड",
+    "Storm": "तूफ़ान",
+    "Void": "वॉइड",
+    "Celestial": "आकाशीय",
+    "Artifact": "आर्टिफैक्ट",
+    "None": "कोई नहीं"
+  },
+  "buffs": {
+    "RoR2Content.Buffs.AffixRed": {
+      "name": "ज्वलंत",
+      "description": "एक आग की पगडंडी छोड़ें जो दुश्मनों को नुकसान पहुँचाती है, और हिट पर 50% कुल नुकसान <style=\"cIsDamage>जलन</style> लागू करें।"
+    },
+    "RoR2Content.Buffs.AffixBlue": {
+      "name": "ओवरलोडिंग",
+      "description": "हमले ओवरलोडिंग ऑर्ब्स छोड़ते हैं जो थोड़ी देर बाद 3m त्रिज्या में 50% TOTAL नुकसान के लिए फटते हैं। 50% <style=\"cIsHealing>स्वास्थ्य</style> को <style=\"cIsUtility>ढाल</style> से बदल दिया जाता है।"
+    },
+    "RoR2Content.Buffs.AffixWhite": {
+      "name": "ग्लेशियल",
+      "description": "मृत्यु पर बर्फ़ का विस्फोट छोड़ें, और हिट पर 80% <style=\"cIsUtility>धीमा</style> लागू करें।"
+    },
+    "RoR2Content.Buffs.AffixPoison": {
+      "name": "मैलाकाइट",
+      "description": "कभी-कभी अर्चिन दागें और हिट पर <style=\"cIsHealth>8s के लिए उपचार अक्षम करें</style> लागू करें।"
+    },
+    "RoR2Content.Buffs.AffixHaunted": {
+      "name": "सेलेस्टाइन",
+      "description": "पास के सहयोगियों को <style=\"cIsUtility>क्लोक</style> करें, और हिट पर 80% <style=\"cIsUtility>धीमा</style> लागू करें।"
+    },
+    "RoR2Content.Buffs.AffixLunar": {
+      "name": "परफेक्टेड",
+      "description": "हिट पर <style=\"cIsUtility>क्रिपल</style> करें। कभी-कभी दुश्मनों पर 4 बम प्रक्षेप्य दागें। 30% बढ़ी हुई <style=\"cIsUtility>चाल गति</style> प्राप्त करें, और 25% <style=\"cIsHealth>अधिकतम स्वास्थ्य</style> प्राप्त करें। सारा स्वास्थ्य <style=\"cIsUtility>शील्ड</style> से बदल दिया जाएगा।"
+    },
+    "RoR2Content.Buffs.HealingDisabled": {
+      "name": "मैलाकाइट विषाक्तता",
+      "description": "सभी उपचार अक्षम करता है, जिसमें स्वास्थ्य पुनर्जनन भी शामिल है। "
+    },
+    "RoR2Content.Buffs.AffixHauntedRecipient": {
+      "name": "सेलेस्टाइन क्लोक",
+      "description": "सेलेस्टाइन सहयोगी के कारण आप <style=\"cIsUtility>क्लोक</style> हैं।"
+    },
+    "RoR2Content.Buffs.BanditSkull": {
+      "name": "Bandit खोपड़ी",
+      "description": "डेस्पेराडो को प्रति स्टैक <style=\"cIsDamage>10% क्षति</style> मिलती है।"
+    },
+    "RoR2Content.Buffs.ArmorBoost": {
+      "name": "मज़बूत कवच बूस्ट",
+      "description": "प्राप्त करें <style=\"cIsUtility>+200 कवच.</style> "
+    },
+    "RoR2Content.Buffs.SmallArmorBoost": {
+      "name": "लघु कवच वृद्धि",
+      "description": "प्राप्त करें <style=\"cIsUtility>+100 कवच</style>. "
+    },
+    "RoR2Content.Buffs.CrocoRegen": {
+      "name": "पुनर्योजी",
+      "description": "प्राप्त करें <style=\"cIsHealing>स्वास्थ्य पुनर्जनन</style> जो आपके <style=\"cIsHealing>अधिकतम स्वास्थ्य</style> के 5% के बराबर है. "
+    },
+    "RoR2Content.Buffs.Weak": {
+      "name": "कमज़ोर",
+      "description": "<style=\"cIsUtility>कवच</style> को 30% कम करता है, <style=\"cIsUtility>गति और क्षति</style> को 40% कम करता है. "
+    },
+    "RoR2Content.Buffs.Entangle": {
+      "name": "उलझाव",
+      "description": "अक्षम करता है <style=\"cIsUtility>गति.</style>"
+    },
+    "RoR2Content.Buffs.Fruiting": {
+      "name": "फलदायी",
+      "description": "मृत्यु पर 2-8 <style=\"cIsHealing>उपचारक</style> फल पैदा करें. "
+    },
+    "RoR2Content.Buffs.MercExpose": {
+      "name": "उजागर",
+      "description": "अगले हमले से <style=\"cIsDamage>350% क्षति</style> लेगा."
+    },
+    "RoR2Content.Buffs.MedkitHeal": {
+      "name": "मेडकिट उपचार",
+      "description": "2 सेकंड की देरी के बाद <style=\"cIsHealing>स्वास्थ्य</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.Warbanner": {
+      "name": "वॉरबैनर",
+      "description": "<style=\"cIsUtility>+30% हमला</style> और <style=\"cIsUtility>चलने की गति</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.ElementalRingsReady": {
+      "name": "एलिमेंटल बैंड्स तैयार",
+      "description": "एलिमेंटल बैंड्स सक्रिय किए जा सकते हैं।"
+    },
+    "RoR2Content.Buffs.ElementalRingsCooldown": {
+      "name": "एलिमेंटल बैंड्स कूलडाउन",
+      "description": "एलिमेंटल बैंड्स कूलडाउन पर हैं"
+    },
+    "RoR2Content.Buffs.WhipBoost": {
+      "name": "व्हिप बूस्ट",
+      "description": "प्रत्येक Red Whip के लिए <style=\"cIsUtility>+30% चलने की गति</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.AttackSpeedOnCrit": {
+      "name": "क्रिट पर हमला गति",
+      "description": "प्रति स्टैक <style=\"cIsUtility>+12% हमला गति</style> प्राप्त करें।"
+    },
+    "RoR2Content.Buffs.Cloak": {
+      "name": "क्लोक",
+      "description": "<style=\"cIsUtility>गायब हो जाएं</style>। दुश्मन अदृश्य सहायकों को लक्षित नहीं कर सकते।"
+    },
+    "RoR2Content.Buffs.CloakSpeed": {
+      "name": "क्लोक गति",
+      "description": "अदृश्य रहते हुए <style=\"cIsUtility>+40% गति</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.Energized": {
+      "name": "ऊर्जित",
+      "description": "<style=\"cIsUtility>+70% हमला गति</style> प्राप्त करें।"
+    },
+    "RoR2Content.Buffs.DeathMark": {
+      "name": "मृत्यु चिह्न",
+      "description": "<style=\"cIsDamage>लिए जाने वाले नुकसान</style> को <style=\"cIsHealth>सभी स्रोतों</style> से 50% बढ़ाता है, 7 (+7 प्रति स्टैक) सेकंड के लिए। "
+    },
+    "RoR2Content.Buffs.NoCooldowns": {
+      "name": "कोई कूलडाउन नहीं",
+      "description": "क्षमता कूलडाउन 0.5s तक कम हो जाते हैं। "
+    },
+    "RoR2Content.Buffs.LaserTurbineKillCharge": {
+      "name": "रेज़ोनेंस डिस्क किल चार्ज",
+      "description": "प्रत्येक किल पर एक स्टैक प्राप्त करें जो 7 सेकंड तक टिकता है। 4 स्टैक पर, रेज़ोनेंस डिस्क चलती है, जिससे सभी स्टैक रीसेट हो जाते हैं। "
+    },
+    "RoR2Content.Buffs.TeslaField": {
+      "name": "टेस्ला फ़ील्ड",
+      "description": "हर 0.5s पर आस-पास के दुश्मनों को <style=\"cIsDamage>200% नुकसान</style> के साथ झटका दें।"
+    },
+    "RoR2Content.Buffs.Pulverized": {
+      "name": "चूर्णित",
+      "description": "<style=\"cIsUtility>कवच</style> को 60 कम करता है।"
+    },
+    "RoR2Content.Buffs.PulverizeBuildup": {
+      "name": "चूर्णन संचय",
+      "description": "5 स्टैक मिलने पर, सभी स्टैक रीसेट करें और चूर्णित डीबफ़ लागू करें। "
+    },
+    "RoR2Content.Buffs.PowerBuff": {
+      "name": "पारद रीढ़",
+      "description": "प्राप्त करें <style=\"cIsDamage>+50% क्षति</style>। "
+    },
+    "RoR2Content.Buffs.LunarSecondaryRoot": {
+      "name": "चंद्र जड़",
+      "description": "<style=\"cIsUtility>गति</style> अक्षम करता है। "
+    },
+    "RoR2Content.Buffs.LunarDetonationCharge": {
+      "name": "विनाश",
+      "description": "विनाश स्टैक खर्च करके 300% <style=\"cIsDamage>क्षति</style> और प्रति विनाश स्टैक 120% <style=\"cIsDamage>क्षति</style> देता है "
+    },
+    "RoR2Content.Buffs.ElephantArmorBoost": {
+      "name": "हाथी कवच बूस्ट",
+      "description": "प्राप्त करें <style=\"cShrine>+500 कवच</style>, जो अधिकांश हमलों को निष्प्रभावी करता है। "
+    },
+    "RoR2Content.Buffs.FullCrit": {
+      "name": "पूर्ण क्रिट",
+      "description": "<style=\"cIsDamage>100% क्रिटिकल स्ट्राइक</style> का मौका प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.LifeSteal": {
+      "name": "जीवन चोरी",
+      "description": "<style=\"cIsHealing>उपचार</style> करें जो दी गई <style=\"cIsDamage>क्षति</style> का 20% है।"
+    },
+    "RoR2Content.Buffs.TeamWarCry": {
+      "name": "टीम युद्ध पुकार",
+      "description": "<style=\"cIsUtility>+50% चाल</style> और <style=\"cIsUtility>+100% हमले की गति</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.WarCryBuff": {
+      "name": "वॉर क्राई",
+      "description": "<style=\"cIsUtility>+50% चाल</style> और <style=\"cIsUtility>+100% हमले की गति</style> प्राप्त करें। "
+    },
+    "RoR2Content.Buffs.TonicBuff": {
+      "name": "स्पिनेल टॉनिक",
+      "description": "निम्नलिखित बूस्ट प्राप्त करें:\n<style=\"cIsHealing>+150% अधिकतम स्वास्थ्य</style>\n<style=\"cIsHealing>+400% स्वास्थ्य पुनर्जनन</style>\n<style=\"cIsUtility>+170% हमले की गति</style>\n<style=\"cIsUtility>+130% चाल</style>\n<style=\"cIsUtility>+20 कवच</style>\n<style=\"cIsDamage>+200% आधार क्षति</style>"
+    },
+    "RoR2Content.Buffs.Immune": {
+      "name": "प्रतिरक्षित",
+      "description": "सभी हमलों के प्रति प्रतिरक्षित हो जाएँ।"
+    },
+    "RoR2Content.Buffs.HiddenInvincibility": {
+      "name": "छिपी अजेयता",
+      "description": "सभी हमलों के प्रति प्रतिरक्षित हो जाएँ।"
+    },
+    "RoR2Content.Buffs.PermanentCurse": {
+      "name": "स्थायी शाप",
+      "description": "अधिकतम स्वास्थ्य घटा"
+    },
+    "RoR2Content.Buffs.Bleeding": {
+      "name": "रक्तस्राव",
+      "description": "समय के साथ <style=\"cIsDamage>240% क्षति</style> करता है। लागू होने पर अवधि ताज़ा होती है।"
+    },
+    "RoR2Content.Buffs.SuperBleed": {
+      "name": "अत्यधिक रक्तस्राव",
+      "description": "<style=\"cIsDamage>2000% आधार क्षति</style> 15s में। लागू होने पर अवधि रीफ्रेश होती है।"
+    },
+    "RoR2Content.Buffs.Poisoned": {
+      "name": "विषाक्त",
+      "description": "पीड़ित के <style=\"cIsDamage>अधिकतम स्वास्थ्य</style> का 1% प्रति सेकंड हानि पहुँचाता है"
+    },
+    "RoR2Content.Buffs.Blight": {
+      "name": "ब्लाइट",
+      "description": "<style=\"cIsDamage>20% आधार क्षति स्टेट</style> प्रति टिक हानि पहुँचाता है"
+    },
+    "RoR2Content.Buffs.OnFire": {
+      "name": "प्रज्वलित",
+      "description": "समय के साथ <style=\"cIsDamage>क्षति</style> का एक प्रतिशत लागू करता है, और <style=\"cIsHealth>स्वास्थ्य पुनर्जनन अक्षम करता है।</style> "
+    },
+    "DLC1Content.Buffs.StrongerBurn": {
+      "name": "प्रबल जलन",
+      "description": "सामान्य प्रज्वलन की तुलना में कम से कम 4x प्रभावशीलता वाली जलन। स्वास्थ्य पुनर्जनन अक्षम है। "
+    },
+    "JunkContent.Buffs.Slow30": {
+      "name": "30% धीमा",
+      "description": "<style=\"cIsUtility>चलने की गति</style> को 30% कम करता है "
+    },
+    "RoR2Content.Buffs.Slow50": {
+      "name": "50% धीमा",
+      "description": "<style=\"cIsUtility>चलने की गति</style> को 50% कम करता है "
+    },
+    "RoR2Content.Buffs.Slow60": {
+      "name": "60% धीमा",
+      "description": "<style=\"cIsUtility>चाल की गति</style> को 60% कम करता है "
+    },
+    "RoR2Content.Buffs.Slow80": {
+      "name": "80% धीमा",
+      "description": "<style=\"cIsUtility>चाल की गति</style> को 80% कम करता है "
+    },
+    "RoR2Content.Buffs.BeetleJuice": {
+      "name": "बीटल जूस",
+      "description": "<style=\"cIsDamage>चाल की गति</style>, <style=\"cIsHealing>पात्र क्षति</style>, और <style=\"cIsDamage>हमले की गति</style> को 5% कम करें. "
+    },
+    "RoR2Content.Buffs.Cripple": {
+      "name": "पंगुता",
+      "description": "<style=\"cIsUtility>कवच</style> को 20 कम करता है. <style=\"cIsUtility>चाल की गति</style> को 50% कम करता है. "
+    },
+    "RoR2Content.Buffs.Nullified": {
+      "name": "निरस्त ",
+      "description": "<style=\"cIsUtility>चाल</style> को अक्षम करता है."
+    },
+    "RoR2Content.Buffs.NullifyStack": {
+      "name": "निरस्तीकरण संचय",
+      "description": "3 स्टैक मिलने पर, सभी स्टैक रीसेट करें और निरस्त डिबफ़ लागू करें. "
+    },
+    "RoR2Content.Buffs.Overheat": {
+      "name": "अति ताप",
+      "description": "Grandparent के सूर्य हमले से होने वाली जलन क्षति की अवधि बढ़ाता है. "
+    },
+    "RoR2Content.Buffs.ClayGoo": {
+      "name": "टार",
+      "description": "<style=\"cIsUtility>गति</style> को 50% कम करता है। "
+    },
+    "RoR2Content.Buffs.VoidFogMild": {
+      "name": "वॉइड कोहरा",
+      "description": "प्रति सेकंड कई बार थोड़ी मात्रा में <style=\"cIsDamage>क्षति</style> पहुँचाता है, <style=\"cIsHealth>हर टिक के साथ बढ़ती हुई</style>. "
+    },
+    "RoR2Content.Buffs.VoidFogStrong": {
+      "name": "वॉइड कोहरा",
+      "description": "प्रति सेकंड कई बार मध्यम मात्रा में <style=\"cIsDamage>क्षति</style> पहुँचाता है, <style=\"cIsHealth>हर टिक के साथ बढ़ती हुई</style>."
+    },
+    "DLC1Content.Buffs.VoidSurvivorCorruptMode": {
+      "name": "वॉइड भ्रष्टाचार",
+      "description": "+100 कवच और आपके कौशल <style=\"cIsVoid>भ्रष्ट हो जाते हैं।</style>"
+    },
+    "DLC1Content.Buffs.OutOfCombatArmorBuff": {
+      "name": "ओपल कवच",
+      "description": "<style=\"cShrine>+100 कवच</style> प्राप्त करें। हिट होने पर हटा दिया जाता है।"
+    },
+    "DLC1Content.Buffs.KillMoveSpeed": {
+      "name": "हार्पून वध",
+      "description": "<style=\"cIsUtility>+25% गति</style> प्राप्त करें।"
+    },
+    "DLC1Content.Buffs.PrimarySkillShurikenBuff": {
+      "name": "शूरिकेन",
+      "description": "आपका अगला प्राथमिक हमला उच्च क्षति वाला एक शूरिकेन छोड़ता है।"
+    },
+    "DLC1Content.Buffs.PermanentDebuff": {
+      "name": "बिच्छू कवच कटौती",
+      "description": "<style=\"cIsUtility>कवच</style> को स्टैक प्रति 2 तक स्टेज के शेष समय तक, या मरने तक कम करता है। "
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffReady": {
+      "name": "डिबफ प्रतिरोध",
+      "description": "अगले डिबफ को <style=\"cIsUtility>रोकेगा</style> और 10% बैरियर जोड़ेगा।"
+    },
+    "DLC1Content.Buffs.ImmuneToDebuffCooldown": {
+      "name": "डिबफ प्रतिरोध कूलडाउन",
+      "description": "बेन का रेनकोट कूलडाउन पर है"
+    },
+    "DLC1Content.Buffs.Fracture": {
+      "name": "ढहना",
+      "description": "पहला स्टैक लगने के 3 सेकंड बाद, प्रति स्टैक 400% <style=\"cIsDamage>क्षति</style> करता है और सभी स्टैक हटा देता है। "
+    },
+    "DLC1Content.Buffs.MushroomVoidActive": {
+      "name": "वीपिंग फंगस पुनर्जनन",
+      "description": "दौड़ते समय <style=\"cIsHealing>उपचार</style> करता है।"
+    },
+    "DLC1Content.Buffs.BearVoidReady": {
+      "name": "सेफर स्पेसेज़ तैयार",
+      "description": "अगली क्षति को नकारता है, फिर कूलडाउन पर चला जाता है।"
+    },
+    "DLC1Content.Buffs.BearVoidCooldown": {
+      "name": "सेफर स्पेसेज़ कूलडाउन",
+      "description": "क्षति नकार कूलडाउन पर है।"
+    },
+    "DLC1Content.Buffs.ElementalRingVoidReady": {
+      "name": "सिंगुलैरिटी बैंड तैयार",
+      "description": "सिंगुलैरिटी बैंड सक्रिय किया जा सकता है।"
+    },
+    "DLC1Content.Buffs.ElementalRingVoidCooldown": {
+      "name": "सिंगुलैरिटी बैंड कूलडाउन",
+      "description": "सिंगुलैरिटी बैंड कूलडाउन पर है"
+    },
+    "DLC1Content.Buffs.EliteEarth": {
+      "name": "उपचार",
+      "description": "पास के गैर-उपचार वाले सहयोगियों को <style=\"cIsHealing>हील</style> करें। मरने पर एक <style=\"cIsHealing>हीलिंग कोर</style> बनाएं, जो फटकर सभी पास के सहयोगियों को हील करता है। "
+    },
+    "DLC1Content.Buffs.EliteVoid": {
+      "name": "वॉइड-स्पर्शित",
+      "description": "हिट पर <style=\"cIsDamage>कोलैप्स</style> और हर 15 सेकंड में <style=\"cIsUtility>एक हिट ब्लॉक करें</style>।"
+    },
+    "DLC1Content.Buffs.VoidRaidCrabWardWipeFog": {
+      "name": "Voidling कोहरा",
+      "description": "प्रति सेकंड कई बार थोड़ी मात्रा में <style=\"cIsDamage>क्षति</style> पहुँचाता है, <style=\"cIsHealth>हर टिक के साथ बढ़ती हुई</style>। जब तक आप Voidling के पास वापस न लौटें। "
+    },
+    "DLC2Content.Buffs.ChakraBuff": {
+      "name": "शांति",
+      "description": "Seeker के कौशलों को कई तरह से बेहतर बनाता है।"
+    },
+    "DLC2Content.Buffs.RevitalizeBuff": {
+      "name": "रक्षक कृपा",
+      "description": "आपके स्टैट्स 7% बढ़ाएँ। Seeker ध्यान का उपयोग करके आपको पुनर्जीवित कर सकता है।"
+    },
+    "DLC2Content.Buffs.SeekerRevivedOnce": {
+      "name": "क्षीण कृपा",
+      "description": "आपको Seeker ने पुनर्जीवित किया और अगले स्टेज तक वह आपको फिर से पुनर्जीवित नहीं कर सकती।"
+    },
+    "DLC2Content.Buffs.Boosted": {
+      "name": "हाँ, CHEF!",
+      "description": "CHEF का अगला हमला उन्नत हो जाएगा।"
+    },
+    "DLC2Content.Buffs.Oiled": {
+      "name": "तैलीय",
+      "description": "आपको +300% जलन क्षति होती है"
+    },
+    "DLC2Content.Buffs.Frost": {
+      "name": "फ्रॉस्ट",
+      "description": "स्टैक करके आपको धीमा करता है। 6 स्टैक मिलने पर या तैलीय होने पर फ्रीज़ कर देता है।"
+    },
+    "DLC2Content.Buffs.CookingChopped": {
+      "name": "कुकिंग",
+      "description": "2 कुकिंग बफ़ वाले दुश्मन भोजन गिराते हैं। भोजन प्रत्येक अद्वितीय कुकिंग बफ़ के लिए 2hp + 4% अधिकतम hp की हीलिंग देता है"
+    },
+    "DLC2Content.Buffs.CookingRoasted": {
+      "name": "कुकिंग",
+      "description": "2 कुकिंग बफ़ वाले दुश्मन भोजन गिराते हैं। भोजन प्रत्येक अद्वितीय कुकिंग बफ़ के लिए 2hp + 4% अधिकतम hp की हीलिंग देता है"
+    },
+    "DLC2Content.Buffs.CookingChilled": {
+      "name": "कुकिंग",
+      "description": "2 कुकिंग बफ़ वाले दुश्मन भोजन गिराते हैं। भोजन प्रत्येक अद्वितीय कुकिंग बफ़ के लिए 2hp + 4% अधिकतम hp की हीलिंग देता है"
+    },
+    "DLC2Content.Buffs.CookingRolled": {
+      "name": "कुकिंग",
+      "description": "2 कुकिंग बफ़ वाले शत्रु भोजन गिराते हैं। भोजन प्रत्येक अद्वितीय कुकिंग बफ़ के लिए 2hp + 4% अधिकतम hp उपचार देता है"
+    },
+    "DLC2Content.Buffs.CookingOiled": {
+      "name": "कुकिंग",
+      "description": "2 कुकिंग बफ़ वाले शत्रु भोजन गिराते हैं। भोजन प्रत्येक अद्वितीय कुकिंग बफ़ के लिए 2hp + 4% अधिकतम hp उपचार देता है"
+    },
+    "DLC2Content.Buffs.EnergizedCore": {
+      "name": "ऊर्जावान कोर",
+      "description": "चंद्र छेड़छाड़ स्टेट परिवर्तन तीन गुना प्रभावी होंगे।"
+    },
+    "DLC2Content.Buffs.lunarruin": {
+      "name": "चंद्र विनाश",
+      "description": "प्रति बफ़ ली जाने वाली क्षति 10% बढ़ाएँ। उपचार 20% कम करें"
+    },
+    "DLC2Content.Buffs.DisableAllSkills": {
+      "name": "कौशल अक्षम",
+      "description": "आपके कौशल और उपकरण अक्षम हैं।"
+    },
+    "DLC2Content.Buffs.ExtraLifeBuff": {
+      "name": "अतिरिक्त जीवन",
+      "description": "यदि आप इस स्टेज में मरते हैं तो पुनर्जीवित हों।"
+    },
+    "DLC2Content.Buffs.SoulCost": {
+      "name": "आत्मा मूल्य",
+      "description": "स्वास्थ्य 10% कम करें"
+    },
+    "DLC2Content.Buffs.AttackSpeedPerNearbyAllyOrEnemyBuff": {
+      "name": "बलवर्धक लालटेन",
+      "description": "सहयोगी नज़दीक होने के कारण हमले की गति में बढ़ोतरी प्राप्त करें"
+    },
+    "DLC2Content.Buffs.DelayedDamageBuff": {
+      "name": "विकृत प्रतिध्वनि",
+      "description": "विकृत प्रतिध्वनि क्षति को विभाजित करने के लिए तैयार है।"
+    },
+    "DLC2Content.Buffs.DelayedDamageDebuff": {
+      "name": "क्षति प्रतिध्वनि",
+      "description": "प्रतिध्वनित विभाजित क्षति की संख्या।"
+    },
+    "DLC2Content.Buffs.ElusiveAntlersBuff": {
+      "name": "मायावी सींग",
+      "description": "12s के लिए अस्थायी रूप से गति 12% बढ़ाएँ। दोबारा लागू करने पर स्टैक अवधि रीफ्रेश होती है"
+    },
+    "DLC2Content.Buffs.IncreaseDamageBuff": {
+      "name": "दीर्घकालिक विस्तार",
+      "description": "अपनी क्षति बढ़ाएं।"
+    },
+    "DLC2Content.Buffs.KnockBackAvailable": {
+      "name": "भेदक पंख तैयार",
+      "description": "भेदक पंख तैयार है"
+    },
+    "DLC2Content.Buffs.KnockBackUnavailable": {
+      "name": "भेदक पंख कूलडाउन",
+      "description": "भेदक पंख 15s के लिए कूलडाउन पर है"
+    },
+    "DLC2Content.Buffs.ExtraStatsOnLevelUpBuff": {
+      "name": "प्रार्थना मोती XP",
+      "description": "संचित अनुभव जो प्रार्थना मोती हटाने पर 0.2 (+0.05 प्रति प्रार्थना मोती) स्तरों के आँकड़े प्रदान करेगा"
+    },
+    "DLC2Content.Buffs.IncreasePrimaryDamageBuff": {
+      "name": "चमकदार चार्ज (Luminous Charge)",
+      "description": "आपके अगले प्राथमिक हमले के लिए संग्रहीत बिजली। केवल 3 स्टैक या उससे अधिक पर ही उपयोग किया जा सकता है।"
+    },
+    "DLC2Content.Buffs.TeleportOnLowHealthActive": {
+      "name": "आयामी आभा (Dimensional Aura)",
+      "description": "Unstable Transmitter ने आयामी आभा सक्रिय कर दी है। जिन दुश्मनों को यह छूती है और वे मरते हैं, वे अवधि को 1s बढ़ा देते हैं।"
+    },
+    "DLC2Content.Buffs.BoostAllStatsBuff": {
+      "name": "वृद्धि अमृत (Growth Nectar)",
+      "description": "सभी आँकड़े 4% बढ़ाएँ"
+    },
+    "DLC2Content.Buffs.ExtraBossMissile": {
+      "name": "वॉर बॉन्ड मिसाइल (War Bonds Missile)",
+      "description": "अगले बॉस या Scavenger मुठभेड़ के लिए संग्रहीत मिसाइलें, जो 2.5% अधिकतम Hp नुकसान पहुँचाती हैं"
+    },
+    "DLC2Content.Buffs.FreeUnlocks": {
+      "name": "निःशुल्क खरीद (Free Purchase)",
+      "description": "आपकी अगली खरीद निःशुल्क है"
+    },
+    "DLC2Content.Buffs.EliteAurelionite": {
+      "name": "सुनहरा (Gilded)",
+      "description": "हर 10-15s पर एक Gilded Spike दागें। नुकसान पहुँचाने पर अतिरिक्त Gold मिलने की संभावना होती है।"
+    },
+    "DLC2Content.Buffs.EliteBead": {
+      "name": "मुड़ा हुआ (Twisted)",
+      "description": "आसपास के सहयोगियों को 300 कवच दें। आसपास के सहयोगियों को 10 बार चोट लगने के बाद एक मुड़ी हुई कील छोड़ें। इस क्षमता का 10s कोल्डडाउन है।"
+    },
+    "DLC2Content.Buffs.BeadArmor": {
+      "name": "मुड़ा हुआ कवच",
+      "description": "300 कवच प्राप्त करें"
+    },
+    "DLC3Content.Buffs.StimShot": {
+      "name": "स्टिम-शॉट",
+      "description": "<style=cIsDamage>हमला गति</style> और <style=cIsDamage>चलने की गति</style> को <style=cIsDamage>25%</style> बढ़ाएँ।"
+    },
+    "DLC3Content.Buffs.NanoBug": {
+      "name": "नैनो बग्ड",
+      "description": "नैनो बग्ड"
+    },
+    "DLC3Content.Buffs.EliteCollective": {
+      "name": "सामूहिक",
+      "description": "30m का एक गुंबद प्राप्त करें जो आपको बाहरी हमलों से बचाता है। भीतर के सभी सहयोगियों को 25% कोल्डडाउन कमी मिलती है।"
+    },
+    "DLC3Content.Buffs.CollectiveShareBuff": {
+      "name": "आंशिक सामूहिक",
+      "description": "25% कोल्डडाउन कमी प्राप्त करें।"
+    },
+    "DLC3Content.Buffs.InventoryDisable": {
+      "name": "आइटम अक्षम",
+      "description": "आपके सभी आइटम अस्थायी रूप से अक्षम हैं।"
+    },
+    "DLC3Content.Buffs.Accelerant": {
+      "name": "चिकना",
+      "description": "आग लगने या अग्नि-जैसे हमलों से टकराने पर आपका विस्फोट होता है।"
+    },
+    "DLC3Content.Buffs.PowerCubeBuff": {
+      "name": "कारागार मैट्रिक्स",
+      "description": "बेस आर्मर 50% बढ़ाएँ"
+    },
+    "DLC3Content.Buffs.PowerPyramidBuff": {
+      "name": "सेंट्री कुंजी",
+      "description": "गति 15% बढ़ाएँ"
+    },
+    "DLC3Content.Buffs.TrashToTreasureWhite": {
+      "name": "सामान्य ट्रैश टू ट्रेज़र",
+      "description": "गति 6% बढ़ाएँ"
+    },
+    "DLC3Content.Buffs.TrashToTreasureGreen": {
+      "name": "असामान्य ट्रैश टू ट्रेज़र",
+      "description": "बेस हेल्थ रीजन गति 3 hp/s बढ़ाएँ।"
+    },
+    "DLC3Content.Buffs.TrashToTreasureRed": {
+      "name": "लेजेंडरी ट्रैश टू ट्रेज़र",
+      "description": "हमला गति 30% बढ़ाएँ"
+    },
+    "DLC3Content.Buffs.TrashToTreasureYellow": {
+      "name": "बॉस ट्रैश टू ट्रेज़र",
+      "description": "कौशल कूलडाउन 15% कम करें"
+    },
+    "DLC3Content.Buffs.JumpDamageStrikeCharge": {
+      "name": "फैराडे चार्ज",
+      "description": "चलने की गति 1.6% और कूदने की ऊँचाई 2% बढ़ाएँ"
+    },
+    "DLC3Content.Buffs.SpeedOnPickup": {
+      "name": "संग्रहकर्ता की बाध्यता",
+      "description": "सभी आँकड़े 3% बढ़ाता है"
+    },
+    "DLC3Content.Buffs.SharedSuffering": {
+      "name": "नेटवर्कयुक्त पीड़ा",
+      "description": "आपकी पीड़ा नेटवर्क से जुड़ी है।"
+    },
+    "DLC3Content.Buffs.SharedSufferingStock": {
+      "name": "नेटवर्क पीड़ा क्षमता",
+      "description": "आपके पीड़ा नेटवर्क की क्षमता अधिकतम है"
+    },
+    "DLC3Content.Buffs.SharedSufferingStockEmpty": {
+      "name": "नेटवर्क पीड़ा पूर्ण",
+      "description": "आपके पीड़ा नेटवर्क की क्षमता अधिकतम है"
+    },
+    "DLC3Content.Buffs.ShockDamageEnergized": {
+      "name": "कंडक्टर ऊर्जावान",
+      "description": "हमले और चलने की गति 30% बढ़ाएँ। सभी विद्युत हमले क्रिटिकल क्षति करते हैं।"
+    },
+    "DLC3Content.Buffs.Brittle": {
+      "name": "ठंडा",
+      "description": "सभी ओवरहीट और जलन प्रभाव तुरंत हटाएँ"
+    },
+    "DLC3Content.Buffs.UltimateMealBoost": {
+      "name": "परम भोजन",
+      "description": "+2 भाग्य प्रति अंतिम भोजन"
+    },
+    "DLC3Content.Buffs.CritChanceAndDamage": {
+      "name": "हाइकर के जूते",
+      "description": "+1% क्रिट संभावना और क्षति"
+    },
+    "DLC3Content.Buffs.Parrying": {
+      "name": "पैरिंग",
+      "description": "आने वाली क्षति को एक बार रोकता है और उसे आशीर्वाद में बदल देता है।"
+    },
+    "DLC3Content.Buffs.SureProc": {
+      "name": "Deus Ex Machina आशीर्वाद",
+      "description": "आपका अगला हमला सभी संभावना-आधारित ऑन-हिट और ऑन-किल प्रभावों को सक्रिय करता है।"
+    },
+    "DLC3Content.Buffs.Slow10Stacking": {
+      "name": "10% धीमापन",
+      "description": "चलने की गति 10% कम करता है"
+    },
+    "DLC3Content.Buffs.HealNovaRegen": {
+      "name": "आपातकालीन नोवा पुनर्जनन",
+      "description": "<style=\"cIsHealing>स्वास्थ्य पुनर्जनन</style> प्राप्त करें जो आपके <style=\"cIsHealing>अधिकतम स्वास्थ्य</style> के 2.5% के बराबर है। "
+    },
+    "DLC3Content.Buffs.TransferDebuffOnHit": {
+      "name": "Netronium भार",
+      "description": "Netronium भार आपके सभी स्टैट्स को कम कर रहा है।"
+    },
+    "DLC3Content.Buffs.Jailed": {
+      "name": "कैद",
+      "description": "स्थिरीकृत।"
+    },
+    "DLC4Content.Buffs.BogSlow": {
+      "name": "दलदली मंदता",
+      "description": "इस सतह पर खड़े रहने पर चलने की गति -50% कम हो जाती है।"
+    },
+    "DLC4Content.Buffs.EliteDeath": {
+      "name": "स्टाइजियन",
+      "description": "60m त्रिज्या में मारे गए सहयोगी अभेद्य भूतों के रूप में पुनर्जीवित होते हैं, जिनकी चलने की गति +45 और स्किल कूलडाउन में 70% कमी होती है। भूत 15 सेकंड तक रहते हैं। अधिकतम 3 भूत।"
+    },
+    "DLC4Content.Buffs.WispOnKillCounter": {
+      "name": "फुसफुसाते टुकड़े का काउंटर",
+      "description": "जब यह 5 तक पहुँचे, तो फुसफुसाते टुकड़े से एक परिक्रमा करती आत्मा प्राप्त करें।"
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerReady": {
+      "name": "स्वप्न क्रूसिबल तैयार",
+      "description": "स्वप्न क्रूसिबल किसी आइटम को कूलडाउन पर जाने से रोक सकता है।"
+    },
+    "DLC4Content.Buffs.LowHealthOrbSpawnerCooldown": {
+      "name": "स्वप्न क्रूसिबल कूलडाउन",
+      "description": "स्वप्न क्रूसिबल रिचार्ज हो रहा है।"
+    },
+    "DLC4Content.Buffs.RechargeableExtraJumpCounter": {
+      "name": "भूबद्ध पात्र कूद",
+      "description": "एक अतिरिक्त कूद। इसका उपयोग करने के बाद उतरने तक कवच निष्क्रिय रूप से 5 बढ़ाता है।"
+    },
+    "DLC4Content.Buffs.MalignantAttraction": {
+      "name": "आत्म-चिह्नित संचय",
+      "description": "10 स्टैक पूरे होने पर, आत्म-चिह्नित हो जाएँ।"
+    },
+    "DLC4Content.Buffs.MalignantAttractionActive": {
+      "name": "आत्म-चिह्नित",
+      "description": "एक ही टीम के सदस्य आपको नुकसान पहुँचा सकते हैं और आपको निशाना बनाएँगे।"
+    },
+    "DLC4Content.Buffs.PheromoneExhaustion": {
+      "name": "नारकीय चिह्न कूलडाउन",
+      "description": ""
+    },
+    "DLC4Content.Buffs.MidasTouchCooldown": {
+      "name": "एवरिस टोटम कूलडाउन",
+      "description": "एवरिस टोटम कूलडाउन पर है।"
+    },
+    "DLC4Content.Buffs.MidasTouchReady": {
+      "name": "एवरिस टोटम तैयार",
+      "description": "एवरिस टोटम का उपयोग किया जा सकता है।"
+    },
+    "DLC4Content.Buffs.MidasTouchFrozen": {
+      "name": "Midas",
+      "description": "गतिहीन।"
+    },
+    "DLC4Content.Buffs.SprintDamageCooldown": {
+      "name": "अनुष्ठान हेलमेट कूलडाउन",
+      "description": "अनुष्ठान हेलमेट को स्प्रिंट करके रिचार्ज करना होगा।"
+    },
+    "DLC4Content.Buffs.SprintDamageReady": {
+      "name": "अनुष्ठान हेलमेट तैयार",
+      "description": "अनुष्ठान हेलमेट का उपयोग किया जा सकता है।"
+    },
+    "DLC4Content.Buffs.SprintDamageSpeed": {
+      "name": "अनुष्ठान हेलमेट गति",
+      "description": "चलने की गति +5% बढ़ाता है।"
+    },
+    "DLC4Content.Buffs.VengefulRage": {
+      "name": "प्रतिशोधी आत्मा",
+      "description": "हमला गति +40% बढ़ाता है और कौशल कूलडाउन 20% कम करता है।"
+    },
+    "DLC4Content.Buffs.OutOfTPRadius": {
+      "name": "धैर्य का शाप",
+      "description": "नुकसान उठाएं। हर 10 सेकंड के बाद नुकसान की मात्रा बढ़ती है।"
+    },
+    "DLC4Content.Buffs.WeakAssHamstringJumpReduction": {
+      "name": "छलांग का शाप",
+      "description": "कूद की ऊंचाई 0.5% कम"
+    },
+    "DLC4Content.Buffs.Clarity": {
+      "name": "स्पष्टता",
+      "description": "कौशल और उपकरण कूलडाउन 75% कम करता है"
+    },
+    "DLC4Content.Buffs.DisableDefenses": {
+      "name": "बलिदान",
+      "description": "नुकसान उठाएं"
+    },
+    "DLC4Content.Buffs.CrowdControlBuff": {
+      "name": "रैली पॉइंट",
+      "description": "मारने पर अपने अधिकतम स्वास्थ्य के 10% के बराबर बैरियर प्राप्त करें।"
+    },
+    "DLC4Content.Buffs.TearGasBerserk": {
+      "name": "उकसाया गया",
+      "description": "कवच 10 से कम हो जाता है। AI-नियंत्रित पात्रों को अधिक आक्रामक रूप से चलने पर मजबूर किया जाता है।"
+    },
+    "DLC4Content.Buffs.AcoStealBackHealthBuff": {
+      "name": "N'kuhana's Grace",
+      "description": "हमले की गति 1% बढ़ाता है"
+    },
+    "DLC4Content.Buffs.AcoAttackSpeed": {
+      "name": "N'kuhana's Favor",
+      "description": "हमले की गति 1% बढ़ाता है"
+    },
+    "DLC4Content.Buffs.Haunted": {
+      "name": "प्रेतबाधित",
+      "description": "प्रति सेकंड 50% क्षति लें और मरने पर एक खोजी प्रेत छोड़ें।"
+    },
+    "DLC4Content.Buffs.LynxPoison": {
+      "name": "लिंक्स ज़हर",
+      "description": "प्रति सेकंड 45% क्षति लें।"
+    }
+  }
+}

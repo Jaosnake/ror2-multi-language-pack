@@ -1,8 +1,12 @@
 # The Helldiver — Translations + PT-BR Voice Pack
 
-![Version](https://img.shields.io/badge/Version-1.1.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Voices](https://img.shields.io/badge/Voices-PT--BR-009c3b)
+![Version](https://img.shields.io/badge/Version-1.1.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Voices](https://img.shields.io/badge/Voices-PT--BR-009c3b)
 
 Translates [The Helldiver](https://thunderstore.io/c/riskofrain2/p/Gobo/The_Helldiver/), by Gobo: survivor overview, weapons, grenades, mobility skills, all 18 stratagems, sentries, SEAF reinforcements, Stratagem Hero minigame, skins, artifact, achievements and Logbook story. Install it and play in your language.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
+>
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
 ## 🎙️ Agora com vozes em português! ![BR](https://flagcdn.com/20x15/br.png)
 
