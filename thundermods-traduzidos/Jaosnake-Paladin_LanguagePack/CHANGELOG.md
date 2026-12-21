@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: about 200 texts corrected, in 23 languages.
+
 ## 1.0.8
 
 - Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).

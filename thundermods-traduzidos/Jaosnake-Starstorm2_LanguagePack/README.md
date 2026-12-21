@@ -1,6 +1,6 @@
 # Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/Version-2.0.13-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.14-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
 Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
 

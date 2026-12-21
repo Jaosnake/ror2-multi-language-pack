@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.14
+
+- Total in this version: about 2300 texts corrected, in 22 languages.
+
 ## 2.0.13
 
 - The Security Chest theft message now names the item and the player in the right order in Spanish, Italian, French, Ukrainian and Russian (Russian and Ukrainian no longer show the English "'s").
