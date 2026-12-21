@@ -18,7 +18,7 @@
     "ITEM_SHARP_ANCHOR_DESCRIPTION": "<style=cIsDamage>1</style>초 동안 제자리에 서 있으면 <style=cIsDamage>2.3m</style> <style=cStack>(중첩당 +1.0m)</style> 이내 모든 아군의 피해량을 <style=cIsDamage>20%</style> <style=cStack>(중첩당 +20%)</style> 증가시키는 구역을 생성합니다.",
     "ITEM_SHARP_ANCHOR_LORE": "\"닻을 끊어! 이대로는 제시간에 빠져나가지 못해!\"",
     "ITEM_ABYSSAL_TALON_NAME": "심연의 발톱",
-    "ITEM_ABYSSAL_TALON_PICKUP": "공중에 있을 때 피해량이 증가합니다. <style=cIsVoid>모든 날카로운 닻을 타락시킵니다</style>.",
-    "ITEM_ABYSSAL_TALON_DESCRIPTION": "공중에 있는 동안 피해량이 <style=cIsDamage>15%</style> <style=cStack>(중첩당 +15%)</style> 증가합니다. <style=cIsVoid>모든 날카로운 닻을 타락시킵니다</style>."
+    "ITEM_ABYSSAL_TALON_PICKUP": "공중에 있을 때 피해량이 증가합니다. <style=cIsVoid>모든 날카로운 닻을 오염시킵니다</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "공중에 있는 동안 피해량이 <style=cIsDamage>15%</style> <style=cStack>(중첩당 +15%)</style> 증가합니다. <style=cIsVoid>모든 날카로운 닻을 오염시킵니다</style>."
   }
 }
