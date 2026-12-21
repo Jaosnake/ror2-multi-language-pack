@@ -1,0 +1,11 @@
+{
+    "author": "Jaosnake",
+    "name": "StormyItems_LanguagePack",
+    "description": "Multi-language translation pack for Stormy Items by Quickstraw.",
+    "version_number": "1.0.0",
+    "dependencies": [
+        "Quickstraw-StormyItems-0.10.2",
+        "RiskofThunder-R2API_Language-1.1.0"
+    ],
+    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+}

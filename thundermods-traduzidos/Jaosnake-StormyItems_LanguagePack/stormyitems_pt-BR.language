@@ -1,0 +1,24 @@
+{
+  "pt-BR": {
+    "ITEM_CHARGED_URCHIN_NAME": "Ouriço Carregado",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Enquanto tiver um escudo, dá choque nos inimigos ao sofrer dano.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Ganhe um <style=cIsHealth>escudo</style> igual a <style=cIsHealth>10%</style> da sua vida máxima. Enquanto tiver um escudo, sofrer dano <style=cIsDamage>eletrocuta</style> inimigos causando <style=cIsDamage>80%</style> <style=cStack>(+80% por acúmulo)</style> de dano.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Eles não podem mais te machucar. Todos se foram.\"",
+    "ITEM_CRACKED_HALO_NAME": "Auréola Rachada",
+    "ITEM_CRACKED_HALO_PICKUP": "Aumenta a velocidade de movimento enquanto estiver no ar.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Estar no ar aumenta sua velocidade de movimento em <style=cIsUtility>25%</style> <style=cStack>(+25% por acúmulo)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "O infortúnio de um anjo caído é o seu ganho.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Refrigerante Ilegal de Drone",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Seus drones sofrem overclock para ganhar velocidade de ataque e chance de queimar inimigos.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Seus drones sofrem overclock para ganhar <style=cIsDamage>+10%</style> <style=cStack>(+10% por acúmulo)</style> de velocidade de ataque e <style=cIsDamage>20%</style> de chance de <style=cIsDamage>queimar</style> inimigos causando <style=cIsDamage>100%</style> <style=cStack>(+50% por acúmulo)</style> de dano base.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Um composto ultrafrio foi encontrado nas profundezas do espaço. Recuperando...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Impulso de Refrigerante de Drone",
+    "ITEM_SHARP_ANCHOR_NAME": "Âncora Afiada",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Aumenta o dano de todos os aliados próximos após ficar parado por 1 segundo.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Após ficar parado por <style=cIsDamage>1</style> segundo, cria uma zona que aumenta o dano em <style=cIsDamage>20%</style> <style=cStack>(+20% por acúmulo)</style> para todos os aliados a até <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m por acúmulo)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Solte a âncora! Nunca vamos conseguir sair a tempo!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Garra Abissal",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Aumenta o dano enquanto estiver no ar. <style=cIsVoid>Corrompe todas as Âncoras Afiadas</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Estar no ar aumenta seu dano em <style=cIsDamage>15%</style> <style=cStack>(+15% por acúmulo)</style>. <style=cIsVoid>Corrompe todas as Âncoras Afiadas</style>."
+  }
+}

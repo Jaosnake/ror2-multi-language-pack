@@ -1,0 +1,24 @@
+{
+  "RU": {
+    "ITEM_CHARGED_URCHIN_NAME": "Заряженный морской еж",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Пока у вас есть щит, бьет врагов током при получении урона.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Дает <style=cIsHealth>щит</style>, равный <style=cIsHealth>10%</style> от максимального здоровья. Пока у вас есть щит, получение урона <style=cIsDamage>бьет током</style> врагов, нанося <style=cIsDamage>80%</style> <style=cStack>(+80% за штуку)</style> урона.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Они больше не смогут тебе навредить. Их всех нет.\"",
+    "ITEM_CRACKED_HALO_NAME": "Треснувший нимб",
+    "ITEM_CRACKED_HALO_PICKUP": "Увеличивает скорость передвижения в воздухе.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Нахождение в воздухе увеличивает скорость передвижения на <style=cIsUtility>25%</style> <style=cStack>(+25% за штуку)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Несчастье падшего ангела — твоя выгода.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Нелегальный хладагент для дронов",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Ваши дроны разгоняются, получая скорость атаки и шанс поджечь врагов.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Ваши дроны разгоняются, получая <style=cIsDamage>+10%</style> <style=cStack>(+10% за штуку)</style> к скорости атаки и <style=cIsDamage>20%</style> шанс <style=cIsDamage>поджечь</style> врагов, нанося <style=cIsDamage>100%</style> <style=cStack>(+50% за штуку)</style> базового урона.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "В глубинах космоса обнаружен сверххолодный состав. Извлечение...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Усиление хладагента дронов",
+    "ITEM_SHARP_ANCHOR_NAME": "Острый якорь",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Увеличивает урон всех ближайших союзников после 1 секунды неподвижности.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "После <style=cIsDamage>1</style> секунды неподвижности создает зону, увеличивающую урон на <style=cIsDamage>20%</style> <style=cStack>(+20% за штуку)</style> для всех союзников в радиусе <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m за штуку)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Обрубите якорь! Мы никогда не успеем выбраться!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Коготь бездны",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Увеличивает урон в воздухе. <style=cIsVoid>Оскверняет все Острые якоря</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Нахождение в воздухе увеличивает ваш урон на <style=cIsDamage>15%</style> <style=cStack>(+15% за штуку)</style>. <style=cIsVoid>Оскверняет все Острые якоря</style>."
+  }
+}

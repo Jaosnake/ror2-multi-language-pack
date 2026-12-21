@@ -1,0 +1,24 @@
+{
+  "th": {
+    "ITEM_CHARGED_URCHIN_NAME": "เม่นทะเลประจุไฟฟ้า",
+    "ITEM_CHARGED_URCHIN_PICKUP": "ขณะมีโล่ จะช็อตศัตรูเมื่อได้รับความเสียหาย",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "ได้รับ<style=cIsHealth>โล่</style>เท่ากับ <style=cIsHealth>10%</style> ของพลังชีวิตสูงสุด ขณะมีโล่ เมื่อได้รับความเสียหายจะ<style=cIsDamage>ช็อต</style>ศัตรูสร้างความเสียหาย <style=cIsDamage>80%</style> <style=cStack>(+80% ต่อชิ้นที่เพิ่ม)</style>",
+    "ITEM_CHARGED_URCHIN_LORE": "\"พวกมันทำร้ายเธอไม่ได้อีกแล้ว พวกมันหายไปหมดแล้ว\"",
+    "ITEM_CRACKED_HALO_NAME": "วงแหวนแสงแตกร้าว",
+    "ITEM_CRACKED_HALO_PICKUP": "เพิ่มความเร็วเคลื่อนที่ขณะอยู่กลางอากาศ",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "การอยู่กลางอากาศจะเพิ่มความเร็วเคลื่อนที่ของคุณ <style=cIsUtility>25%</style> <style=cStack>(+25% ต่อชิ้นที่เพิ่ม)</style>",
+    "ITEM_CRACKED_HALO_LORE": "เคราะห์ร้ายของทูตสวรรค์ตกสวรรค์คือผลประโยชน์ของคุณ",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "น้ำยาหล่อเย็นโดรนเถื่อน",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "โดรนของคุณจะถูกโอเวอร์คล็อกเพื่อรับความเร็วโจมตีและโอกาสเผาไหม้ศัตรู",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "โดรนของคุณจะถูกโอเวอร์คล็อกเพื่อรับความเร็วโจมตี <style=cIsDamage>+10%</style> <style=cStack>(+10% ต่อชิ้นที่เพิ่ม)</style> และมีโอกาส <style=cIsDamage>20%</style> ที่จะ<style=cIsDamage>เผาไหม้</style>ศัตรูสร้างความเสียหายพื้นฐาน <style=cIsDamage>100%</style> <style=cStack>(+50% ต่อชิ้นที่เพิ่ม)</style>",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "พบสารประกอบเย็นจัดในห้วงอวกาศลึก กำลังเก็บกู้...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "ตัวเสริมน้ำยาหล่อเย็นโดรน",
+    "ITEM_SHARP_ANCHOR_NAME": "สมอแหลมคม",
+    "ITEM_SHARP_ANCHOR_PICKUP": "เพิ่มความเสียหายให้พันธมิตรใกล้เคียงทั้งหมดหลังจากยืนนิ่งเป็นเวลา 1 วินาที",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "หลังจากยืนนิ่งเป็นเวลา <style=cIsDamage>1</style> วินาที สร้างพื้นที่ที่เพิ่มความเสียหาย <style=cIsDamage>20%</style> <style=cStack>(+20% ต่อชิ้นที่เพิ่ม)</style> ให้พันธมิตรทั้งหมดภายในระยะ <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m ต่อชิ้นที่เพิ่ม)</style>",
+    "ITEM_SHARP_ANCHOR_LORE": "\"ตัดสมอทิ้งไป! เราจะหนีออกมาไม่ทันแน่!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "กรงเล็บห้วงลึก",
+    "ITEM_ABYSSAL_TALON_PICKUP": "เพิ่มความเสียหายขณะอยู่กลางอากาศ <style=cIsVoid>ทำให้สมอแหลมคมทั้งหมดแปดเปื้อน</style>",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "การอยู่กลางอากาศจะเพิ่มความเสียหายของคุณ <style=cIsDamage>15%</style> <style=cStack>(+15% ต่อชิ้นที่เพิ่ม)</style> <style=cIsVoid>ทำให้สมอแหลมคมทั้งหมดแปดเปื้อน</style>"
+  }
+}

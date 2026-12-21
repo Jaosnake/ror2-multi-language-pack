@@ -1,0 +1,24 @@
+{
+  "ja": {
+    "ITEM_CHARGED_URCHIN_NAME": "帯電ウニ",
+    "ITEM_CHARGED_URCHIN_PICKUP": "シールドがある間、ダメージを受けると敵に電撃を与える。",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "最大体力の<style=cIsHealth>10%</style>に相当する<style=cIsHealth>シールド</style>を得る。シールドがある間、ダメージを受けると敵に<style=cIsDamage>電撃</style>を与え、<style=cIsDamage>80%</style><style=cStack>(スタック毎に+80%)</style>のダメージを与える。",
+    "ITEM_CHARGED_URCHIN_LORE": "\"もう誰も君を傷つけられない。みんな消えたんだ。\"",
+    "ITEM_CRACKED_HALO_NAME": "ひび割れた光輪",
+    "ITEM_CRACKED_HALO_PICKUP": "空中にいる間、移動速度が上昇する。",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "空中にいる間、移動速度が<style=cIsUtility>25%</style><style=cStack>(スタック毎に+25%)</style>上昇する。",
+    "ITEM_CRACKED_HALO_LORE": "堕天使の不運はあなたの幸運となる。",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "違法ドローン冷却液",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "ドローンがオーバークロックされ、攻撃速度と敵を炎上させる確率を得る。",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "ドローンがオーバークロックされ、攻撃速度が<style=cIsDamage>+10%</style><style=cStack>(スタック毎に+10%)</style>上昇し、<style=cIsDamage>20%</style>の確率で敵を<style=cIsDamage>炎上</style>させて<style=cIsDamage>100%</style><style=cStack>(スタック毎に+50%)</style>の基礎ダメージを与える。",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "深宇宙で超低温化合物が発見された。回収中...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "ドローン冷却液ブースト",
+    "ITEM_SHARP_ANCHOR_NAME": "鋭い錨",
+    "ITEM_SHARP_ANCHOR_PICKUP": "1秒間静止すると、周囲のすべての味方のダメージが上昇する。",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "<style=cIsDamage>1</style>秒間静止すると、<style=cIsDamage>2.3m</style><style=cStack>(スタック毎に+1.0m)</style>以内のすべての味方のダメージを<style=cIsDamage>20%</style><style=cStack>(スタック毎に+20%)</style>上昇させるエリアを生成する。",
+    "ITEM_SHARP_ANCHOR_LORE": "\"錨を切り離せ！このままじゃ間に合わない！\"",
+    "ITEM_ABYSSAL_TALON_NAME": "深淵の鉤爪",
+    "ITEM_ABYSSAL_TALON_PICKUP": "空中にいる間、ダメージが上昇する。<style=cIsVoid>すべての鋭い錨を破損する</style>。",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "空中にいる間、ダメージが<style=cIsDamage>15%</style><style=cStack>(スタック毎に+15%)</style>上昇する。<style=cIsVoid>すべての鋭い錨を破損する</style>。"
+  }
+}

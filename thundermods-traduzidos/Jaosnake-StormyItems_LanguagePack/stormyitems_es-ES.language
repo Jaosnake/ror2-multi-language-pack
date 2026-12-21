@@ -1,0 +1,24 @@
+{
+  "es-ES": {
+    "ITEM_CHARGED_URCHIN_NAME": "Erizo cargado",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Mientras tengas un escudo, electrocuta a los enemigos al recibir daño.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Obtén un <style=cIsHealth>escudo</style> igual al <style=cIsHealth>10%</style> de tu salud máxima. Mientras tengas un escudo, recibir daño <style=cIsDamage>electrocuta</style> a los enemigos e inflige un <style=cIsDamage>80%</style> <style=cStack>(+80% por acumulación)</style> de daño.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Ya no pueden hacerte daño. Todos han desaparecido.\"",
+    "ITEM_CRACKED_HALO_NAME": "Halo agrietado",
+    "ITEM_CRACKED_HALO_PICKUP": "Aumenta la velocidad de movimiento mientras estás en el aire.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Estar en el aire aumenta tu velocidad de movimiento un <style=cIsUtility>25%</style> <style=cStack>(+25% por acumulación)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "La desgracia de un ángel caído es tu beneficio.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Refrigerante ilegal de dron",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Tus drones se sobreaceleran para obtener velocidad de ataque y probabilidad de quemar enemigos.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Tus drones se sobreaceleran para obtener <style=cIsDamage>+10%</style> <style=cStack>(+10% por acumulación)</style> de velocidad de ataque y un <style=cIsDamage>20%</style> de probabilidad de <style=cIsDamage>quemar</style> enemigos por un <style=cIsDamage>100%</style> <style=cStack>(+50% por acumulación)</style> de daño base.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Se encontró un compuesto ultrafrío en las profundidades del espacio. Recuperando...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Impulso de refrigerante de dron",
+    "ITEM_SHARP_ANCHOR_NAME": "Ancla afilada",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Aumenta el daño de todos los aliados cercanos tras permanecer quieto durante 1 segundo.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Tras permanecer quieto durante <style=cIsDamage>1</style> segundo, crea una zona que aumenta el daño un <style=cIsDamage>20%</style> <style=cStack>(+20% por acumulación)</style> a todos los aliados en un radio de <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m por acumulación)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"¡Corta el ancla! ¡Nunca lograremos salir a tiempo!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Garra abisal",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Aumenta el daño mientras estás en el aire. <style=cIsVoid>Corrompe todas las Anclas afiladas</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Estar en el aire aumenta tu daño un <style=cIsDamage>15%</style> <style=cStack>(+15% por acumulación)</style>. <style=cIsVoid>Corrompe todas las Anclas afiladas</style>."
+  }
+}

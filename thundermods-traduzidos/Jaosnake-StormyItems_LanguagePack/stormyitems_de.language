@@ -1,0 +1,24 @@
+{
+  "de": {
+    "ITEM_CHARGED_URCHIN_NAME": "Geladener Seeigel",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Solange du einen Schild hast, schockst du Gegner bei erlittenem Schaden.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Erhalte einen <style=cIsHealth>Schild</style> in Höhe von <style=cIsHealth>10%</style> deiner maximalen Gesundheit. Solange du einen Schild hast, <style=cIsDamage>schockt</style> erlittener Schaden Gegner für <style=cIsDamage>80%</style> <style=cStack>(+80% pro Stapel)</style> Schaden.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Sie können dir nichts mehr antun. Sie sind alle fort.\"",
+    "ITEM_CRACKED_HALO_NAME": "Gesprungener Heiligenschein",
+    "ITEM_CRACKED_HALO_PICKUP": "Erhöht die Bewegungsgeschwindigkeit in der Luft.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "In der Luft erhöht sich deine Bewegungsgeschwindigkeit um <style=cIsUtility>25%</style> <style=cStack>(+25% pro Stapel)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Das Unglück eines gefallenen Engels ist dein Gewinn.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Illegales Drohnen-Kühlmittel",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Deine Drohnen werden übertaktet, erhalten Angriffstempo und eine Chance, Gegner zu verbrennen.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Deine Drohnen werden übertaktet und erhalten <style=cIsDamage>+10%</style> <style=cStack>(+10% pro Stapel)</style> Angriffstempo sowie eine Chance von <style=cIsDamage>20%</style>, Gegner für <style=cIsDamage>100%</style> <style=cStack>(+50% pro Stapel)</style> Grundschaden zu <style=cIsDamage>verbrennen</style>.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Eine ultrakalte Verbindung wurde tief im All gefunden. Bergung läuft...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Drohnen-Kühlmittel-Schub",
+    "ITEM_SHARP_ANCHOR_NAME": "Scharfer Anker",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Erhöht den Schaden aller nahen Verbündeten nach 1 Sekunde Stillstand.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Nach <style=cIsDamage>1</style> Sekunde Stillstand entsteht eine Zone, die den Schaden aller Verbündeten innerhalb von <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m pro Stapel)</style> um <style=cIsDamage>20%</style> <style=cStack>(+20% pro Stapel)</style> erhöht.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Kappt den Anker! Wir schaffen es sonst nie rechtzeitig raus!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Abgrundklaue",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Erhöht den Schaden in der Luft. <style=cIsVoid>Korrumpiert alle Scharfen Anker</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "In der Luft erhöht sich dein Schaden um <style=cIsDamage>15%</style> <style=cStack>(+15% pro Stapel)</style>. <style=cIsVoid>Korrumpiert alle Scharfen Anker</style>."
+  }
+}

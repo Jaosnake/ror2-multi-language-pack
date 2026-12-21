@@ -1,0 +1,24 @@
+{
+  "hi": {
+    "ITEM_CHARGED_URCHIN_NAME": "आवेशित समुद्री अर्चिन",
+    "ITEM_CHARGED_URCHIN_PICKUP": "जब आपके पास ढाल हो, तो नुकसान झेलने पर दुश्मनों को झटका लगता है।",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "अपने अधिकतम स्वास्थ्य के <style=cIsHealth>10%</style> के बराबर <style=cIsHealth>ढाल</style> प्राप्त करें। जब आपके पास ढाल हो, तो नुकसान झेलने पर दुश्मनों को <style=cIsDamage>80%</style> <style=cStack>(हर अतिरिक्त प्रति पर +80%)</style> नुकसान का <style=cIsDamage>झटका</style> लगता है।",
+    "ITEM_CHARGED_URCHIN_LORE": "\"वे अब तुम्हें चोट नहीं पहुंचा सकते। वे सब जा चुके हैं।\"",
+    "ITEM_CRACKED_HALO_NAME": "टूटा प्रभामंडल",
+    "ITEM_CRACKED_HALO_PICKUP": "हवा में रहने पर चाल गति बढ़ाता है।",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "हवा में रहने से आपकी चाल गति <style=cIsUtility>25%</style> <style=cStack>(हर अतिरिक्त प्रति पर +25%)</style> बढ़ जाती है।",
+    "ITEM_CRACKED_HALO_LORE": "एक पतित देवदूत का दुर्भाग्य आपका लाभ है।",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "अवैध ड्रोन शीतलक",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "आपके ड्रोन ओवरक्लॉक होकर हमला गति और दुश्मनों को जलाने की संभावना प्राप्त करते हैं।",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "आपके ड्रोन ओवरक्लॉक होकर <style=cIsDamage>+10%</style> <style=cStack>(हर अतिरिक्त प्रति पर +10%)</style> हमला गति और दुश्मनों को <style=cIsDamage>100%</style> <style=cStack>(हर अतिरिक्त प्रति पर +50%)</style> आधार नुकसान के लिए <style=cIsDamage>जलाने</style> की <style=cIsDamage>20%</style> संभावना प्राप्त करते हैं।",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "अंतरिक्ष की गहराई में एक अति-शीतल यौगिक मिला था। पुनः प्राप्त किया जा रहा है...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "ड्रोन शीतलक बढ़ावा",
+    "ITEM_SHARP_ANCHOR_NAME": "तेज़ लंगर",
+    "ITEM_SHARP_ANCHOR_PICKUP": "1 सेकंड तक स्थिर खड़े रहने के बाद पास के सभी सहयोगियों का नुकसान बढ़ाता है।",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "<style=cIsDamage>1</style> सेकंड तक स्थिर खड़े रहने के बाद, एक क्षेत्र बनाता है जो <style=cIsDamage>2.3m</style> <style=cStack>(हर अतिरिक्त प्रति पर +1.0m)</style> के भीतर सभी सहयोगियों का नुकसान <style=cIsDamage>20%</style> <style=cStack>(हर अतिरिक्त प्रति पर +20%)</style> बढ़ाता है।",
+    "ITEM_SHARP_ANCHOR_LORE": "\"लंगर काट कर अलग कर दो! हम कभी समय पर बाहर नहीं निकल पाएंगे!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "अथाह पंजा",
+    "ITEM_ABYSSAL_TALON_PICKUP": "हवा में रहने पर नुकसान बढ़ाता है। <style=cIsVoid>सभी तेज़ लंगरों को भ्रष्ट कर देता है</style>।",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "हवा में रहने से आपका नुकसान <style=cIsDamage>15%</style> <style=cStack>(हर अतिरिक्त प्रति पर +15%)</style> बढ़ जाता है। <style=cIsVoid>सभी तेज़ लंगरों को भ्रष्ट कर देता है</style>।"
+  }
+}

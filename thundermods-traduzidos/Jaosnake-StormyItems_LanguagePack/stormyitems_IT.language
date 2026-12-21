@@ -1,0 +1,24 @@
+{
+  "IT": {
+    "ITEM_CHARGED_URCHIN_NAME": "Riccio carico",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Mentre hai uno scudo, fulmina i nemici quando subisci danni.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Ottieni uno <style=cIsHealth>scudo</style> pari al <style=cIsHealth>10%</style> della salute massima. Mentre hai uno scudo, subire danni <style=cIsDamage>fulmina</style> i nemici per l'<style=cIsDamage>80%</style> <style=cStack>(+80% per accumulo)</style> di danni.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Non possono più farti del male. Se ne sono andati tutti.\"",
+    "ITEM_CRACKED_HALO_NAME": "Aureola incrinata",
+    "ITEM_CRACKED_HALO_PICKUP": "Aumenta la velocità di movimento quando sei in aria.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Essere in aria aumenta la velocità di movimento del <style=cIsUtility>25%</style> <style=cStack>(+25% per accumulo)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "La sfortuna di un angelo caduto è il tuo guadagno.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Refrigerante illegale per droni",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "I tuoi droni vengono potenziati per ottenere velocità d'attacco e probabilità di bruciare i nemici.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "I tuoi droni vengono potenziati per ottenere <style=cIsDamage>+10%</style> <style=cStack>(+10% per accumulo)</style> di velocità d'attacco e il <style=cIsDamage>20%</style> di probabilità di <style=cIsDamage>bruciare</style> i nemici per il <style=cIsDamage>100%</style> <style=cStack>(+50% per accumulo)</style> dei danni base.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Un composto ultra-freddo è stato trovato nello spazio profondo. Recupero in corso...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Potenziamento refrigerante droni",
+    "ITEM_SHARP_ANCHOR_NAME": "Ancora affilata",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Aumenta i danni di tutti gli alleati vicini dopo essere rimasto fermo per 1 secondo.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Dopo essere rimasto fermo per <style=cIsDamage>1</style> secondo, crea una zona che aumenta i danni del <style=cIsDamage>20%</style> <style=cStack>(+20% per accumulo)</style> a tutti gli alleati entro <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m per accumulo)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Taglia l'ancora! Non riusciremo mai a uscire in tempo!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Artiglio abissale",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Aumenta i danni quando sei in aria. <style=cIsVoid>Corrompe tutte le Ancore affilate</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Essere in aria aumenta i tuoi danni del <style=cIsDamage>15%</style> <style=cStack>(+15% per accumulo)</style>. <style=cIsVoid>Corrompe tutte le Ancore affilate</style>."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tr": {
+    "ITEM_CHARGED_URCHIN_NAME": "Yüklü Deniz Kestanesi",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Kalkanın varken hasar aldığında düşmanlara şok uygular.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Azami canının <style=cIsHealth>%10</style> kadarına eşit bir <style=cIsHealth>kalkan</style> kazan. Kalkanın varken hasar almak düşmanlara <style=cIsDamage>%80</style> <style=cStack>(birikim başına +%80)</style> hasar veren <style=cIsDamage>şok</style> uygular.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Artık sana zarar veremezler. Hepsi gitti.\"",
+    "ITEM_CRACKED_HALO_NAME": "Çatlak Hale",
+    "ITEM_CRACKED_HALO_PICKUP": "Havadayken hareket hızını artırır.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Havada olmak hareket hızını <style=cIsUtility>%25</style> <style=cStack>(birikim başına +%25)</style> artırır.",
+    "ITEM_CRACKED_HALO_LORE": "Düşmüş bir meleğin talihsizliği senin kazancındır.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Yasa Dışı Dron Soğutucusu",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Dronların hız aşırtılarak saldırı hızı ve düşmanları yakma şansı kazanır.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Dronların hız aşırtılarak <style=cIsDamage>+%10</style> <style=cStack>(birikim başına +%10)</style> saldırı hızı ve düşmanları <style=cIsDamage>%100</style> <style=cStack>(birikim başına +%50)</style> taban hasarla <style=cIsDamage>yakma</style> için <style=cIsDamage>%20</style> şans kazanır.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Uzayın derinliklerinde aşırı soğuk bir bileşik bulundu. Alınıyor...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Dron Soğutucu Takviyesi",
+    "ITEM_SHARP_ANCHOR_NAME": "Keskin Çapa",
+    "ITEM_SHARP_ANCHOR_PICKUP": "1 saniye hareketsiz kaldıktan sonra yakındaki tüm müttefiklerin hasarını artırır.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "<style=cIsDamage>1</style> saniye hareketsiz kaldıktan sonra <style=cIsDamage>2.3m</style> <style=cStack>(birikim başına +1.0m)</style> içindeki tüm müttefiklerin hasarını <style=cIsDamage>%20</style> <style=cStack>(birikim başına +%20)</style> artıran bir alan oluşturur.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Çapayı kesip bırakın! Asla zamanında çıkamayacağız!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Hiçlik Pençesi",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Havadayken hasarı artırır. <style=cIsVoid>Tüm Keskin Çapaları bozar</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Havada olmak hasarını <style=cIsDamage>%15</style> <style=cStack>(birikim başına +%15)</style> artırır. <style=cIsVoid>Tüm Keskin Çapaları bozar</style>."
+  }
+}

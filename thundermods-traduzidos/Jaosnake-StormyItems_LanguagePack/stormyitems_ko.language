@@ -1,0 +1,24 @@
+{
+  "ko": {
+    "ITEM_CHARGED_URCHIN_NAME": "충전된 성게",
+    "ITEM_CHARGED_URCHIN_PICKUP": "보호막이 있는 동안 피해를 받으면 적에게 감전 피해를 입힙니다.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "최대 체력의 <style=cIsHealth>10%</style>에 해당하는 <style=cIsHealth>보호막</style>을 얻습니다. 보호막이 있는 동안 피해를 받으면 적에게 <style=cIsDamage>감전</style>으로 <style=cIsDamage>80%</style> <style=cStack>(중첩당 +80%)</style>의 피해를 입힙니다.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"이제 더는 널 해칠 수 없어. 다 사라졌으니까.\"",
+    "ITEM_CRACKED_HALO_NAME": "금 간 후광",
+    "ITEM_CRACKED_HALO_PICKUP": "공중에 있을 때 이동 속도가 증가합니다.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "공중에 있는 동안 이동 속도가 <style=cIsUtility>25%</style> <style=cStack>(중첩당 +25%)</style> 증가합니다.",
+    "ITEM_CRACKED_HALO_LORE": "타락한 천사의 불운은 당신의 이득입니다.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "불법 드론 냉각수",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "드론이 오버클럭되어 공격 속도와 적을 화상 입힐 확률을 얻습니다.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "드론이 오버클럭되어 공격 속도가 <style=cIsDamage>+10%</style> <style=cStack>(중첩당 +10%)</style> 증가하고 <style=cIsDamage>20%</style> 확률로 적을 <style=cIsDamage>화상</style> 입혀 <style=cIsDamage>100%</style> <style=cStack>(중첩당 +50%)</style>의 기본 피해를 줍니다.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "우주 깊은 곳에서 초저온 화합물이 발견되었습니다. 회수 중...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "드론 냉각수 증폭",
+    "ITEM_SHARP_ANCHOR_NAME": "날카로운 닻",
+    "ITEM_SHARP_ANCHOR_PICKUP": "1초 동안 제자리에 서 있으면 주변 모든 아군의 피해량이 증가합니다.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "<style=cIsDamage>1</style>초 동안 제자리에 서 있으면 <style=cIsDamage>2.3m</style> <style=cStack>(중첩당 +1.0m)</style> 이내 모든 아군의 피해량을 <style=cIsDamage>20%</style> <style=cStack>(중첩당 +20%)</style> 증가시키는 구역을 생성합니다.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"닻을 끊어! 이대로는 제시간에 빠져나가지 못해!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "심연의 발톱",
+    "ITEM_ABYSSAL_TALON_PICKUP": "공중에 있을 때 피해량이 증가합니다. <style=cIsVoid>모든 날카로운 닻을 타락시킵니다</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "공중에 있는 동안 피해량이 <style=cIsDamage>15%</style> <style=cStack>(중첩당 +15%)</style> 증가합니다. <style=cIsVoid>모든 날카로운 닻을 타락시킵니다</style>."
+  }
+}

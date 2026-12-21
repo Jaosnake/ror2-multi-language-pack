@@ -1,0 +1,24 @@
+{
+  "ar": {
+    "ITEM_CHARGED_URCHIN_NAME": "قنفذ مشحون",
+    "ITEM_CHARGED_URCHIN_PICKUP": "أثناء امتلاكك درعا، تصعق الأعداء عند تلقي الضرر.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "احصل على <style=cIsHealth>درع</style> يساوي <style=cIsHealth>10%</style> من صحتك القصوى. أثناء امتلاكك درعا، تلقي الضرر <style=cIsDamage>يصعق</style> الأعداء مسببا <style=cIsDamage>80%</style> <style=cStack>(+80% لكل نسخة إضافية)</style> ضررا.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"لم يعد بإمكانهم إيذاؤك بعد الآن. لقد رحلوا جميعا.\"",
+    "ITEM_CRACKED_HALO_NAME": "هالة متصدعة",
+    "ITEM_CRACKED_HALO_PICKUP": "يزيد سرعة الحركة أثناء وجودك في الهواء.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "الوجود في الهواء يزيد سرعة حركتك بنسبة <style=cIsUtility>25%</style> <style=cStack>(+25% لكل نسخة إضافية)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "مصيبة ملاك ساقط هي مكسبك.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "مبرد طائرات مسيرة غير قانوني",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "تعمل طائراتك المسيرة بفرط سرعة لتكتسب سرعة هجوم وفرصة لحرق الأعداء.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "تعمل طائراتك المسيرة بفرط سرعة لتكتسب <style=cIsDamage>+10%</style> <style=cStack>(+10% لكل نسخة إضافية)</style> سرعة هجوم وفرصة <style=cIsDamage>20%</style> <style=cIsDamage>لحرق</style> الأعداء مسببة <style=cIsDamage>100%</style> <style=cStack>(+50% لكل نسخة إضافية)</style> من الضرر الأساسي.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "تم العثور على مركب فائق البرودة في أعماق الفضاء. جار الاسترجاع...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "تعزيز مبرد الطائرات المسيرة",
+    "ITEM_SHARP_ANCHOR_NAME": "مرساة حادة",
+    "ITEM_SHARP_ANCHOR_PICKUP": "يزيد ضرر جميع الحلفاء القريبين بعد الوقوف ساكنا لمدة 1 ثانية.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "بعد الوقوف ساكنا لمدة <style=cIsDamage>1</style> ثانية، ينشئ منطقة تزيد الضرر بنسبة <style=cIsDamage>20%</style> <style=cStack>(+20% لكل نسخة إضافية)</style> لجميع الحلفاء ضمن <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m لكل نسخة إضافية)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"اقطع المرساة! لن نتمكن أبدا من الخروج في الوقت المناسب!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "مخلب الهاوية",
+    "ITEM_ABYSSAL_TALON_PICKUP": "يزيد الضرر أثناء وجودك في الهواء. <style=cIsVoid>يفسد جميع المراسي الحادة</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "الوجود في الهواء يزيد ضررك بنسبة <style=cIsDamage>15%</style> <style=cStack>(+15% لكل نسخة إضافية)</style>. <style=cIsVoid>يفسد جميع المراسي الحادة</style>."
+  }
+}

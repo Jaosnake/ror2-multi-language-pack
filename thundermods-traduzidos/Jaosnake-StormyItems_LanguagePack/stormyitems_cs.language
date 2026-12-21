@@ -1,0 +1,24 @@
+{
+  "cs": {
+    "ITEM_CHARGED_URCHIN_NAME": "Nabitý ježek",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Dokud máš štít, při obdržení poškození zasáhneš nepřátele elektrickým výbojem.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Získej <style=cIsHealth>štít</style> rovný <style=cIsHealth>10%</style> maximálního zdraví. Dokud máš štít, obdržení poškození <style=cIsDamage>zasáhne proudem</style> nepřátele za <style=cIsDamage>80%</style> <style=cStack>(+80% za každé navýšení)</style> poškození.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Už ti nemohou ublížit. Všichni jsou pryč.\"",
+    "ITEM_CRACKED_HALO_NAME": "Prasklá svatozář",
+    "ITEM_CRACKED_HALO_PICKUP": "Zvyšuje rychlost pohybu ve vzduchu.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Pobyt ve vzduchu zvyšuje rychlost pohybu o <style=cIsUtility>25%</style> <style=cStack>(+25% za každé navýšení)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Neštěstí padlého anděla je tvůj zisk.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Nelegální chladivo pro drony",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Tví droni jsou přetaktováni a získávají rychlost útoku a šanci zapálit nepřátele.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Tví droni jsou přetaktováni, získávají <style=cIsDamage>+10%</style> <style=cStack>(+10% za každé navýšení)</style> k rychlosti útoku a <style=cIsDamage>20%</style> šanci <style=cIsDamage>zapálit</style> nepřátele za <style=cIsDamage>100%</style> <style=cStack>(+50% za každé navýšení)</style> základního poškození.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "V hlubokém vesmíru byla nalezena extrémně chladná sloučenina. Vyzvedávání...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Posílení chladiva dronů",
+    "ITEM_SHARP_ANCHOR_NAME": "Ostrá kotva",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Zvyšuje poškození všech blízkých spojenců po 1 sekundě stání na místě.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Po <style=cIsDamage>1</style> sekundě stání na místě vytvoří zónu, která zvyšuje poškození o <style=cIsDamage>20%</style> <style=cStack>(+20% za každé navýšení)</style> všem spojencům do <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m za každé navýšení)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Odřízni kotvu! Nikdy se odsud včas nedostaneme!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Dráp propasti",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Zvyšuje poškození ve vzduchu. <style=cIsVoid>Pokazí všechny Ostré kotvy</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Pobyt ve vzduchu zvyšuje tvé poškození o <style=cIsDamage>15%</style> <style=cStack>(+15% za každé navýšení)</style>. <style=cIsVoid>Pokazí všechny Ostré kotvy</style>."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "vi": {
+    "ITEM_CHARGED_URCHIN_NAME": "Nhím Biển Tích Điện",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Khi có khiên, giật điện kẻ địch mỗi khi bạn nhận sát thương.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Nhận một <style=cIsHealth>khiên</style> bằng <style=cIsHealth>10%</style> máu tối đa của bạn. Khi có khiên, nhận sát thương sẽ <style=cIsDamage>giật điện</style> kẻ địch gây <style=cIsDamage>80%</style> <style=cStack>(+80% mỗi cộng dồn)</style> sát thương.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Chúng không thể làm hại bạn được nữa. Tất cả đã biến mất rồi.\"",
+    "ITEM_CRACKED_HALO_NAME": "Vầng Hào Quang Nứt",
+    "ITEM_CRACKED_HALO_PICKUP": "Tăng tốc độ di chuyển khi ở trên không.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Ở trên không giúp tăng tốc độ di chuyển của bạn thêm <style=cIsUtility>25%</style> <style=cStack>(+25% mỗi cộng dồn)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Nỗi bất hạnh của một thiên thần sa ngã là lợi ích của bạn.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Chất Làm Mát Máy Bay Không Người Lái Trái Phép",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Máy bay không người lái của bạn được ép xung để tăng tốc độ tấn công và có cơ hội thiêu đốt kẻ địch.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Máy bay không người lái của bạn được ép xung để nhận <style=cIsDamage>+10%</style> <style=cStack>(+10% mỗi cộng dồn)</style> tốc độ tấn công và <style=cIsDamage>20%</style> cơ hội <style=cIsDamage>thiêu đốt</style> kẻ địch gây <style=cIsDamage>100%</style> <style=cStack>(+50% mỗi cộng dồn)</style> sát thương cơ bản.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Một hợp chất siêu lạnh đã được tìm thấy ở ngoài không gian sâu thẳm. Đang thu hồi...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Tăng Cường Chất Làm Mát Máy Bay Không Người Lái",
+    "ITEM_SHARP_ANCHOR_NAME": "Mỏ Neo Sắc Bén",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Tăng sát thương cho mọi đồng minh gần đó sau khi đứng yên trong 1 giây.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Sau khi đứng yên trong <style=cIsDamage>1</style> giây, tạo ra một vùng tăng <style=cIsDamage>20%</style> <style=cStack>(+20% mỗi cộng dồn)</style> sát thương cho mọi đồng minh trong phạm vi <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m mỗi cộng dồn)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Cắt bỏ mỏ neo đi! Chúng ta sẽ không bao giờ thoát ra kịp đâu!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Móng Vuốt Vực Thẳm",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Tăng sát thương khi ở trên không. <style=cIsVoid>Hủ hóa tất cả Mỏ Neo Sắc Bén</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Ở trên không giúp tăng sát thương của bạn thêm <style=cIsDamage>15%</style> <style=cStack>(+15% mỗi cộng dồn)</style>. <style=cIsVoid>Hủ hóa tất cả Mỏ Neo Sắc Bén</style>."
+  }
+}

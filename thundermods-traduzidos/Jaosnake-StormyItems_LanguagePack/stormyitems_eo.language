@@ -1,0 +1,24 @@
+{
+  "eo": {
+    "ITEM_CHARGED_URCHIN_NAME": "Sxargxita Marekino",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Dum vi havas sxildon, elektrofrapas malamikojn kiam vi ricevas damagxon.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Gajnu <style=cIsHealth>sxildon</style> egalan al <style=cIsHealth>10%</style> de via maksimuma sano. Dum vi havas sxildon, ricevi damagxon <style=cIsDamage>elektrofrapas</style> malamikojn por <style=cIsDamage>80%</style> <style=cStack>(+80% po stako)</style> da damagxo.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Ili ne plu povas vundi vin. Ili cxiuj malaperis.\"",
+    "ITEM_CRACKED_HALO_NAME": "Fendita Auxeolo",
+    "ITEM_CRACKED_HALO_PICKUP": "Pliigas movrapidecon kiam vi estas en la aero.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Esti en la aero pliigas vian movrapidecon je <style=cIsUtility>25%</style> <style=cStack>(+25% po stako)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "La malfelicxo de falinta angxelo estas via gajno.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Kontrauxlegxa Drona Malvarmigajxo",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Viaj dronoj estas troakcelitaj por gajni atakrapidecon kaj sxancon bruligi malamikojn.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Viaj dronoj estas troakcelitaj por gajni <style=cIsDamage>+10%</style> <style=cStack>(+10% po stako)</style> da atakrapideco kaj <style=cIsDamage>20%</style> sxancon <style=cIsDamage>bruligi</style> malamikojn por <style=cIsDamage>100%</style> <style=cStack>(+50% po stako)</style> da baza damagxo.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Ultramalvarma kombino estis trovita profunde en la spaco. Reakirante...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Plifortigo de Drona Malvarmigajxo",
+    "ITEM_SHARP_ANCHOR_NAME": "Akra Ankro",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Pliigas la damagxon de cxiuj proksimaj aliancanoj post senmovigxo dum 1 sekundo.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Post senmovigxo dum <style=cIsDamage>1</style> sekundo, kreas zonon kiu pliigas damagxon je <style=cIsDamage>20%</style> <style=cStack>(+20% po stako)</style> por cxiuj aliancanoj ene de <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m po stako)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Detrancxu la ankron! Ni neniam sukcesos eliri gxustatempe!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Abisma Ungego",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Pliigas damagxon kiam vi estas en la aero. <style=cIsVoid>Koruptas cxiujn Akrajn Ankrojn</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Esti en la aero pliigas vian damagxon je <style=cIsDamage>15%</style> <style=cStack>(+15% po stako)</style>. <style=cIsVoid>Koruptas cxiujn Akrajn Ankrojn</style>."
+  }
+}

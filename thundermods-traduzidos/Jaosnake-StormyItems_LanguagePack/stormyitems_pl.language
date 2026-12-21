@@ -1,0 +1,24 @@
+{
+  "pl": {
+    "ITEM_CHARGED_URCHIN_NAME": "Naładowany jeżowiec",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Gdy masz tarczę, poraża wrogów przy otrzymaniu obrażeń.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Zyskaj <style=cIsHealth>tarczę</style> równą <style=cIsHealth>10%</style> maksymalnego zdrowia. Gdy masz tarczę, otrzymanie obrażeń <style=cIsDamage>poraża</style> wrogów za <style=cIsDamage>80%</style> <style=cStack>(+80% na stos)</style> obrażeń.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Już nie mogą cię skrzywdzić. Wszyscy zniknęli.\"",
+    "ITEM_CRACKED_HALO_NAME": "Pęknięta aureola",
+    "ITEM_CRACKED_HALO_PICKUP": "Zwiększa prędkość ruchu w powietrzu.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Przebywanie w powietrzu zwiększa prędkość ruchu o <style=cIsUtility>25%</style> <style=cStack>(+25% na stos)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Nieszczęście upadłego anioła jest twoim zyskiem.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Nielegalne chłodziwo do dronów",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Twoje drony są podkręcone, zyskując prędkość ataku i szansę na podpalenie wrogów.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Twoje drony są podkręcone, zyskując <style=cIsDamage>+10%</style> <style=cStack>(+10% na stos)</style> prędkości ataku i <style=cIsDamage>20%</style> szansy na <style=cIsDamage>podpalenie</style> wrogów za <style=cIsDamage>100%</style> <style=cStack>(+50% na stos)</style> podstawowych obrażeń.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "W głębokim kosmosie znaleziono ultrazimny związek. Odzyskiwanie...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Wzmocnienie chłodziwa dronów",
+    "ITEM_SHARP_ANCHOR_NAME": "Ostra kotwica",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Zwiększa obrażenia wszystkich pobliskich sojuszników po 1 sekundzie stania w miejscu.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Po <style=cIsDamage>1</style> sekundzie stania w miejscu tworzy strefę zwiększającą obrażenia o <style=cIsDamage>20%</style> <style=cStack>(+20% na stos)</style> wszystkim sojusznikom w zasięgu <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m na stos)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Odetnij kotwicę! Nigdy nie zdążymy się wydostać!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Szpon otchłani",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Zwiększa obrażenia w powietrzu. <style=cIsVoid>Skaża wszystkie Ostre kotwice</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Przebywanie w powietrzu zwiększa twoje obrażenia o <style=cIsDamage>15%</style> <style=cStack>(+15% na stos)</style>. <style=cIsVoid>Skaża wszystkie Ostre kotwice</style>."
+  }
+}

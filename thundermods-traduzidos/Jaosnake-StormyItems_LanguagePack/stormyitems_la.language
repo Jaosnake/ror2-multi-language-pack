@@ -1,0 +1,24 @@
+{
+  "la": {
+    "ITEM_CHARGED_URCHIN_NAME": "Echinus Fulgurans",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Dum scutum habes, hostes fulmine ferit cum damnum accipis.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Accipe <style=cIsHealth>scutum</style> aequale <style=cIsHealth>10%</style> maximae salutis tuae. Dum scutum habes, damnum acceptum hostes <style=cIsDamage>fulminat</style> pro <style=cIsDamage>80%</style> <style=cStack>(+80% per cumulum)</style> damni.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Non iam tibi nocere possunt. Omnes abierunt.\"",
+    "ITEM_CRACKED_HALO_NAME": "Nimbus Fissus",
+    "ITEM_CRACKED_HALO_PICKUP": "Celeritatem motus in aere auget.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "In aere esse celeritatem motus tui auget per <style=cIsUtility>25%</style> <style=cStack>(+25% per cumulum)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Infortunium angeli lapsi lucrum tuum est.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Frigorificum Illicitum Fucorum",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Fuci tui supra modum incitantur ut celeritatem impetus et facultatem hostes urendi consequantur.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Fuci tui supra modum incitantur ut <style=cIsDamage>+10%</style> <style=cStack>(+10% per cumulum)</style> celeritatis impetus et <style=cIsDamage>20%</style> facultatem hostes <style=cIsDamage>urendi</style> pro <style=cIsDamage>100%</style> <style=cStack>(+50% per cumulum)</style> damni fundamentalis consequantur.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Compositum frigidissimum in profundo spatio inventum est. Recuperatur...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Augmentum Frigorifici Fucorum",
+    "ITEM_SHARP_ANCHOR_NAME": "Ancora Acuta",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Damnum omnium sociorum proximorum auget postquam per 1 secundum immotus steteris.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Postquam per <style=cIsDamage>1</style> secundum immotus steteris, zonam creat quae damnum auget per <style=cIsDamage>20%</style> <style=cStack>(+20% per cumulum)</style> omnibus sociis intra <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m per cumulum)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Ancoram abscinde! Numquam tempore evademus!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Unguis Abyssi",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Damnum in aere auget. <style=cIsVoid>Omnes Ancoras Acutas corrumpit</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "In aere esse damnum tuum auget per <style=cIsDamage>15%</style> <style=cStack>(+15% per cumulum)</style>. <style=cIsVoid>Omnes Ancoras Acutas corrumpit</style>."
+  }
+}

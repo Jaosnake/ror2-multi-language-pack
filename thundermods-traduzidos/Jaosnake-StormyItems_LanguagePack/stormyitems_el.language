@@ -1,0 +1,24 @@
+{
+  "el": {
+    "ITEM_CHARGED_URCHIN_NAME": "Φορτισμένος αχινός",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Όσο έχεις ασπίδα, προκαλεί ηλεκτροπληξία στους εχθρούς όταν δέχεσαι ζημιά.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Κέρδισε μια <style=cIsHealth>ασπίδα</style> ίση με το <style=cIsHealth>10%</style> της μέγιστης υγείας σου. Όσο έχεις ασπίδα, όταν δέχεσαι ζημιά προκαλεί <style=cIsDamage>ηλεκτροπληξία</style> στους εχθρούς για <style=cIsDamage>80%</style> <style=cStack>(+80% ανά στοίβα)</style> ζημιά.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Δεν μπορούν πια να σε βλάψουν. Έχουν φύγει όλοι.\"",
+    "ITEM_CRACKED_HALO_NAME": "Ραγισμένο φωτοστέφανο",
+    "ITEM_CRACKED_HALO_PICKUP": "Αυξάνει την ταχύτητα κίνησης στον αέρα.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Η παραμονή στον αέρα αυξάνει την ταχύτητα κίνησής σου κατά <style=cIsUtility>25%</style> <style=cStack>(+25% ανά στοίβα)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Η ατυχία ενός έκπτωτου αγγέλου είναι δικό σου κέρδος.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Παράνομο ψυκτικό ντρόουν",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Τα ντρόουν σου υπερχρονίζονται για να κερδίσουν ταχύτητα επίθεσης και πιθανότητα να κάψουν εχθρούς.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Τα ντρόουν σου υπερχρονίζονται για να κερδίσουν <style=cIsDamage>+10%</style> <style=cStack>(+10% ανά στοίβα)</style> ταχύτητα επίθεσης και <style=cIsDamage>20%</style> πιθανότητα να <style=cIsDamage>κάψουν</style> εχθρούς για <style=cIsDamage>100%</style> <style=cStack>(+50% ανά στοίβα)</style> βασική ζημιά.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Μια υπερψυχρή ένωση βρέθηκε βαθιά στο διάστημα. Ανάκτηση...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Ενίσχυση ψυκτικού ντρόουν",
+    "ITEM_SHARP_ANCHOR_NAME": "Κοφτερή άγκυρα",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Αυξάνει τη ζημιά όλων των κοντινών συμμάχων αφού μείνεις ακίνητος για 1 δευτερόλεπτο.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Αφού μείνεις ακίνητος για <style=cIsDamage>1</style> δευτερόλεπτο, δημιουργεί μια ζώνη που αυξάνει τη ζημιά κατά <style=cIsDamage>20%</style> <style=cStack>(+20% ανά στοίβα)</style> για όλους τους συμμάχους εντός <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m ανά στοίβα)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Κόψτε την άγκυρα! Δεν θα προλάβουμε ποτέ να βγούμε έγκαιρα!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Νύχι της αβύσσου",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Αυξάνει τη ζημιά στον αέρα. <style=cIsVoid>Διαφθείρει όλες τις Κοφτερές άγκυρες</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Η παραμονή στον αέρα αυξάνει τη ζημιά σου κατά <style=cIsDamage>15%</style> <style=cStack>(+15% ανά στοίβα)</style>. <style=cIsVoid>Διαφθείρει όλες τις Κοφτερές άγκυρες</style>."
+  }
+}

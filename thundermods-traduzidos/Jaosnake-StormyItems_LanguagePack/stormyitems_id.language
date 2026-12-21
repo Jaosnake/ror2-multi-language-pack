@@ -1,0 +1,24 @@
+{
+  "id": {
+    "ITEM_CHARGED_URCHIN_NAME": "Bulu Babi Bermuatan",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Saat memiliki perisai, setrum musuh ketika menerima kerusakan.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Dapatkan <style=cIsHealth>perisai</style> sebesar <style=cIsHealth>10%</style> dari kesehatan maksimum Anda. Saat memiliki perisai, menerima kerusakan akan <style=cIsDamage>menyetrum</style> musuh sebesar <style=cIsDamage>80%</style> <style=cStack>(+80% per tumpukan)</style> kerusakan.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Mereka tidak bisa menyakitimu lagi. Semuanya sudah tiada.\"",
+    "ITEM_CRACKED_HALO_NAME": "Halo Retak",
+    "ITEM_CRACKED_HALO_PICKUP": "Meningkatkan kecepatan gerak saat berada di udara.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Berada di udara meningkatkan kecepatan gerak Anda sebesar <style=cIsUtility>25%</style> <style=cStack>(+25% per tumpukan)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Kemalangan malaikat jatuh adalah keuntungan Anda.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Pendingin Drone Ilegal",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Drone Anda dipacu berlebih untuk mendapat kecepatan serangan dan peluang membakar musuh.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Drone Anda dipacu berlebih untuk mendapat <style=cIsDamage>+10%</style> <style=cStack>(+10% per tumpukan)</style> kecepatan serangan dan peluang <style=cIsDamage>20%</style> untuk <style=cIsDamage>membakar</style> musuh sebesar <style=cIsDamage>100%</style> <style=cStack>(+50% per tumpukan)</style> kerusakan dasar.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Senyawa sangat dingin ditemukan di ruang angkasa dalam. Mengambil...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Peningkatan Pendingin Drone",
+    "ITEM_SHARP_ANCHOR_NAME": "Jangkar Tajam",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Meningkatkan kerusakan semua sekutu di dekatnya setelah diam selama 1 detik.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Setelah diam selama <style=cIsDamage>1</style> detik, ciptakan zona yang meningkatkan kerusakan sebesar <style=cIsDamage>20%</style> <style=cStack>(+20% per tumpukan)</style> bagi semua sekutu dalam <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m per tumpukan)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Potong jangkarnya! Kita tidak akan pernah sempat keluar!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Cakar Jurang",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Meningkatkan kerusakan saat berada di udara. <style=cIsVoid>Merusak semua Jangkar Tajam</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Berada di udara meningkatkan kerusakan Anda sebesar <style=cIsDamage>15%</style> <style=cStack>(+15% per tumpukan)</style>. <style=cIsVoid>Merusak semua Jangkar Tajam</style>."
+  }
+}

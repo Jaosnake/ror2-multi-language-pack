@@ -1,0 +1,24 @@
+{
+  "FR": {
+    "ITEM_CHARGED_URCHIN_NAME": "Oursin chargé",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Tant que vous avez un bouclier, électrocute les ennemis lorsque vous subissez des dégâts.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Obtenez un <style=cIsHealth>bouclier</style> égal à <style=cIsHealth>10%</style> de vos PV maximum. Tant que vous avez un bouclier, subir des dégâts <style=cIsDamage>électrocute</style> les ennemis pour <style=cIsDamage>80%</style> <style=cStack>(+80% par cumul)</style> de dégâts.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Ils ne peuvent plus te faire de mal. Ils ont tous disparu.\"",
+    "ITEM_CRACKED_HALO_NAME": "Auréole fissurée",
+    "ITEM_CRACKED_HALO_PICKUP": "Augmente la vitesse de déplacement dans les airs.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Être dans les airs augmente votre vitesse de déplacement de <style=cIsUtility>25%</style> <style=cStack>(+25% par cumul)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Le malheur d'un ange déchu fait votre bonheur.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Liquide de refroidissement illégal pour drones",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Vos drones sont surcadencés pour gagner de la vitesse d'attaque et une chance de brûler les ennemis.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Vos drones sont surcadencés pour gagner <style=cIsDamage>+10%</style> <style=cStack>(+10% par cumul)</style> de vitesse d'attaque et <style=cIsDamage>20%</style> de chances de <style=cIsDamage>brûler</style> les ennemis pour <style=cIsDamage>100%</style> <style=cStack>(+50% par cumul)</style> des dégâts de base.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "Un composé ultra-froid a été découvert dans les profondeurs de l'espace. Récupération...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Bonus de refroidissement pour drones",
+    "ITEM_SHARP_ANCHOR_NAME": "Ancre tranchante",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Augmente les dégâts de tous les alliés proches après être resté immobile pendant 1 seconde.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Après être resté immobile pendant <style=cIsDamage>1</style> seconde, crée une zone qui augmente les dégâts de <style=cIsDamage>20%</style> <style=cStack>(+20% par cumul)</style> pour tous les alliés dans un rayon de <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m par cumul)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Coupez l'ancre ! On n'arrivera jamais à sortir à temps !\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Serre abyssale",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Augmente les dégâts dans les airs. <style=cIsVoid>Corrompt toutes les Ancres tranchantes</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Être dans les airs augmente vos dégâts de <style=cIsDamage>15%</style> <style=cStack>(+15% par cumul)</style>. <style=cIsVoid>Corrompt toutes les Ancres tranchantes</style>."
+  }
+}

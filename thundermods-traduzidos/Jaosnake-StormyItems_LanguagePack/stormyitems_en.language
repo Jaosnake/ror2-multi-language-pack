@@ -1,0 +1,24 @@
+{
+  "en": {
+    "ITEM_CHARGED_URCHIN_NAME": "Charged Urchin",
+    "ITEM_CHARGED_URCHIN_PICKUP": "While you have a shield, shock enemies on taking damage.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Gain a <style=cIsHealth>shield</style> equal to <style=cIsHealth>10%</style> of your maximum health. While you have a shield, taking damage <style=cIsDamage>shocks</style> enemies for <style=cIsDamage>80%</style> <style=cStack>(+80% per stack)</style> damage.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"They can't hurt you anymore. They're all gone.\"",
+    "ITEM_CRACKED_HALO_NAME": "Cracked Halo",
+    "ITEM_CRACKED_HALO_PICKUP": "Increases movement speed when in the air.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Being in the air increases your movement speed by <style=cIsUtility>25%</style> <style=cStack>(+25% per stack)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "A fallen angels misfortune is your gain.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Illegal Drone Coolant",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Your drones are overclocked to gain attack speed and a chance to burn enemies.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Your drones are overclocked to gain <style=cIsDamage>+10%</style> <style=cStack>(+10% per stack)</style> attack speed and a <style=cIsDamage>20%</style> chance to <style=cIsDamage>burn</style> enemies for <style=cIsDamage>100%</style> <style=cStack>(+50% per stack)</style> base damage.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "An ultra-cold compound was found deep in space. Retrieving...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Drone Coolant Boost",
+    "ITEM_SHARP_ANCHOR_NAME": "Sharp Anchor",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Increases damage of all nearby allies after standing still for 1 second.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "After standing still for <style=cIsDamage>1</style> second, create a zone that increases damage by <style=cIsDamage>20%</style> <style=cStack>(+20% per stack)</style> for all allies within <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m per stack)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Cut the anchor loose! We'll never make it out in time!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Abyssal Talon",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Increases damage when in the air. <style=cIsVoid>Corrupts all Sharp Anchors</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Being in the air increases your damage by <style=cIsDamage>15%</style> <style=cStack>(+15% per stack)</style>. <style=cIsVoid>Corrupts all Sharp Anchors</style>."
+  }
+}

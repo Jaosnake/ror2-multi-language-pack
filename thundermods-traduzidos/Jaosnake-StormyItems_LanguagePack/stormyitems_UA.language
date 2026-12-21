@@ -1,0 +1,24 @@
+{
+  "UA": {
+    "ITEM_CHARGED_URCHIN_NAME": "Заряджений морський їжак",
+    "ITEM_CHARGED_URCHIN_PICKUP": "Поки у вас є щит, б'є ворогів струмом при отриманні шкоди.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "Надає <style=cIsHealth>щит</style>, що дорівнює <style=cIsHealth>10%</style> від максимального здоров'я. Поки у вас є щит, отримання шкоди <style=cIsDamage>б'є струмом</style> ворогів на <style=cIsDamage>80%</style> <style=cStack>(+80% за стек)</style> шкоди.",
+    "ITEM_CHARGED_URCHIN_LORE": "\"Вони більше не зможуть тобі нашкодити. Їх усіх немає.\"",
+    "ITEM_CRACKED_HALO_NAME": "Тріснутий німб",
+    "ITEM_CRACKED_HALO_PICKUP": "Збільшує швидкість руху в повітрі.",
+    "ITEM_CRACKED_HALO_DESCRIPTION": "Перебування в повітрі збільшує вашу швидкість руху на <style=cIsUtility>25%</style> <style=cStack>(+25% за стек)</style>.",
+    "ITEM_CRACKED_HALO_LORE": "Нещастя занепалого ангела — твоя вигода.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_NAME": "Нелегальний холодоагент для дронів",
+    "ITEM_ILLEGAL_DRONE_COOLANT_PICKUP": "Ваші дрони розганяються, отримуючи швидкість атаки та шанс підпалити ворогів.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_DESCRIPTION": "Ваші дрони розганяються, отримуючи <style=cIsDamage>+10%</style> <style=cStack>(+10% за стек)</style> швидкості атаки та <style=cIsDamage>20%</style> шанс <style=cIsDamage>підпалити</style> ворогів на <style=cIsDamage>100%</style> <style=cStack>(+50% за стек)</style> базової шкоди.",
+    "ITEM_ILLEGAL_DRONE_COOLANT_LORE": "У глибинах космосу знайдено надхолодну сполуку. Вилучення...",
+    "ITEM_DRONE_COOLANT_BOOST_NAME": "Підсилення холодоагенту дронів",
+    "ITEM_SHARP_ANCHOR_NAME": "Гострий якір",
+    "ITEM_SHARP_ANCHOR_PICKUP": "Збільшує шкоду всіх найближчих союзників після 1 секунди нерухомості.",
+    "ITEM_SHARP_ANCHOR_DESCRIPTION": "Після <style=cIsDamage>1</style> секунди нерухомості створює зону, що збільшує шкоду на <style=cIsDamage>20%</style> <style=cStack>(+20% за стек)</style> для всіх союзників у радіусі <style=cIsDamage>2.3m</style> <style=cStack>(+1.0m за стек)</style>.",
+    "ITEM_SHARP_ANCHOR_LORE": "\"Обрубайте якір! Ми ніколи не встигнемо вибратися!\"",
+    "ITEM_ABYSSAL_TALON_NAME": "Кіготь безодні",
+    "ITEM_ABYSSAL_TALON_PICKUP": "Збільшує шкоду в повітрі. <style=cIsVoid>Псує всі Гострі якорі</style>.",
+    "ITEM_ABYSSAL_TALON_DESCRIPTION": "Перебування в повітрі збільшує вашу шкоду на <style=cIsDamage>15%</style> <style=cStack>(+15% за стек)</style>. <style=cIsVoid>Псує всі Гострі якорі</style>."
+  }
+}
