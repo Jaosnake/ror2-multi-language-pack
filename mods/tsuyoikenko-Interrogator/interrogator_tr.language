@@ -10,7 +10,7 @@
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Eziyet",
     "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> hem müttefiklere hem de düşmanlara vurabilir ve onlardan darbe alabilir. <color=#FFBF66>Interrogator</color>'a vuran saldırganlar <color=#FFBF66>Suçlu</color> olarak işaretlenir.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Acımasız Darbe",
-    "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Önüne doğru savurarak <style=cIsDamage>%320 hasar</style> ver. Saldırıyı ıskalamak yerine senin <style=cIsDamage>hasar</style> almana neden olur.",
+    "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Önüne doğru savurarak <style=cIsDamage>%320 hasar</style> ver. Saldırıyı ıskalarsan bunun yerine sen <style=cIsDamage>hasar</style> alırsın.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Arbede",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_DESCRIPTION": "<style=cIsDamage>Katil.</style> <style=cIsDamage>%450 hasar</style> veren bir satır fırlat. <color=#FFBF66>Arbede</color> hedefini öldürürse, alandaki herkese <style=cIsHealth>Ağır Kanama</style> ve <color=#FFBF66>Baskı</color> uygula.",
     "KENKO_INTERROGATOR_UTILITY_FALSIFY_NAME": "Çarpıtma",

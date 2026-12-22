@@ -49,8 +49,8 @@
     "DS_GAMING_HEDGEHOG_UTILS_MOMENTUM_PASSIVE_NAME": "Momentum",
     "DS_GAMING_HEDGEHOG_UTILS_MOMENTUM_PASSIVE_DESCRIPTION": "<style=cIsUtility>Celeritatem collige</style> <style=cIsUtility>deorsum per clivum currendo</style> ut usque ad <style=cIsUtility>100% celerius</style> movearis. <style=cIsHealth>Celeritatem amitte sursum per clivum currendo ut usque ad 33% tardius movearis.</style>\nSi <style=cIsUtility>volas</style>, <style=cIsUtility>celeritatem collige</style> <style=cIsUtility>recta linea movendo.</style>",
     "DS_GAMING_HEDGEHOG_UTILS_VOICELINES_TITLE": "Voces",
-    "DS_GAMING_HEDGEHOG_UTILS_VOICELINES_ENABLE": "Activa",
-    "DS_GAMING_HEDGEHOG_UTILS_VOICELINES_DISABLE": "Inactiva",
+    "DS_GAMING_HEDGEHOG_UTILS_VOICELINES_ENABLE": "Voces activare",
+    "DS_GAMING_HEDGEHOG_UTILS_VOICELINES_DISABLE": "Voces deactivare",
     "NAME_bdHedgehogSuperForm": "Forma Super",
     "DESCRIPTION_bdHedgehogSuperForm": "Omnibus ictibus immunis. Accipe <style=cIsDamage>+100% damnum</style>, <style=cIsUtility>+30% celeritatem impetus</style>, et <style=cIsUtility>+100% celeritatem motus basalem</style>."
   }

@@ -12,7 +12,7 @@
         "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
         "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Erhalte bei einem Treffer einen Stapel <style=cIsUtility>Groove</style>, der <style=cIsUtility>20 % Bewegungsgeschwindigkeit</style> pro Stapel gewährt. Nimmt außerhalb des Kampfes ab.",
         "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Grav-Besen",
-        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Agil</style>. Schwinge deinen Besen für <style=cIsDamage>100 % Schaden</style>. Jeder dritte Treffer verursacht <style=cIsDamage>200 % Schaden</style> und bewirkt <style=cIsUtility>Schwerelos</style>.",
+        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Flink</style>. Schwinge deinen Besen für <style=cIsDamage>100 % Schaden</style>. Jeder dritte Treffer verursacht <style=cIsDamage>200 % Schaden</style> und bewirkt <style=cIsUtility>Schwerelos</style>.",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Müll raus",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Setze eine Winde ein</s> Fliege auf magische Weise auf einen Gegner zu, triff ihn für <style=cIsDamage>300 %</style> Schaden und <style=cIsDamage>schmettere</style> ihn zu Boden.",
         "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Flow",

@@ -1,7 +1,7 @@
 {
   "hi": {
     "GUNSLINGER_RING_ITEM_NAME": "दुष्ट अंगूठी",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% क्रिटिकल स्ट्राइक संभावना।</style> '<style=cIsDamage>क्रिटिकल स्ट्राइक</style>' से दुश्मनों को मारने पर <style=cIsDamage>आपकी काली आत्मा प्रकट होती है</style>, जिसमें मारे गए दुश्मन के <style=cIsDamage>25% आंकड़े</style> होते हैं। हर <style=cIsUtility>10 सेकंड</style> में रीचार्ज होती है। <style=cIsDamage>30 सेकंड</style> <style=cStack>(+30 सेकंड प्रति स्टैक)</style> तक टिकती है।",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% क्रिटिकल स्ट्राइक संभावना।</style> '<style=cIsDamage>क्रिटिकल स्ट्राइक</style>' से दुश्मनों को मारने पर <style=cIsDamage>आपकी काली आत्मा प्रकट होती है</style>, जिसमें मारे गए दुश्मन के <style=cIsDamage>25% आंकड़े</style> होते हैं। हर <style=cIsUtility>10 सेकंड</style> में रीचार्ज होती है। <style=cIsDamage>30 सेकंड</style> <style=cStack>(+30 सेकंड हर अतिरिक्त प्रति पर)</style> तक टिकती है।",
     "GUNSLINGER_RING_ITEM_PICKUP": "'क्रिटिकल स्ट्राइक' से दुश्मन को मारने पर आपकी काली आत्मा प्रकट होती है।",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",

@@ -2,7 +2,7 @@
   "id": {
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Sang Juru Masak",
-    "GNOMECHEF_DESCRIPTION": "CHEF adalah robot juru masak yang mampu menyajikan porsi melimpah bahkan untuk kerumunan terbesar sekali pun.<style=cSub>\n\n< ! > Golok dapat mengenai pelanggan saat kembali.\n\n< ! > Gunakan Lumuri untuk bergerak cepat di dapur dan menghindari bertabrakan dengan pelanggan.\n\n< ! > Kombinasikan Lumuri dan Panggang untuk memasak dalam jumlah besar secara efisien.\n\n< ! > Sajikan berbagai skill dengan Porsi Kedua agar sesuai dengan selera pelangganmu.</style>",
+    "GNOMECHEF_DESCRIPTION": "CHEF adalah robot juru masak yang mampu menyajikan porsi melimpah bahkan untuk kerumunan terbesar sekalipun.<style=cSub>\n\n< ! > Golok dapat mengenai pelanggan saat kembali.\n\n< ! > Gunakan Lumuri untuk bergerak cepat di dapur dan menghindari bertabrakan dengan pelanggan.\n\n< ! > Kombinasikan Lumuri dan Panggang untuk memasak dalam jumlah besar secara efisien.\n\n< ! > Sajikan berbagai skill dengan Porsi Kedua agar sesuai dengan selera pelangganmu.</style>",
     "KEYWORD_GNOMECHEF_BOOST_DICE": "<style=cKeywordName>Cincang</style><style=cSub>Lempar 16 golok membentuk bola untuk <style=cIsDamage>16x120% damage</style>.</style>",
     "KEYWORD_GNOMECHEF_BOOST_SEAR": "<style=cKeywordName>Kobarkan</style><style=cSub>Kobarkan api besar pada pelanggan untuk <style=cIsDamage>420%</style>. Pelanggan yang Terlumuri menerima damage ganda dan terbakar hebat untuk <style=cIsDamage>5x240% damage</style>.</style>",
     "KEYWORD_GNOMECHEF_BOOST_GLAZE": "<style=cKeywordName>Marinasi</style><style=cSub>Tinggalkan jejak minyak yang lebih panjang.</style>",

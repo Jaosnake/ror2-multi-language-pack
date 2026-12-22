@@ -1,7 +1,7 @@
 {
     "FR": {
         "ITEM_BARRIERONCRIT_NAME": "Boucles d'oreilles en bismuth",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "Gagnez <style=cIsDamage>5 % de chances de saignement</style>. Gagnez une <style=cIsHealing>barrière temporaire</style> en appliquant un saignement de <style=cIsHealing>15 points de santé</style> <style=cStack>(+10 par cumul)</style>.",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "Gagnez <style=cIsDamage>5 % de chances de saignement</style>. En appliquant un saignement, gagnez une <style=cIsHealing>barrière temporaire</style> de <style=cIsHealing>15 points de santé</style> <style=cStack>(+10 par cumul)</style>.",
         "ITEM_BARRIERONCRIT_PICKUP": "Gagnez une barrière en appliquant un saignement",
         "ITEM_BARRIERONCRIT_LORE": "Les boucles d'oreilles sont en bismuth ou un truc du genre, j'en sais rien.",
         "ITEM_ENIGMATICKEYCARD_NAME": "Carte d'accès énigmatique",

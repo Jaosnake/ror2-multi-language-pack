@@ -25,12 +25,12 @@
     "ITEM_CURSEFASTERSTORM_DESCRIPTION": "La Tempesta arriva <style=cDeath>40 secondi</style> prima <style=cStack>(-20 per accumulo)</style>.",
     "ITEM_CURSECONVERGENCE_NAME": "Maledizione della convergenza",
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>Riduce</style> il raggio del Teletrasporto.",
-    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Riduce del <style=cDeath>30%</style> <style=cStack>(-30% per accumulo)</style> il raggio del Teletrasporto e delle zone da difendere, come i Campi del Vuoto.",
+    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Riduce del <style=cDeath>30%</style> <style=cStack>(-30% per accumulo)</style> il raggio del Teletrasporto e delle zone da difendere, come i Campi Astrali.",
     "ITEM_CURSEIMMORTALGUP_NAME": "Maledizione dell'inevitabilità",
     "ITEM_CURSEIMMORTALGUP_PICKUP": "Un <style=cDeath>Gip immortale</style> ti insegue.",
     "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Un <style=cDeath>Gip immortale</style> ti insegue e <style=cDeath>ti uccide all'istante</style>. Il <style=cDeath>Gip immortale</style> si muove del <style=cIsUtility>0%</style> più velocemente <style=cStack>(+20% per accumulo)</style>.",
     "ITEM_CURSEINFESTORSHRINE_NAME": "Maledizione dei parassiti",
-    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Ogni santuario genera <style=cDeath>Infestatori del Vuoto</style>. L'effetto vale anche per gli alleati.",
-    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Attivare un santuario genera <style=cIsUtility>1-3</style> <style=cStack>(+1 per accumulo)</style> <style=cDeath>Infestatori del Vuoto</style>.\nL'effetto vale anche per gli alleati."
+    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Ogni santuario genera <style=cDeath>Infestanti Vacui</style>. L'effetto vale anche per gli alleati.",
+    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Attivare un santuario genera <style=cIsUtility>1-3</style> <style=cStack>(+1 per accumulo)</style> <style=cDeath>Infestanti Vacui</style>.\nL'effetto vale anche per gli alleati."
   }
 }

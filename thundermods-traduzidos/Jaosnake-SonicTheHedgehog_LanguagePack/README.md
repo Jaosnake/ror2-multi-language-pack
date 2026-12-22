@@ -1,6 +1,6 @@
 # Sonic the Hedgehog — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Sonic the Hedgehog](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/), by ds_gaming: the Sonic survivor: skills, skins, buffs, lore, achievements and unlocks. Install it and play in your language. Complete Sonic translation needs both packs: this one and [HedgehogUtils Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/).
 

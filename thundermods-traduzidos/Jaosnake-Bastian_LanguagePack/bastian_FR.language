@@ -20,6 +20,6 @@
         "BASTIANBODY_MASTERY_SKIN_NAME": "Créateur",
         "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator : Maîtrise",
         "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "En tant que Translator, terminez le jeu ou oblitérez votre existence en Monsoon.",
-        "BASTIAN_LORE": "Un robot local, construit pour aider à négocier des accords avec des corps planétaires étrangers. Son but original était de fonctionner comme intermédiaire, conçu pour survivre sur des planètes avec un air et des températures qu'un humain normal ne pourrait pas supporter. Il a été embarqué à bord de l'UES Contact Light dans le cadre d'un plan de contingence. Cependant, il a fini par être reprogrammé pour le combat, malgré le fait qu'il s'agissait d'une simple mission d'aller-retour. Le plan prévoyait, si nécessaire, des négociations pour la survie du reste de l’équipage."
+        "BASTIAN_LORE": "Un robot local, construit pour aider à négocier des accords avec des corps planétaires étrangers. Son but original était de fonctionner comme intermédiaire, conçu pour survivre sur des planètes avec un air et des températures qu'un humain normal ne pourrait pas supporter. Il a été embarqué à bord de l'UES Contact Light dans le cadre d'un plan de contingence, au cas où il faudrait négocier la survie du reste de l’équipage. Cependant, il a fini par être reprogrammé pour le combat, malgré le fait qu'il s'agissait d'une simple mission d'aller-retour."
     }
 }

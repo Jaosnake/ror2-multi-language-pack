@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..kaj tiel li malaperis, punita pro siaj krimoj.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Alternativa",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Turmento",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> povas trafi kaj esti trafita de kaj aliancanoj kaj malamikoj. Atakantoj kiuj trafas <color=#FFBF66>Interrogator</color> estas markitaj kiel <color=#FFBF66>Kulpa</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> povas trafi kaj aliancanojn kaj malamikojn, kaj ankaux esti trafita de ili. Atakantoj kiuj trafas <color=#FFBF66>Interrogator</color> estas markitaj kiel <color=#FFBF66>Kulpa</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Brutala Bato",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Svingu antaux vi, farante <style=cIsDamage>320% da damagxo</style>. Maltrafi la atakon igas vin mem ricevi <style=cIsDamage>damagxon</style>.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Tumulto",

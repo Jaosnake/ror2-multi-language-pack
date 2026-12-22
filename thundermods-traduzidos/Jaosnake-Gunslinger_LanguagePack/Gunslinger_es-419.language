@@ -1,13 +1,13 @@
 {
   "es-419": {
-    "GUNSLINGER_RING_ITEM_NAME": "Anillo Perverso",
+    "GUNSLINGER_RING_ITEM_NAME": "Anillo malvado",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% de probabilidad de golpe crítico.</style> Matar enemigos con un '<style=cIsDamage>Golpe Crítico</style>' <style=cIsDamage>invoca a tu espíritu oscuro</style> con el <style=cIsDamage>25% de las estadísticas</style> del enemigo eliminado. Se recarga cada <style=cIsUtility>10s</style>. Dura <style=cIsDamage>30s</style> <style=cStack>(+30s por acumulación)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Matar a un enemigo con un 'Golpe Crítico' invoca a tu espíritu oscuro.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
     "GUNSLINGER_UNLOCKABLE_NAME": "Gunslinger Renacido",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_NAME": "Renacido",
-    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Muere a manos de un Fuego Fatuo Mayor como Bandit.",
+    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Muere a manos de un Fuego Fatuo Mayor como Bandido.",
     "GUNSLINGER_MASTERY_ACHIEVEMENT_ID": "GunslingerMasteryAchievement",
     "GUNSLINGER_MASTERY_REWARD_ID": "GunslingerMasteryReward",
     "GUNSLINGER_MASTERY_NAME": "Gunslinger: Maestría",
@@ -22,7 +22,7 @@
     "GUNSLINGER_DEADEYE_UNLOCKABLE_REWARD_ID": "GunslingerDeadeyeReward",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_NAME": "Gunslinger: Ojo Certero",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Mato con el corazón",
-    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Da el golpe de gracia a 5 jefes con Soul Piercer en una sola partida.",
+    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Da el golpe de gracia a 5 jefes con Perforador de Almas en una sola partida.",
     "GUNSLINGER_PREON_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerPreonAchievement",
     "GUNSLINGER_PREON_UNLOCKABLE_REWARD_ID": "GunslingerPreonReward",
     "GUNSLINGER_PREON_UNLOCKABLE_NAME": "Gunslinger: Preon al Cinto",
@@ -37,7 +37,7 @@
     "GUNSLINGER_UNLOAD_UNLOCKABLE_REWARD_ID": "GunslingerUnloadReward",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_NAME": "Gunslinger: Fin del Camino",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Fin del camino",
-    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, completa la partida con al menos 5 Shaped Glasses.",
+    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, completa la partida con al menos 5 Vidrios moldeados.",
     "GUNSLINGER_LORD_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerLordAchievement",
     "GUNSLINGER_LORD_UNLOCKABLE_REWARD_ID": "GunslingerLordReward",
     "GUNSLINGER_LORD_UNLOCKABLE_NAME": "Gunslinger: Órganos Eléctricos",
@@ -62,7 +62,7 @@
     "GUNSLINGER_GAMBLE_UNLOCKABLE_REWARD_ID": "GunslingerGambleReward",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_NAME": "Gunslinger: 7 de la Suerte",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: 7 de la suerte",
-    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, acierta en un Shrine of Chance 7 veces seguidas en una sola partida.",
+    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, acierta en un Templo de la Suerte 7 veces seguidas en una sola partida.",
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Guantelete del Infinito",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Mata al 50%</style> de <style=cIsHealth>todos</style> los seres vivos al azar. Se recarga cada <style=cIsUtility>60s</style>.",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Elimina la mitad de toda la vida al azar.",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "El tirador más rápido del oeste.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..y así se marchó, cantando Take Me Home.",
     "GUNSLINGER_FAIL": "..y así se desvaneció, en las profundidades del espacio.",
-    "GUNSLINGER_RING_ITEM_LORE": "Como el último Anillo Perverso que queda, espero una suma cuantiosa."
+    "GUNSLINGER_RING_ITEM_LORE": "Como el último Anillo malvado que queda, espero una suma cuantiosa."
   }
 }

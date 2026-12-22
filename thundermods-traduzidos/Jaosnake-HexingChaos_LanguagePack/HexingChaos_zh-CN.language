@@ -25,12 +25,12 @@
     "ITEM_CURSEFASTERSTORM_DESCRIPTION": "风暴将提前<style=cDeath>40秒</style><style=cStack>（每层-20）</style>到来。",
     "ITEM_CURSECONVERGENCE_NAME": "汇聚诅咒",
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>缩小</style>传送器的范围半径。",
-    "ITEM_CURSECONVERGENCE_DESCRIPTION": "传送器以及虚空之地等防守区域的半径缩小<style=cDeath>30%</style><style=cStack>（每层-30%）</style>。",
+    "ITEM_CURSECONVERGENCE_DESCRIPTION": "传送器以及虚空之境等防守区域的半径缩小<style=cDeath>30%</style><style=cStack>（每层-30%）</style>。",
     "ITEM_CURSEIMMORTALGUP_NAME": "必至诅咒",
-    "ITEM_CURSEIMMORTALGUP_PICKUP": "一只<style=cDeath>不死的Gip</style>会追赶你。",
-    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "一只<style=cDeath>不死的Gip</style>会追赶你，并<style=cDeath>瞬间杀死你</style>。<style=cDeath>不死的Gip</style>的移动速度提高<style=cIsUtility>0%</style><style=cStack>（每层+20%）</style>。",
+    "ITEM_CURSEIMMORTALGUP_PICKUP": "一只<style=cDeath>不死的格普</style>会追赶你。",
+    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "一只<style=cDeath>不死的格普</style>会追赶你，并<style=cDeath>瞬间杀死你</style>。<style=cDeath>不死的格普</style>的移动速度提高<style=cIsUtility>0%</style><style=cStack>（每层+20%）</style>。",
     "ITEM_CURSEINFESTORSHRINE_NAME": "虫害诅咒",
-    "ITEM_CURSEINFESTORSHRINE_PICKUP": "每座祭坛都会生成<style=cDeath>虚空寄生虫</style>。此效果也适用于盟友。",
-    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "激活任意祭坛都会生成<style=cIsUtility>1-3</style><style=cStack>（每层+1）</style>只<style=cDeath>虚空寄生虫</style>。\n此效果也适用于盟友。"
+    "ITEM_CURSEINFESTORSHRINE_PICKUP": "每座祭坛都会生成<style=cDeath>虚空感染者</style>。此效果也适用于盟友。",
+    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "激活任意祭坛都会生成<style=cIsUtility>1-3</style><style=cStack>（每层+1）</style>只<style=cDeath>虚空感染者</style>。\n此效果也适用于盟友。"
   }
 }

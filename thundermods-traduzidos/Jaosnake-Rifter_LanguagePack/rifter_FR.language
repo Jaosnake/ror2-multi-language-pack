@@ -19,7 +19,7 @@
     "BLAKE_RIFTER_SECONDARY_WARP_RIFT_DESCRIPTION": "Vise et se téléporte vers une faille pour <style=cIsDamage>450% de dégâts</style>. <style=cIsDamage>Inflige un coup critique</style> à distance maximale.",
     "BLAKE_RIFTER_UTILITY_SLIPSTREAM": "Sillage",
     "BLAKE_RIFTER_UTILITY_PRESTIGE_SLIPSTREAM": "Sillage de prestige",
-    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Téléporte</style> vers l'arrière en laissant un vortex qui attire les ennemis. Maintenez pour conserver votre position et l'<style=cIsUtility>invulnérabilité</style> pendant jusqu'à 3 secondes.",
+    "BLAKE_RIFTER_UTILITY_SLIPSTREAM_DESCRIPTION": "<style=cIsUtility>Se téléporte</style> vers l'arrière en laissant un vortex qui attire les ennemis. Maintenez pour conserver votre position et l'<style=cIsUtility>invulnérabilité</style> pendant jusqu'à 3 secondes.",
     "BLAKE_RIFTER_SPECIAL_TIMELOCK": "Verrou temporel",
     "BLAKE_RIFTER_SPECIAL_TIMELOCK_DESCRIPTION": "<style=cIsHealth>Écrasant</style>. Crée un champ qui applique Brisure et force les ennemis touchés par une faille à se téléporter vers lui. <style=cIsUtility>Le frapper avec une faille</style> fait s'effondrer le verrou temporel pour <style=cIsDamage>500% de dégâts</style>.",
     "BLAKE_RIFTER_SPECIAL_RECURSION_SCEPTER": "Vers la singularité",

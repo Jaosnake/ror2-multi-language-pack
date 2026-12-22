@@ -26,7 +26,7 @@
     "BOG_PATHFINDER_BODY_UTILITY_SPIN_NAME": "撕裂之爪",
     "BOG_PATHFINDER_BODY_UTILITY_SPIN_DESCRIPTION": "升入空中并快速旋转，造成<style=cIsDamage>300%伤害</style>。落地时执行一次横扫，造成<style=cIsDamage>800%伤害</style>。",
     "BOG_PATHFINDER_BODY_UTILITY_BOLAS_NAME": "电击流星索",
-    "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "投掷带电的流星索，使附近敌人陷入<style=cIsUtility>震撼</style>，并留下一个持续<style=cIsUtility>10秒</style>的<style=cIsUtility>电击</style>区域。",
+    "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "投掷带电的流星索，使附近敌人陷入<style=cIsUtility>震荡</style>，并留下一个持续<style=cIsUtility>10秒</style>的<style=cIsUtility>电击</style>区域。",
     "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_NAME": "发出指令",
     "BOG_PATHFINDER_BODY_SPECIAL_COMMAND2_NAME": "发出指令 - 辅助覆盖",
     "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_DESCRIPTION": "为Squall准备一条指令。按下主要、次要或特殊技能键，可分别发出<color=#FF0000>攻击</color>、<color=#00FF00>跟随</color>或<color=#efeb1c>特殊</color>指令。",

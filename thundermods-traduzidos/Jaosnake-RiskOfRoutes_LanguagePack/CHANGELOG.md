@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 30 texts corrected, in 2 languages.
+- Fixed texts that did not match the original mod (Russian and Greek).
+
 ## 1.0.2
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

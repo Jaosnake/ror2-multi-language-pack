@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 50 texts corrected, in 18 languages.
+
 ## 1.0.4
 
 - Now requires HedgehogUtils Language Pack 1.0.4 (covers HedgehogUtils 2.0.4). The translations are unchanged.

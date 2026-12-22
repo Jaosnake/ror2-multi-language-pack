@@ -16,7 +16,7 @@
     "KENKO_SCOUT_PRIMARY_BONK_NAME": "Piede d'Elefante",
     "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Agile</style>. Agita la tua mazza infliggendo il <style=cIsDamage>300% di danno</style>.",
     "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Mannaia Tossica",
-    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Agile</style>. Lancia la tua mannaia applicando <style=cIsDamage>Peronospora</style> e infliggendo il <style=cIsDamage>400% di danno</style>. Mette a segno un <style=cIsDamage>Colpo Critico</style> e <style=cIsHealing>Avvelena</style> i nemici <style=cIsDamage>Storditi</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Agile</style>. Lancia la tua mannaia applicando <style=cIsDamage>Piaga</style> e infliggendo il <style=cIsDamage>400% di danno</style>. Mette a segno un <style=cIsDamage>Colpo Critico</style> e <style=cIsHealing>Avvelena</style> i nemici <style=cIsDamage>Storditi</style>.",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Palla Chiodata",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Agile</style>. Colpisci la tua palla da baseball <style=cIsDamage>Stordendo</style> e infliggendo il <style=cIsDamage>300% di danno</style>. La durata dello <style=cIsDamage>Stordimento</style> aumenta con la distanza percorsa.",
     "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Esplosione Atomica",

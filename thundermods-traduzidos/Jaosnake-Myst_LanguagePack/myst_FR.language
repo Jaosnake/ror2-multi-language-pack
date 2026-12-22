@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "Coût en PM : 10\n\nCe n'est pas le contenant qui compte, mais son contenu... Il en va de même pour nous tous, je suppose...",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "Pot",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "Après une brève canalisation : tue instantanément la cible.",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Coût en Limite : 1\nDégâts : 200 % des PV max de la cible\nNote : ne peut pas tuer instantanément les boss finaux tels que Mithrix, le Vidillon ou les Pillards déformés ; leur inflige à la place 35 % de leurs PV max en dégâts.\n\nFace au destin, nous devons apprendre à avancer malgré l'inévitable.",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Coût en Limite : 1\nDégâts : 200 % des PV max de la cible\nNote : ne peut pas tuer instantanément les boss finaux tels que Mithrix, le Vidillon ou les Pillards tordus ; leur inflige à la place 35 % de leurs PV max en dégâts.\n\nFace au destin, nous devons apprendre à avancer malgré l'inévitable.",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "Mot de pouvoir : Mort",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "Déclenche une déflagration de chaleur pure sur toute la carte, tuant tout sur son passage.",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "Coût en Limite : 3\nDégâts : 150 % des PV max de la cible\n\nUn éclair aveuglant de passion brûlante... puis il ne reste plus rien...",

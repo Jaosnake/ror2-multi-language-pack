@@ -28,7 +28,7 @@
     "BOG_PATHFINDER_BODY_UTILITY_BOLAS_NAME": "Şok Bolaları",
     "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "Yakındaki düşmanlara <style=cIsUtility>şok</style> uygulayan ve <style=cIsUtility>10 saniye</style> boyunca <style=cIsUtility>elektrik çarpan</style> bir alan bırakan elektrik yüklü bolalar fırlat.",
     "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_NAME": "Komut Ver",
-    "BOG_PATHFINDER_BODY_SPECIAL_COMMAND2_NAME": "Komut Ver - Hareket Yeteneğini Devral",
+    "BOG_PATHFINDER_BODY_SPECIAL_COMMAND2_NAME": "Komut Ver - Yardımcı Yeteneği Devral",
     "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_DESCRIPTION": "Squall için bir komut hazırla. Birincil, İkincil veya Özel yetenek tuşlarına basarak sırasıyla <color=#FF0000>Saldırı</color>, <color=#00FF00>Takip</color> veya <color=#efeb1c>Özel</color> komutu verebilirsin.",
     "BOG_PATHFINDER_BODY_SPECIAL_ATTACK_NAME": "Saldırı Komutu",
     "BOG_PATHFINDER_BODY_SPECIAL_ATTACK_DESCRIPTION": "Squall'un dikkatini hedef düşmana yönlendir ve <color=#FF0000>Saldırı Modu</color>nu etkinleştir; <style=cIsDamage>2x%30 hasar</style> veren makineli tüfeklere ve <style=cIsDamage>%150 hasar</style> veren bir füze fırlatıcıya erişim sağlar.",

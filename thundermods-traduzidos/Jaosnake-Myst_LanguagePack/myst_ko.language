@@ -75,7 +75,7 @@
     "JAVANGLE_MYST_BODY_UI_SORT": "정렬",
     "JAVANGLE_MYST_BODY_UI_TUTORIALDESCRIPTION": "마석 메뉴에 오신 것을 환영합니다!\n\n(이곳의 모든 요소는 선택 사항이며, 취향에 맞지 않으면 완전히 무시하셔도 됩니다.)\n\n이곳에서 Myst는 새로운 마석을 제작하고 장착하여, 사용할 수 있는 마법, 리미트, 피니셔를 바꿀 수 있습니다.\n\n위쪽에는 장착된 마석이 표시되며, 오른쪽에는 장착하지 않은 마석이 보관됩니다.\n아래쪽에는 새로운 마석을 제작할 수 있는 옵션들이 모여 있습니다.\n\n마석은 '분해'하여 잠재 마석으로 바꿀 수 있으며, 이를 이용해 완전히 새로운 마석을 만들 수 있습니다.\n\n텔레포터 이벤트를 완료하면 정지장이 나타나 탐험 타이머를 멈추고, Myst가 마석을 정리할 시간을 벌어 줍니다.",
     "JAVANGLE_MYST_BODY_UI_TUTORIALTITLE": "합성",
-    "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_DESCRIPTION": "대상에게 유도되는 산성 구체를 발사해 약간의 피해를 입히고 독성, 부패, 둔화, 약화를 부여합니다.",
+    "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_DESCRIPTION": "대상에게 유도되는 산성 구체를 발사해 약간의 피해를 입히고 독성, 역병, 둔화, 약화를 부여합니다.",
     "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_INFO": "MP 소모: 33\n피해: 240%\n\n시간은 그들을 태워 버릴 불꽃이다.",
     "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_NAME": "산성 물보라",
     "JAVANGLE_MYST_MAGICITE_ALL_DESCRIPTION": "연결된 마법이 추가 대상에게 발사되거나 더 넓은 범위에 적용됩니다.",

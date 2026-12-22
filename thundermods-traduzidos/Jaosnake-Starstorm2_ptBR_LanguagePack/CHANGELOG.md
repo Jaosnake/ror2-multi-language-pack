@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 1.0.12
+
+- Total in this version: about 50 texts corrected, in 1 language.
+- Nomes oficiais do jogo nas conquistas e textos: Comando, Mercenário, Capitão, Engenheiro, Bandido, Carregadeira, Artífice e Caçadora, além de itens como o Cinturão de Kjaro.
+- Correções de sentido em histórias, no nome de duas habilidades e uma fala do autor que estava suavizada.
+
 ## 1.0.11
 
 - Sete descrições que o Starstorm 2 0.6.50 deixa de registrar (como a Pistola de Serviço do Executioner) agora aparecem em português. As demais descrições com valores calculados dependem de uma correção do próprio mod.

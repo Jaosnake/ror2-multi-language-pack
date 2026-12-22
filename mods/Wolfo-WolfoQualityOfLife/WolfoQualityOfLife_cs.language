@@ -114,7 +114,7 @@
     "SHRINE_REVIVE_MESSAGE_DEAD": "<style=cShrine>{0} měl své tělo znovu utvořeno.</color>",
     "ITEM_REVIVE_MESSAGE": "<style=cIsLunar>{0} oživl pomocí svého předmětu {1}</color>",
     "ITEM_REVIVE_MESSAGE_TEAM": "<style=cIsLunar>{0} oživil padlé členy týmu pomocí {1}</color>",
-    "ITEM_REVIVE_MESSAGE_ALL": "NOTIN <style=cIsLunar>{0} oživil sebe i padlé členy týmu pomocí {1}</color>",
+    "ITEM_REVIVE_MESSAGE_ALL": "<style=cIsLunar>{0} oživil sebe i padlé členy týmu pomocí {1}</color>",
     "ITEM_RECYCLED_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> byl recyklován na <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> byl přestavěn na <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_NONSPECIFIC": "<style=cEvent><color=#{2}>{0}</color> byl upraven.</style>",
@@ -232,8 +232,9 @@
     "STATNAME_TOTALLUNARPURCHASES": "Měsíční nákupy",
     "STATNAME_HIGHESTLUNARPURCHASES": "Nejvíce měsíčních nákupů",
     "STATNAME_HIGHESTBLOODPURCHASES": "Nejvíce krvavých nákupů",
-    "EQUIPMENT_AFFIXVOID_NAME": "Zvědavost zrozená z Prázdnoty",
+    "EQUIPMENT_AFFIXVOID_NAME": "Kuriozita zrozená z Prázdnoty",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Nech se zamořit Prázdnotou.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Zvyšuje <style=cIsHealing>maximální zdraví</style> o <style=cIsHealing>50%</style>\nSnižuje <style=cIsDamage>základní poškození</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> šance, že při zásahu nepřátele <style=cIsDamage>zhroutí</style>.\nJednou za <style=cIsUtility>15 sekund</style> <style=cIsHealing>zablokuje</style> příchozí poškození. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Zvyšuje <style=cIsHealing>maximální zdraví</style> o <style=cIsHealing>50%</style>\nSnižuje <style=cIsDamage>základní poškození</style> o <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> šance, že při zásahu nepřátele <style=cIsDamage>zhroutí</style>.\nJednou za <style=cIsUtility>15 sekund</style> <style=cIsHealing>zablokuje</style> příchozí poškození. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Nedělá nic. Má přednost při použití se <style=cIsTierBoss>Zarostlými 3D tiskárnami</style>."
   }
 }

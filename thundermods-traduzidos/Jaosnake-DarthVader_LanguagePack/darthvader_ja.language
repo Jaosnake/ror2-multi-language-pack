@@ -15,7 +15,7 @@
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_NAME": "クールダウン基準",
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_DESCRIPTION": "スキルにはクールダウンがあり、近接攻撃を当てると全クールダウンが1秒短縮される。\n落下速度が低下し、ジャンプを長押しすると高速落下する。",
     "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_NAME": "エネルギー基準",
-    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "スキルはエネルギーを消費し、毎秒2.5%のエネルギーを回復する。近接攻撃は10エネルギーを回復し、攻撃速度に応じて増加する。\nストック系アイテムは最大エネルギーを増加させる。クールダウン系アイテムはエネルギー消費を減少させる。\nジャンプ長押しでコストを払ってスーパージャンプが可能。長押しで落下を減速させることもできる。",
+    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "スキルはエネルギーを消費し、毎秒2.5%のエネルギーを回復する。近接攻撃は10エネルギーを回復し、攻撃速度に応じて増加する。\nストック系アイテムは最大エネルギーを増加させる。クールダウン系アイテムはエネルギー消費を減少させる。\nジャンプ長押しでコストを払ってスーパージャンプが可能。長押しでコストを払って落下を減速させることもできる。",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_NAME": "ライトセーバー",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_DESCRIPTION": "<style=cIsUtility>敏捷。</style> 前方に斬りつけ <style=cIsDamage>200%のダメージ</style> を与える。",
     "POPCORN_DARTHVADER_BODY_SECONDARY_FORCE_NAME": "フォース プッシュ/プル",

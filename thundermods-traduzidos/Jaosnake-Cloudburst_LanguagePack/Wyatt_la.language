@@ -10,7 +10,7 @@
         "KEYWORD_SPIKED": "<style=cKeywordName>Deiectio</style><style=cSub>Hostem deorsum ruere cogit, <style=cIsDamage>undam concussionis</style> excitans si terram ferit, <style=cIsDamage>200% damni</style> + <style=cIsDamage>30% damni</style> pro quoque metro casus inferens.</style>",
         "KEYWORD_FLOW": "<style=cKeywordName>Fluxus</style><style=cSub>Accipe <style=cIsDamage>30 loricae</style> + <style=cIsDamage>5 loricae</style> pro quoque acervo <style=cIsUtility>Rhythmi</style>.\nAccipe <style=cIsUtility>Saltum Duplicem</style>.\nAccipe <style=cIsUtility>+30% Imminutionis Temporis Refectionis.</style></style>",
         "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
-        "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "In ictu, accipe acervum <style=cIsUtility>Rhythmi</style>, praebens <style=cIsUtility>20% celeritatis motus</style> pro acervum. Extra pugnam minuitur.",
+        "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "In ictu, accipe acervum <style=cIsUtility>Rhythmi</style>, praebens <style=cIsUtility>20% celeritatis motus</style> pro acervo. Extra pugnam minuitur.",
         "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Scopa Gravitatis",
         "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Agilis</style>. Vibrare scopam pro <style=cIsDamage>100% damni</style>. Omnis tertius ictus <style=cIsDamage>200% damni</style> infert et <style=cIsUtility>Levitatem</style> applicat.",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Eiectio Quisquiliarum",

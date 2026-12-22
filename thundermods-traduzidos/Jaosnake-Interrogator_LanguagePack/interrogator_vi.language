@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..và thế là hắn biến mất, bị trừng phạt vì những tội ác của mình.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Thay Thế",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Hành Hạ",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> có thể đánh trúng và bị đánh trúng bởi cả đồng minh lẫn kẻ địch. Kẻ tấn công đánh trúng <color=#FFBF66>Interrogator</color> sẽ bị đánh dấu <color=#FFBF66>Có Tội</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> có thể đánh trúng cả đồng minh lẫn kẻ địch, và cũng có thể bị họ đánh trúng. Kẻ tấn công đánh trúng <color=#FFBF66>Interrogator</color> sẽ bị đánh dấu <color=#FFBF66>Có Tội</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Cú Đập Tàn Bạo",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Vung đòn về phía trước gây <style=cIsDamage>320% sát thương</style>. Đánh trượt sẽ khiến chính bạn phải chịu <style=cIsDamage>sát thương</style> thay vào đó.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Xô Xát",

@@ -1,7 +1,7 @@
 {
   "cs": {
-    "GUNSLINGER_RING_ITEM_NAME": "Zlovolný prsten",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% šance na kritický zásah.</style> Zabití nepřátel „<style=cIsDamage>Kritickým zásahem</style>“ <style=cIsDamage>vyvolá tvého temného ducha</style> s <style=cIsDamage>25% statistik</style> zabitého nepřítele. Dobíjí se každých <style=cIsUtility>10s</style>. Trvá <style=cIsDamage>30s</style> <style=cStack>(+30s za každý kus)</style>.",
+    "GUNSLINGER_RING_ITEM_NAME": "Zlý prsten",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% šance na kritický zásah.</style> Zabití nepřátel „<style=cIsDamage>Kritickým zásahem</style>“ <style=cIsDamage>vyvolá tvého temného ducha</style> s <style=cIsDamage>25% statistik</style> zabitého nepřítele. Dobíjí se každých <style=cIsUtility>10s</style>. Trvá <style=cIsDamage>30s</style> <style=cStack>(+30s za každé navýšení)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Zabití nepřítele „Kritickým zásahem“ vyvolá tvého temného ducha.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Nejrychlejší kostlivec na západě.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..a tak odešel a zpíval si Take Me Home.",
     "GUNSLINGER_FAIL": "..a tak zmizel, daleko ve vesmíru.",
-    "GUNSLINGER_RING_ITEM_LORE": "Jako za poslední zbývající Zlovolný prsten očekávám tučnou sumu."
+    "GUNSLINGER_RING_ITEM_LORE": "Jako za poslední zbývající Zlý prsten očekávám tučnou sumu."
   }
 }

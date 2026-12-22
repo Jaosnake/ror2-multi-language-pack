@@ -12,7 +12,7 @@
     "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
     "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "Khi trúng đích, nhận một tầng <style=cIsUtility>Nhịp Điệu</style>, cho <style=cIsUtility>20% tốc độ di chuyển</style> mỗi tầng. Giảm dần khi ngoài giao tranh.",
     "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Chổi Trọng Lực",
-    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Nhanh Nhẹn</style>. Vung chổi của bạn gây <style=cIsDamage>100% sát thương</style>. Mỗi đòn thứ ba gây <style=cIsDamage>200% sát thương</style> và áp dụng <style=cIsUtility>không trọng lượng</style>.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Linh hoạt</style>. Vung chổi của bạn gây <style=cIsDamage>100% sát thương</style>. Mỗi đòn thứ ba gây <style=cIsDamage>200% sát thương</style> và áp dụng <style=cIsUtility>không trọng lượng</style>.",
     "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Đổ Rác",
     "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Triển khai tời</s> Bay kỳ diệu về phía kẻ địch, đánh chúng gây <style=cIsDamage>300%</style> sát thương và <style=cIsDamage>đâm xuống</style> chúng.",
     "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Dòng Chảy",
@@ -21,6 +21,6 @@
     "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "Phóng đơn vị <style=cIsUtility>MAID</style> của bạn lao xuyên qua kẻ địch gây <style=cIsDamage>300% sát thương</style> trước khi dừng lại một chút và quay về với bạn. Kích hoạt lần nữa để kéo về phía <style=cIsUtility>MAID</style> và phát nổ gây <style=cIsDamage>500% sát thương</style>, áp dụng <style=cIsUtility>Không Trọng Lượng</style>.",
     "CLOUDBURST_WYATT_CLASSIC_SKIN": "Cổ Điển",
     "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: Thành Thạo",
-    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Trong vai Custodian, hoàn thành trò chơi hoặc xóa sổ trên Monsoon."
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "Trong vai Custodian, hoàn thành trò chơi hoặc tự hủy ở độ khó Monsoon."
   }
 }

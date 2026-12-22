@@ -1,6 +1,6 @@
 # Risk Of Routes — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Risk Of Routes](https://thunderstore.io/c/riskofrain2/p/burboni4/RiskOfRoutes/), by burboni4: the route map, portal modifiers, route nodes, punishment and the Artifact of Mystery. Install it and play in your language.
 

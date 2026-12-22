@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 100 texts corrected, in 10 languages.
+- Fixed translation errors in Spanish (Spain), French, German, Japanese, Chinese, Russian, Ukrainian, Hindi, Indonesian and Esperanto.
+
 ## 1.0.4
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

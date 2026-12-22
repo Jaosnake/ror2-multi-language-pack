@@ -1,7 +1,7 @@
 {
   "th": {
-    "GUNSLINGER_RING_ITEM_NAME": "แหวนชั่วร้าย",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>โอกาสคริติคอล +6%</style> การสังหารศัตรูด้วย '<style=cIsDamage>คริติคอล</style>' <style=cIsDamage>จะอัญเชิญวิญญาณมืดของคุณ</style>ที่มี<style=cIsDamage>ค่าสถานะ 25%</style> ของศัตรูที่ถูกสังหาร ชาร์จใหม่ทุก <style=cIsUtility>10 วินาที</style> คงอยู่ <style=cIsDamage>30 วินาที</style> <style=cStack>(+30 วินาทีต่อสแต็ก)</style>",
+    "GUNSLINGER_RING_ITEM_NAME": "แหวนต้องสาป",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>โอกาสคริติคอล +6%</style> การสังหารศัตรูด้วย '<style=cIsDamage>คริติคอล</style>' <style=cIsDamage>จะอัญเชิญวิญญาณมืดของคุณ</style>ที่มี<style=cIsDamage>ค่าสถานะ 25%</style> ของศัตรูที่ถูกสังหาร ชาร์จใหม่ทุก <style=cIsUtility>10 วินาที</style> คงอยู่ <style=cIsDamage>30 วินาที</style> <style=cStack>(+30 วินาทีต่อชิ้นที่เพิ่ม)</style>",
     "GUNSLINGER_RING_ITEM_PICKUP": "การสังหารศัตรูด้วย 'คริติคอล' จะอัญเชิญวิญญาณมืดของคุณ",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "โครงกระดูกที่ไวที่สุดในแดนตะวันตก<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..แล้วเขาก็จากไป พลางร้องเพลง Take Me Home",
     "GUNSLINGER_FAIL": "..แล้วเขาก็เลือนหายไป ไกลออกไปในห้วงอวกาศ",
-    "GUNSLINGER_RING_ITEM_LORE": "ในฐานะแหวนชั่วร้ายวงสุดท้ายที่เหลืออยู่ ข้าคาดหวังค่าตอบแทนก้อนโต"
+    "GUNSLINGER_RING_ITEM_LORE": "ในฐานะแหวนต้องสาปวงสุดท้ายที่เหลืออยู่ ข้าคาดหวังค่าตอบแทนก้อนโต"
   }
 }

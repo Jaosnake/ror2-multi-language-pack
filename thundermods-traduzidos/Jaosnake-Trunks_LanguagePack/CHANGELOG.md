@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 500 texts corrected, in 23 languages.
+- Translated the transformation screen texts that still showed in English in Arabic, Czech, Greek, Hindi, Indonesian, Polish, Thai and Vietnamese.
+
 ## 1.0.2
 
 - Adds 8 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Thai, Vietnamese.

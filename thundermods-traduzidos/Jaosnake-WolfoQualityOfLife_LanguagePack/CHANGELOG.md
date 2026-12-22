@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 150 texts corrected, in 23 languages.
+- Fixed the revival chat message when several players are revived at once (Spanish, Portuguese (Brazil), Russian, Turkish, Greek, Hindi), missing spaces in the Beetle Guard skill and one term in Polish.
+
 ## 1.0.2
 
 - Added missing translations: the Overgrown 3D Printers pickup text and five Portuguese (Brazil) texts. Languages the mod itself ships (Russian, Chinese) were left as the author made them.

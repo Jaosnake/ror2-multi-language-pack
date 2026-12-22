@@ -4,7 +4,7 @@
     "CI_EXPANSION_DESC": "Ajoute le contenu de l'extension « Caeli Imperium » au jeu.",
     "CI_HEALRECEIVEDDAMAGE_NAME": "Traitement médical d'urgence",
     "CI_HEALRECEIVEDDAMAGE_PICKUP": "Soigne les dégâts subis sur la durée.",
-    "CI_HEALRECEIVEDDAMAGE_DESC": "Lorsque vous <style=cIsDamage>subissez des dégâts</style>, vous <style=cIsHealing>soigne</style> à hauteur de 20% <style=cStack>(+5% par cumul)</style> des <style=cIsDamage>dégâts subis</style> sur une durée de 15 secondes <style=cStack>(-15% par cumul)</style>.",
+    "CI_HEALRECEIVEDDAMAGE_DESC": "Lorsque vous <style=cIsDamage>subissez des dégâts</style>, vous vous <style=cIsHealing>soignez</style> à hauteur de 20% <style=cStack>(+5% par cumul)</style> des <style=cIsDamage>dégâts subis</style> sur une durée de 15 secondes <style=cStack>(-15% par cumul)</style>.",
     "CI_HEALRECEIVEDDAMAGE_LORE": "",
     "CI_INFINITESECONDARYSKILLCHARGES_NAME": "Chargeur infini",
     "CI_INFINITESECONDARYSKILLCHARGES_PICKUP": "Augmente les dégâts de votre compétence Secondaire et confère des charges infinies. Convertit l'excès de charges en dégâts supplémentaires pour la compétence Secondaire.",

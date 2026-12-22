@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 60 texts corrected, in 17 languages.
+- Official Monster Hunter and Risk of Rain 2 names (Rathalos, Abyssal Depths, Magma Worm) and several grammar and meaning fixes, in 17 languages.
+
 ## 1.0.2
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

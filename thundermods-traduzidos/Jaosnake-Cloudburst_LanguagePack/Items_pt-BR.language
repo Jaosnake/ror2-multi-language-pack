@@ -1,7 +1,7 @@
 {
     "pt-BR": {
         "ITEM_BARRIERONCRIT_NAME": "Brincos de Bismuto",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "Ganhe <style=cIsDamage>5% de chance de sangramento</style>. Ganhe uma <style=cIsHealing>barreira temporária</style> ao aplicar sangramento de <style=cIsHealing>15 de saúde</style> <style=cStack>(+10 por acúmulo)</style>.",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "Ganhe <style=cIsDamage>5% de chance de sangramento</style>. Ao aplicar sangramento, ganhe uma <style=cIsHealing>barreira temporária</style> de <style=cIsHealing>15 de saúde</style> <style=cStack>(+10 por acúmulo)</style>.",
         "ITEM_BARRIERONCRIT_PICKUP": "Ganhe barreira ao aplicar sangramento",
         "ITEM_BARRIERONCRIT_LORE": "Os brincos são de bismuto, ou sei lá.",
         "ITEM_ENIGMATICKEYCARD_NAME": "Cartão de Acesso Enigmático",

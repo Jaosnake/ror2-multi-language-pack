@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10
+
+- Total in this version: a few texts corrected, in 1 language.
+- Indonesian: the Ancient Scepter line of the skill descriptions was still labelled in English.
+
 ## 1.0.9
 
 - Total in this version: about 200 texts corrected, in 23 languages.

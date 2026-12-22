@@ -3,7 +3,7 @@
     "ROB_RAVAGER_BODY_NAME": "Ravager",
     "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager là một đấu sĩ cận chiến nhanh nhẹn, hồi máu từ kẻ địch bị hạ để trụ lại trong cuộc chiến.<color=#CCD3E0>\n\n< ! > Tích lực nhảy tường là cách tốt nhất để đối phó với kẻ địch bay.\n\n< ! > Chém đôi rất tiện để hủy các đòn tấn công sát thương cao cũng như duy trì lượng sát thương gây ra.\n\n< ! > Đông đặc có thể hữu ích trong lúc nguy cấp nếu bạn không chắc có thể làm đầy Giếng Máu, nhưng nó cũng có thể được dùng một cách thụ động để duy trì trạng thái đầy máu.\n\n< ! > Hành hạ tàn bạo hồi máu theo yêu cầu nên hãy chắc chắn chộp lấy và tiêu thụ thứ gì đó nếu bạn sắp cạn máu.",
     "ROB_RAVAGER_BODY_SUBTITLE": "Kẻ Soán Ngôi Tàn Nhẫn",
-    "ROB_RAVAGER_BODY_LORE": "Ravager không được sinh ra với một sức mạnh đặc biệt...\n\n...thay vào đó, hắn được sinh ra với một Katana Đẫm Máu Bị Nguyền Rủa nhưng một ngày nọ hắn đã đến Poop Dimension và chạm trán với một sức mạnh tà ác.....\n\nCuối cùng, sau khi trốn thoát khỏi Poop Dimension và tự mình nắm giữ sức mạnh tà ác tuyệt vời này, hắn đã đến Petrichor V để tiêu diệt vũ trụ.",
+    "ROB_RAVAGER_BODY_LORE": "Ravager không được sinh ra với một sức mạnh đặc biệt...\n\n...thay vào đó, hắn được sinh ra với một Katana Đẫm Máu Bị Nguyền Rủa nhưng một ngày nọ hắn đã đến Chiều Không Gian Phân và chạm trán với một sức mạnh tà ác.....\n\nCuối cùng, sau khi trốn thoát khỏi Chiều Không Gian Phân và tự mình nắm giữ sức mạnh tà ác tuyệt vời này, hắn đã đến Petrichor V để tiêu diệt vũ trụ.",
     "ROB_RAVAGER_BODY_OUTRO_FLAVOR": "..và thế là hắn rời đi, tìm kiếm những vùng đất mới để làm ô uế.",
     "ROB_RAVAGER_BODY_OUTRO_FAILURE": "..và thế là hắn biến mất, sự bạo lực lố bịch của hắn cuối cùng cũng đi đến hồi kết.",
     "ROB_RAVAGER_BODY_DEFAULT_SKIN_NAME": "Mặc định",
@@ -33,7 +33,7 @@
     "ROB_RAVAGER_BODY_CONFIRM_DESCRIPTION": "Tiếp tục với kỹ năng hiện tại.",
     "ROB_RAVAGER_BODY_CANCEL_NAME": "Hủy",
     "ROB_RAVAGER_BODY_CANCEL_DESCRIPTION": "Hủy kỹ năng hiện tại.",
-    "ROB_RAVAGER_BODY_PRIMARY_SLASH_NAME": "Xâm nhập",
+    "ROB_RAVAGER_BODY_PRIMARY_SLASH_NAME": "Chặt",
     "ROB_RAVAGER_BODY_PRIMARY_SLASH_DESCRIPTION": "Vung về phía trước gây <style=cIsDamage>230% sát thương</style>. <style=cIsHealth>Vung nhanh hơn khi máu của bạn càng thấp.</style>",
     "ROB_RAVAGER_BODY_PRIMARY_SLASHCOMBO_NAME": "Tháo dỡ",
     "ROB_RAVAGER_BODY_PRIMARY_SLASHCOMBO_DESCRIPTION": "Vung về phía trước gây <style=cIsDamage>180% sát thương</style>. Mỗi đòn thứ 3 <style=cIsUtility>làm choáng</style> và gây <style=cIsDamage>390% sát thương</style>.",
@@ -50,7 +50,7 @@
     "ROB_RAVAGER_BODY_SPECIAL_GRAB_NAME": "Hành hạ tàn bạo",
     "ROB_RAVAGER_BODY_SPECIAL_GRAB_DESCRIPTION": "Lao tới và <style=cIsUtility>tóm</style> kẻ địch gần đó, rồi giáng xuống gây <style=cIsDamage>1000% sát thương</style>. Nếu đòn này hạ gục kẻ địch, <style=cIsHealth>tiêu thụ</style> chúng để hồi <style=cIsHealing>10% máu tối đa</style>.",
     "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_NAME": "Tàn phá",
-    "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_DESCRIPTION": "Lao tới và <style=cIsUtility>tóm</style> kẻ địch gần đó, rồi giáng xuống gây <style=cIsDamage>1000% sát thương</style>. Nếu đòn này hạ gục kẻ địch, <style=cIsHealth>tiêu thụ</style> chúng để hồi <style=cIsHealing>10% máu tối đa</style>.\n<color=#d299ff>SCEPTER: Bán kính giáng lớn hơn, và nhấn Nhảy trong lúc kéo để dịch chuyển tức thời lên trên.</color>",
+    "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_DESCRIPTION": "Lao tới và <style=cIsUtility>tóm</style> kẻ địch gần đó, rồi giáng xuống gây <style=cIsDamage>1000% sát thương</style>. Nếu đòn này hạ gục kẻ địch, <style=cIsHealth>tiêu thụ</style> chúng để hồi <style=cIsHealing>10% máu tối đa</style>.\n<color=#d299ff>QUYỀN TRƯỢNG: Bán kính giáng lớn hơn, và nhấn Nhảy trong lúc kéo để dịch chuyển tức thời lên trên.</color>",
     "ROB_RAVAGER_BODY_SPECIAL_PUNCH_NAME": "Đấm túi bụi",
     "ROB_RAVAGER_BODY_SPECIAL_PUNCH_DESCRIPTION": "Lao tới và <style=cIsUtility>đấm</style>, gây <style=cIsDamage>1000% sát thương</style> cùng một <style=cIsUtility>sóng xung kích</style> xuyên qua chúng gây lượng sát thương tương đương. Nếu đòn này hạ gục kẻ địch, <style=cIsHealth>tiêu thụ</style> chúng để hồi <style=cIsHealing>10% máu tối đa</style>.",
     "ROB_RAVAGER_BODY_SPECIAL_THROW_NAME": "Ném",
@@ -93,7 +93,7 @@
     "ROB_RAVAGER_BODY_GUYMAN_UNLOCKABLE_ACHIEVEMENT_DESC": "Trong vai Ravager, nhìn vào vực thẳm cho đến khi nó nhìn lại.",
     "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_UNLOCKABLE_NAME": "Ravager: Từ Hư Vô",
     "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_NAME": "Ravager: Từ Hư Vô",
-    "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_DESC": "Trong vai Ravager, thoát khỏi Planetarium.",
+    "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_DESC": "Trong vai Ravager, thoát khỏi Cung Thiên văn.",
     "ROB_RAVAGER_BODY_LOADOUT_SKILL_MISC": "Bị động"
   }
 }

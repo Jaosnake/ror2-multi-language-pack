@@ -16,7 +16,7 @@
     "KENKO_SCOUT_PRIMARY_BONK_NAME": "Pata de Elefante",
     "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Batea con tu bate causando un <style=cIsDamage>300% de daño</style>.",
     "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Cuchilla Tóxica",
-    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Lanza tu cuchilla causando <style=cIsDamage>Tizón</style> e infligiendo un <style=cIsDamage>400% de daño</style>. Inflige un <style=cIsDamage>Golpe Crítico</style> y <style=cIsHealing>Envenena</style> a los enemigos <style=cIsDamage>Aturdidos</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Lanza tu cuchilla causando <style=cIsDamage>Plaga</style> e infligiendo un <style=cIsDamage>400% de daño</style>. Inflige un <style=cIsDamage>Golpe Crítico</style> y <style=cIsHealing>Envenena</style> a los enemigos <style=cIsDamage>Aturdidos</style>.",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Pelota con Pinchos",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Ágil</style>. Golpea tu pelota de béisbol <style=cIsDamage>Aturdiendo</style> e infligiendo un <style=cIsDamage>300% de daño</style>. La duración del <style=cIsDamage>Aturdimiento</style> escala con la distancia recorrida.",
     "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Explosión Atómica",

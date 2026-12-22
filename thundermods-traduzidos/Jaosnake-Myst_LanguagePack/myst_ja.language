@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "消費MP：10\n\n肝心なのは器ではなく中身…それは私たち全員にも言えることなのだろうな…",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "壺",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "短い詠唱の後：対象を即死させる。",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "消費リミット：1\nダメージ：対象の最大ヘルスの200%\n注意：ミスリクス、空虚の幼生、歪んだスカベンジャーなどの最終ボスは即死させられず、代わりに最大HPの35%のダメージを与える。\n\n避けられぬ運命を前にしても、私たちは前へ進む術を学ばねばならない。",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "消費リミット：1\nダメージ：対象の最大ヘルスの200%\n注意：ミスリクス、空虚の幼生、よこしまなスカベンジャーなどの最終ボスは即死させられず、代わりに最大HPの35%のダメージを与える。\n\n避けられぬ運命を前にしても、私たちは前へ進む術を学ばねばならない。",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "パワー・ワード・キル",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "純粋な熱の爆風をマップ全域に噴き上がらせ、すべてを焼き滅ぼす。",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "消費リミット：3\nダメージ：対象の最大ヘルスの150%\n\n燃え上がる情熱の眩い閃光…そして後には何も残らない…",

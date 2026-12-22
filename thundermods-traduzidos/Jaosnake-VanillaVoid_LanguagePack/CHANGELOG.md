@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Russian and Polish: the Enhancement Vials now say the item is corrupted, not damaged.
+- Total in this version: about 90 texts corrected, in 7 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.0
 
 - First release: 24 languages for VanillaVoid 1.7.2 (69 texts): new Void items, their lore, the shrine and objective messages.

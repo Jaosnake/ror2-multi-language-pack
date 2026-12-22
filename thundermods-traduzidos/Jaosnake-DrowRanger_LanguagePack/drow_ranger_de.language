@@ -21,7 +21,7 @@
         "DROWRANGER_SECONDARY_NAME": "Mehrfachschuss",
         "DROWRANGER_SECONDARY_DESC": "Feuert <style=cIsDamage>3 Wellen</style> durchbohrender Pfeile für <style=cIsDamage>3x360% Schaden</style> ab. Jede Welle wendet den gewählten Pfeileffekt an. Angriffstempo verkürzt die Kanalisierungsdauer mit halber Effizienz.",
         "DROWRANGER_UTILITY_NAME": "Böe",
-        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>Betäubend</style>. Entfesselt eine Böe, die <style=cIsUtility>Gegner zurückstößt</style> und <style=cIsUtility>3 Stapel</style> des Pfeileffekts anwendet. Gewährt <style=cIsUtility>50% Bewegungsgeschwindigkeit</style> für <style=cIsUtility>4s</style> und lässt rückwärts springen, wenn nicht gesprintet wird.",
+        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>Schockend</style>. Entfesselt eine Böe, die <style=cIsUtility>Gegner zurückstößt</style> und <style=cIsUtility>3 Stapel</style> des Pfeileffekts anwendet. Gewährt <style=cIsUtility>50% Bewegungsgeschwindigkeit</style> für <style=cIsUtility>4s</style> und lässt Euch rückwärts springen, wenn nicht gesprintet wird.",
         "DROWRANGER_GLACIER_NAME": "Gletscher",
         "DROWRANGER_GLACIER_DESC": "Errichtet einen aufragenden <style=cIsUtility>Gletscher</style> unter Euch für <style=cIsUtility>8s</style>, der Euch auf seinen Gipfel hebt und <style=cIsUtility>Gegner in der Nähe zurückstößt</style>.",
         "DROWRANGER_SPECIAL_NAME": "Treffsicherheit",

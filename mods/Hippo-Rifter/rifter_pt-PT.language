@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mestria",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Como Rifter, termina o jogo ou oblitera-te em Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teletransporta 10 ou mais inimigos de uma só vez!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Esmagador</style><style=cSub>Dano aumentado em <style=cIsDamage>120%</style> por inimigo atingido.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Esmagador</style><style=cSub>Dano aumentado em <style=cIsDamage>120%</style> por inimigo atingido.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: Emaranhar a Realidade"
   }
 }

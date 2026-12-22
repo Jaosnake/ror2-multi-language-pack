@@ -10,7 +10,7 @@
   "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Nesmrtonosné</style><style=cSub> Nemůže zabít.</style>",
   "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Připoutání</style><style=cSub> Sníží rychlost pohybu o <style=cIsDamage>30%.</style></style>",
   "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>NEDOKONČENO</style><style=cSub>Schopnost je stále ve vývoji, což znamená, že pravděpodobně funguje špatně a pravděpodobně se změní.</style>",
-  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerační</style><style=cSub>Vyléčí 5% tvého maximálního zdraví během 0.5s</style>",
+  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerační</style><style=cSub>Vyléčí 5% tvého maximálního zdraví během 0,5s</style>",
   "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Odtlačitelný</style><style=cSub>Tento pomocník může utrpět poškození a být odtlačen tvými schopnostmi.</style>",
   "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Spoutaný duší</style><style=cSub>Tento pomocník nedědí tvé předměty, ale veškeré poškození, které způsobí, se počítá jako tvé vlastní.</style>",
   "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Řiditelný</style><style=cSub> Opětovnou aktivací této schopnosti nasměruješ plošinu na cílové místo. Podržením schopnosti ji zničíš.</style>",

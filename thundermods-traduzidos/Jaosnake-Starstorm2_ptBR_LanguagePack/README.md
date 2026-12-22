@@ -1,6 +1,6 @@
 # Starstorm 2 — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.11-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.12-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-obrigat%C3%B3rio-ff69b4)
 
 Traduz [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), de TeamMoonstorm, para o português: itens, equipamentos, sobreviventes, inimigos, interativos, conquistas e histórias.
 

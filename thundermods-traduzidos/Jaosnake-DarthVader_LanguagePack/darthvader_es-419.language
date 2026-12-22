@@ -15,7 +15,7 @@
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_NAME": "Basado en Enfriamiento",
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_DESCRIPTION": "Las habilidades tienen enfriamiento, los ataques cuerpo a cuerpo reducen todos los enfriamientos en 1 segundo.\nVelocidad de caída reducida; mantener salto hace caer rápido.",
     "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_NAME": "Basado en Energía",
-    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Las habilidades cuestan energía, regeneran un 2.5% de energía por segundo, los ataques cuerpo a cuerpo regeneran 10 de energía, escalando con la velocidad de ataque.\nLos objetos basados en cargas aumentan la energía total. Los objetos basados en enfriamiento reducen los costes de energía.\nMantener salto permite a Darth Vader hacer un supersalto con un coste; mantenerlo también ralentiza su caída con un coste.",
+    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Las habilidades cuestan energía, regeneran un 2.5% de energía por segundo, los ataques cuerpo a cuerpo regeneran 10 de energía, escalando con la velocidad de ataque.\nLos objetos basados en cargas aumentan la energía total. Los objetos basados en enfriamiento reducen los costos de energía.\nMantener salto permite a Darth Vader hacer un supersalto con un costo; mantenerlo también ralentiza su caída con un costo.",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_NAME": "Sable de Luz",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_DESCRIPTION": "<style=cIsUtility>Ágil.</style> Da un tajo hacia adelante por <style=cIsDamage>200% de daño</style>.",
     "POPCORN_DARTHVADER_BODY_SECONDARY_FORCE_NAME": "Empuje/Atracción de la Fuerza",
@@ -40,6 +40,6 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Pasiva de Enfriamiento ]\nTiene un enfriamiento de 10 segundos.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Pasiva de Energía ]\nMantener presionado el botón activa la habilidad de forma continua en vez de por una duración fija. Cuesta 20 de Energía por golpe bloqueado.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Pasiva de Enfriamiento ]\nTiene un enfriamiento de 125 segundos.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasiva de Energía ]\nRequiere una barra de energía llena. Al activarse, dura hasta agotarse la energía. Elimina todos los costes de energía."
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Pasiva de Energía ]\nRequiere una barra de energía llena. Al activarse, dura hasta agotarse la energía. Elimina todos los costos de energía."
   }
 }

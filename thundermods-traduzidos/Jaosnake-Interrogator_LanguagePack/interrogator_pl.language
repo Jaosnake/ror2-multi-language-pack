@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..i tak zniknął, ukarany za swoje zbrodnie.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Alternatywna",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Udręka",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> może trafiać i być trafiany zarówno przez sojuszników, jak i wrogów. Atakujący, którzy trafią <color=#FFBF66>Interrogator</color>, zostają oznaczeni jako <color=#FFBF66>Winny</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> może trafiać zarówno sojuszników, jak i wrogów, i sam może być przez nich trafiany. Atakujący, którzy trafią <color=#FFBF66>Interrogatora</color>, zostają oznaczeni jako <color=#FFBF66>Winny</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Brutalny Cios",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Wykonaj zamach przed siebie, zadając <style=cIsDamage>320% obrażeń</style>. Chybienie ataku sprawia, że zamiast tego sam otrzymujesz <style=cIsDamage>obrażenia</style>.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Bójka",

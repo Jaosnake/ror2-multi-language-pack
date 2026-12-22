@@ -16,7 +16,7 @@
     "KENKO_SCOUT_PRIMARY_BONK_NAME": "Pied d'Éléphant",
     "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Agile</style>. Donnez un coup de batte pour <style=cIsDamage>300% de dégâts</style>.",
     "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Couperet Toxique",
-    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Agile</style>. Lancez votre couperet, appliquant <style=cIsDamage>Flétrissure</style> et infligeant <style=cIsDamage>400% de dégâts</style>. Inflige un <style=cIsDamage>Coup critique</style> et <style=cIsHealing>Empoisonne</style> les ennemis <style=cIsDamage>Étourdis</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Agile</style>. Lancez votre couperet, appliquant <style=cIsDamage>Fléau</style> et infligeant <style=cIsDamage>400% de dégâts</style>. Inflige un <style=cIsDamage>Coup critique</style> et <style=cIsHealing>Empoisonne</style> les ennemis <style=cIsDamage>Étourdis</style>.",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Balle à Pointes",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Agile</style>. Frappez votre balle de baseball pour <style=cIsDamage>Étourdir</style> et infliger <style=cIsDamage>300% de dégâts</style>. La durée de <style=cIsDamage>l'Étourdissement</style> augmente avec la distance parcourue.",
     "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Déflagration Atomique",

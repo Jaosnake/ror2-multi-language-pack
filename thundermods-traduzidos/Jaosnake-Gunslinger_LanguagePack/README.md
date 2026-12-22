@@ -1,6 +1,6 @@
 # Gunslinger — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Gunslinger](https://thunderstore.io/c/riskofrain2/p/Dragonyck/Gunslinger/), by Dragonyck: the Gunslinger survivor: skills, passive, items, lore, achievements and unlocks. Install it and play in your language.
 

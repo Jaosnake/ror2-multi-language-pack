@@ -12,7 +12,7 @@
         "CLOUDBURST_WYATT_PASSIVE_NAME": "ウォークマン",
         "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "攻撃命中時、<style=cIsUtility>グルーヴ</style>のスタックを獲得し、スタックごとに<style=cIsUtility>移動速度 +20%</style> を得る。非戦闘時は減少する。",
         "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 グラブ・ブルーム",
-        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>アジャイル</style>。ほうきを振るって <style=cIsDamage>100% ダメージ</style>を与える。3 回目の命中ごとに <style=cIsDamage>200% ダメージ</style>を与え、<style=cIsUtility>無重力</style>を付与する。",
+        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>敏捷</style>。ほうきを振るって <style=cIsDamage>100% ダメージ</style>を与える。3 回目の命中ごとに <style=cIsDamage>200% ダメージ</style>を与え、<style=cIsUtility>無重力</style>を付与する。",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "トラッシュ・アウト",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>ウインチを展開する</s> 魔法のように敵へ向かって飛び、命中時に <style=cIsDamage>300%</style> ダメージを与えて<style=cIsDamage>スパイク</style>する。",
         "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "フロー",

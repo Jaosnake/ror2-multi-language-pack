@@ -1,9 +1,9 @@
 {
     "la": {
         "ROB_RAVAGER_BODY_NAME": "Ravager",
-        "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager est agilis propugnator qui se sanat ex caesis hostibus ut in proelio maneat.<color=#CCD3E0>\n\n< ! > Muri saltus onerandi est optimus modus ad volantes hostes tractandos.\n\n< ! > Findere utile est ad alti damni impetus cancellandos et damni effusionem sustinendam.\n\n< ! > Coagulare in angustiis utile esse potest si non certus es quod Puteus Sanguinis complere possis, sed etiam passive uti potest ut plene sanus manere continues.\n\n< ! > Saevire iussu sanat itaque certum fac ut prehendas et consumas aliquid si infirmus fias.</color>",
+        "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager est agilis propugnator qui se sanat ex caesis hostibus ut in proelio maneat.<color=#CCD3E0>\n\n< ! > Muri saltus onerandi est optimus modus ad volantes hostes tractandos.\n\n< ! > Findere utile est ad alti damni impetus cancellandos et damni effusionem sustinendam.\n\n< ! > Coagulare in angustiis utile esse potest si non certus es quod Puteum Sanguinis complere possis, sed etiam passive uti potest ut plene sanus manere continues.\n\n< ! > Saevire iussu sanat itaque certum fac ut prehendas et consumas aliquid si infirmus fias.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Severus Usurpator",
-        "ROB_RAVAGER_BODY_LORE": "Ravager non natus est cum potestate speciali...\n\n...potius natus est cum Cursed Bloodspilled Katana sed quadam die ivit ad Dimensionem Stercoralem et potentiam malam invenit.....\n\nDenique evasit ex Dimensione Stercorali et ipse hanc terribilem potentiam malam gerens venit in Petrichor V ut universum destrueret.",
+        "ROB_RAVAGER_BODY_LORE": "Ravager non natus est cum potestate speciali...\n\n...potius natus est cum Katana Maledicta Sanguine Perfusa sed quadam die ivit ad Dimensionem Stercoralem et potentiam malam invenit.....\n\nDenique evasit ex Dimensione Stercorali et ipse hanc terribilem potentiam malam gerens venit in Petrichor V ut universum destrueret.",
         "ROB_RAVAGER_BODY_OUTRO_FLAVOR": "..et ita abiit, quaerens novas terras ad violandas.",
         "ROB_RAVAGER_BODY_OUTRO_FAILURE": "..et ita evanuit, violentia eius ridicula tandem finita.",
         "ROB_RAVAGER_BODY_DEFAULT_SKIN_NAME": "Defalta",
@@ -40,7 +40,7 @@
         "ROB_RAVAGER_BODY_SECONDARY_SPINSLASH_NAME": "Findere",
         "ROB_RAVAGER_BODY_SECONDARY_SPINSLASH_DESCRIPTION": "Impetum antrorsum fac et lato ictu <style=cIsUtility>stupefaciente</style> <style=cIsDamage>500% damni</style> infer.",
         "ROB_RAVAGER_BODY_UTILITY_HEAL_NAME": "Coagulare",
-        "ROB_RAVAGER_BODY_UTILITY_HEAL_DESCRIPTION": "Statim exhauri <style=cIsHealth>Puteus Sanguinis</style>, <style=cIsHealing>te sanans</style> sanguine consumpto.",
+        "ROB_RAVAGER_BODY_UTILITY_HEAL_DESCRIPTION": "Statim exhauri <style=cIsHealth>Puteum Sanguinis</style>, <style=cIsHealing>te sanans</style> sanguine consumpto.",
         "ROB_RAVAGER_BODY_UTILITY_BEAM_NAME": "Annihilare",
         "ROB_RAVAGER_BODY_UTILITY_BEAM_DESCRIPTION": "<style=cIsHealth>Absorbe</style> incurrentes <style=cIsUtility>projectiles</style> ut terribilem explosionem oneres quae infert usque ad <style=cIsDamage>5000% damnum</style> cum plene onerata.",
         "ROB_RAVAGER_BODY_UTILITY_SWAP_NAME": "Boogie Woogie",
@@ -50,7 +50,7 @@
         "ROB_RAVAGER_BODY_SPECIAL_GRAB_NAME": "Saevire",
         "ROB_RAVAGER_BODY_SPECIAL_GRAB_DESCRIPTION": "Impetum facias et <style=cIsUtility>prehende</style> vicinos hostes, deinde prosterne pro <style=cIsDamage>1000% damnum</style>. Si hoc necat, <style=cIsHealth>consume</style> eos ut <style=cIsHealing>10% sanitatis maximae</style> restituas.",
         "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_NAME": "Vastare",
-        "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_DESCRIPTION": "Impetum facias et <style=cIsUtility>prehende</style> vicinos hostes, deinde prosterne pro <style=cIsDamage>1000% damnum</style>. Si hoc necat, <style=cIsHealth>consume</style> eos ut <style=cIsHealing>10% sanitatis maximae</style> restituas.\n<color=#d299ff>SCEPTER: Maior radius prostrationis, et preme Salire dum trahis ut sursum teleporteris.</color>",
+        "ROB_RAVAGER_BODY_SPECIAL_GRAB_SCEPTER_DESCRIPTION": "Impetum facias et <style=cIsUtility>prehende</style> vicinos hostes, deinde prosterne pro <style=cIsDamage>1000% damnum</style>. Si hoc necat, <style=cIsHealth>consume</style> eos ut <style=cIsHealing>10% sanitatis maximae</style> restituas.\n<color=#d299ff>SCEPTRUM: Maior radius prostrationis, et preme Salire dum trahis ut sursum teleporteris.</color>",
         "ROB_RAVAGER_BODY_SPECIAL_PUNCH_NAME": "Pugnare",
         "ROB_RAVAGER_BODY_SPECIAL_PUNCH_DESCRIPTION": "Impetum fac et <style=cIsUtility>pugno feri</style>, inferens <style=cIsDamage>1000% damni</style>, cum <style=cIsUtility>unda concussa</style> quae per hostes transit et idem damnum infert. Si hoc necat, <style=cIsHealth>consume</style> eos ut <style=cIsHealing>10% salutis maximae</style> restituas.",
         "ROB_RAVAGER_BODY_SPECIAL_THROW_NAME": "Iacere",
@@ -81,7 +81,7 @@
         "ROB_RAVAGER_BODY_THROW_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, 8 aut plures hostes simul devora.",
         "ROB_RAVAGER_BODY_BEAM_UNLOCKABLE_UNLOCKABLE_NAME": "Ravager: Tranquillus ut Oceanus",
         "ROB_RAVAGER_BODY_BEAM_UNLOCKABLE_ACHIEVEMENT_NAME": "Ravager: Tranquillus ut Oceanus",
-        "ROB_RAVAGER_BODY_BEAM_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, perfice gradum sine Puteus Sanguinis implendo.",
+        "ROB_RAVAGER_BODY_BEAM_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, perfice gradum sine Puteo Sanguinis implendo.",
         "ROB_RAVAGER_BODY_WALLJUMP_UNLOCKABLE_UNLOCKABLE_NAME": "Ravager: Simia Maximus",
         "ROB_RAVAGER_BODY_WALLJUMP_UNLOCKABLE_ACHIEVEMENT_NAME": "Ravager: Simia Maximus",
         "ROB_RAVAGER_BODY_WALLJUMP_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, a muris 20 vicibus sali sine terram tangendo.",
@@ -93,7 +93,7 @@
         "ROB_RAVAGER_BODY_GUYMAN_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, in abyssum respice donec respiciat.",
         "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_UNLOCKABLE_NAME": "Ravager: Ex Nihilo",
         "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_NAME": "Ravager: Ex Nihilo",
-        "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, evade ex Planetarium.",
+        "ROB_RAVAGER_BODY_VOID_UNLOCKABLE_ACHIEVEMENT_DESC": "Ut Ravager, evade ex Planetario.",
         "ROB_RAVAGER_BODY_LOADOUT_SKILL_MISC": "Passiva"
     }
 }

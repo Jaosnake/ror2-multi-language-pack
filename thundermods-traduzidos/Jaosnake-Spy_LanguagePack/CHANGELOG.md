@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: a few texts corrected, in 6 languages.
+- A few texts corrected, in 6 languages (official Agile keyword, German and European Portuguese grammar, Thai health cost).
+
 ## 1.0.4
 
 - Fixed Esperanto spelling to the x-system (two descriptions).

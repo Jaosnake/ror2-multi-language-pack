@@ -10,7 +10,7 @@
   "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Nieśmiercionośne</style><style=cSub> Nie może zabić.</style>",
   "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Uwiązanie</style><style=cSub> Zmniejsza szybkość ruchu o <style=cIsDamage>30%.</style></style>",
   "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>NIEUKOŃCZONE</style><style=cSub>Umiejętność jest wciąż w trakcie tworzenia, co oznacza, że prawdopodobnie działa słabo i może ulec zmianie.</style>",
-  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerujące</style><style=cSub>Leczy 5% twojego maksymalnego zdrowia w ciągu 0.5s</style>",
+  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerujące</style><style=cSub>Leczy 5% twojego maksymalnego zdrowia w ciągu 0,5s</style>",
   "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Odbijalny</style><style=cSub>Ten stronnik może otrzymywać obrażenia i być popychany przez twoje umiejętności.</style>",
   "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Związany Duszą</style><style=cSub>Ten stronnik nie dziedziczy twoich przedmiotów, ale wszystkie zadawane przez niego obrażenia liczą się jako twoje.</style>",
   "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Sterowalny</style><style=cSub> Aktywuj tę umiejętność ponownie, aby skierować platformę we wskazane miejsce. Przytrzymaj umiejętność, aby ją zniszczyć.</style>",

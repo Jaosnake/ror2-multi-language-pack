@@ -1,13 +1,13 @@
 {
   "de": {
-    "GUNSLINGER_RING_ITEM_NAME": "Boshafter Ring",
+    "GUNSLINGER_RING_ITEM_NAME": "Bösartiger Ring",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% Chance auf kritischen Treffer.</style> Das Töten von Feinden mit einem „<style=cIsDamage>Kritischen Treffer</style>“ <style=cIsDamage>beschwört deinen dunklen Geist</style> mit <style=cIsDamage>25% der Statuswerte</style> des getöteten Feindes. Lädt sich alle <style=cIsUtility>10s</style> wieder auf. Hält <style=cIsDamage>30s</style> <style=cStack>(+30s pro Stapel)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Das Töten eines Feindes mit einem „Kritischen Treffer“ beschwört deinen dunklen Geist.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
     "GUNSLINGER_UNLOCKABLE_NAME": "Gunslinger: Wiedergeboren",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_NAME": "Wiedergeboren",
-    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Werde als Bandit von einem Großen Irrlicht getötet.",
+    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Werde als Bandit von einem Höheren Wisch getötet.",
     "GUNSLINGER_MASTERY_ACHIEVEMENT_ID": "GunslingerMasteryAchievement",
     "GUNSLINGER_MASTERY_REWARD_ID": "GunslingerMasteryReward",
     "GUNSLINGER_MASTERY_NAME": "Gunslinger: Meisterschaft",
@@ -22,7 +22,7 @@
     "GUNSLINGER_DEADEYE_UNLOCKABLE_REWARD_ID": "GunslingerDeadeyeReward",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_NAME": "Gunslinger: Scharfschütze",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Ich töte mit meinem Herzen",
-    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Versetze 5 Bossen in einem einzigen Durchlauf den Todesstoß mit Soul Piercer.",
+    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Versetze 5 Bossen in einem einzigen Durchlauf den Todesstoß mit dem Seelendurchbohrer.",
     "GUNSLINGER_PREON_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerPreonAchievement",
     "GUNSLINGER_PREON_UNLOCKABLE_REWARD_ID": "GunslingerPreonReward",
     "GUNSLINGER_PREON_UNLOCKABLE_NAME": "Gunslinger: Preon am Gürtel",
@@ -37,7 +37,7 @@
     "GUNSLINGER_UNLOAD_UNLOCKABLE_REWARD_ID": "GunslingerUnloadReward",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_NAME": "Gunslinger: Endstation",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Endstation",
-    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Schließe als Gunslinger das Spiel mit mindestens 5 Shaped Glasses ab.",
+    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Schließe als Gunslinger das Spiel mit mindestens 5 Geformten Gläsern ab.",
     "GUNSLINGER_LORD_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerLordAchievement",
     "GUNSLINGER_LORD_UNLOCKABLE_REWARD_ID": "GunslingerLordReward",
     "GUNSLINGER_LORD_UNLOCKABLE_NAME": "Gunslinger: Elektrische Organe",
@@ -62,7 +62,7 @@
     "GUNSLINGER_GAMBLE_UNLOCKABLE_REWARD_ID": "GunslingerGambleReward",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_NAME": "Gunslinger: Glückliche 7",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Glückliche 7",
-    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Löse als Gunslinger in einem einzigen Durchlauf einen Shrine of Chance 7 Mal hintereinander erfolgreich aus.",
+    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Löse als Gunslinger in einem einzigen Durchlauf einen Schrein des Zufalls 7 Mal hintereinander erfolgreich aus.",
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Infinity-Handschuh",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Tötet zufällig 50%</style> <style=cIsHealth>aller</style> Lebewesen. Lädt sich alle <style=cIsUtility>60s</style> wieder auf.",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Lösche die Hälfte allen Lebens nach dem Zufallsprinzip aus.",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Der schnellste Doot im wilden Westen.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..und so ging er, Take Me Home singend.",
     "GUNSLINGER_FAIL": "..und so verschwand er, weit in die Weiten des Weltalls.",
-    "GUNSLINGER_RING_ITEM_LORE": "Als letzter verbliebener Boshafter Ring erwarte ich eine stattliche Summe."
+    "GUNSLINGER_RING_ITEM_LORE": "Als letzter verbliebener Bösartiger Ring erwarte ich eine stattliche Summe."
   }
 }

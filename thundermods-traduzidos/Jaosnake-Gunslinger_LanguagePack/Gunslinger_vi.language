@@ -1,6 +1,6 @@
 {
   "vi": {
-    "GUNSLINGER_RING_ITEM_NAME": "Nhẫn Ác Ma",
+    "GUNSLINGER_RING_ITEM_NAME": "Nhẫn Độc Ác",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% Tỷ Lệ Chí Mạng.</style> Hạ gục kẻ địch bằng '<style=cIsDamage>Đòn Chí Mạng</style>' sẽ <style=cIsDamage>triệu hồi bóng ma hắc ám của bạn</style> với <style=cIsDamage>25% chỉ số</style> của kẻ địch bị hạ gục. Hồi lại mỗi <style=cIsUtility>10 giây</style>. Kéo dài <style=cIsDamage>30 giây</style> <style=cStack>(+30 giây mỗi cộng dồn)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Hạ gục kẻ địch bằng 'Đòn Chí Mạng' sẽ triệu hồi bóng ma hắc ám của bạn.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Bộ xương nhanh nhất miền Tây.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..và thế là anh rời đi, vừa đi vừa hát Take Me Home.",
     "GUNSLINGER_FAIL": "..và thế là anh biến mất, sâu vào không gian.",
-    "GUNSLINGER_RING_ITEM_LORE": "Là chiếc Nhẫn Ác Ma cuối cùng còn sót lại, ta mong đợi một khoản tiền kha khá."
+    "GUNSLINGER_RING_ITEM_LORE": "Là chiếc Nhẫn Độc Ác cuối cùng còn sót lại, ta mong đợi một khoản tiền kha khá."
   }
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4
+
+- Total in this version: about 250 texts corrected, in 17 languages.
+- Fixed translation errors found in a full reading of all 24 languages: wrong or missing information, English words left over, item and monster names, and grammar.
+- Fixed the Monsoon achievements in Arabic, Greek, Hindi, Thai and Vietnamese: "obliterate" means obliterating yourself.
+
 ## 1.0.3
 
 - Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.

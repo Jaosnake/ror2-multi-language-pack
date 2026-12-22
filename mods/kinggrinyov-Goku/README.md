@@ -1,29 +1,61 @@
-# Goku Multi-Language Pack
+# Goku — Translations
 
-> **Required in every language:** Install [P.E.L.E. 1.0.3](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/). Its separate KingModUtilities compatibility DLL enables the translated transformation menus and tutorials for Goku, Vegeta and Trunks. The mod manager installs P.E.L.E. as a dependency.
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![P.E.L.E](https://img.shields.io/badge/P.E.L.E-required-ff69b4)
+
+> **Required in every language:** [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) 1.1.0 or newer. The character selection screen, with its many powers and transformations, and the in-match HUD are built by the mod’s own code, so translation files alone do not reach them. P.E.L.E brings a compatibility DLL that bridges this and shows Goku, Vegeta and Trunks translated. The mod manager installs it as a dependency.
+
+Translates [Goku](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Goku/), by kinggrinyov: skills, transformations, mastery menus, tutorials, skins and achievements. Install it and play in your language.
+
+> **Unofficial fan translation.** This pack was made by a fan. The creator of the original mod has no connection with it and is not responsible for its content. Questions or complaints about this pack go to [its GitHub issues](https://github.com/Jaosnake/ror2-multi-language-pack/issues), not to the mod creator.
 >
-> **Obrigatório em todos os idiomas:** instale o [P.E.L.E. 1.0.3](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/). A DLL de compatibilidade incluída nele habilita a tradução dos menus de transformações e dos tutoriais de Goku, Vegeta e Trunks. O gerenciador instala o P.E.L.E. automaticamente como dependência.
+> **Tradução não oficial, feita por fã.** Este pack foi criado por um fã. O criador do mod original não tem relação alguma com ele nem responde pelo seu conteúdo. Dúvidas ou reclamações sobre este pack são só pelas [issues no GitHub](https://github.com/Jaosnake/ror2-multi-language-pack/issues), não com o criador do mod.
 
-Community translation for [Goku by kinggrinyov](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Goku/), checked against version 2.13.3.
+## 📸 Screenshots
 
-## Languages
+Here are some in-game screenshots in different languages:
 
-English, Brazilian Portuguese, German, Spanish (Latin America and Spain), French, Italian, Japanese, Korean, Russian, Simplified Chinese, Turkish, Ukrainian, Esperanto and Latin. Ukrainian, Esperanto and Latin are available in the language selector through P.E.L.E.
+Seguem algumas screenshots in-game de línguas variadas:
 
-## Installation
+![Screenshots](https://raw.githubusercontent.com/Jaosnake/ror2-multi-language-pack/main/screenshots/Goku.jpg)
 
-Install P.E.L.E. 1.0.3, the original Goku mod and this pack with your mod manager. The original mod provides KingModUtilities as a dependency. For manual installations, install all required dependencies and keep only one copy of the P.E.L.E. compatibility DLL.
+## Game languages
 
-Skill descriptions and numbers can depend on the original mod version and its settings. If you change those settings, some descriptions may fall back to the original text.
+![US](https://flagcdn.com/20x15/us.png) English · ![BR](https://flagcdn.com/20x15/br.png) Português (Brasil) · ![ES](https://flagcdn.com/20x15/es.png) Español (España) · ![MX](https://flagcdn.com/20x15/mx.png) Español (Latinoamérica) · ![FR](https://flagcdn.com/20x15/fr.png) Français · ![IT](https://flagcdn.com/20x15/it.png) Italiano · ![DE](https://flagcdn.com/20x15/de.png) Deutsch · ![RU](https://flagcdn.com/20x15/ru.png) Русский · ![TR](https://flagcdn.com/20x15/tr.png) Türkçe · ![CN](https://flagcdn.com/20x15/cn.png) 简体中文 · ![JP](https://flagcdn.com/20x15/jp.png) 日本語 · ![KR](https://flagcdn.com/20x15/kr.png) 한국어
 
-## Credits and feedback
+## Extra languages with P.E.L.E
 
-Original Goku mod and KingModUtilities by kinggrinyov. Translation pack by Jaosnake. [Project and feedback](https://github.com/Jaosnake/ror2-multi-language-pack).
+![UA](https://flagcdn.com/20x15/ua.png) Українська · ![EO](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Flag_of_Esperanto.svg/20px-Flag_of_Esperanto.svg.png) Esperanto · ![VA](https://flagcdn.com/20x15/va.png) Latina · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![SA](https://flagcdn.com/20x15/sa.png) العربية · ![CZ](https://flagcdn.com/20x15/cz.png) Čeština · ![GR](https://flagcdn.com/20x15/gr.png) Ελληνικά · ![IN](https://flagcdn.com/20x15/in.png) हिन्दी · ![ID](https://flagcdn.com/20x15/id.png) Bahasa Indonesia · ![PL](https://flagcdn.com/20x15/pl.png) Polski · ![PT](https://flagcdn.com/20x15/pt.png) Português (Portugal) · ![TH](https://flagcdn.com/20x15/th.png) ไทย · ![VN](https://flagcdn.com/20x15/vn.png) Tiếng Việt
 
-**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+P.E.L.E also gives access to these languages.
+
+## Requirements
+
+- [Goku](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Goku/) `2.13.3`
+- [PELE](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) `1.1.0`
+- [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+## Credits
+
+- Original mod: [Goku](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Goku/) by kinggrinyov. This pack only adds translations; it does not change any Goku file.
+- Translations: Jaosnake.
+
+## License
+
+These translations are under CC BY 4.0. Using them? Credit **Jaosnake** and link to the source: https://github.com/Jaosnake/ror2-multi-language-pack
+
+**IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT.**
+
+## Found a mistake?
+
+[Open an issue](https://github.com/Jaosnake/ror2-multi-language-pack/issues) with the language and a screenshot.
+
+## 🐍 More mods by Jaosnake
+Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+## ☕ Support
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaosnake)
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
-
-[Support Jaosnake on Ko-fi](https://ko-fi.com/jaosnake)

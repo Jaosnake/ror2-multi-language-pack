@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Tinh Thông",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Rifter, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Dịch chuyển 10 kẻ địch trở lên cùng một lúc!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Nghiền Nát</style><style=cSub>Sát thương tăng thêm <style=cIsDamage>120%</style> với mỗi kẻ địch trúng đòn.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Nghiền Nát</style><style=cSub>Sát thương tăng thêm <style=cIsDamage>120%</style> với mỗi kẻ địch trúng đòn.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: Rối Loạn Thực Tại"
   }
 }

@@ -12,7 +12,7 @@
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "残暴猛击",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "向前挥击，造成<style=cIsDamage>320%伤害</style>。攻击落空时改为由你承受<style=cIsDamage>伤害</style>。",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "斗殴",
-    "KENKO_INTERROGATOR_SECONDARY_AFFRAY_DESCRIPTION": "<style=cIsDamage>屠夫。</style>掷出一把切肉刀，造成<style=cIsDamage>450%伤害</style>。若<color=#FFBF66>斗殴</color>击杀了目标，则对范围内的所有人施加<style=cIsHealth>大出血</style>和<color=#FFBF66>威压</color>。",
+    "KENKO_INTERROGATOR_SECONDARY_AFFRAY_DESCRIPTION": "<style=cIsDamage>屠戮者。</style>掷出一把切肉刀，造成<style=cIsDamage>450%伤害</style>。若<color=#FFBF66>斗殴</color>击杀了目标，则对范围内的所有人施加<style=cIsHealth>大出血</style>和<color=#FFBF66>威压</color>。",
     "KENKO_INTERROGATOR_UTILITY_FALSIFY_NAME": "伪证",
     "KENKO_INTERROGATOR_UTILITY_FALSIFY_DESCRIPTION": "向前冲刺，造成<style=cIsDamage>390%伤害</style>，并对命中的目标施加<color=#FFBF66>有罪</color>。",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "定罪",

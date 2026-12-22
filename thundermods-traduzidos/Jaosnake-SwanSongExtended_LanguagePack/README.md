@@ -1,6 +1,6 @@
 # SwanSongExtended — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [SwanSongExtended](https://thunderstore.io/c/riskofrain2/p/RiskOfBrainrot/SwanSongExtended/), by RiskOfBrainrot: items, equipment, elites, artifacts, storm objectives, quotes and stories. Install it and play in your language.
 

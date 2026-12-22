@@ -1,7 +1,7 @@
 {
   "ar": {
     "GUNSLINGER_RING_ITEM_NAME": "الخاتم الشرير",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% فرصة ضربة حرجة.</style> قتل الأعداء بـ'<style=cIsDamage>ضربة حرجة</style>' <style=cIsDamage>يستدعي روحك المظلمة</style> بنسبة <style=cIsDamage>25% من إحصائيات</style> العدو المقتول. يُعاد الشحن كل <style=cIsUtility>10 ثوانٍ</style>. يدوم <style=cIsDamage>30 ثانية</style> <style=cStack>(+30 ثانية لكل تكديس)</style>.",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% فرصة ضربة حرجة.</style> قتل الأعداء بـ'<style=cIsDamage>ضربة حرجة</style>' <style=cIsDamage>يستدعي روحك المظلمة</style> بنسبة <style=cIsDamage>25% من إحصائيات</style> العدو المقتول. يُعاد الشحن كل <style=cIsUtility>10 ثوانٍ</style>. يدوم <style=cIsDamage>30 ثانية</style> <style=cStack>(+30 ثانية لكل نسخة إضافية)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "قتل عدو بـ'ضربة حرجة' يستدعي روحك المظلمة.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "أسرع هيكل عظمي في الغرب.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..وهكذا رحل، وهو يغني Take Me Home.",
     "GUNSLINGER_FAIL": "..وهكذا تلاشى، بعيدًا في الفضاء.",
-    "GUNSLINGER_RING_ITEM_LORE": "بصفته آخر خاتم شرير متبقٍ، أتوقع مبلغًا ضخمًا."
+    "GUNSLINGER_RING_ITEM_LORE": "بصفتي آخر خاتم شرير متبقٍ، أتوقع مبلغًا ضخمًا."
   }
 }

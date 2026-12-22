@@ -40,7 +40,7 @@
     "BOG_SQUALL_BODY_PICKUP": "O leal falcão robótico do Pathfinder.",
     "BOG_SQUALL_BODY_DESCRIPTION": "Um falcão robótico que acompanha o Pathfinder. O Squall herda a maioria dos itens do Pathfinder e <style=cIsUtility>não pode ser destruído</style>.",
     "BOG_SQUALL_BODY_SKILL_DESCRIPTION": "Dispara armas montadas e mísseis contra inimigos no <color=#FF0000>Modo de Ataque</color> e ataca alvos repetidamente ao receber a ordem <style=cIsDamage>Vá para a Garganta</style>.",
-    "BOG_SQUALL_BODY_DEFAULT_SKIN_NAME": "Padrão",
+    "BOG_SQUALL_BODY_DEFAULT_SKIN_NAME": "Predefinido",
     "BOG_SQUALL_BODY_MASTERY_SKIN_NAME": "Maestria",
     "BOG_SQUALL_PRIMARY_GUNS_NAME": "Armas Montadas",
     "BOG_SQUALL_PRIMARY_GUNS_DESCRIPTION": "Dispare as suas torretas para causar <style=cIsDamage>2x30% de dano</style>.",

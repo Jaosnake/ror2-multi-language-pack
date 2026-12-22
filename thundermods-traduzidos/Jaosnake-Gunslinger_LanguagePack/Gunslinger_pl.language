@@ -1,7 +1,7 @@
 {
   "pl": {
-    "GUNSLINGER_RING_ITEM_NAME": "Niegodziwy Pierścień",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% szansy na trafienie krytyczne.</style> Zabijanie przeciwników „<style=cIsDamage>Trafieniem krytycznym</style>” <style=cIsDamage>przywołuje twojego mrocznego ducha</style> z <style=cIsDamage>25% statystyk</style> zabitego wroga. Odnowienie co <style=cIsUtility>10s</style>. Trwa <style=cIsDamage>30s</style> <style=cStack>(+30s za każdą kopię)</style>.",
+    "GUNSLINGER_RING_ITEM_NAME": "Zły Pierścień",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% szansy na trafienie krytyczne.</style> Zabijanie przeciwników „<style=cIsDamage>Trafieniem krytycznym</style>” <style=cIsDamage>przywołuje twojego mrocznego ducha</style> z <style=cIsDamage>25% statystyk</style> zabitego wroga. Odnowienie co <style=cIsUtility>10s</style>. Trwa <style=cIsDamage>30s</style> <style=cStack>(+30s na stos)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Zabicie przeciwnika „Trafieniem krytycznym” przywołuje twojego mrocznego ducha.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Najszybszy kościotrup na zachodzie.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..i tak odszedł, śpiewając Take Me Home.",
     "GUNSLINGER_FAIL": "..i tak zniknął, daleko w kosmosie.",
-    "GUNSLINGER_RING_ITEM_LORE": "Za ostatni zachowany Niegodziwy Pierścień oczekuję pokaźnej sumy."
+    "GUNSLINGER_RING_ITEM_LORE": "Jako ostatni zachowany Zły Pierścień, oczekuję pokaźnej sumy."
   }
 }

@@ -25,13 +25,13 @@
     "SNIPERCLASSIC_SPECIAL_ALT_NAME": "观测机：干扰",
     "SNIPERCLASSIC_SPECIAL_ALT_DESCRIPTION": "<style=cIsDamage>眩晕</style>。<style=cIsDamage>分析一名敌人</style> 7 秒，<style=cIsUtility>分散</style>附近敌人的注意力，同时造成 <style=cIsDamage>7x100% 伤害</style>。",
     "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_NAME": "观测机：爆发",
-    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_DESCRIPTION": "<style=cIsDamage>电击</style>。<style=cIsDamage>分析一名敌人</style> 7 秒，<style=cIsUtility>分散</style>附近敌人的注意力，同时造成 <style=cIsDamage>7x200% 伤害</style>。",
+    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_DESCRIPTION": "<style=cIsDamage>震荡</style>。<style=cIsDamage>分析一名敌人</style> 7 秒，<style=cIsUtility>分散</style>附近敌人的注意力，同时造成 <style=cIsDamage>7x200% 伤害</style>。",
     "KEYWORD_SNIPERCLASSIC_OVERCHARGE": "<style=cKeywordName>超载</style><style=cSub>额外的<style=cIsUtility>次要技能充能次数</style>允许你在完全充能后继续蓄力，以造成更高的伤害。</style>",
     "KEYWORD_SNIPERCLASSIC_WEAKPOINT": "<style=cKeywordName>弱点</style><style=cSub>敌人的部分部位被标记为<style=cIsDamage>弱点</style>。命中<style=cIsDamage>弱点</style>可造成 <style=cIsDamage>50%</style> 额外伤害。</style>",
     "KEYWORD_SNIPERCLASSIC_ANALYZED": "<style=cKeywordName>已分析</style><style=cSub>降低移动速度 <style=cIsDamage>40%</style>，并降低护甲 <style=cIsDamage>30</style> 点。</style>",
     "KEYWORD_SNIPERCLASSIC_MORTAR": "<style=cKeywordName>迫击炮弹</style><style=cSub>一种爆炸性射弹，随飞行距离增加获得<style=cIsDamage>额外的爆炸半径</style>。</style>",
     "SNIPERCLASSIC_DESCRIPTION": "Sniper是一名擅长超远距离作战的幸存者，他与自己的观测机协同作战，能从远处对目标造成巨大伤害。<style=cSub>\n\n< ! > 每次狙击后都必须装填。掌握装填时机即可最大化你的伤害输出！\n\n< ! > 攻击速度会扩大狙击的完美装填判定区间，并加快观测机的充能速度。\n\n< ! > 在蓄力稳定瞄准的同时，可以使用军事训练避开敌人。\n\n< ! > 稳定瞄准配合观测机：反馈以及完美装填的狙击，能够瞬间肃清成群的敌人！</style>",
-    "SNIPERCLASSIC_BODY_LORE": "生平简介: sniper天生拥有超凡神力，他比ues接触光号上的所有同僚都强。他曾在雨中冒险军队服役对抗天意，在对抗天意的最终决战中，他们激战正酣，天意将他拖入了黑暗，sniper反水叛变打倒了HAN-D并杀了他，导致他没法在续作里登场。他在战斗中摧毁了自己的观测机无人机，这就是为什么它没出现在这里，拜托别再私信问我为什么了，这就是原因。另外，披风超帅，滚你妈的space_cowboy226，全世界都知道你是个偷红装的基佬。\n\n<style=cIsHealing>喜欢: 狙击、耍帅装逼(gearbox风格)、撬棍、死神(来自deadbolt)、杀戮、死亡、达布斯泰普(dubstep)、后空翻、雷蛇幻彩键、穿着像个荡妇的大胸火辣女猎人、诱饵、死神(现实里的那个)、磁轨炮、披风(很帅的那种，不是基佬那种)</style>\n\n<style=cIsHealth>讨厌: 观测机无人机、鬼火、狂暴精英怪、来自ues的执法者(滚你妈的执法者，别到处给人看我的deviantart日志了你这坨狗屎)、米斯历克斯、盆栽植物、space_cowboy226(终极混蛋大基佬)、雨、生活、船长、超载蠕虫</style>\n\n<color=#FF0000>@risk_of_rainin_blood</color>",
+    "SNIPERCLASSIC_BODY_LORE": "生平简介: sniper天生拥有超凡神力，他比ues接触光号上的所有同僚都强。他曾在雨中冒险军队服役对抗天意，在对抗天意的最终决战中，他们激战正酣，天意将他拖入了黑暗，sniper反水叛变打倒了HAN-D并杀了他，导致他没法在续作里登场。他在战斗中摧毁了自己的观测机无人机，这就是为什么它没出现在这里，拜托别再私信问我为什么了，这就是原因。另外，披风超帅，滚你妈的space_cowboy226，全世界都知道你是个偷红装的基佬。\n\n<style=cIsHealing>喜欢: 狙击、耍帅装逼(gearbox风格)、撬棍、死神(来自deadbolt)、杀戮、死亡、达布斯泰普(dubstep)、后空翻、雷蛇幻彩键、穿着像个荡妇的大胸火辣女猎人、诱饵、死神(现实里的那个)、磁轨炮、披风(很帅的那种，不是基佬那种)</style>\n\n<style=cIsHealth>讨厌: 观测机无人机、幽魂、狂暴精英怪、来自ues的执法者(滚你妈的执法者，别到处给人看我的deviantart日志了你这坨狗屎)、米斯历克斯、盆栽植物、space_cowboy226(终极混蛋大基佬)、雨、生活、船长、超载蠕虫</style>\n\n<color=#FF0000>@risk_of_rainin_blood</color>",
     "SNIPERCLASSIC_MASTERY_SKIN_NAME": "特工",
     "SNIPERCLASSIC_GRANDMASTERY_SKIN_NAME": "远征",
     "SNIPERCLASSIC_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Sniper：精通",
@@ -41,7 +41,7 @@
     "SNIPERCLASSIC_GRANDMASTERYUNLOCKABLE_ACHIEVEMENT_DESC": "作为Sniper，在Typhoon或Eclipse难度下通关游戏或抹除自己。\n<color=#8888>(Typhoon难度需要Starstorm 2)</color>",
     "SNIPERCLASSIC_GRANDMASTERYUNLOCKABLE_UNLOCKABLE_NAME": "Sniper：大师精通",
     "SNIPERCLASSIC_CHARACTERUNLOCKABLE_ACHIEVEMENT_NAME": "锁定",
-    "SNIPERCLASSIC_CHARACTERUNLOCKABLE_ACHIEVEMENT_DESC": "使用雷达扫描器修复一架装备无人机。",
+    "SNIPERCLASSIC_CHARACTERUNLOCKABLE_ACHIEVEMENT_DESC": "使用雷达扫描装置修复一架装备无人机。",
     "SNIPERCLASSIC_CHARACTERUNLOCKABLE_UNLOCKABLE_NAME": "锁定"
   }
 }

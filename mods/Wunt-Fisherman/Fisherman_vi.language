@@ -10,7 +10,7 @@
   "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Không Gây Tử Vong</style><style=cSub> Không thể kết liễu.</style>",
   "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Trói Buộc</style><style=cSub> Giảm tốc độ di chuyển đi <style=cIsDamage>30%.</style></style>",
   "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>CHƯA HOÀN THIỆN</style><style=cSub>Kỹ năng vẫn đang trong quá trình phát triển, nghĩa là nó có thể hoạt động chưa tốt và nhiều khả năng sẽ thay đổi.</style>",
-  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Hồi Phục</style><style=cSub>Hồi 5% máu tối đa của bạn trong 0.5 giây</style>",
+  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Hồi máu</style><style=cSub>Hồi 5% máu tối đa của bạn trong 0,5 giây</style>",
   "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Có Thể Đánh</style><style=cSub>Lính triệu hồi này có thể chịu sát thương và bị đẩy đi bởi các kỹ năng của bạn.</style>",
   "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Gắn Kết Linh Hồn</style><style=cSub>Lính triệu hồi này không kế thừa vật phẩm của bạn, nhưng mọi sát thương chúng gây ra đều được tính là của bạn.</style>",
   "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Có Thể Điều Hướng</style><style=cSub> Tái kích hoạt kỹ năng này để điều hướng bệ đến vị trí chỉ định. Giữ kỹ năng để phá hủy nó.</style>",
@@ -32,7 +32,7 @@
   "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
   "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "Phóng một quả bom dính <style=cIsUtility>Trói Buộc</style> cá. Tái kích hoạt để <color=#d299ff>Móc</color> cá bị <style=cIsUtility>Trói Buộc</style> vào trong và kích nổ gây <style=cIsDamage>2x500% sát thương.</style>",
   "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>Trấn Tĩnh Tinh Thần</color>",
-  "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Gây choáng</style>. <style=cIsDamage>Hồi Phục.</style> Tung một cú móc hàm cực mạnh gây <style=cIsDamage>400% sát thương</style>. Sau đó ném một cái chai gây <style=cIsDamage>150% sát thương.</style>",
+  "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Gây choáng</style>. <style=cIsDamage>Hồi máu.</style> Tung một cú móc hàm cực mạnh gây <style=cIsDamage>400% sát thương</style>. Sau đó ném một cái chai gây <style=cIsDamage>150% sát thương.</style>",
   "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: Tinh Thông",
   "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Fisherman, hoàn thành trò chơi hoặc tự xóa sổ ở độ khó Monsoon."
  }

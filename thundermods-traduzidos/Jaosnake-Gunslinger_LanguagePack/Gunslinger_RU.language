@@ -1,13 +1,13 @@
 {
   "RU": {
-    "GUNSLINGER_RING_ITEM_NAME": "Зловещее кольцо",
-    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% к шансу критического удара.</style> Убийство врагов «<style=cIsDamage>Критическим ударом</style>» <style=cIsDamage>призывает вашего темного духа</style> с <style=cIsDamage>25% характеристик</style> убитого врага. Перезаряжается каждые <style=cIsUtility>10 сек.</style> Длится <style=cIsDamage>30 сек.</style> <style=cStack>(+30 сек. за заряд)</style>.",
+    "GUNSLINGER_RING_ITEM_NAME": "Дурное кольцо",
+    "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% к шансу критического удара.</style> Убийство врагов «<style=cIsDamage>Критическим ударом</style>» <style=cIsDamage>призывает вашего темного духа</style> с <style=cIsDamage>25% характеристик</style> убитого врага. Перезаряжается каждые <style=cIsUtility>10 сек.</style> Длится <style=cIsDamage>30 сек.</style> <style=cStack>(+30 сек. за шт.)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Убийство врага «Критическим ударом» призывает вашего темного духа.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
     "GUNSLINGER_UNLOCKABLE_NAME": "Gunslinger: Возрожденный",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_NAME": "Возрожденный",
-    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Погибните от Большого Светлячка, играя за Bandit.",
+    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Погибните от Большого сгустка, играя за Бандита.",
     "GUNSLINGER_MASTERY_ACHIEVEMENT_ID": "GunslingerMasteryAchievement",
     "GUNSLINGER_MASTERY_REWARD_ID": "GunslingerMasteryReward",
     "GUNSLINGER_MASTERY_NAME": "Gunslinger: Мастерство",
@@ -22,7 +22,7 @@
     "GUNSLINGER_DEADEYE_UNLOCKABLE_REWARD_ID": "GunslingerDeadeyeReward",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_NAME": "Gunslinger: Меткий глаз",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Я убиваю сердцем",
-    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Нанесите смертельный удар 5 боссам с помощью Soul Piercer за один забег.",
+    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Нанесите смертельный удар 5 боссам с помощью навыка «Пронзатель душ» за один забег.",
     "GUNSLINGER_PREON_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerPreonAchievement",
     "GUNSLINGER_PREON_UNLOCKABLE_REWARD_ID": "GunslingerPreonReward",
     "GUNSLINGER_PREON_UNLOCKABLE_NAME": "Gunslinger: BFG на бедре",
@@ -37,7 +37,7 @@
     "GUNSLINGER_UNLOAD_UNLOCKABLE_REWARD_ID": "GunslingerUnloadReward",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_NAME": "Gunslinger: Конец пути",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Конец пути",
-    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Gunslinger, пройдите игру, имея как минимум 5 предметов Shaped Glass.",
+    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Gunslinger, пройдите игру, имея как минимум 5 предметов «Формованное стекло».",
     "GUNSLINGER_LORD_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerLordAchievement",
     "GUNSLINGER_LORD_UNLOCKABLE_REWARD_ID": "GunslingerLordReward",
     "GUNSLINGER_LORD_UNLOCKABLE_NAME": "Gunslinger: Электрические органы",
@@ -62,7 +62,7 @@
     "GUNSLINGER_GAMBLE_UNLOCKABLE_REWARD_ID": "GunslingerGambleReward",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_NAME": "Gunslinger: Счастливая семерка",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Счастливая семерка",
-    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Gunslinger, успешно используйте Shrine of Chance 7 раз подряд за один забег.",
+    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Играя за Gunslinger, успешно используйте Святилище Удачи 7 раз подряд за один забег.",
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Перчатка Бесконечности",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Убивает 50%</style> <style=cIsHealth>всех</style> живых существ случайным образом. Перезаряжается каждые <style=cIsUtility>60 сек.</style>",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Уничтожьте половину всей жизни случайным образом.",
@@ -87,12 +87,12 @@
     "GUNSLINGER_SOULPIERCER_DESCRIPTION": "Gunslinger выпускает очередь призрачных пуль, наносящих 180% урона каждая. Количество пуль увеличивается со скоростью атаки. Пронзает врагов. Наносит дополнительный урон в зависимости от потерянного здоровья врага.",
     "GUNSLINGER_DEADEYE": "Меткий глаз",
     "GUNSLINGER_DEADEYE_DESCRIPTION": "Точно прицельтесь в мишень. Выпустите до 3 мощных пуль, которые взрываются при контакте, нанося 300% урона в небольшой области. Пораженные враги замедляются. <style=cKeywordName>Парение</style><style=cSub></style>",
-    "GUNSLINGER_DEADEYE_KEYWORD": "<style=cKeywordName>Парение</style><style=cSub> Gunslinger парит в воздухе и обездвиживается на время действия. Находясь в воздухе, выпускает 3 пули в быстрой последовательности, нанося по 200% урона каждая.</style>",
+    "GUNSLINGER_DEADEYE_KEYWORD": "<style=cKeywordName>Парение</style><style=cSub> Gunslinger парит в воздухе и обездвиживается на время действия. Находясь в воздухе, выпускает 3 пули в быстрой последовательности, каждая из которых наносит 200% урона.</style>",
     "GUNSLINGER_DEADEYE_PRIMARY": "Меткий глаз",
     "GUNSLINGER_DEADEYE_PRIMARY_DESCRIPTION": "Gunslinger парит в воздухе и точно прицеливается в цель. Выпустите до 3 мощных пуль, которые взрываются при контакте, нанося 300% урона в небольшой области. Враги, попавшие под удар, замедляются.",
     "GUNSLINGER_DESCRIPTION": "Самый быстрый стрелок на диком западе.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..и так он ушел, напевая Take Me Home.",
     "GUNSLINGER_FAIL": "..и так он исчез, растворившись в глубинах космоса.",
-    "GUNSLINGER_RING_ITEM_LORE": "Как последнее оставшееся Зловещее кольцо, я рассчитываю на кругленькую сумму."
+    "GUNSLINGER_RING_ITEM_LORE": "Как последнее оставшееся Дурное кольцо, я рассчитываю на кругленькую сумму."
   }
 }

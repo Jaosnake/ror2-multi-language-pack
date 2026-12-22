@@ -27,7 +27,7 @@
     "ITEM_DOWNGRADE_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> 被拆分为 2 个 <color=#{3}>{1}</color></style>",
     "ITEM_USE_DREAM": "<style=cEvent><color=#9368F9>梦境熔炉</color> 代替 {1} 被消耗了</style>",
     "REMINDER_PORTAL_TRIAL": "继续前往下一场<color=#C8F30D>恩库哈娜试炼</color>（{0}）",
-    "OBJECTIVE_CHARGE_SACRIFICE": "向<style=cIsLunar>献祭图腾</color>献祭（{0}%）",
+    "OBJECTIVE_CHARGE_SACRIFICE": "向<style=cIsLunar>牺牲图腾</color>献祭（{0}%）",
     "REMINDER_QUALITY_COOLBARREL": "寻找<style=cGold>收藏者之桶</style>",
     "REMINDER_QUALITY_COOLBARREL2": "寻找<style=cGold>收藏者之桶</style> ({0}/{0})",
     "REMINDER_HALLOWED": "使用<style=cHumanObjective>神圣神龛</style>",

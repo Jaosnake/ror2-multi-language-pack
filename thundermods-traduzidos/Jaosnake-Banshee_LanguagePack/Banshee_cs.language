@@ -27,7 +27,7 @@
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_NAME": "Já jsem Mary Poppins, mrcho!",
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "Dokonči úroveň, aniž by ses dotkl země více než jednou.",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee: Mistrovství",
-    "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Banshee dohraj hru nebo se vymaž na obtížnost Monsoon.",
+    "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Banshee dohraj hru nebo se vymaž na obtížnosti Monsoon.",
     "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>Hbitý</style><style=cSub>Tuto schopnost lze použít při sprintu.</style>",
     "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>Znamení</style><style=cSub>Po dokončení tato schopnost vystřelí <color=#ba8fff>Éterickou bludičku</color>, která při zásahu způsobí <style=cIsDamage>200% poškození</style> a obnoví <style=cIsUtility>1</style> náboj tvé sekundární schopnosti.</style>",
     "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>Aerodynamický</style><style=cSub>Schopnost způsobuje tím větší poškození, čím delší vzdálenost urazí před dopadem.</style>"

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 20 texts corrected, in 8 languages.
+- Fixed texts after a full reading against the English original: the official game term for Agile, a few grammar and meaning errors.
+
 ## 1.0.5
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

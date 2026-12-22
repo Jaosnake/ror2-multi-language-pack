@@ -1,7 +1,7 @@
 {
   "el": {
     "MODIFIER_AURELIONITE_NAME": "Αυρηλιονίτης",
-    "MODIFIER_AURELIONITE_DESCRIPTION": "Πάρτε ένα <color=#E4C415>θραύσμα Aurelionite</color> ως ανταμοιβή του συμβάντος του τηλεμεταφορέα.",
+    "MODIFIER_AURELIONITE_DESCRIPTION": "Πάρτε ένα <color=#E4C415>θραύσμα Αυρηλιονίτη</color> ως ανταμοιβή του συμβάντος του τηλεμεταφορέα.",
     "MODIFIER_BOSSREDITEM_NAME": "Κόκκινο Αντικείμενο Αρχηγού",
     "MODIFIER_BOSSREDITEM_DESCRIPTION": "Πάρτε ένα <style=cDeath>θρυλικό αντικείμενο</style> ως ανταμοιβή του συμβάντος του τηλεμεταφορέα.",
     "MODIFIER_BOSSYELLOWITEM_NAME": "Κίτρινο Αντικείμενο Αρχηγού",

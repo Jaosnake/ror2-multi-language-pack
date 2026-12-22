@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "Lancia una bomba adesiva che <style=cIsUtility>Lega</style> i pesci. Riattiva per <color=#d299ff>Agganciare</color> verso l'interno i pesci <style=cIsUtility>Legati</style> e detonare per <style=cIsDamage>2x500% di danni.</style>",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>Calmare i nervi</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Stordente</style>. <style=cIsDamage>Rigenerante.</style> Sferra un potente montante per <style=cIsDamage>400% di danni</style>. Poi lancia una bottiglia per <style=cIsDamage>150% di danni.</style>",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Stordimento</style>. <style=cIsDamage>Rigenerante.</style> Sferra un potente montante per <style=cIsDamage>400% di danni</style>. Poi lancia una bottiglia per <style=cIsDamage>150% di danni.</style>",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: Maestria",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Nei panni di Fisherman, completa la partita o annientati in Monsoon."
   }

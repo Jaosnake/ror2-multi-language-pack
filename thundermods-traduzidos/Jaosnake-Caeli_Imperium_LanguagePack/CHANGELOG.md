@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 20 texts corrected, in 8 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.5
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.9
+
+- The survivor description now uses the translated name of the Re-Wire skill in German, Spanish, French, Italian, Japanese and Turkish, with small fixes in German and Turkish.
+- Total in this version: about 90 texts corrected, in 19 languages.
+- Fixed texts after a full reading against the English original: official game keywords, several meaning and grammar errors.
+
 ## 1.0.8
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

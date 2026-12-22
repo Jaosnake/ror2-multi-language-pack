@@ -10,7 +10,7 @@
   "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Não Letal</style><style=cSub> Não pode matar.</style>",
   "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Prender</style><style=cSub> Reduz a velocidade de movimento em <style=cIsDamage>30%.</style></style>",
   "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>INACABADO</style><style=cSub>A habilidade ainda está em desenvolvimento, o que significa que provavelmente funciona mal e deverá mudar.</style>",
-  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerativo</style><style=cSub>Cura 5% da tua vida máxima ao longo de 0.5s</style>",
+  "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerativo</style><style=cSub>Cura 5% da tua vida máxima ao longo de 0,5s</style>",
   "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Golpeável</style><style=cSub>Este lacaio pode sofrer dano e ser empurrado pelas tuas habilidades.</style>",
   "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Vinculado à Alma</style><style=cSub>Este lacaio não herda os teus itens, mas todo o dano que causa é tratado como teu.</style>",
   "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Direcionável</style><style=cSub> Reativa esta habilidade para direcionar a plataforma para um local marcado. Mantém a habilidade premida para a destruir.</style>",

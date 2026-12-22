@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 350 texts corrected, in 20 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.6
 
 - Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.

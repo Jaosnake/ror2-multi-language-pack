@@ -15,7 +15,7 @@
     "SNIPERCLASSIC_SECONDARY_NAME": "Pevná muška",
     "SNIPERCLASSIC_SECONDARY_DESCRIPTION": "Aktivujte svůj <style=cIsUtility>puškohled</style> a <style=cIsDamage>nabijte</style> zbraň až pro <style=cIsDamage>3x poškození</style>. Při <style=cIsDamage>plném nabití</style> může zaměřovat <style=cIsDamage>Slabá místa</style>.",
     "SNIPERCLASSIC_UTILITY_NAME": "Bojový výcvik",
-    "SNIPERCLASSIC_UTILITY_DESCRIPTION": "Staňte se <style=cIsUtility>neviditelnými</style>. <style=cIsUtility>Uskočte kotoulem</style> na krátkou vzdálenost a <style=cIsDamage>přebijte</style> svou zbraň.",
+    "SNIPERCLASSIC_UTILITY_DESCRIPTION": "Staňte se <style=cIsUtility>neviditelným</style>. <style=cIsUtility>Uskočte kotoulem</style> na krátkou vzdálenost a <style=cIsDamage>přebijte</style> svou zbraň.",
     "SNIPERCLASSIC_UTILITY_BACKFLIP_NAME": "Vojenský výcvik",
     "SNIPERCLASSIC_UTILITY_BACKFLIP_DESCRIPTION": "<style=cIsDamage>Omračující</style>. Udělejte <style=cIsUtility>salto vzad</style> do vzduchu a <style=cIsDamage>přebijte</style> svou zbraň.",
     "SNIPERCLASSIC_SPECIAL_NAME": "Spotter: ZPĚTNÁ VAZBA",

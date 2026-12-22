@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "Запустіть липку бомбу, яка <style=cIsUtility>Прив'язує</style> рибу. Повторно активуйте, щоб <color=#d299ff>Зачепити</color> <style=cIsUtility>Прив'язану</style> рибу всередину й підірвати на <style=cIsDamage>2x500% шкоди.</style>",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>Заспокоїти нерви</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Оглушення</style>. <style=cIsDamage>Регенеративний.</style> Нанесіть потужний аперкот на <style=cIsDamage>400% шкоди</style>. Потім киньте пляшку на <style=cIsDamage>150% шкоди.</style>",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Приголомшливий</style>. <style=cIsDamage>Регенеративний.</style> Нанесіть потужний аперкот на <style=cIsDamage>400% шкоди</style>. Потім киньте пляшку на <style=cIsDamage>150% шкоди.</style>",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: Майстерність",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "За Fisherman пройдіть гру або зітріть себе на складності Monsoon."
   }

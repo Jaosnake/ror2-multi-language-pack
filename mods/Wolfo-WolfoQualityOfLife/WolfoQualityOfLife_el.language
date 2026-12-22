@@ -109,12 +109,12 @@
     "ITEM_LOSS_EGG": "<style=cEvent>Ο/Η {0} προσφέρει στους πιστούς του/της {1}</style>",
     "PLAYER_PING_PLAYER": "<style=cIsUtility>Ο/Η {0} χαιρετά: {1}.</style>",
     "SHRINE_REVIVE_USE_MESSAGE": "<style=cShrine>Η χαμένη ζωή θα αναπλαστεί.</color>",
-    "SHRINE_REVIVE_MESSAGE_DEAD_YOUAND": "<style=cShrine>Εσείς{0} είχατε τα σώματά σας αναπλασμένα.</color>",
+    "SHRINE_REVIVE_MESSAGE_DEAD_YOUAND": "<style=cShrine>Τα σώματά σας (εσύ{0}) αναπλάστηκαν.</color>",
     "SHRINE_REVIVE_MESSAGE_DEAD_YOU": "<style=cShrine>Το σώμα σας αναπλάστηκε.</color>",
     "SHRINE_REVIVE_MESSAGE_DEAD": "<style=cShrine>Το σώμα του/της {0} αναπλάστηκε.</color>",
     "ITEM_REVIVE_MESSAGE": "<style=cIsLunar>Ο/Η {0} αναβίωσε χρησιμοποιώντας {1}</color>",
     "ITEM_REVIVE_MESSAGE_TEAM": "<style=cIsLunar>Ο/Η {0} αναβίωσε πεσμένα μέλη της ομάδας χρησιμοποιώντας {1}</color>",
-    "ITEM_REVIVE_MESSAGE_ALL": "NOTIN <style=cIsLunar>Ο/Η {0} αναβίωσε τον εαυτό του/της και πεσμένα μέλη της ομάδας χρησιμοποιώντας {1}</color>",
+    "ITEM_REVIVE_MESSAGE_ALL": "<style=cIsLunar>Ο/Η {0} αναβίωσε τον εαυτό του/της και πεσμένα μέλη της ομάδας χρησιμοποιώντας {1}</color>",
     "ITEM_RECYCLED_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> ανακυκλώθηκε σε <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> μετατράπηκε σε <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_NONSPECIFIC": "<style=cEvent><color=#{2}>{0}</color> τροποποιήθηκε.</style>",
@@ -232,8 +232,9 @@
     "STATNAME_TOTALLUNARPURCHASES": "Σεληνιακές αγορές",
     "STATNAME_HIGHESTLUNARPURCHASES": "Περισσότερες σεληνιακές αγορές",
     "STATNAME_HIGHESTBLOODPURCHASES": "Περισσότερες αγορές με αίμα",
-    "EQUIPMENT_AFFIXVOID_NAME": "Περιέργεια Γεννημένη από το Κενό",
+    "EQUIPMENT_AFFIXVOID_NAME": "Παραδοξότητα Γεννημένη από το Κενό",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Μολυνθείτε από το Κενό.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Αυξάνει τη <style=cIsHealing>μέγιστη ζωή</style> κατά <style=cIsHealing>50%</style>\nΜειώνει τη <style=cIsDamage>βασική ζημιά</style> κατά <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> πιθανότητα να προκαλέσει <style=cIsDamage>Κατάρρευση</style> στους εχθρούς με το χτύπημα.\n<style=cIsHealing>Αποκρούει</style> την εισερχόμενη ζημιά μία φορά κάθε <style=cIsUtility>15 δευτερόλεπτα</style>. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Αυξάνει τη <style=cIsHealing>μέγιστη ζωή</style> κατά <style=cIsHealing>50%</style>\nΜειώνει τη <style=cIsDamage>βασική ζημιά</style> κατά <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> πιθανότητα να προκαλέσει <style=cIsDamage>Κατάρρευση</style> στους εχθρούς με το χτύπημα.\n<style=cIsHealing>Αποκρούει</style> την εισερχόμενη ζημιά μία φορά κάθε <style=cIsUtility>15 δευτερόλεπτα</style>. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Δεν κάνει τίποτα. Έχει προτεραιότητα όταν χρησιμοποιείται με <style=cIsTierBoss>Κατάφυτους Εκτυπωτές 3D</style>."
   }
 }

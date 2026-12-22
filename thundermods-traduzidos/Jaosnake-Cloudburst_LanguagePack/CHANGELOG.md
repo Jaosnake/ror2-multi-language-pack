@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 150 texts corrected, in 21 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.7
 
 - README: added a notice about the languages the original mod already ships (French), which this pack does not redo.

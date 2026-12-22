@@ -1,7 +1,7 @@
 {
   "pt-PT": {
     "ITEM_BARRIERONCRIT_NAME": "Brincos de Bismuto",
-    "ITEM_BARRIERONCRIT_DESCRIPTION": "Ganhe <style=cIsDamage>5% de chance de sangramento</style>. Ganhe uma <style=cIsHealing>barreira temporária</style> ao aplicar sangramento de <style=cIsHealing>15 de saúde</style> <style=cStack>(+10 por acumulação)</style>.",
+    "ITEM_BARRIERONCRIT_DESCRIPTION": "Ganhe <style=cIsDamage>5% de chance de sangramento</style>. Ao aplicar sangramento, ganhe uma <style=cIsHealing>barreira temporária</style> de <style=cIsHealing>15 de saúde</style> <style=cStack>(+10 por acumulação)</style>.",
     "ITEM_BARRIERONCRIT_PICKUP": "Ganhe barreira ao aplicar sangramento",
     "ITEM_BARRIERONCRIT_LORE": "Os brincos são de bismuto, ou sei lá.",
     "ITEM_ENIGMATICKEYCARD_NAME": "Cartão de Acesso Enigmático",
@@ -33,7 +33,7 @@
     "ITEM_RESTLESSRINGS_LORE": "Um panteão de irmãos.\nUm mistério celestial.\nUm trono à espera de um herdeiro.\n\nAquele com a mente mais brilhante entre eles encontrou o fio que os liga. Nascido da grande divindade e do arcano, era da sua natureza despir o véu\nda existência e buscar a luz cintilante e guia por baixo dele.\nTão perto chegou ele de tocar a fonte dessa luz, mas, na sua arrogância, prejudicou tantos. A foice da morte já tinha caído sobre ele antes, condenando-o até que a terra desse cem voltas em torno do sol. Na sua liberdade, o desvario e o fervor proliferaram dentro dele, e logo cometeria um erro fatal.\nEle tentou sacrificar o sangue do parente mais próximo do seu nêmesis. Com essa loucura, morreria mais três vezes. Cada uma às mãos da própria malícia.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nlonge...\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLonge caiu ele.\n",
     "ITEM_LEMDOG_NAME": "Lemdog",
     "ITEM_LEMDOG_PICKUP": "Chance de as penalizações se tornarem bónus ao serem aplicadas. Também prolonga a duração dos bónus.",
-    "ITEM_LEMDOG_DESCRIPTION": "<style=cIsUtility>27,5%</style> <style=cStack>(+2,5% por acúmulo)</style> de chance de <style=cIsUtility>penalidades aplicadas se tornarem bônus benéficos</style>. Também estende a <style=cIsUtility>duração de bônus positivos</style> em <style=cIsUtility>2</style> <style=cStack>(+1 por acúmulo)</style> segundos.",
+    "ITEM_LEMDOG_DESCRIPTION": "<style=cIsUtility>27,5%</style> <style=cStack>(+2,5% por acumulação)</style> de chance de <style=cIsUtility>penalidades aplicadas se tornarem bónus benéficos</style>. Também estende a <style=cIsUtility>duração de bónus positivos</style> em <style=cIsUtility>2</style> <style=cStack>(+1 por acumulação)</style> segundos.",
     "ITEM_LEMDOG_LORE": "",
     "ITEM_EXTRACTOR_NAME": "Extrator",
     "ITEM_EXTRACTOR_PICKUP": "Os chefes têm chance de largar um item de chefe ao morrer. Os projéteis próximos também são destruídos, o que concede barreira por cada projétil destruído.",

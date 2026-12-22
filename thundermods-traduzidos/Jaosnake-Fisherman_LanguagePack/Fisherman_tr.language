@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Ölümcül Değil</style><style=cSub> Öldüremez.</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Bağlama</style><style=cSub> Hareket hızını <style=cIsDamage>%30</style> azaltır.</style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>TAMAMLANMAMIŞ</style><style=cSub>Yetenek hâlâ geliştirme aşamasındadır; muhtemelen kötü çalışmaktadır ve değişmesi olasıdır.</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Yenileyici</style><style=cSub>0,5 sn boyunca azami canınızın %5'ini iyileştirir</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Sağlık yenileyici</style><style=cSub>0,5 sn boyunca azami canınızın %5'ini iyileştirir</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Vurulabilir</style><style=cSub>Bu minyon yeteneklerinizden hasar alabilir ve yeteneklerinizle itilebilir.</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Ruhbağlı</style><style=cSub>Bu minyon eşyalarınızı devralmaz ancak verdiği tüm hasar sizinmiş gibi sayılır.</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Yönlendirilebilir</style><style=cSub> Platformu hedeflenen konuma yönlendirmek için bu yeteneği yeniden etkinleştirin. Yok etmek için yeteneğe basılı tutun.</style>",
@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "Balıkları <style=cIsUtility>Bağlayan</style> yapışkan bir bomba fırlatın. <style=cIsUtility>Bağlı</style> balıkları içeriye doğru <color=#d299ff>Kancalamak</color> ve <style=cIsDamage>2x%500 hasar</style> için patlatmak üzere yeniden etkinleştirin.",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>Sinirleri Yatıştır</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Sersemletici</style>. <style=cIsDamage>Yenileyici.</style> <style=cIsDamage>%400 hasar</style> veren güçlü bir aparkat indirin. Ardından <style=cIsDamage>%150 hasar</style> veren bir şişe fırlatın.",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Sersemletici</style>. <style=cIsDamage>Sağlık yenileyici.</style> <style=cIsDamage>%400 hasar</style> veren güçlü bir aparkat indirin. Ardından <style=cIsDamage>%150 hasar</style> veren bir şişe fırlatın.",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: Ustalık",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Fisherman olarak, oyunu bitir veya Monsoon zorluğunda kendini yok et."
   }

@@ -28,7 +28,7 @@
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "Schließe eine Etappe ab, ohne den Boden mehr als einmal zu berühren.",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee: Meisterschaft",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Schließe als Banshee das Spiel ab oder lösche dich auf Monsoon aus.",
-    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>Agil</style><style=cSub>Diese Fähigkeit kann beim Sprinten eingesetzt werden.</style>",
+    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>Flink</style><style=cSub>Diese Fähigkeit kann beim Sprinten eingesetzt werden.</style>",
     "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>Omen</style><style=cSub>Diese Fähigkeit feuert nach Abschluss ein <color=#ba8fff>Ätherisches Irrlicht</color> ab, das bei Treffer <style=cIsDamage>200% Schaden</style> verursacht und <style=cIsUtility>1</style> Ladung deiner Sekundärfähigkeit wiederherstellt.</style>",
     "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>Aerodynamisch</style><style=cSub>Die Fähigkeit verursacht mehr Schaden, je größer die vor dem Aufprall zurückgelegte Distanz ist.</style>"
   }

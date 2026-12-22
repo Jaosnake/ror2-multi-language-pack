@@ -11,7 +11,7 @@
         "DROWRANGER_PIKE_NAME": "Kasırga Mızrağı",
         "DROWRANGER_PIKE_DESC": "Birincil oklar <style=cIsUtility>50m</style> içinde tam hasar verir, <style=cIsUtility>100m</style> ötesinde ise <style=cIsDamage>%75</style> hasarı korur. İsabetler, <style=cIsUtility>12m</style> içindeki boss olmayan düşmanları <style=cIsUtility>geri savurur</style>. Tüm ok mermileri <style=cIsUtility>%50 daha hızlı</style> ilerler.",
         "DROWRANGER_BUTTERFLY_NAME": "Kelebek",
-        "DROWRANGER_BUTTERFLY_DESC": "Saldırı hızını <style=cIsDamage>%20</style> artırır. <style=cIsHealing>Hasarı engellemek için %30 şans</style> kazandırır. Zor Zamanlar ile azalan getiriyle birikir.",
+        "DROWRANGER_BUTTERFLY_DESC": "Saldırı hızını <style=cIsDamage>%20</style> artırır. <style=cIsHealing>Hasarı engellemek için %30 şans</style> kazandırır. Daha Zor Zamanlar ile azalan getiriyle birikir.",
         "DROWRANGER_DAEDALUS_NAME": "Daedalus",
         "DROWRANGER_DAEDALUS_DESC": "<style=cIsDamage>%30 kritik vuruş şansı</style> kazandırır. Kritik vuruşlar, diğer kritik hasar bonuslarından önce <style=cIsDamage>%225 hasar</style> verir.",
         "DROWRANGER_PRIMARY_NAME": "Buz Okları",

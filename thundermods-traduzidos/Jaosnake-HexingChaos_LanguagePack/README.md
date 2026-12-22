@@ -1,6 +1,6 @@
 # HexingChaos — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [HexingChaos](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/HexingChaos/), by duckduckgreyduck: the names, pickup text and descriptions of all nine Hexes, plus the Immortal Snail text. Install it and play in your language. The random Exodus notifications are built into the mod and stay in English.
 

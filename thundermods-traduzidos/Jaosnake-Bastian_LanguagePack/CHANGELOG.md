@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 30 texts corrected, in 13 languages.
+- Fixed meaning and grammar errors in the story, the description and a skill name.
+
 ## 1.0.6
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

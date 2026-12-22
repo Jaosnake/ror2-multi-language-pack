@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Total in this version: about 600 texts corrected and about 100 texts added, in 24 languages.
+- Fixed translation errors in 21 languages: official Dragon Ball technique names, Ki spelling, and interface texts that showed internal codes in Greek, Polish and Thai.
+
 ## 1.0.3
 
 - Adds 8 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Thai, Vietnamese.

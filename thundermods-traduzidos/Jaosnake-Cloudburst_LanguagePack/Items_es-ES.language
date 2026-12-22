@@ -1,7 +1,7 @@
 {
     "es-ES": {
         "ITEM_BARRIERONCRIT_NAME": "Pendientes de bismuto",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "Obtén un <style=cIsDamage>5% de probabilidad de sangrado</style>. Obtén una <style=cIsHealing>barrera temporal</style> al aplicar sangrado por <style=cIsHealing>15 de salud</style> <style=cStack>(+10 por acumulación)</style>.",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "Obtén un <style=cIsDamage>5% de probabilidad de sangrado</style>. Al aplicar sangrado, obtén una <style=cIsHealing>barrera temporal</style> de <style=cIsHealing>15 de salud</style> <style=cStack>(+10 por acumulación)</style>.",
         "ITEM_BARRIERONCRIT_PICKUP": "Obtén barrera al aplicar sangrado",
         "ITEM_BARRIERONCRIT_LORE": "Los pendientes son de bismuto o algo así, no sé.",
         "ITEM_ENIGMATICKEYCARD_NAME": "Tarjeta de acceso enigmática",

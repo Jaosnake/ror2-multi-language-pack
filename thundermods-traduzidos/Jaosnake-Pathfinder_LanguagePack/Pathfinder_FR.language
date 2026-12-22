@@ -26,7 +26,7 @@
         "BOG_PATHFINDER_BODY_UTILITY_SPIN_NAME": "Griffes Déchirantes",
         "BOG_PATHFINDER_BODY_UTILITY_SPIN_DESCRIPTION": "Élevez-vous dans les airs en tournoyant rapidement pour <style=cIsDamage>300% de dégâts</style>. À l'atterrissage, effectuez un balayage horizontal pour <style=cIsDamage>800% de dégâts</style>.",
         "BOG_PATHFINDER_BODY_UTILITY_BOLAS_NAME": "Bolas Électriques",
-        "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "Lancez des bolas chargées électriquement qui <style=cIsUtility>étourdissent par choc</style> les ennemis proches et laissent un champ <style=cIsUtility>électrocuteur</style> pendant <style=cIsUtility>10 secondes</style>.",
+        "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "Lancez des bolas chargées électriquement qui infligent un <style=cIsUtility>électrochoc</style> aux ennemis proches et laissent un champ <style=cIsUtility>électrocuteur</style> pendant <style=cIsUtility>10 secondes</style>.",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_NAME": "Donner un Ordre",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND2_NAME": "Donner un Ordre - Remplacement Utilitaire",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_DESCRIPTION": "Préparez un ordre pour Squall. Vous pouvez donner un ordre d'<color=#FF0000>Attaque</color>, de <color=#00FF00>Suivi</color> ou <color=#efeb1c>Spécial</color> en appuyant respectivement sur les touches de compétence Primaire, Secondaire ou Spéciale.",

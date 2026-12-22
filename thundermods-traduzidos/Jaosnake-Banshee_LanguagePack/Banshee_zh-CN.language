@@ -28,7 +28,7 @@
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "在不触地超过一次的情况下完成一个阶段。",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee：精通",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "使用Banshee在Monsoon难度下通关游戏或抹除自身。",
-    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>敏捷</style><style=cSub>该技能可在冲刺时使用。</style>",
+    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>灵巧</style><style=cSub>该技能可在冲刺时使用。</style>",
     "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>预兆</style><style=cSub>该技能完成后会发射一团<color=#ba8fff>以太幽火</color>，命中时造成<style=cIsDamage>200%伤害</style>并为你的次要技能恢复<style=cIsUtility>1</style>次充能。</style>",
     "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>空气动力</style><style=cSub>撞击前移动的距离越长，该技能造成的伤害越高。</style>"
   }

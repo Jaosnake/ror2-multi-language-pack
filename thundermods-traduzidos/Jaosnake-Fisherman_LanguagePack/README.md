@@ -1,6 +1,6 @@
 # Fisherman — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Fisherman](https://thunderstore.io/c/riskofrain2/p/Wunt/Fisherman/), by Wunt: survivor skills, keywords, tips, skins, unlock descriptions and Logbook story. Install it and play in your language.
 

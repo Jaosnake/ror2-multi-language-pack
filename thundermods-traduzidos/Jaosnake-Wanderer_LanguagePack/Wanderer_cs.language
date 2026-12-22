@@ -1,8 +1,8 @@
 {
   "cs": {
     "KENKO_UNFORGIVEN_NAME": "Wanderer",
-    "KENKO_UNFORGIVEN_DESCRIPTION": "Wanderer je přeživší s nízkým prahem vstupu a vysokým stropem dovedností, který dokáže rušením animací udržovat vysoké poškození.<color=#CCD3E0>\n\n< ! > Používej Ocelovou bouři mezi Rychlými údery, abys maximalizoval poškození.\n\n< ! > Hlídej si stupně Ocelové bouře, protože její tornádo dokáže zničujícím způsobem dorazit nepřátele.\n\n< ! > Použití Ocelové bouře během Smetající čepele sekne do kruhu a způsobí větší plošné poškození.\n\n< ! > Airblade: přednastav Ocelovou bouři během Smetající čepele a pak sešli Poslední dech před dopadem otočky, čímž přeneseš její poškození do cíle. Přenesená běžná otočka stále při zásahu přidá Blížící se bouři.</color>",
-    "KENKO_UNFORGIVEN_SUBTITLE": "Neodpuštěný",
+    "KENKO_UNFORGIVEN_DESCRIPTION": "Wanderer je přeživší s nízkým prahem vstupu a vysokým stropem dovedností, který dokáže rušením animací udržovat vysoké poškození.<color=#CCD3E0>\n\n< ! > Používej Ocelovou bouři mezi Rychlými údery, abys maximalizoval poškození.\n\n< ! > Hlídej si stupně Ocelové bouře, protože její tornádo dokáže zničujícím způsobem dorazit nepřátele.\n\n< ! > Použití Ocelové bouře během Rozmáchlé čepele sekne do kruhu a způsobí větší plošné poškození.\n\n< ! > Airblade: přednastav Ocelovou bouři během Rozmáchlé čepele a pak sešli Poslední dech před dopadem otočky, čímž přeneseš její poškození do cíle. Přenesená běžná otočka stále při zásahu přidá Blížící se bouři.</color>",
+    "KENKO_UNFORGIVEN_SUBTITLE": "Zahanbený",
     "KENKO_UNFORGIVEN_LORE": "pokud zemřeš proti yasuovi, byl jsi přehrán – znamená to, že musel boj přesně spočítat (a provést) podle svých představ, přičemž bral v úvahu tvé i své přebíjecí doby, pozici obou junglerů, vlny poskoků a celkový \"cit\" pro lajnu (dovednost, která se musí brousit roky, možná desetiletí toho, čemu říkáš jen \"hraní\"). Být poražen yasuem totiž znamená uvědomit si, že jsi našel někoho lepšího, jako hráče i jako člověka. Tvé odhodlání tě zklamalo, ale hráč yasua je pevná ocel – tvrdá, chladná, spolehlivá – a zatímco si připisuje první krev a ty netrpělivě čekáš na hlasování o kapitulaci, jeho mysl stále běží naplno a připravuje strategie pro téměř nekonečné množství možností. Teď si vezmu své LP, příště si dej pozor na správné bany.",
     "KENKO_UNFORGIVEN_OUTRO_FLAVOR": "..a tak odešel, 10/0.",
     "KENKO_UNFORGIVEN_OUTRO_FAILURE": "..a tak zmizel, 0/10.",
@@ -13,12 +13,12 @@
     "KENKO_UNFORGIVEN_PRIMARY_SWING_DESCRIPTION": "Sekne před sebe za <style=cIsDamage>240% poškození</style>.",
     "KENKO_UNFORGIVEN_SECONDARY_STEEL_NAME": "Ocelová bouře",
     "KENKO_UNFORGIVEN_SECONDARY_STEEL_DESCRIPTION": "<style=cIsUtility>Rychlá</style>. Bodne vpřed za <style=cIsDamage>260% poškození</style>. Při zásahu získáš stupeň <color=#FFBF66>Blížící se bouře</color>. Při 2 stupních tvá další <color=#FFBF66>Ocelová bouře</color> vyšle tornádo za <style=cIsDamage>400% poškození</style>.",
-    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "Smetající čepel",
+    "KENKO_UNFORGIVEN_UTILITY_SWEEP_NAME": "Rozmáchlá čepel",
     "KENKO_UNFORGIVEN_UTILITY_SWEEP_DESCRIPTION": "Vrhne se k nepříteli za <style=cIsDamage>150% poškození</style>. Po každém výpadu způsobí tvůj další výpad dodatečných <style=cIsDamage>25% poškození</style> až do limitu <style=cIsDamage>100% bonusového poškození</style>.",
     "KENKO_UNFORGIVEN_SPECIAL_BREATH_NAME": "Poslední dech",
     "KENKO_UNFORGIVEN_SPECIAL_BREATH_DESCRIPTION": "Okamžitě se přenese k zaměřenému nebo blízkému nepříteli <style=cIsUtility>ve vzduchu</style> a rychle zaútočí za <style=cIsDamage>2x250% + 800% poškození</style>. Získáš bonusovou <style=cIsDamage>průraznost zbroje</style> na 6 sekund.",
     "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_NAME": "První dech",
-    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Okamžitě se přenese k zaměřenému nebo blízkému nepříteli <style=cIsUtility>ve vzduchu</style> a rychle zaútočí za <style=cIsDamage>2x250% + 800% poškození</style>. Získáš bonusovou <style=cIsDamage>průraznost zbroje</style> na 6 sekund.\n<color=#d299ff>ŽEZLO: <style=cIsUtility>Obnoví přebíjecí dobu tvé sekundární schopnosti</style>. Nepřátelé zasažení <color=#FFBF66>Prvním dechem</color> mohou být znovu zaměřeni <color=#FFBF66>Smetající čepelí</color>.</color>",
+    "KENKO_UNFORGIVEN_SPECIAL_SCEP_BREATH_DESCRIPTION": "Okamžitě se přenese k zaměřenému nebo blízkému nepříteli <style=cIsUtility>ve vzduchu</style> a rychle zaútočí za <style=cIsDamage>2x250% + 800% poškození</style>. Získáš bonusovou <style=cIsDamage>průraznost zbroje</style> na 6 sekund.\n<color=#d299ff>ŽEZLO: <style=cIsUtility>Obnoví přebíjecí dobu tvé sekundární schopnosti</style>. Nepřátelé zasažení <color=#FFBF66>Prvním dechem</color> mohou být znovu zaměřeni <color=#FFBF66>Rozmáchlou čepelí</color>.</color>",
     "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_NAME": "Wanderer: Mistrovství",
     "ACHIEVEMENT_KENKO_UNFORGIVEN_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Wanderer dohraj hru nebo se vymaž na obtížnosti Monsoon."
   }

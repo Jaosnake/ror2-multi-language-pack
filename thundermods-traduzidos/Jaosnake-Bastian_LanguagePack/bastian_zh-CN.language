@@ -20,6 +20,6 @@
         "BASTIANBODY_MASTERY_SKIN_NAME": "创造者",
         "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator：精通",
         "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "作为Translator，在Monsoon难度下通关游戏或抹除自己。",
-        "BASTIAN_LORE": "一个本地机器人，为帮助与外星天体谈判而建造。它的最初目的是充当中间人，设计用于在空气和温度都超出常人承受范围的行星上生存。它作为应急计划的一部分被带上UES Contact Light号。然而，尽管这只是一次简单的搬运任务，它最终还是被重新编程用于战斗。 该计划是为了在必要时就其他船员的生存展开谈判。"
+        "BASTIAN_LORE": "一个本地机器人，为帮助与外星天体谈判而建造。它的最初目的是充当中间人，设计用于在空气和温度都超出常人承受范围的行星上生存。作为应急计划的一部分，它被带上了UES Contact Light号，以备需要就其他船员的生存展开谈判。然而，尽管这只是一次简单的搬运任务，它最终还是被重新编程用于战斗。"
     }
 }

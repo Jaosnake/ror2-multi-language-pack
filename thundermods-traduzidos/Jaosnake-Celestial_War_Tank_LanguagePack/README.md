@@ -1,6 +1,6 @@
 # Celestial War Tank — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Celestial War Tank](https://thunderstore.io/c/riskofrain2/p/CheeseWithHoles/Celestial_War_Tank/), by CheeseWithHoles: skills, hulls, turrets, paint jobs, skins and achievements. Install it and play in your language.
 

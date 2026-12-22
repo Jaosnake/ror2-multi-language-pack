@@ -1,7 +1,7 @@
 {
   "vi": {
     "ITEM_BARRIERONCRIT_NAME": "Bông Tai Bismuth",
-    "ITEM_BARRIERONCRIT_DESCRIPTION": "Nhận <style=cIsDamage>5% tỉ lệ gây chảy máu</style>. Nhận một <style=cIsHealing>rào chắn tạm thời</style> khi gây chảy máu với <style=cIsHealing>15 máu</style> <style=cStack>(+10 mỗi cộng dồn)</style>.",
+    "ITEM_BARRIERONCRIT_DESCRIPTION": "Nhận <style=cIsDamage>5% tỉ lệ gây chảy máu</style>. Khi gây chảy máu, nhận một <style=cIsHealing>rào chắn tạm thời</style> trị giá <style=cIsHealing>15 máu</style> <style=cStack>(+10 mỗi cộng dồn)</style>.",
     "ITEM_BARRIERONCRIT_PICKUP": "Nhận rào chắn khi gây chảy máu",
     "ITEM_BARRIERONCRIT_LORE": "Đôi bông tai làm bằng Bitmut hay gì đó tôi không biết nữa.",
     "ITEM_ENIGMATICKEYCARD_NAME": "Thẻ Từ Bí Ẩn",
@@ -49,13 +49,13 @@
     "ENGI_SPECIAL_CLOUDBURST_FLAMETURRET_DESCRIPTION": "Đặt một tháp pháo <style=cIsUtility>di động</style> <style=cIsUtility>kế thừa toàn bộ vật phẩm của bạn.</style> Bắn một luồng lửa gây <style=cIsDamage>100% sát thương mỗi giây</style> và <style=cIsDamage>thiêu đốt kẻ địch</style>. <style=cIsDamage>Phát nổ khi chết</style> gây <style=cIsDamage>300%</style> máu tối đa của nó. Có thể đặt tối đa 4.",
     "ITEM_SECONDARYBOOST_NAME": "Bốt Nổ",
     "ITEM_SECONDARYBOOST_PICKUP": "Nhảy kép chạy bằng pháo hoa khi kích hoạt Kỹ năng Phụ.",
-    "ITEM_SECONDARYBOOST_DESCRIPTION": "Kích hoạt <style=cIsUtility>Kỹ năng Phụ</style> khi đang ở trên không cũng <style=cIsUtility>phóng bạn qua không trung</style> bằng một loạt <style=cIsDamage>4</style> <style=cStack>(+1 mỗi tầng)</style> pháo hoa gây <style=cIsDamage>120%</style> <style=cStack>(+80% mỗi tầng)</style> sát thương và <style=cIsDamage>choáng</style>. Nạp lại mỗi <style=cIsUtility>3</style> giây.",
+    "ITEM_SECONDARYBOOST_DESCRIPTION": "Kích hoạt <style=cIsUtility>Kỹ năng Phụ</style> khi đang ở trên không cũng <style=cIsUtility>phóng bạn qua không trung</style> bằng một loạt <style=cIsDamage>4</style> <style=cStack>(+1 mỗi cộng dồn)</style> pháo hoa gây <style=cIsDamage>120%</style> <style=cStack>(+80% mỗi cộng dồn)</style> sát thương và <style=cIsDamage>choáng</style>. Nạp lại mỗi <style=cIsUtility>3</style> giây.",
     "ITEM_SECONDARYBOOST_LORE": "cô ấy trên ủng của tôi cho đến khi tôi bắn",
     "ITEM_SLOWRADIUS_NAME": "Bong Bóng Nứt",
     "ITEM_SLOWRADIUS_PICKUP": "Giảm lực đẩy lùi nhận vào và làm chậm kẻ địch ở gần.",
-    "ITEM_SLOWRADIUS_DESCRIPTION": "Kẻ địch trong phạm vi <style=cIsUtility>5m</style> <style=cStack>(+5m mỗi tầng)</style> có <style=cIsUtility>tốc độ tấn công</style> bị giảm <style=cIsUtility>50%</style> và <style=cIsUtility>tốc độ di chuyển</style> bị giảm <style=cIsUtility>33%</style>. Giảm <style=cIsUtility>lực đẩy lùi</style> nhận vào đi <style=cIsUtility>50%</style>.",
+    "ITEM_SLOWRADIUS_DESCRIPTION": "Kẻ địch trong phạm vi <style=cIsUtility>5m</style> <style=cStack>(+5m mỗi cộng dồn)</style> có <style=cIsUtility>tốc độ tấn công</style> bị giảm <style=cIsUtility>50%</style> và <style=cIsUtility>tốc độ di chuyển</style> bị giảm <style=cIsUtility>33%</style>. Giảm <style=cIsUtility>lực đẩy lùi</style> nhận vào đi <style=cIsUtility>50%</style>.",
     "ITEM_GLASSHARVESTERCONSUMED_NAME": "Máy Thu Hoạch Thủy Tinh (Hỏng)",
-    "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Thu Hoạch Đã Gặt Xong. Trải nghiệm đó có đáng không?",
+    "ITEM_GLASSHARVESTERCONSUMED_PICKUP": "Thu Hoạch Đã Gặt Xong. Có đáng với kinh nghiệm không?",
     "ITEM_GLASSHARVESTERCONSUMED_DESC": "Một vật phẩm đã cạn kiệt, không còn sức mạnh nào."
   }
 }

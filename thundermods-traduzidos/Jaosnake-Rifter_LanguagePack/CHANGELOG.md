@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 10 texts corrected, in 7 languages.
+
 ## 1.0.7
 
 - Checked against Rifter 2.1.1 in the game in 24 languages: the only change in the mod is a new setting, so the translations stay as they were.

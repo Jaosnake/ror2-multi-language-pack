@@ -28,7 +28,7 @@
         "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "Завершите этап, не касаясь земли более одного раза.",
         "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee: Мастерство",
         "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Играя за Banshee, пройдите игру или уничтожьте себя на сложности Monsoon.",
-        "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>Проворство</style><style=cSub>Эту способность можно использовать во время бега.</style>",
+        "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>Подвижность</style><style=cSub>Эту способность можно использовать во время бега.</style>",
         "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>Предзнаменование</style><style=cSub>По завершении эта способность выпускает <color=#ba8fff>Эфирный огонёк</color>, который наносит <style=cIsDamage>200% урона</style> при попадании и восстанавливает <style=cIsUtility>1</style> заряд вашей дополнительной способности.</style>",
         "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>Аэродинамика</style><style=cSub>Способность наносит тем больше урона, чем большее расстояние пройдено до удара.</style>"
     }

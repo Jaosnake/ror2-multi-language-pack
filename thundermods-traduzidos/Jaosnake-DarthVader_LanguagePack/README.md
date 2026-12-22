@@ -1,6 +1,6 @@
 # Darth Vader — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Darth Vader](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/DarthVaderMod/), by PopcornFactory: survivor skills, passives, keywords, skins, story and achievements. Install it and play in your language.
 

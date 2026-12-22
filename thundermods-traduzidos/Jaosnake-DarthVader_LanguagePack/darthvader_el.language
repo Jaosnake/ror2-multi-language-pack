@@ -1,7 +1,7 @@
 {
   "el": {
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
-    "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Ο Darth Vader είναι ένας ασταμάτητος πολεμιστής με υψηλή αντοχή εις βάρος της κινητικότητας.<color=#CCD3E0>\n\n< ! > Η ταχύτητα επίθεσης και η ταχύτητα κίνησης δεν αυξάνονται.\n\n< ! > Αντίθετα, τα μπόνους ταχύτητας επίθεσης μετατρέπονται σε Ζημιά και τα μπόνους ταχύτητας κίνησης μετατρέπονται σε Θωράκιση\n\n< ! > Η Απελευθέρωση Οργής καταργεί τα όρια ταχύτητας επίθεσης και ταχύτητας κίνησης, διατηρώντας παράλληλα και τα μπόνους.\n\n< ! > Η Δύναμη επηρεάζει τα πάντα μπροστά σας σε κωνικό σχήμα.\n\n</color>",
+    "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Ο Darth Vader είναι ένας ασταμάτητος πολεμιστής με υψηλή αντοχή εις βάρος της κινητικότητας.<color=#CCD3E0>\n\n< ! > Η ταχύτητα επίθεσης και η ταχύτητα κίνησης δεν αυξάνονται.\n\n< ! > Αντίθετα, τα μπόνους ταχύτητας επίθεσης μετατρέπονται σε Ζημιά και τα μπόνους ταχύτητας κίνησης μετατρέπονται σε Θωράκιση\n\n< ! > Η Απελευθέρωση Οργής καταργεί τα όρια ταχύτητας επίθεσης και ταχύτητας κίνησης, παρέχοντας παράλληλα και τα μπόνους.\n\n< ! > Η Δύναμη επηρεάζει τα πάντα μπροστά σας σε κωνικό σχήμα.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "Ο Εκλεκτός",
     "POPCORN_DARTHVADER_BODY_OUTRO_FLAVOR": "..Για ένα ακόμη δευτερόλεπτο, ένιωσε το φως.",
     "POPCORN_DARTHVADER_BODY_OUTRO_FAILURE": "..Έφυγε γεμάτος οργή και μίσος, έτοιμος για περισσότερη εκπαίδευση.",
@@ -14,7 +14,7 @@
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_NAME": "Με βάση την επαναφόρτιση",
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_DESCRIPTION": "Οι ικανότητες έχουν χρόνο επαναφόρτισης, ενώ οι επιθέσεις σώμα με σώμα μειώνουν όλους τους χρόνους επαναφόρτισης κατά 1 δευτερόλεπτο.\nΜειωμένη ταχύτητα πτώσης, κρατώντας πατημένο το άλμα πέφτετε γρήγορα.",
     "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_NAME": "Με βάση την ενέργεια",
-    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Οι ικανότητες κοστίζουν ενέργεια, αναπληρώνετε 2.5% ενέργεια ανά δευτερόλεπτο, οι επιθέσεις σώμα με σώμα αναπληρώνουν 10 ενέργεια και κλιμακώνονται με την ταχύτητα επίθεσης.\nΤα αντικείμενα φορτίσεων αυξάνουν τη συνολική ενέργεια. Τα αντικείμενα επαναφόρτισης μειώνουν το κόστος ενέργειας.\nΚρατώντας πατημένο το άλμα, ο Darth Vader μπορεί να κάνει υπεράλμα με κάποιο κόστος, ενώ επιβραδύνει και την πτώση του με κάποιο κόστος.",
+    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Οι ικανότητες κοστίζουν ενέργεια, αναπληρώνετε 2,5% ενέργεια ανά δευτερόλεπτο, οι επιθέσεις σώμα με σώμα αναπληρώνουν 10 ενέργεια και κλιμακώνονται με την ταχύτητα επίθεσης.\nΤα αντικείμενα φορτίσεων αυξάνουν τη συνολική ενέργεια. Τα αντικείμενα επαναφόρτισης μειώνουν το κόστος ενέργειας.\nΚρατώντας πατημένο το άλμα, ο Darth Vader μπορεί να κάνει υπεράλμα με κάποιο κόστος, ενώ επιβραδύνει και την πτώση του με κάποιο κόστος.",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_NAME": "Φωτόσπαθο",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_DESCRIPTION": "<style=cIsUtility>Ευέλικτο.</style> Χτυπήστε μπροστά για <style=cIsDamage>200% ζημιά</style>.",
     "POPCORN_DARTHVADER_BODY_SECONDARY_FORCE_NAME": "Ώθηση/Έλξη της Δύναμης",
@@ -24,7 +24,7 @@
     "POPCORN_DARTHVADER_BODY_SPECIAL_RAGE_NAME": "Απελευθέρωση Οργής",
     "POPCORN_DARTHVADER_BODY_SPECIAL_RAGE_DESCRIPTION": "Απελευθερώνει την οργή σας, <style=cIsHealing>θεραπεύοντάς σας πλήρως</style> και <style=cIsUtility>καταργώντας τα όρια ταχύτητας επίθεσης και ταχύτητας κίνησης</style>. <style=cIsDamage>Διπλασιάζει την ταχύτητα επίθεσης, την ταχύτητα κίνησης και τη θωράκισή σας και καταργεί όλους τους χρόνους επαναφόρτισης για 15 δευτερόλεπτα</style>.",
     "ACHIEVEMENT_POPCORN_DARTHVADER_BODY_DAMAGE_ACHIEVEMENT_ID_NAME": "Τώρα είμαι εγώ ο δάσκαλος!",
-    "ACHIEVEMENT_POPCORN_DARTHVADER_BODY_DAMAGE_ACHIEVEMENT_ID_DESCRIPTION": "Ως Darth Vader, προκαλέστε 100,000 ζημιά με ένα χτύπημα.",
+    "ACHIEVEMENT_POPCORN_DARTHVADER_BODY_DAMAGE_ACHIEVEMENT_ID_DESCRIPTION": "Ως Darth Vader, προκαλέστε 100.000 ζημιά με ένα χτύπημα.",
     "POPCORN_DARTHVADER_BODY_DAMAGE_UNLOCKABLE_ID": "Τώρα είμαι εγώ ο δάσκαλος!",
     "ACHIEVEMENT_POPCORN_DARTHVADER_BODY_ANYDIFFICULTY_ACHIEVEMENT_ID_NAME": "Υπερβολικά εύκολο",
     "ACHIEVEMENT_POPCORN_DARTHVADER_BODY_ANYDIFFICULTY_ACHIEVEMENT_ID_DESCRIPTION": "Ως Darth Vader, νικήστε το παιχνίδι ή εξαφανίστε τον εαυτό σας σε οποιαδήποτε δυσκολία.",

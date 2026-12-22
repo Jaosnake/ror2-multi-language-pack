@@ -114,7 +114,7 @@
     "SHRINE_REVIVE_MESSAGE_DEAD": "<style=cShrine>Tubuh {0} dibentuk ulang.</color>",
     "ITEM_REVIVE_MESSAGE": "<style=cIsLunar>{0} hidup kembali menggunakan {1} miliknya</color>",
     "ITEM_REVIVE_MESSAGE_TEAM": "<style=cIsLunar>{0} menghidupkan kembali anggota tim yang gugur menggunakan {1}</color>",
-    "ITEM_REVIVE_MESSAGE_ALL": "NOTIN <style=cIsLunar>{0} menghidupkan kembali dirinya dan anggota tim yang gugur menggunakan {1}</color>",
+    "ITEM_REVIVE_MESSAGE_ALL": "<style=cIsLunar>{0} menghidupkan kembali dirinya dan anggota tim yang gugur menggunakan {1}</color>",
     "ITEM_RECYCLED_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> didaur ulang menjadi <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> diutak-atik menjadi <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_NONSPECIFIC": "<style=cEvent><color=#{2}>{0}</color> diutak-atik.</style>",
@@ -232,7 +232,7 @@
     "STATNAME_TOTALLUNARPURCHASES": "Pembelian Lunar",
     "STATNAME_HIGHESTLUNARPURCHASES": "Pembelian Lunar Terbanyak",
     "STATNAME_HIGHESTBLOODPURCHASES": "Pembelian Darah Terbanyak",
-    "EQUIPMENT_AFFIXVOID_NAME": "Rasa Penasaran Kelahiran Void",
+    "EQUIPMENT_AFFIXVOID_NAME": "Keganjilan Kelahiran Void",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Terinfestasi oleh void.",
     "EQUIPMENT_AFFIXVOID_DESC": "Meningkatkan <style=cIsHealing>health maksimum</style> sebesar <style=cIsHealing>50%</style>\nMengurangi <style=cIsDamage>damage dasar</style> sebesar <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> peluang untuk <style=cIsDamage>Meruntuhkan</style> musuh saat terkena.\n<style=cIsHealing>Memblokir</style> damage yang masuk sekali setiap <style=cIsUtility>15 detik</style>. ",
     "ITEM_SCRAPYELLOW_PICKUP": "Tidak melakukan apa-apa. Diprioritaskan saat digunakan dengan <style=cIsTierBoss>Printer 3D Berlumut</style>."

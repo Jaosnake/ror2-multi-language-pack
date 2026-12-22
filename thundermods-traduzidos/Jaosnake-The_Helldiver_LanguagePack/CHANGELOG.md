@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Total in this version: about 40 texts corrected, in 11 languages.
+- Fixed mistranslations, the official Turkish term Stratagem, achievement names and a few grammar errors, in 11 languages.
+
 ## 1.1.1
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

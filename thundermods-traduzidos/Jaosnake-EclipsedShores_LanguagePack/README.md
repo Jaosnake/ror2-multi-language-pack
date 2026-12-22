@@ -1,6 +1,6 @@
 # Eclipsed Shores — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
 
 Traduz para o português mods do modpack [Eclipsed Shores](https://thunderstore.io/c/riskofrain2/p/Smxrez/Eclipsed_Shores/), de Smxrez, que não tinham o idioma: 1841 textos de 33 mods (itens, habilidades, histórias, estágios e mensagens). Tradução de Jaosnake com auxílio de IA.
 

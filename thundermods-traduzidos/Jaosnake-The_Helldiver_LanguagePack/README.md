@@ -1,6 +1,6 @@
 # The Helldiver — Translations + PT-BR Voice Pack
 
-![Version](https://img.shields.io/badge/Version-1.1.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Voices](https://img.shields.io/badge/Voices-PT--BR-009c3b)
+![Version](https://img.shields.io/badge/Version-1.1.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Voices](https://img.shields.io/badge/Voices-PT--BR-009c3b)
 
 Translates [The Helldiver](https://thunderstore.io/c/riskofrain2/p/Gobo/The_Helldiver/), by Gobo: survivor overview, weapons, grenades, mobility skills, all 18 stratagems, sentries, SEAF reinforcements, Stratagem Hero minigame, skins, artifact, achievements and Logbook story. Install it and play in your language.
 

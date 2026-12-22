@@ -115,7 +115,7 @@
     "GOBO_HELLDIVER_HERO_CONTEXT_INSERT": "Stratagem Hero: вставте монету, {0}",
     "GOBO_HELLDIVER_HERO_CONTEXT_PLAY": "Stratagem Hero: грати, {0}",
     "GOBO_HELLDIVER_HERO_COIN": "{0} місячна монета",
-    "GOBO_HELLDIVER_HERO_COINS": "{0} місячних монет",
+    "GOBO_HELLDIVER_HERO_COINS": "Місячних монет: {0}",
     "GOBO_HELLDIVER_HERO_DENIED_PLAYED": "<style=cIsUtility>Stratagem Hero:</style> Лише одна спроба за візит, пощастить наступного разу.",
     "GOBO_HELLDIVER_HERO_DENIED_COINS": "<style=cIsUtility>Stratagem Hero:</style> Подайте форму запиту на місячні монети R-16v, щоб отримати більше.",
     "GOBO_HELLDIVER_HERO_CHAT_REWARD": "<style=cIsUtility>{0}</style> набрав <style=cIsDamage>{1}</style> у Stratagem Hero, нагорода: {2}!",

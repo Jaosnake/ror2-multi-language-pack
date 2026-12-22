@@ -45,7 +45,7 @@
     "GOBO_HELLDIVER_UTILITY_DIVEROLL_NAME": "กลิ้งหลบ",
     "GOBO_HELLDIVER_UTILITY_DIVEROLL_DESCRIPTION": "กลิ้งตัวไปตามทิศทางที่เคลื่อนที่ <style=cIsUtility>อมตะ</style>จนกว่าจะกลิ้งเสร็จ",
     "GOBO_HELLDIVER_UTILITY_STIM_NAME": "สติม",
-    "GOBO_HELLDIVER_UTILITY_STIM_DESCRIPTION": "ฉีดสารกระตุ้นการรบ <style=cIsHealing>ฟื้นฟูพลังชีวิตสูงสุด 30% ทันที</style> และได้รับ<style=cIsUtility>ความเร็วเคลื่อนที่และโจมตี +30%</style> นาน 8 วินาที",
+    "GOBO_HELLDIVER_UTILITY_STIM_DESCRIPTION": "ฉีดสารกระตุ้นการรบ <style=cIsHealing>ฟื้นฟู 30% ของพลังชีวิตสูงสุดทันที</style> และได้รับ<style=cIsUtility>ความเร็วเคลื่อนที่และโจมตี +30%</style> นาน 8 วินาที",
     "GOBO_HELLDIVER_UTILITY_JUMPPACK_NAME": "LIFT-850 เจ็ตแพ็ก",
     "GOBO_HELLDIVER_UTILITY_JUMPPACK_DESCRIPTION": "จุดระเบิดเจ็ตแพ็ก พุ่งขึ้นด้านบนและไปข้างหน้าเป็น<style=cIsUtility>วิถีโค้ง</style> เครื่องจะจุดระเบิดอีกครั้งใกล้พื้นเพื่อ<style=cIsUtility>ชะลอการลงจอดของคุณ</style>",
     "GOBO_HELLDIVER_SPECIAL_UPLINK_NAME": "อัปลิงก์กลยุทธ์",

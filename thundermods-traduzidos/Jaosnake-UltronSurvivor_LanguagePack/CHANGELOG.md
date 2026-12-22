@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 10 texts corrected, in 7 languages.
+
 ## 1.0.4
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

@@ -16,7 +16,7 @@
     "KENKO_SCOUT_PRIMARY_BONK_NAME": "Fil Ayağı",
     "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Çevik</style>. Sopanızı savurarak <style=cIsDamage>%300 hasar</style> verin.",
     "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Zehirli Satır",
-    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Çevik</style>. Satırınızı fırlatarak <style=cIsDamage>Afet</style> uygulayın ve <style=cIsDamage>%400 hasar</style> verin. <style=cIsDamage>Sersemletilmiş</style> düşmanlara <style=cIsDamage>Kritik Vuruş</style> yapar ve onları <style=cIsHealing>Zehirler</style>.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Çevik</style>. Satırınızı fırlatarak <style=cIsDamage>Hastalık</style> uygulayın ve <style=cIsDamage>%400 hasar</style> verin. <style=cIsDamage>Sersemletilmiş</style> düşmanlara <style=cIsDamage>Kritik Vuruş</style> yapar ve onları <style=cIsHealing>Zehirler</style>.",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Dikenli Top",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Çevik</style>. Beyzbol topunuza vurarak <style=cIsDamage>Sersemletin</style> ve <style=cIsDamage>%300 hasar</style> verin. <style=cIsDamage>Sersemletme</style> süresi kat edilen mesafeye göre artar.",
     "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Atomik Patlama",

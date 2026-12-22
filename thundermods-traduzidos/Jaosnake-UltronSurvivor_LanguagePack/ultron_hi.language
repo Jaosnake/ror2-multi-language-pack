@@ -7,7 +7,7 @@
     "ULTRON_OUTRO_FLAVOR": "..और इस तरह वह चला गया, एक ऐसे ब्रह्मांड में अगले चर की निर्मम गणना करते हुए जो अभी पूर्ण नहीं हुआ था।",
     "ULTRON_OUTRO_FAILURE": "..और इस तरह वह गिर गया, उसका अंतिम संकेत एक हज़ार निष्क्रिय खोलों में सुरक्षित था।",
     "ULTRON_PASSIVE_NAME": "एल्गोरिदमिक अवरोहण और अनिवार्यता: पैच",
-    "ULTRON_PASSIVE_DESC": "हवा में <style=cIsUtility>कूदें</style> को दबाए रखकर <style=cIsUtility>अपनी जगह मंडराएँ</style>। गिरने के लिए छोड़ें। Ultron का साथी <style=cIsHealing>अनिवार्य ड्रोन</style> समय-समय पर नैनो-मरम्मत स्पंद उत्सर्जित करता है जो स्वास्थ्य बहाल करते हैं और <style=cIsHealing>अवरोध</style> प्रदान करते हैं।",
+    "ULTRON_PASSIVE_DESC": "हवा में <style=cIsUtility>कूद</style> को दबाए रखकर <style=cIsUtility>अपनी जगह मंडराएँ</style>। गिरने के लिए छोड़ें। Ultron का साथी <style=cIsHealing>अनिवार्य ड्रोन</style> समय-समय पर नैनो-मरम्मत स्पंद उत्सर्जित करता है जो स्वास्थ्य बहाल करते हैं और <style=cIsHealing>अवरोध</style> प्रदान करते हैं।",
     "ULTRON_PRIMARY_NAME": "एन्सेफैलो-रे",
     "ULTRON_PRIMARY_DESC": "<style=cIsDamage>4x90% क्षति</style> के लिए एक भेदी रक्तवर्णी ऊर्जा किरण प्रवाहित करें, जिसका अंत <style=cIsDamage>420% क्षति</style> के झुलसाने वाले अंतिम विस्फोट में होता है जो लक्ष्यों में <style=cIsDamage>आग लगाता है</style>।",
     "ULTRON_SECONDARY_NAME": "अनिवार्यता: फ़ायरवॉल",

@@ -4,23 +4,23 @@
     "CLOUDBURST_WYATT_SUBTITLE": "آلات تنظيف رشيقة وشرسة",
     "CLOUDBURST_WYATT_OUTRO_FLAVOR": "...وهكذا غادروا، وقد أُنجز العمل بإتقان",
     "CLOUDBURST_WYATT_OUTRO_FAILURE": "...وهكذا اختفوا، تاركين فوضى أكبر مما كانت عليه عندما بدؤوا",
-    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian هو سيد حرب التنظيف الذي يتلاعب بجاذبية أعدائه لصالحه<color=#CCD3E0>\n\n< ! > نفّذ سلاسل من تركيبات مكنسة الجاذبية لرفع الأعداء أعلى فأعلى.\n\n< ! > اخزق الأعداء باستخدام إخراج القمامة بعد رفعهم في الهواء بمكنسة الجاذبية وMAID لإلحاق ضرر كبير!\n\n< ! > استخدم القفزة المزدوجة من تدفق لتجميع الأعداء في الهواء، أو استخدم الدرع للخروج من موقف حرج.\n\n< ! > استخدم MAID لرفع الأعداء إلى الهواء، ولإعادة تمركز نفسك لمواصلة تجميع الأعداء.\n\n</color>",
+    "CLOUDBURST_WYATT_DESCRIPTION": "Custodian هو سيد حرب التنظيف الذي يتلاعب بجاذبية أعدائه لصالحه<color=#CCD3E0>\n\n< ! > نفّذ سلاسل من تركيبات مكنسة الجاذبية لرفع الأعداء أعلى فأعلى.\n\n< ! > اسحق الأعداء أرضًا باستخدام إخراج القمامة بعد رفعهم في الهواء بمكنسة الجاذبية وMAID لإلحاق ضرر كبير!\n\n< ! > استخدم القفزة المزدوجة من تدفق لتجميع الأعداء في الهواء، أو استخدم الدرع للخروج من موقف حرج.\n\n< ! > استخدم MAID لرفع الأعداء إلى الهواء، ولإعادة تمركز نفسك لمواصلة تجميع الأعداء.\n\n</color>",
     "CLOUDBURST_WYATT_LORE": "لا أستطيع التوقف الآن. لا أستطيع التوقف الآن. كل خطوة أخطوها هي خطوة لا يمكنني التراجع عنها. سأجدها مهما كلّف الأمر.\n\nإنه كله إيقاع، مجرد إيقاع. كل مرة أخرج فيها عن الخط هي عقاب. سأطيع الإيقاع. لا شيء يمكنه إيقافي الآن.\n\nكل ندبة تستحق العناء. أستطيع الشعور به، وأنا أقترب منه أكثر. سأحصل عليه، وسيكون لي.\n\nمهما كانت الدماء، فإنه يستحق. سأجد ما أريد، وسأعود إلى المنزل.\n\nمهما كان عدد الذين أذبحهم، فسيكون لي... لا يمكنه الاختفاء مني مني إلى الأبد.\n\nإنه هنا، أستطيع الشعور به. هذا الصندوق الأمني، إنه يحتوي عليه. أفتحه عنوة، وأجده.\n\nإنه... أخيرًا لي. أحمله بين يديّ المكدمتين. هل مضت سنوات حقًا؟ \n\nستحب هذا، أنا أعلم.\n\n",
     "KEYWORD_WEIGHTLESS": "<style=cKeywordName>عديم الوزن</style><style=cSub><style=cIsUtility>يزيل الجاذبية</style> عن الهدف و<style=cIsUtility>يبطئ الحركة ووتيرة الهجوم</style>.</style>",
-    "KEYWORD_SPIKED": "<style=cKeywordName>الوخز</style><style=cSub>يجبر العدو على السقوط للأسفل، مسبباً <style=cIsDamage>موجة صدمة</style> إذا اصطدم بالتضاريس، ملحقاً <style=cIsDamage>200% ضرر</style> + <style=cIsDamage>30% ضرر</style> لكل متر سقطه.</style>",
+    "KEYWORD_SPIKED": "<style=cKeywordName>السحق</style><style=cSub>يجبر العدو على السقوط للأسفل، مسبباً <style=cIsDamage>موجة صدمة</style> إذا اصطدم بالتضاريس، ملحقاً <style=cIsDamage>200% ضرر</style> + <style=cIsDamage>30% ضرر</style> لكل متر سقطه.</style>",
     "KEYWORD_FLOW": "<style=cKeywordName>تدفق</style><style=cSub>احصل على <style=cIsDamage>30 درعاً</style> + <style=cIsDamage>5 دروع</style> لكل كومة من <style=cIsUtility>الإيقاع</style>.\nاحصل على <style=cIsUtility>قفزة مزدوجة</style>.\nاحصل على <style=cIsUtility>+30% تقليل مدة الانتظار.</style></style>",
     "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
     "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "عند الإصابة، احصل على كومة من <style=cIsUtility>الإيقاع</style>، تمنح <style=cIsUtility>20% سرعة حركة</style> لكل كومة. تتلاشى خارج القتال.",
     "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "مكنسة الجاذبية G22",
-    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>رشيق</style>. لوّح بممسحتك لـ<style=cIsDamage>100% ضرر</style>. كل ضربة ثالثة تلحق <style=cIsDamage>200% ضرر</style> وتطبّق <style=cIsUtility>عديم الوزن</style>.",
+    "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>رشيق</style>. لوّح بمكنستك لـ<style=cIsDamage>100% ضرر</style>. كل ضربة ثالثة تلحق <style=cIsDamage>200% ضرر</style> وتطبّق <style=cIsUtility>عديم الوزن</style>.",
     "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "إخراج القمامة",
-    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>انشر ونشاً</s> طِر سحرياً نحو عدو، اضربه لـ<style=cIsDamage>300%</style> ضرر و<style=cIsDamage>اخزه</style>.",
+    "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>انشر ونشاً</s> طِر سحرياً نحو عدو، اضربه لـ<style=cIsDamage>300%</style> ضرر و<style=cIsDamage>اسحقه</style>.",
     "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "تدفق",
     "CLOUDBURST_WYATT_UTILITY_FLOW_DESCRIPTION": "فعّل <style=cIsDamage>تدفق</style> لمدة <style=cIsUtility>4 ثوانٍ</style> + <style=cIsUtility>0.4 ثانية</style> لكل كومة من <style=cIsUtility>الإيقاع</style>، محصلاً <style=cIsDamage>درعاً، وقفزة مزدوجة، وتقليل مدة الانتظار</style>. أثناء <style=cIsDamage>تدفق</style>، لا يمكنك فقدان أو كسب <style=cIsUtility>الإيقاع</style>. بعد انتهاء <style=cIsDamage>تدفق</style>، تفقد كل أكوام <style=cIsUtility>الإيقاع</style>.",
     "CLOUDBURST_WYATT_SPECIAL_MAID_NAME": "M88 MAID",
     "CLOUDBURST_WYATT_SPECIAL_MAID_DESCRIPTION": "أرسل وحدتك <style=cIsUtility>MAID</style> مندفعة عبر الأعداء لـ<style=cIsDamage>300% ضرر</style> قبل أن تتوقف برهة وتعود إليك. فعّلها مجدداً للانجذاب نحو <style=cIsUtility>MAID</style> والانفجار لـ<style=cIsDamage>500% ضرر</style>، مع تطبيق <style=cIsUtility>عديم الوزن</style>.",
     "CLOUDBURST_WYATT_CLASSIC_SKIN": "كلاسيكي",
     "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_NAME": "Custodian: الإتقان",
-    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "بصفتك Custodian، أكمِل اللعبة أو أبطلها على Monsoon."
+    "ACHIEVEMENT_CLOUDBURSTWYATTCLEARGAMEMONSOON_DESCRIPTION": "بصفتك Custodian، أكمِل اللعبة أو امحُ نفسك على Monsoon."
   }
 }

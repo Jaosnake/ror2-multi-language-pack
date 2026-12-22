@@ -4,7 +4,7 @@
     "MOFFEINHERETIC_STATBONUSITEM_NAME": "علامة الهرطقة",
     "MOFFEINHERETIC_STATBONUSITEM_PICKUP": "احصل على تعزيز هائل للإحصائيات... <color=#FF7F7F>لكن صحتك تتناقص بمرور الوقت.</color>",
     "MOFFEINHERETIC_STATBONUSITEM_DESC": "تزيد <style=cIsHealing>الصحة</style> بنسبة <style=cIsHealing>400%</style> و<style=cIsDamage>الضرر</style> بنسبة <style=cIsDamage>50%</style>. تقلل <style=cIsHealing>تجديد الصحة الأساسي</style> إلى <style=cIsHealing>-6 صحة/ث</style>.",
-    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "اشحن كرة من الشفرات تُلحق <style=cIsDamage>175% ضرر</style> بشكل متكرر. بعد مهلة قصيرة، تنفجر و<style=cIsDamage>تُثبّت</style> جميع الأعداء مقابل <style=cIsDamage>700% ضرر</style>.",
+    "MOFFEINHERETIC_SKILL_LUNAR_SECONDARY_REPLACEMENT_DESCRIPTION": "اشحن كرة من الشفرات تُلحق <style=cIsDamage>175% ضرر</style> بشكل متكرر. بعد مهلة قصيرة، تنفجر و<style=cIsDamage>تُثبّت</style> جميع الأعداء وتُلحق بهم <style=cIsDamage>700% ضرر</style>.",
     "MOFFEINHERETIC_SKILL_LUNAR_SPECIAL_REPLACEMENT_DESCRIPTION": "إلحاق الضرر يضيف تكديساً من <style=cIsDamage>الدمار</style>. تفعيل المهارة <style=cIsDamage>يفجّر جميع تكديسات الدمار</style> بمدى غير محدود، مما يُلحق <style=cIsDamage>300% ضرر</style> بالإضافة إلى <style=cIsDamage>120% ضرر</style> لكل تكديس من <style=cIsDamage>الدمار</style>.",
     "ACHIEVEMENT_MOFFEINHERETICUNLOCK_NAME": "نهوض الخروج عن المألوف",
     "ACHIEVEMENT_MOFFEINHERETICUNLOCK_DESCRIPTION": "اهرب من القمر بصفتك الناجي السري.",

@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "MP消耗：10\n\n重要的不是容器本身，而是其中盛放之物……想必我们所有人皆是如此……",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "陶罐",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "短暂引导后：立即处决目标。",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "极限值消耗：1\n伤害：目标最大生命值的200%\n注意：无法秒杀米斯历克斯、虚灵或扭曲清道夫等最终首领，改为造成相当于其最大生命值35%的伤害。\n\n面对注定的命运，纵使无可避免，我们也必须学会砥砺前行。",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "极限值消耗：1\n伤害：目标最大生命值的200%\n注意：无法秒杀米斯历克斯、虚灵或乖僻的清道夫等最终首领，改为造成相当于其最大生命值35%的伤害。\n\n面对注定的命运，纵使无可避免，我们也必须学会砥砺前行。",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "律令死亡",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "唤起席卷整张地图的纯粹灼热爆风，焚灭万物。",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "极限值消耗：3\n伤害：目标最大生命值的150%\n\n炽热激情绽放的耀眼闪光……随后便归于虚无……",

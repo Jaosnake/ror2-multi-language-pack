@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 30 texts corrected, in 20 languages.
+- Translated the Ancient Scepter label that was left in English.
+
 ## 1.0.6
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

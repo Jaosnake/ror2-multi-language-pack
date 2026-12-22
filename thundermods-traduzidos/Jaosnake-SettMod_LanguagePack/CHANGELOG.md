@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 60 texts corrected, in 20 languages.
+- Fixed translation errors in 22 languages and aligned Sett's resource name (Grit) with each language's official League of Legends term.
+
 ## 1.0.4
 
 - Indonesian: the Prestige skin name and the Utility skill name were still in English; they are now translated.

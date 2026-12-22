@@ -16,7 +16,7 @@
     "ITEM_HEART_OF_THE_VOID_DESCRIPTION": "Al morir, provoca una implosión del vacío que inflige 120 veces tu daño en 15 m (+7,5 m por acumulación). Si mata a un enemigo, revives. Con un 30% de vida o menos (+5% por acumulación, máximo 99%), toda curación se convierte en daño.",
     "ITEM_WEIGHTED_ANKLET_NAME": "Tobillera pesada",
     "ITEM_WEIGHTED_ANKLET_PICKUP": "Los pesos te ralentizan, pero quitártelos otorga poder permanente.",
-    "ITEM_WEIGHTED_ANKLET_DESCRIPTION": "Reduce la velocidad de ataque y movimiento un 10% (cada una hasta un mínimo de 10%). Quitar las pesas otorga 0,25 de velocidad de ataque, 1 de velocidad de movimiento y 5% de daño por cada eliminación.",
+    "ITEM_WEIGHTED_ANKLET_DESCRIPTION": "Reduce la velocidad de ataque y movimiento un 10% (cada una hasta un mínimo de 10%). Quitar las pesas otorga 0,25 de velocidad de ataque, 1 de velocidad de movimiento y 5% de daño por cada vez que las quites.",
     "ITEM_ZENITH_ACCELERATOR_NAME": "Acelerador Cenit",
     "ITEM_ZENITH_ACCELERATOR_PICKUP": "Los impactos otorgan velocidad de ataque, pero pocos acumulados reducen tu velocidad de ataque.",
     "ITEM_ZENITH_ACCELERATOR_DESCRIPTION": "Los golpes otorgan acumulaciones temporales que aumentan la velocidad de ataque un 10% cada una, hasta +300% (+100% por objeto adicional). Con casi ninguna acumulación del beneficio, la velocidad de ataque se reduce hasta un 50%; la penalización escala exponencialmente con objetos adicionales.",

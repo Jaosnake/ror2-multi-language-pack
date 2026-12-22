@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: a few texts corrected, in 2 languages.
+- Fixed two small translation errors found in a full reading against the English original.
+
 ## 1.0.7
 
 - Checked against Heretic 1.2.12: no text changed, so the translations are unchanged; the compatibility version is updated.

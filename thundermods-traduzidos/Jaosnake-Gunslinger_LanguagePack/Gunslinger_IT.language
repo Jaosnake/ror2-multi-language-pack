@@ -1,13 +1,13 @@
 {
   "IT": {
-    "GUNSLINGER_RING_ITEM_NAME": "Anello Malvagio",
+    "GUNSLINGER_RING_ITEM_NAME": "Anello maledetto",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% di probabilità di colpo critico.</style> Uccidere i nemici con un '<style=cIsDamage>Colpo Critico</style>' <style=cIsDamage>evoca il tuo spirito oscuro</style> con il <style=cIsDamage>25% delle statistiche</style> del nemico ucciso. Si ricarica ogni <style=cIsUtility>10s</style>. Dura <style=cIsDamage>30s</style> <style=cStack>(+30s per accumulo)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Uccidere un nemico con un 'Colpo Critico' evoca il tuo spirito oscuro.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
     "GUNSLINGER_UNLOCKABLE_NAME": "Gunslinger Rinato",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_NAME": "Rinato",
-    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Fatti uccidere da un Fuoco Fatuo Maggiore come Bandit.",
+    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Fatti uccidere da uno Spirito grande come Bandito.",
     "GUNSLINGER_MASTERY_ACHIEVEMENT_ID": "GunslingerMasteryAchievement",
     "GUNSLINGER_MASTERY_REWARD_ID": "GunslingerMasteryReward",
     "GUNSLINGER_MASTERY_NAME": "Gunslinger: Maestria",
@@ -22,7 +22,7 @@
     "GUNSLINGER_DEADEYE_UNLOCKABLE_REWARD_ID": "GunslingerDeadeyeReward",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_NAME": "Gunslinger: Occhio di Falco",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Uccido con il cuore",
-    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Infliggi il colpo di grazia a 5 boss con Soul Piercer in una singola partita.",
+    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Infliggi il colpo di grazia a 5 boss con Perforatore d'Anime in una singola partita.",
     "GUNSLINGER_PREON_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerPreonAchievement",
     "GUNSLINGER_PREON_UNLOCKABLE_REWARD_ID": "GunslingerPreonReward",
     "GUNSLINGER_PREON_UNLOCKABLE_NAME": "Gunslinger: Preon al Fianco",
@@ -37,7 +37,7 @@
     "GUNSLINGER_UNLOAD_UNLOCKABLE_REWARD_ID": "GunslingerUnloadReward",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_NAME": "Gunslinger: Capolinea",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Capolinea",
-    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Come Gunslinger, completa il gioco con almeno 5 Shaped Glasses.",
+    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Come Gunslinger, completa il gioco con almeno 5 Vetri modellati.",
     "GUNSLINGER_LORD_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerLordAchievement",
     "GUNSLINGER_LORD_UNLOCKABLE_REWARD_ID": "GunslingerLordReward",
     "GUNSLINGER_LORD_UNLOCKABLE_NAME": "Gunslinger: Organi Elettrici",
@@ -62,7 +62,7 @@
     "GUNSLINGER_GAMBLE_UNLOCKABLE_REWARD_ID": "GunslingerGambleReward",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_NAME": "Gunslinger: 7 Fortunato",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: 7 fortunato",
-    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Come Gunslinger, ottieni successo a un Shrine of Chance per 7 volte di seguito in una singola partita.",
+    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Come Gunslinger, ottieni successo a un Sacrario della Fortuna per 7 volte di seguito in una singola partita.",
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Guanto dell'Infinito",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Uccide il 50%</style> di <style=cIsHealth>tutti</style> gli esseri viventi a caso. Si ricarica ogni <style=cIsUtility>60s</style>.",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Elimina metà di ogni forma di vita a caso.",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Il pistolero più veloce del west.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..e così se ne andò, cantando Take Me Home.",
     "GUNSLINGER_FAIL": "..e così svanì, lontano nello spazio.",
-    "GUNSLINGER_RING_ITEM_LORE": "In quanto ultimo Anello Malvagio rimasto, mi aspetto una bella somma."
+    "GUNSLINGER_RING_ITEM_LORE": "In quanto ultimo Anello maledetto rimasto, mi aspetto una bella somma."
   }
 }

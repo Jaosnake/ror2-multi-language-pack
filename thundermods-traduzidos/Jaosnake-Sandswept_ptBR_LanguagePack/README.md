@@ -1,6 +1,6 @@
 # Sandswept — Tradução em português
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-obrigat%C3%B3rio-ff69b4)
 
 Traduz [Sandswept](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/), de SandsweptTeam, para o português: itens, equipamentos, habilidades, santuários, drones, conquistas e histórias do Diário de Bordo.
 

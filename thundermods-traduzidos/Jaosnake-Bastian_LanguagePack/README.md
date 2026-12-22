@@ -1,6 +1,6 @@
 # Bastian — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.7-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Bastian](https://thunderstore.io/c/riskofrain2/p/TeamSillyGuy/Bastian/), by TeamSillyGuy: skills, tips, lore and achievements. Install it and play in your language.
 

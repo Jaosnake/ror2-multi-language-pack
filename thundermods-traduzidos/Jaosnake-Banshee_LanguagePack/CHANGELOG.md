@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: a few texts corrected, in 8 languages.
+- Fixed a few meaning and grammar errors found in a full reading against the English original.
+
 ## 1.0.6
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

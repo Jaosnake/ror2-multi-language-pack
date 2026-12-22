@@ -1,6 +1,6 @@
 {
   "id": {
-    "GUNSLINGER_RING_ITEM_NAME": "Cincin Terkutuk",
+    "GUNSLINGER_RING_ITEM_NAME": "Cincin Jahat",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% Peluang Serangan Kritis.</style> Membunuh musuh dengan '<style=cIsDamage>Serangan Kritis</style>' <style=cIsDamage>memunculkan roh gelapmu</style> dengan <style=cIsDamage>25% statistik</style> dari musuh yang dibunuh. Terisi ulang setiap <style=cIsUtility>10s</style>. Bertahan <style=cIsDamage>30s</style> <style=cStack>(+30s per tumpukan)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Membunuh musuh dengan 'Serangan Kritis' memanggil roh gelapmu.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
@@ -46,8 +46,8 @@
     "GUNSLINGER_WICKED_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerWickedAchievement",
     "GUNSLINGER_WICKED_UNLOCKABLE_REWARD_ID": "GunslingerWickedReward",
     "GUNSLINGER_WICKED_UNLOCKABLE_NAME": "GunslingerWicked",
-    "GUNSLINGER_WICKED_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Entitas Terkutuk",
-    "GUNSLINGER_WICKED_UNLOCKABLE_ACHIEVEMENT_DESC": "Sebagai Gunslinger, jadilah terkutuk.",
+    "GUNSLINGER_WICKED_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Entitas Jahat",
+    "GUNSLINGER_WICKED_UNLOCKABLE_ACHIEVEMENT_DESC": "Sebagai Gunslinger, jadilah jahat.",
     "GUNSLINGER_HOLLOW_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerHollowAchievement",
     "GUNSLINGER_HOLLOW_UNLOCKABLE_REWARD_ID": "GunslingerHollowReward",
     "GUNSLINGER_HOLLOW_UNLOCKABLE_NAME": "GunslingerHollow",
@@ -66,7 +66,7 @@
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Sarung Tangan Tak Terhingga",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Bunuh 50%</style> dari <style=cIsHealth>semua</style> makhluk hidup secara acak. Terisi ulang setiap <style=cIsUtility>60s</style>.",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Musnahkan separuh dari seluruh kehidupan secara acak.",
-    "GUNSLINGER_GAUNTLET_ITEM_LORE": "\"Aku tahu bagaimana rasanya kalah. Merasa begitu putus asa bahwa dirimu benar, namun tetap saja gagal. Itu menakutkan, membuat kaki terasa seperti jeli.\"",
+    "GUNSLINGER_GAUNTLET_ITEM_LORE": "\"Aku tahu bagaimana rasanya kalah. Merasa begitu mati-matian yakin bahwa dirimu benar, namun tetap saja gagal. Itu menakutkan, membuat kaki terasa seperti jeli.\"",
     "GUNSLINGER_NAME": "Gunslinger",
     "GUNSLINGER_SUBTITLE": "Penjaga Perdamaian",
     "GUNSLINGER_PASSIVE_NAME": "Wujud Roh",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "Tengkorak tercepat di barat.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..dan ia pun pergi, menyanyikan Take Me Home.",
     "GUNSLINGER_FAIL": "..dan ia pun lenyap, jauh ke angkasa.",
-    "GUNSLINGER_RING_ITEM_LORE": "Sebagai Cincin Terkutuk terakhir yang tersisa, aku mengharapkan bayaran yang besar."
+    "GUNSLINGER_RING_ITEM_LORE": "Sebagai Cincin Jahat terakhir yang tersisa, aku mengharapkan bayaran yang besar."
   }
 }

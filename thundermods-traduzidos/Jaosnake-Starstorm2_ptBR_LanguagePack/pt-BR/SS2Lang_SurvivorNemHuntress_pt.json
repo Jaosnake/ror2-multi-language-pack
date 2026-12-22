@@ -13,7 +13,7 @@
     "SS2_NEMESIS_HUNTRESS_SECONDARY_DESC": "Balance e lance uma machadinha perfurante que retorna como bumerangue, causando <style=cIsDamage>240% de dano</style>. Golpeia <style=cIsDamage>5 vezes por segundo</style> enquanto estiver no ar.",
     "SS2_KEYWORD_REARM": "<style=cKeywordName>Rearmando</style><style=cSub>Adiciona 2 projéteis extras ao próximo uso da habilidade primária, máximo de 7 projéteis.</style>",
     "SS2_NEMESIS_HUNTRESS_UTILITY_NAME": "Teleporte Fásico",
-    "SS2_NEMESIS_HUNTRESS_UTILITY_DESC": "<style=cIsUtility>Ágil</style>. <style=cIsDamage>Rearmando</style>. <style=cIsUtility>Suma</style> e <style=cIsUtility>reapareça em</style> uma curta distância. Máximo de <style=cIsUtility>3</style> cargas.",
+    "SS2_NEMESIS_HUNTRESS_UTILITY_DESC": "<style=cIsUtility>Ágil</style>. <style=cIsDamage>Rearmando</style>. <style=cIsUtility>Suma</style> e <style=cIsUtility>reapareça a</style> uma curta distância. Máximo de <style=cIsUtility>3</style> cargas.",
     "SS2_NEMESIS_HUNTRESS_EXPLOSIVE_BOW_NAME": "Flecha Explosiva",
     "SS2_NEMESIS_HUNTRESS_EXPLOSIVE_BOW_DESC": "Troque a flecha da sua próxima habilidade <style=cIsDamage>primária</style> por uma flecha <style=cIsDamage>atordoante</style> que explode logo após o impacto e causa <style=cIsDamage>400% de dano</style>."
   }

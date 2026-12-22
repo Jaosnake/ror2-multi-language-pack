@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 1250 texts corrected, in 23 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+- Item, enemy and shrine names now match the game in each language; leftover English (planet names, redacted marks, item names) translated; the gallery wordplay is no longer lost; grammar fixes.
+
 ## 1.0.5
 
 - Added the missing languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, European Portuguese, Thai and Vietnamese (24 languages in total).

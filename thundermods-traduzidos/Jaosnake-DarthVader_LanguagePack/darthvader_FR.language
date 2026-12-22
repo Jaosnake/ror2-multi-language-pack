@@ -36,9 +36,9 @@
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_SLASH": "[ Passif de recharge ]\nToucher des ennemis <style=cIsUtility>réduit toutes les recharges</style> de 1 seconde.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_SLASH": "[ Passif d'énergie ]\nToucher des ennemis <style=cIsUtility>régénère 10 d'énergie</style>, s'adaptant à la vitesse d'attaque.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_FORCE": "[ Passif de recharge ]\nA un temps de recharge de 5 secondes.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_FORCE": "[ Passif d'énergie ]\nCoûte 30 Énergie",
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_FORCE": "[ Passif d'énergie ]\nCoûte 30 d'énergie",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_DEFLECT": "[ Passif de recharge ]\nA un temps de recharge de 10 secondes.",
-    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Passif d'énergie ]\nMaintenir la touche active la compétence en continu plutôt que pour une durée définie. Coûte 20 Énergie par coup bloqué.",
+    "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_DEFLECT": "[ Passif d'énergie ]\nMaintenir la touche active la compétence en continu plutôt que pour une durée définie. Coûte 20 d'énergie par coup bloqué.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_COOLDOWN_RAGE": "[ Passif de recharge ]\nA un temps de recharge de 125 secondes.",
     "POPCORN_DARTHVADER_BODY_KEYWORD_ENERGY_RAGE": "[ Passif d'énergie ]\nNécessite une barre d'énergie pleine. Une fois activé, dure jusqu'à épuisement de l'énergie. Supprime tous les coûts en énergie."
   }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 400 texts corrected, in 23 languages.
+
 ## 1.0.6
 
 - Fixed Korean particles and the word "wisp" left in English.

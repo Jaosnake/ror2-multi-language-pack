@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 300 texts corrected, in 22 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.5
 
 - Checked against Aetherium 0.9.24 in the game in 24 languages: no text changed, so the translations stay as they were.

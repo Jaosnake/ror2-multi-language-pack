@@ -11,7 +11,7 @@
         "DROWRANGER_PIKE_NAME": "飓风长戟",
         "DROWRANGER_PIKE_DESC": "普通攻击在<style=cIsUtility>50米</style>内造成全额伤害，<style=cIsUtility>100米</style>外仍保留<style=cIsDamage>75%的伤害</style>。命中<style=cIsUtility>12米</style>内的非首领敌人时，将其<style=cIsUtility>击退</style>。所有箭矢的飞行速度提高<style=cIsUtility>50%</style>。",
         "DROWRANGER_BUTTERFLY_NAME": "蝴蝶",
-        "DROWRANGER_BUTTERFLY_DESC": "攻击速度提高<style=cIsDamage>20%</style>。获得<style=cIsHealing>30%的概率格挡受到的伤害</style>，可与艰难时光叠加，但收益递减。",
+        "DROWRANGER_BUTTERFLY_DESC": "攻击速度提高<style=cIsDamage>20%</style>。获得<style=cIsHealing>30%的概率格挡受到的伤害</style>，可与更艰难的时光叠加，但收益递减。",
         "DROWRANGER_DAEDALUS_NAME": "代达罗斯之殇",
         "DROWRANGER_DAEDALUS_DESC": "暴击率提高<style=cIsDamage>30%</style>。暴击造成<style=cIsDamage>225%的伤害</style>，可叠加其他暴击伤害加成。",
         "DROWRANGER_PRIMARY_NAME": "霜冻之箭",

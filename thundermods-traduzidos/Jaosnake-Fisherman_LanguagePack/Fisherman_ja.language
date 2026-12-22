@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "魚を<style=cIsUtility>拘束</style>する粘着爆弾を発射します。再発動で<style=cIsUtility>拘束</style>した魚を内側へ<color=#d299ff>フック</color>し、爆発して<style=cIsDamage>2x500%のダメージ</style>を与えます。",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>神経を落ち着かせる</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>スタン</style>。<style=cIsDamage>再生力。</style> 力強いアッパーカットを放ち<style=cIsDamage>400%のダメージ</style>を与えます。その後ボトルを投げ<style=cIsDamage>150%のダメージ</style>を与えます。",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>失神</style>。<style=cIsDamage>再生力。</style> 力強いアッパーカットを放ち<style=cIsDamage>400%のダメージ</style>を与えます。その後ボトルを投げ<style=cIsDamage>150%のダメージ</style>を与えます。",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: 熟練",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "FishermanとしてMonsoonでゲームをクリアするかオブリタレイトする。"
   }

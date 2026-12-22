@@ -12,7 +12,7 @@
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "残忍な強打",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "前方を薙ぎ払い、<style=cIsDamage>320%のダメージ</style>を与える。攻撃を外すと、代わりに自分が<style=cIsDamage>ダメージ</style>を受ける。",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "乱闘",
-    "KENKO_INTERROGATOR_SECONDARY_AFFRAY_DESCRIPTION": "<style=cIsDamage>スレイヤー。</style>肉切り包丁を投げ、<style=cIsDamage>450%のダメージ</style>を与える。<color=#FFBF66>乱闘</color>で標的を倒すと、周囲の全員に<style=cIsHealth>大出血</style>と<color=#FFBF66>重圧</color>を付与する。",
+    "KENKO_INTERROGATOR_SECONDARY_AFFRAY_DESCRIPTION": "<style=cIsDamage>殺傷。</style>肉切り包丁を投げ、<style=cIsDamage>450%のダメージ</style>を与える。<color=#FFBF66>乱闘</color>で標的を倒すと、周囲の全員に<style=cIsHealth>大出血</style>と<color=#FFBF66>重圧</color>を付与する。",
     "KENKO_INTERROGATOR_UTILITY_FALSIFY_NAME": "偽証",
     "KENKO_INTERROGATOR_UTILITY_FALSIFY_DESCRIPTION": "前方へ突進して<style=cIsDamage>390%のダメージ</style>を与え、命中した標的に<color=#FFBF66>有罪</color>を付与する。",
     "KENKO_INTERROGATOR_SPECIAL_CONVICT_NAME": "有罪判決",

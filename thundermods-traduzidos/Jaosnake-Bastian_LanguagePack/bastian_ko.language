@@ -19,7 +19,7 @@
         "BASTIANBODY_DEFAULT_SKIN_NAME": "기본",
         "BASTIANBODY_MASTERY_SKIN_NAME": "창조자",
         "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_NAME": "Translator: 마스터",
-        "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Translator로 Monsoon 난이도에서 게임을 깨거나 없애버리십시오.",
-        "BASTIAN_LORE": "외계 행성체와의 거래 협상을 돕기 위해 제작된 로컬 로봇입니다. 그것의 원래 목적은 보통 인간이 견딜 수 없는 공기와 온도가 있는 행성에서 생존하도록 설계된 중개자 역할을 하는 것이었습니다. 비상 계획의 일환으로 UES Contact Light에 탑재되었습니다. 그러나 단순한 가져오기 및 운반 임무임에도 불구하고 전투용으로 다시 프로그래밍되었습니다. 필요할 경우 다른 승무원들의 생존을 위한 협상에 대비한 것이었다."
+        "ACHIEVEMENT_BASTIANMASTERYACHIEVEMENT_DESCRIPTION": "Translator로 Monsoon 난이도에서 게임을 깨거나 자신을 소멸시키십시오.",
+        "BASTIAN_LORE": "외계 행성체와의 거래 협상을 돕기 위해 제작된 로컬 로봇입니다. 그것의 원래 목적은 보통 인간이 견딜 수 없는 공기와 온도가 있는 행성에서 생존하도록 설계된 중개자 역할을 하는 것이었습니다. 다른 승무원들의 생존을 위한 협상이 필요해질 경우에 대비한 비상 계획의 일환으로 UES Contact Light에 탑재되었습니다. 그러나 단순한 가져오기 및 운반 임무임에도 불구하고 전투용으로 다시 프로그래밍되었습니다."
     }
 }

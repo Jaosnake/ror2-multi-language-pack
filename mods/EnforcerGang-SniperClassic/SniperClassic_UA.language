@@ -24,7 +24,7 @@
     "SNIPERCLASSIC_SPECIAL_SCEPTER_DESCRIPTION": "<style=cIsDamage>Проаналізуйте ворога</style>. Влучте в нього атакою з повністю зарядженим прицілом або ударом, що завдає не менше <style=cIsDamage>1000% вашої шкоди</style>, щоб уразити ворогів поблизу блискавкою на <style=cIsDamage>100% шкоди удару, що активував ефект</style>. Після цього <style=cIsHealth>Спотеру знадобиться перезаряджання</style>.",
     "SNIPERCLASSIC_SPECIAL_ALT_NAME": "Спотер: ДИВЕРСІЯ",
     "SNIPERCLASSIC_SPECIAL_ALT_DESCRIPTION": "<style=cIsDamage>Приголомшує</style>. <style=cIsDamage>Аналізує ворога</style> протягом 7 секунд, <style=cIsUtility>відволікаючи</style> ворогів поблизу та завдаючи <style=cIsDamage>7x100% шкоди</style>.",
-    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_NAME": "Спотер: СПАЛАХ ЛЮТІ",
+    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_NAME": "Спотер: СПЛЕСК",
     "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_DESCRIPTION": "<style=cIsDamage>Уражає струмом</style>. <style=cIsDamage>Аналізує ворога</style> протягом 7 секунд, <style=cIsUtility>відволікаючи</style> ворогів поблизу та завдаючи <style=cIsDamage>7x200% шкоди</style>.",
     "KEYWORD_SNIPERCLASSIC_OVERCHARGE": "<style=cKeywordName>Надзаряд</style><style=cSub>Додаткові заряди <style=cIsUtility>другорядної здібності</style> дозволяють заряджати зброю понад максимум для ще більшої шкоди.</style>",
     "KEYWORD_SNIPERCLASSIC_WEAKPOINT": "<style=cKeywordName>Вразливі місця</style><style=cSub>Певні частини ворогів визначаються як <style=cIsDamage>вразливі місця</style>. Влучання у <style=cIsDamage>вразливе місце</style> завдає на <style=cIsDamage>50%</style> більше шкоди.</style>",

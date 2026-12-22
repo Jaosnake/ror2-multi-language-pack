@@ -26,7 +26,7 @@
         "BOG_PATHFINDER_BODY_UTILITY_SPIN_NAME": "Раздирающие Когти",
         "BOG_PATHFINDER_BODY_UTILITY_SPIN_DESCRIPTION": "Поднимитесь в воздух, быстро вращаясь и нанося <style=cIsDamage>300% урона</style>. При приземлении выполните горизонтальный взмах, нанося <style=cIsDamage>800% урона</style>.",
         "BOG_PATHFINDER_BODY_UTILITY_BOLAS_NAME": "Электроболасы",
-        "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "Метните электрически заряженные боласы, которые <style=cIsUtility>шокируют</style> ближайших врагов и оставляют <style=cIsUtility>электризующее</style> поле на <style=cIsUtility>10 секунд</style>.",
+        "BOG_PATHFINDER_BODY_UTILITY_BOLAS_DESCRIPTION": "Метните электрически заряженные боласы, которые <style=cIsUtility>поражают разрядом</style> ближайших врагов и оставляют <style=cIsUtility>электризующее</style> поле на <style=cIsUtility>10 секунд</style>.",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_NAME": "Отдать Приказ",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND2_NAME": "Отдать Приказ — Замена Вспомогательного",
         "BOG_PATHFINDER_BODY_SPECIAL_COMMAND_DESCRIPTION": "Подготовьте приказ для Squall. Вы можете отдать приказ <color=#FF0000>Атаки</color>, <color=#00FF00>Следования</color> или <color=#efeb1c>Особый</color>, нажав клавиши основного, дополнительного или особого умения соответственно.",

@@ -114,7 +114,7 @@
     "SHRINE_REVIVE_MESSAGE_DEAD": "<style=cShrine>Cơ thể của {0} đã được tái tạo.</color>",
     "ITEM_REVIVE_MESSAGE": "<style=cIsLunar>{0} đã hồi sinh nhờ {1} của họ</color>",
     "ITEM_REVIVE_MESSAGE_TEAM": "<style=cIsLunar>{0} đã hồi sinh đồng đội đã ngã xuống nhờ {1}</color>",
-    "ITEM_REVIVE_MESSAGE_ALL": "NOTIN <style=cIsLunar>{0} đã hồi sinh bản thân và đồng đội đã ngã xuống nhờ {1}</color>",
+    "ITEM_REVIVE_MESSAGE_ALL": "<style=cIsLunar>{0} đã hồi sinh bản thân và đồng đội đã ngã xuống nhờ {1}</color>",
     "ITEM_RECYCLED_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> đã được tái chế thành <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_GLOBAL": "<style=cEvent><color=#{2}>{0}</color> đã được chế lại thành <color=#{2}>{1}</color></style>",
     "ITEM_TINKER_NONSPECIFIC": "<style=cEvent><color=#{2}>{0}</color> đã bị chỉnh sửa.</style>",
@@ -196,7 +196,7 @@
     "REMINDER_NEWT": "Tìm và kích hoạt một\n<style=cIsLunar>Bàn thờ Newt <sprite name=\"LunarCoin\" tint=1></style>",
     "REMINDER_HALCYON": "Tìm và kích hoạt\n<style=cGold>Đền Halcyon</style>",
     "REMINDER_ACCESSNODE": "Tìm và kích hoạt\n<style=cDeath>Nút Truy Cập</style>",
-    "REMINDER_HALLOWED": "Sử dụng <style=cHumanObjective>Đền Thánh</style>",
+    "REMINDER_HALLOWED": "Sử dụng <style=cHumanObjective>Đền Thờ Thánh Hóa</style>",
     "DRONE_TIERINFO_GENERAL": "Ghép Drone sẽ cộng dồn toàn bộ <style=cIsHealth>máu</style> và <style=cIsDamage>sát thương</style> của chúng, giảm <style=cIsUtility>thời gian hồi kỹ năng</style> <style=cIsUtility>20%</style> và thêm một <style=cIsUtility>hiệu ứng bổ sung</style> mỗi bậc.",
     "DRONE_GUNNER_TIERINFO": "Bắn thêm <style=cIsDamage>2</style> viên đạn mỗi bậc.",
     "DRONE_HEALING_TIERINFO": "Tia hồi máu kéo dài thêm <style=cIsHealing>50%</style>, tổng lượng hồi tăng <style=cIsHealing>50%</style> mỗi bậc.",
@@ -232,8 +232,9 @@
     "STATNAME_TOTALLUNARPURCHASES": "Lượt mua Nguyệt",
     "STATNAME_HIGHESTLUNARPURCHASES": "Nhiều lượt mua Nguyệt nhất",
     "STATNAME_HIGHESTBLOODPURCHASES": "Nhiều lượt mua bằng máu nhất",
-    "EQUIPMENT_AFFIXVOID_NAME": "Sự Tò Mò Sinh Ra Từ Hư Không",
+    "EQUIPMENT_AFFIXVOID_NAME": "Kỳ Vật Sinh Ra Từ Hư Không",
     "EQUIPMENT_AFFIXVOID_PICKUP": "Bị Hư Không xâm nhiễm.",
-    "EQUIPMENT_AFFIXVOID_DESC": "Tăng <style=cIsHealing>máu tối đa</style> <style=cIsHealing>50%</style>\nGiảm <style=cIsDamage>sát thương cơ bản</style> <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> cơ hội gây <style=cIsDamage>Sụp Đổ</style> lên kẻ địch khi trúng đòn.\n<style=cIsHealing>Chặn</style> sát thương nhận vào mỗi <style=cIsUtility>15 giây</style> một lần. "
+    "EQUIPMENT_AFFIXVOID_DESC": "Tăng <style=cIsHealing>máu tối đa</style> <style=cIsHealing>50%</style>\nGiảm <style=cIsDamage>sát thương cơ bản</style> <style=cIsDamage>30%</style>.\n<style=cIsDamage>100%</style> cơ hội gây <style=cIsDamage>Sụp Đổ</style> lên kẻ địch khi trúng đòn.\n<style=cIsHealing>Chặn</style> sát thương nhận vào mỗi <style=cIsUtility>15 giây</style> một lần. ",
+    "ITEM_SCRAPYELLOW_PICKUP": "Không có tác dụng gì. Được ưu tiên khi dùng với <style=cIsTierBoss>Máy in 3D Phủ rêu</style>."
   }
 }

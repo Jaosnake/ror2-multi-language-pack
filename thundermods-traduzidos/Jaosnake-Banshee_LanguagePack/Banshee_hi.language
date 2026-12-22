@@ -15,7 +15,7 @@
     "KENKO_BANSHEE_PRIMARY_WISP_NAME": "अलौकिक विस्प",
     "KENKO_BANSHEE_PRIMARY_WISP_DESCRIPTION": "एक विस्प दागता है जो <style=cIsDamage>200% क्षति</style> पहुंचाता है।",
     "KENKO_BANSHEE_SECONDARY_DIVE_NAME": "डाइव बॉम्ब",
-    "KENKO_BANSHEE_SECONDARY_DIVE_DESCRIPTION": "<style=cIsUtility>वायुगतिकीय</style>। नीचे गोता लगाकर टकराने पर <style=cIsDamage>250% क्षति</style> पहुंचाएं। <style=cIsHealth>खपत:</style> सभी <style=cIsUtility>कौशल</style> चार्ज खर्च करके प्रत्येक के लिए <style=cIsDamage>होने वाली क्षति</style> बढ़ाता है।",
+    "KENKO_BANSHEE_SECONDARY_DIVE_DESCRIPTION": "<style=cIsUtility>वायुगतिकीय</style>। नीचे गोता लगाकर टकराने पर <style=cIsDamage>250% क्षति</style> पहुंचाएं। सभी <style=cIsUtility>कौशल</style> चार्ज <style=cIsHealth>खर्च करता है</style> और हर चार्ज के लिए <style=cIsDamage>होने वाली क्षति</style> बढ़ाता है।",
     "KENKO_BANSHEE_UTILITY_THRUST_NAME": "HDN थ्रस्टर्स",
     "KENKO_BANSHEE_UTILITY_THRUST_DESCRIPTION": "<color=#ba8fff>अपशकुन</color>। किसी दिशा में तेजी से झपटें।",
     "KENKO_BANSHEE_UTILITY_SUPERTHRUST_NAME": "EXP थ्रस्टर",

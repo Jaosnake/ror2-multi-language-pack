@@ -27,7 +27,7 @@
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_NAME": "내가 Mary Poppins다, 이 개년아!",
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "두 번 이상 땅에 닿지 않고 스테이지를 완료하세요.",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee: 숙련",
-    "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Banshee로 게임을 클리어하거나 Monsoon에서 자신을 소멸시키세요.",
+    "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "Banshee로 Monsoon에서 게임을 클리어하거나 자신을 소멸시키세요.",
     "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>민첩</style><style=cSub>이 스킬은 질주하는 중에도 사용할 수 있습니다.</style>",
     "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>전조</style><style=cSub>이 스킬이 완료되면 <color=#ba8fff>에테르 위습</color>을 발사하여 적중 시 <style=cIsDamage>200% 피해</style>를 입히고 보조 스킬의 충전을 <style=cIsUtility>1</style> 회복합니다.</style>",
     "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>공기역학</style><style=cSub>충격 전 이동한 거리가 길수록 스킬이 더 큰 피해를 입힙니다.</style>"

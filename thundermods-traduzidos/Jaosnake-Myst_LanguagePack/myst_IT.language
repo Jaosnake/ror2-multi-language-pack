@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "Costo PM: 10\n\nNon conta il contenitore, ma il contenuto... Lo stesso vale per tutti noi, suppongo...",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "Vaso",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "Dopo una breve canalizzazione: uccide istantaneamente il bersaglio.",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Costo Limite: 1\nDanni: 200% della salute massima del bersaglio\nNota: non può uccidere istantaneamente boss finali come Mithrix, il Vacuetto o gli Razziatori contorti; infligge invece danni pari al 35% dei loro PS massimi.\n\nDi fronte al destino dobbiamo imparare ad andare avanti, nonostante l'inevitabile.",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Costo Limite: 1\nDanni: 200% della salute massima del bersaglio\nNota: non può uccidere istantaneamente boss finali come Mithrix, il Vacuetto o i Razziatori deformi; infligge invece danni pari al 35% dei loro PS massimi.\n\nDi fronte al destino dobbiamo imparare ad andare avanti, nonostante l'inevitabile.",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "Parola del potere: Uccidere",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "Scatena un'esplosione di puro calore su tutta la mappa, uccidendo ogni cosa.",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "Costo Limite: 3\nDanni: 150% della salute massima del bersaglio\n\nUn lampo accecante di passione ardente... e poi non resta nulla...",

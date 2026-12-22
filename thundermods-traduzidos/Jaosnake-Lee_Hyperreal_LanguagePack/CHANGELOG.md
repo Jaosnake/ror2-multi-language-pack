@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 300 texts corrected, in 23 languages.
+- Item texts now use the game's official wording for "Corrupts all" / "per stack" in several languages.
+
 ## 1.0.7
 
 - Checked against Lee: Hyperreal 2.2.3 in the game in 24 languages: all texts match the mod.

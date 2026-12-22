@@ -12,7 +12,7 @@
         "CLOUDBURST_WYATT_PASSIVE_NAME": "Walkman",
         "CLOUDBURST_WYATT_PASSIVE_DESCRIPTION": "При влучанні дає стек <style=cIsUtility>Ритму</style>, що надає <style=cIsUtility>20% швидкості руху</style> за стек. Зменшується поза боєм.",
         "CLOUDBURST_WYATT_PRIMARY_COMBO_NAME": "G22 Граві-мітла",
-        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Рухливий</style>. Змахніть мітлою, завдаючи <style=cIsDamage>100% шкоди</style>. Кожен третій удар завдає <style=cIsDamage>200% шкоди</style> і накладає <style=cIsUtility>невагомість</style>.",
+        "CLOUDBURST_WYATT_PRIMARY_COMBO_DESCRIPTION": "<style=cIsUtility>Спритність</style>. Змахніть мітлою, завдаючи <style=cIsDamage>100% шкоди</style>. Кожен третій удар завдає <style=cIsDamage>200% шкоди</style> і накладає <style=cIsUtility>невагомість</style>.",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_NAME": "Винесення сміття",
         "CLOUDBURST_WYATT_SECONDARY_TRASHOUT_DESCRIPTION": "<s>Випустіть лебідку</s> Магічним чином підлетіть до ворога, завдайте йому <style=cIsDamage>300%</style> шкоди та <style=cIsDamage>вбийте</style> його в землю.",
         "CLOUDBURST_WYATT_UTILITY_FLOW_NAME": "Потік",

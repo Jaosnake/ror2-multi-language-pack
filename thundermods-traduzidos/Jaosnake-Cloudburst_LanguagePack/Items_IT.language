@@ -1,7 +1,7 @@
 {
     "IT": {
         "ITEM_BARRIERONCRIT_NAME": "Orecchini di bismuto",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "Ottieni il <style=cIsDamage>5% di probabilità di sanguinamento</style>. Ottieni una <style=cIsHealing>barriera temporanea</style> applicando sanguinamento per <style=cIsHealing>15 di salute</style> <style=cStack>(+10 per accumulo)</style>.",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "Ottieni il <style=cIsDamage>5% di probabilità di sanguinamento</style>. Applicando sanguinamento, ottieni una <style=cIsHealing>barriera temporanea</style> da <style=cIsHealing>15 di salute</style> <style=cStack>(+10 per accumulo)</style>.",
         "ITEM_BARRIERONCRIT_PICKUP": "Ottieni una barriera applicando sanguinamento",
         "ITEM_BARRIERONCRIT_LORE": "Gli orecchini sono di bismuto o qualcosa del genere, non so.",
         "ITEM_ENIGMATICKEYCARD_NAME": "Tessera magnetica enigmatica",

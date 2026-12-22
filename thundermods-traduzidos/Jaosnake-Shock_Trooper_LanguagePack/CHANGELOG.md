@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: a few texts corrected, in 2 languages.
+
 ## 1.0.2
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

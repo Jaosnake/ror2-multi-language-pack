@@ -1,7 +1,7 @@
 {
     "eo": {
         "ITEM_BARRIERONCRIT_NAME": "Bismutaj Orelringoj",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "Akiru <style=cIsDamage>5% sxancon de sangado</style>. Akiru <style=cIsHealing>provizoran barilon</style> dum aplikado de sangado por <style=cIsHealing>15 sano</style> <style=cStack>(+10 po stako)</style>.",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "Akiru <style=cIsDamage>5% sxancon de sangado</style>. Dum aplikado de sangado, akiru <style=cIsHealing>provizoran barilon</style> de <style=cIsHealing>15 sano</style> <style=cStack>(+10 po stako)</style>.",
         "ITEM_BARRIERONCRIT_PICKUP": "Akiru barilon dum aplikado de sangado",
         "ITEM_BARRIERONCRIT_LORE": "La orelringoj estas el bismuto aux io tia, mi ne scias.",
         "ITEM_ENIGMATICKEYCARD_NAME": "Enigma Sxlosilkarto",
@@ -49,7 +49,7 @@
         "ENGI_SPECIAL_CLOUDBURST_FLAMETURRET_DESCRIPTION": "Metu <style=cIsUtility>movigxeman</style> turon kiu <style=cIsUtility>heredas cxiujn viajn objektojn.</style> Pafas flaman faskon por <style=cIsDamage>100% damagxo sekunde</style> kiu <style=cIsDamage>ekbruligas malamikojn</style>. <style=cIsDamage>Eksplodas je morto</style> por <style=cIsDamage>300%</style> de sia maksimuma sano. Povas meti gxis 4.",
         "ITEM_SECONDARYBOOST_NAME": "Pusxa boto",
         "ITEM_SECONDARYBOOST_PICKUP": "Aktivigu la duarangan kapablon en la aero por duobla salto pelata de artfajrajxoj.",
-        "ITEM_SECONDARYBOOST_DESCRIPTION": "Aktivigi vian <style=cIsUtility>duarangan kapablon</style> en la aero ankaux <style=cIsUtility>jxetas vin tra la aero</style> per salvo de <style=cIsDamage>4</style> <style=cStack>(+1 po stako)</style> artfajrajxoj, kiuj kauxzas <style=cIsDamage>120%</style> <style=cStack>(+80% po stako)</style> damagxon kaj <style=cIsDamage>sxokas</style>. Resxargigxas cxiujn <style=cIsUtility>3</style> sekundojn.",
+        "ITEM_SECONDARYBOOST_DESCRIPTION": "Aktivigi vian <style=cIsUtility>duarangan kapablon</style> en la aero ankaux <style=cIsUtility>jxetas vin tra la aero</style> per salvo de <style=cIsDamage>4</style> <style=cStack>(+1 po stako)</style> artfajrajxoj, kiuj kauxzas <style=cIsDamage>120%</style> <style=cStack>(+80% po stako)</style> damagxon kaj <style=cIsDamage>miregigas</style>. Resxargigxas cxiujn <style=cIsUtility>3</style> sekundojn.",
         "ITEM_SECONDARYBOOST_LORE": "Sxi sur mia boto gxis mi eksplodas.",
         "ITEM_SLOWRADIUS_NAME": "Fendveziko",
         "ITEM_SLOWRADIUS_PICKUP": "Reduktas ricevatan repusxon kaj malrapidigas proksimajn malamikojn.",

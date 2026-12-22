@@ -16,7 +16,7 @@
     "SS2_CYBORG2_SECONDARY_LASER_DESCRIPTION": "Dispara rajadas de laser em até <style=cIsDamage>3</style> alvos, causando <style=cIsDamage>3x150% de dano</style> e <color=#42f5b3>Preparando</color> inimigos.",
     "SS2_CYBORG2_SECONDARY_MINES_NAME": "Perigo de Choque",
     "SS2_CYBORG2_SECONDARY_MINES_DESCRIPTION": "Plante uma mina que repetidamente <style=cIsDamage>eletrocuta</style> e <color=#42f5b3>Prepara</color> alvos próximos. Pode plantar até 3.",
-    "SS2_CYBORG2_UTILITY_TELEPORTER_NAME": "Recolher",
+    "SS2_CYBORG2_UTILITY_TELEPORTER_NAME": "Retorno",
     "SS2_CYBORG2_UTILITY_TELEPORTER_DESCRIPTION": "Implante um <style=cIsUtility>ponto de dobra</style>. Reutilize para <style=cIsUtility>trocar</style> de posição com alvos próximos.",
     "SS2_CYBORG2_UTILITY_TRAP_NAME": "Reaproveitar",
     "SS2_CYBORG2_UTILITY_TRAP_DESCRIPTION": "Implante um dispositivo que <style=cIsDamage>captura</style> inimigos de vida baixa, concedendo <style=cIsUtility>dinheiro extra</style> e <style=cIsDamage>poderes de elite</style> a aliados próximos.",

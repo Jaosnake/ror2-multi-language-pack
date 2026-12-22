@@ -25,12 +25,12 @@
     "ITEM_CURSEFASTERSTORM_DESCRIPTION": "La Tormenta llega <style=cDeath>40 segundos</style> antes <style=cStack>(-20 por acumulación)</style>.",
     "ITEM_CURSECONVERGENCE_NAME": "Maldición de la Convergencia",
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>Reduce</style> el radio del Teletransportador.",
-    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Reduce en un <style=cDeath>30%</style> <style=cStack>(-30% por acumulación)</style> el radio del Teletransportador y de las zonas de defensa, como los Campos del Vacío.",
+    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Reduce en un <style=cDeath>30%</style> <style=cStack>(-30% por acumulación)</style> el radio del Teletransportador y de las zonas de defensa, como los Campos Astrales.",
     "ITEM_CURSEIMMORTALGUP_NAME": "Maldición de la Inevitabilidad",
-    "ITEM_CURSEIMMORTALGUP_PICKUP": "Un <style=cDeath>Gip inmortal</style> te persigue.",
-    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Un <style=cDeath>Gip inmortal</style> te persigue y <style=cDeath>te mata al instante</style>. El <style=cDeath>Gip inmortal</style> se mueve un <style=cIsUtility>0%</style> más rápido <style=cStack>(+20% por acumulación)</style>.",
+    "ITEM_CURSEIMMORTALGUP_PICKUP": "Un <style=cDeath>Guip inmortal</style> te persigue.",
+    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Un <style=cDeath>Guip inmortal</style> te persigue y <style=cDeath>te mata al instante</style>. El <style=cDeath>Guip inmortal</style> se mueve un <style=cIsUtility>0%</style> más rápido <style=cStack>(+20% por acumulación)</style>.",
     "ITEM_CURSEINFESTORSHRINE_NAME": "Maldición de las Plagas",
-    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Cada santuario genera <style=cDeath>Infestadores del Vacío</style>. También afecta a los aliados.",
-    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Activar cualquier santuario genera <style=cIsUtility>1-3</style> <style=cStack>(+1 por acumulación)</style> <style=cDeath>Infestadores del Vacío</style>.\nTambién afecta a los aliados."
+    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Cada santuario genera <style=cDeath>Flagelos del vacío</style>. También afecta a los aliados.",
+    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Activar cualquier santuario genera <style=cIsUtility>1-3</style> <style=cStack>(+1 por acumulación)</style> <style=cDeath>Flagelos del vacío</style>.\nTambién afecta a los aliados."
   }
 }

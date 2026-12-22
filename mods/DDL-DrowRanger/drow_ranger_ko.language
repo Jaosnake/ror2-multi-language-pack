@@ -21,7 +21,7 @@
         "DROWRANGER_SECONDARY_NAME": "다중 발사",
         "DROWRANGER_SECONDARY_DESC": "관통 화살을 <style=cIsDamage>3회 연속 발사</style>하여 <style=cIsDamage>3x360%의 피해</style>를 줍니다. 매 발사마다 선택한 화살 효과를 적용합니다. 공격 속도는 절반의 효율로 집중 시간을 단축합니다.",
         "DROWRANGER_UTILITY_NAME": "돌풍",
-        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>기절</style>. 돌풍을 일으켜 <style=cIsUtility>적을 밀쳐내고</style> 선택한 화살 효과를 <style=cIsUtility>3회 중첩</style> 적용합니다. <style=cIsUtility>4초</style> 동안 <style=cIsUtility>이동 속도가 50% 증가</style>하며, 전력 질주 중이 아니면 뒤로 도약합니다.",
+        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>마비</style>. 돌풍을 일으켜 <style=cIsUtility>적을 밀쳐내고</style> 선택한 화살 효과를 <style=cIsUtility>3회 중첩</style> 적용합니다. <style=cIsUtility>4초</style> 동안 <style=cIsUtility>이동 속도가 50% 증가</style>하며, 전력 질주 중이 아니면 뒤로 도약합니다.",
         "DROWRANGER_GLACIER_NAME": "빙하",
         "DROWRANGER_GLACIER_DESC": "발밑에 <style=cIsUtility>8초</style> 동안 우뚝 솟은 <style=cIsUtility>빙하</style>를 생성하여 정상으로 자신을 들어 올리고 <style=cIsUtility>주변 적을 밀쳐냅니다</style>.",
         "DROWRANGER_SPECIAL_NAME": "명사수",

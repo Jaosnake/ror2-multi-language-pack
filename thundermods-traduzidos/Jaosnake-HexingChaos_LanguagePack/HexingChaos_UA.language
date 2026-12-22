@@ -27,8 +27,8 @@
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>Зменшує</style> радіус телепортера.",
     "ITEM_CURSECONVERGENCE_DESCRIPTION": "Зменшує радіус телепортера й зон оборони, як-от Поля Порожнечі, на <style=cDeath>30%</style> <style=cStack>(-30% за стек)</style>.",
     "ITEM_CURSEIMMORTALGUP_NAME": "Прокляття неминучості",
-    "ITEM_CURSEIMMORTALGUP_PICKUP": "Вас переслідує <style=cDeath>безсмертний Gip</style>.",
-    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Вас переслідує <style=cDeath>безсмертний Gip</style>, який <style=cDeath>миттєво вбиває вас</style>. <style=cDeath>Безсмертний Gip</style> рухається на <style=cIsUtility>0%</style> швидше <style=cStack>(+20% за стек)</style>.",
+    "ITEM_CURSEIMMORTALGUP_PICKUP": "Вас переслідує <style=cDeath>безсмертний Гіп</style>.",
+    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Вас переслідує <style=cDeath>безсмертний Гіп</style>, який <style=cDeath>миттєво вбиває вас</style>. <style=cDeath>Безсмертний Гіп</style> рухається на <style=cIsUtility>0%</style> швидше <style=cStack>(+20% за стек)</style>.",
     "ITEM_CURSEINFESTORSHRINE_NAME": "Прокляття шкідників",
     "ITEM_CURSEINFESTORSHRINE_PICKUP": "Кожне святилище породжує <style=cDeath>заразників Порожнечі</style>. Ефект діє і на союзників.",
     "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Активація будь-якого святилища породжує <style=cIsUtility>1-3</style> <style=cStack>(+1 за стек)</style> <style=cDeath>заразників Порожнечі</style>.\nЕфект діє і на союзників."

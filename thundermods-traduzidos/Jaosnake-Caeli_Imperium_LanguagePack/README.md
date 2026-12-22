@@ -1,6 +1,6 @@
 # Caeli Imperium — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Caeli Imperium](https://thunderstore.io/c/riskofrain2/p/Brynzananas/Caeli_Imperium/), by Brynzananas: the Caeli Imperium content: items, the Doomguy survivor and its skills, the Gambit refinery, the Monster Chest and the Hurt Me Plenty difficulty. Install it and play in your language.
 

@@ -1,7 +1,7 @@
 {
     "ko": {
         "ROB_RAVAGER_BODY_NAME": "Ravager",
-        "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager는 처치한 적에게서 체력을 회복하며 전투를 이어 가는 민첩한 근접 전사입니다.<color=#CCD3E0>\r\n\r\n< ! > 벽 점프를 충전하면 비행하는 적을 상대하기 좋습니다.\r\n\r\n< ! > 가르기는 강력한 공격을 끊으면서 피해량을 유지하는 데 유용합니다.\r\n\r\n< ! > 응고는 피샘을 채우기 어려운 위급한 상황에 도움이 되며, 평소 체력 유지에도 사용할 수 있습니다.\r\n\r\n< ! > 잔혹한 제압는 필요할 때 체력을 회복합니다. 체력이 낮으면 적을 붙잡아 포식하세요.</color>",
+        "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager는 처치한 적에게서 체력을 회복하며 전투를 이어 가는 민첩한 근접 전사입니다.<color=#CCD3E0>\r\n\r\n< ! > 벽 점프를 충전하면 비행하는 적을 상대하기 좋습니다.\r\n\r\n< ! > 가르기는 강력한 공격을 끊으면서 피해량을 유지하는 데 유용합니다.\r\n\r\n< ! > 응고는 피샘을 채우기 어려운 위급한 상황에 도움이 되며, 평소 체력 유지에도 사용할 수 있습니다.\r\n\r\n< ! > 잔혹한 제압은 필요할 때 체력을 회복합니다. 체력이 낮으면 적을 붙잡아 포식하세요.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "냉담한 찬탈자",
         "ROB_RAVAGER_BODY_LORE": "Ravager는 특별한 힘을 가지고 태어나지 않았습니다...\n\n...대신 피로 물든 저주받은 카타나를 가지고 태어났지만, 어느 날 똥 차원에 가서 사악한 힘을 만났습니다.....\n\n마침내 똥 차원에서 탈출한 그는 이 엄청난 사악한 힘을 직접 휘두르며 우주를 파괴하기 위해 Petrichor V에 왔습니다.",
         "ROB_RAVAGER_BODY_OUTRO_FLAVOR": "..그래서 그는 모독할 새로운 땅을 찾아 떠났습니다.",
@@ -29,7 +29,7 @@
         "ROB_RAVAGER_BODY_PASSIVE2_DESCRIPTION": "<style=cIsHealth>체력 10%</style>. 공중에서 점프하면 <style=cIsUtility>전방 점멸</style>을 충전합니다. 점프당 한 번 사용 가능하며, <style=cIsDamage>근접 공격</style>을 적중시키면 이 능력이 초기화됩니다.",
         "ROB_RAVAGER_BODY_PASSIVE3_NAME": "뒤틀린 돌연변이 (이전)",
         "ROB_RAVAGER_BODY_PASSIVE3_DESCRIPTION": "<style=cIsHealth>현재 체력의 5%를 소모합니다.</style> 공중에서 점프하면 <style=cIsUtility>전방으로 점멸</style>합니다. 점프당 한 번 사용 가능하며, <style=cIsDamage>근접 공격</style>을 적중시키면 이 능력이 초기화됩니다.",
-        "ROB_RAVAGER_BODY_CONFIRM_NAME": "확인하다",
+        "ROB_RAVAGER_BODY_CONFIRM_NAME": "확인",
         "ROB_RAVAGER_BODY_CONFIRM_DESCRIPTION": "현재 스킬을 계속 사용하세요.",
         "ROB_RAVAGER_BODY_CANCEL_NAME": "취소",
         "ROB_RAVAGER_BODY_CANCEL_DESCRIPTION": "현재 스킬을 취소합니다.",

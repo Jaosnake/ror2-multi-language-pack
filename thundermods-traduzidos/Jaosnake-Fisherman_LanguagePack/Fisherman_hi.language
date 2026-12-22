@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>गैर-घातक</style><style=cSub> मार नहीं सकता।</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>बंधन</style><style=cSub> चलने की गति <style=cIsDamage>30%</style> घटाता है।</style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>अधूरा</style><style=cSub>क्षमता अभी विकास में है, जिसका अर्थ है कि यह शायद ठीक से काम न करे और बदलने की संभावना है।</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>पुनर्योजी</style><style=cSub>0.5s में अपने अधिकतम स्वास्थ्य का 5% ठीक करें</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>पुनर्जीवी</style><style=cSub>0.5s में अपने अधिकतम स्वास्थ्य का 5% ठीक करें</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>प्रहार योग्य</style><style=cSub>इस सेवक को आपकी क्षमताओं से क्षति पहुँच सकती है और धकेला जा सकता है।</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>आत्मबद्ध</style><style=cSub>यह सेवक आपके आइटम नहीं अपनाता, लेकिन इसके द्वारा दी गई सारी क्षति आपकी अपनी मानी जाती है।</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>निर्देशनीय</style><style=cSub> प्लेटफ़ॉर्म को लक्षित स्थान पर निर्देशित करने के लिए इस क्षमता को फिर से सक्रिय करें। इसे नष्ट करने के लिए क्षमता को दबाए रखें।</style>",
@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>युद्धपोत</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "एक चिपकने वाला बम दागें जो मछलियों को <style=cIsUtility>बाँधता है</style>। <style=cIsUtility>बंधी हुई</style> मछलियों को अंदर <color=#d299ff>हुक</color> करने और <style=cIsDamage>2x500% क्षति</style> के साथ विस्फोट करने के लिए फिर से सक्रिय करें।",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>नसें शांत करें</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>स्तब्धकारी</style>। <style=cIsDamage>पुनर्योजी।</style> <style=cIsDamage>400% क्षति</style> के लिए एक ज़ोरदार अपरकट मारें। फिर <style=cIsDamage>150% क्षति</style> के लिए एक बोतल फेंकें।",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>स्तब्धकारी</style>। <style=cIsDamage>पुनर्जीवी।</style> <style=cIsDamage>400% क्षति</style> के लिए एक ज़ोरदार अपरकट मारें। फिर <style=cIsDamage>150% क्षति</style> के लिए एक बोतल फेंकें।",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: महारत",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Fisherman के रूप में, Monsoon पर गेम जीतें या खुद को अस्तित्व से मिटा दें।"
   }

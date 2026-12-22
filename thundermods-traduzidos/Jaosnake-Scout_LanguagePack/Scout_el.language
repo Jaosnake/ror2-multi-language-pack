@@ -16,7 +16,7 @@
     "KENKO_SCOUT_PRIMARY_BONK_NAME": "Πόδι του Ελέφαντα",
     "KENKO_SCOUT_PRIMARY_BONK_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Χτύπα με το ρόπαλό σου για <style=cIsDamage>300% ζημιά</style>.",
     "KENKO_SCOUT_SECONDARY_CLEAVER_NAME": "Τοξικός Μπαλτάς",
-    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Πέταξε τον μπαλτά σου προκαλώντας <style=cIsDamage>Μάρανση</style> και <style=cIsDamage>400% ζημιά</style>. Καταφέρει <style=cIsDamage>Κρίσιμα Χτυπήματα</style> και <style=cIsHealing>Δηλητηριάζει</style> <style=cIsDamage>Ζαλισμένους</style> εχθρούς.",
+    "KENKO_SCOUT_SECONDARY_CLEAVER_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Πέταξε τον μπαλτά σου προκαλώντας <style=cIsDamage>Μάρανση</style> και <style=cIsDamage>400% ζημιά</style>. Καταφέρνει <style=cIsDamage>Κρίσιμα Χτυπήματα</style> και <style=cIsHealing>Δηλητηριάζει</style> <style=cIsDamage>Ζαλισμένους</style> εχθρούς.",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_NAME": "Αγκαθωτή Μπάλα",
     "KENKO_SCOUT_SECONDARY_SPIKEDBALL_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Χτύπα την μπάλα μπέιζμπολ <style=cIsDamage>Ζαλίζοντας</style> και προκαλώντας <style=cIsDamage>300% ζημιά</style>. Η διάρκεια της <style=cIsDamage>Ζάλης</style> αυξάνεται με την απόσταση που διανύθηκε.",
     "KENKO_SCOUT_UTILITY_ATOMICBLAST_NAME": "Ατομική Έκρηξη",

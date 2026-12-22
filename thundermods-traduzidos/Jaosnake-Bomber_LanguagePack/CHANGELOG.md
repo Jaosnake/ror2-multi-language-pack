@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 90 texts corrected, in 19 languages.
+- Fixed translation errors in the story text, skill descriptions and names across 22 languages; official Sticky Bomb names and untranslated character name.
+
 ## 1.0.4
 
 - Latin: the mastery achievement now keeps Monsoon in English, as in every other language.

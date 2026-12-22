@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Nicht-tödlich</style><style=cSub> Kann nicht töten.</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Anketten</style><style=cSub> Verringert die Bewegungsgeschwindigkeit um <style=cIsDamage>30%.</style></style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>UNFERTIG</style><style=cSub>Die Fähigkeit befindet sich noch in Entwicklung, funktioniert also wahrscheinlich schlecht und wird sich vermutlich noch ändern.</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerativ</style><style=cSub>Heilt 5% deines maximalen Lebens über 0,5 Sek.</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regenerierend</style><style=cSub>Heilt 5% deines maximalen Lebens über 0,5 Sek.</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Schlagbar</style><style=cSub>Dieser Diener kann durch deine Fähigkeiten beschädigt und weggestoßen werden.</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Seelengebunden</style><style=cSub>Dieser Diener erbt deine Gegenstände nicht, aber jeglicher Schaden, den er austeilt, zählt als dein eigener.</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Lenkbar</style><style=cSub> Erneut aktivieren, um die Plattform zu einem Zielort zu steuern. Gedrückt halten, um sie zu zerstören.</style>",
@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "Feuere eine Haftbombe ab, die Fische <style=cIsUtility>Ankettet</style>. Erneut aktivieren, um <style=cIsUtility>Angekettete</style> Fische nach innen zu <color=#d299ff>Haken</color> und für <style=cIsDamage>2x500% Schaden</style> zu detonieren.",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>Nerven beruhigen</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Betäubend</style>. <style=cIsDamage>Regenerativ.</style> Führe einen kraftvollen Aufwärtshaken für <style=cIsDamage>400% Schaden</style> aus. Wirf anschließend eine Flasche für <style=cIsDamage>150% Schaden.</style>",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>Schockend</style>. <style=cIsDamage>Regenerierend.</style> Führe einen kraftvollen Aufwärtshaken für <style=cIsDamage>400% Schaden</style> aus. Wirf anschließend eine Flasche für <style=cIsDamage>150% Schaden.</style>",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: Meisterschaft",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Als Fisherman das Spiel abschließen oder sich auf Monsoon auslöschen."
   }

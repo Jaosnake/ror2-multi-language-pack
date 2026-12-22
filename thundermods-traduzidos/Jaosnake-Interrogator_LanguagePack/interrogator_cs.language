@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..a tak zmizel, potrestán za své zločiny.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Alternativní",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Trýzeň",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> může zasahovat spojence i nepřátele a být jimi zasažen. Útočníci, kteří zasáhnou <color=#FFBF66>Interrogator</color>, jsou označeni jako <color=#FFBF66>Viník</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> může zasahovat spojence i nepřátele a být jimi zasažen. Útočníci, kteří zasáhnou <color=#FFBF66>Interrogatora</color>, jsou označeni jako <color=#FFBF66>Viník</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Brutální úder",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Máchneš před sebe a způsobíš <style=cIsDamage>320% poškození</style>. Pokud útok mine, utrpíš místo toho <style=cIsDamage>poškození</style> ty sám.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Rvačka",

@@ -28,7 +28,7 @@
     "ACHIEVEMENT_KENKO_BANSHEE_UNLOCK_ACHIEVEMENT_DESCRIPTION": "地面に複数回触れずにステージをクリアする。",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_NAME": "Banshee：マスタリー",
     "ACHIEVEMENT_KENKO_BANSHEE_MASTERYACHIEVEMENT_DESCRIPTION": "BansheeでMonsoonのゲームをクリアするか、自らを抹消する。",
-    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>俊敏</style><style=cSub>このスキルはスプリント中にも使用できる。</style>",
+    "<style=cKeywordName>Agile</style><style=cSub>The skill can be used while sprinting.</style>": "<style=cKeywordName>敏捷</style><style=cSub>このスキルはスプリント中にも使用できる。</style>",
     "<style=cKeywordName>Omen</style><style=cSub>This skill fires an <color=#ba8fff>Ethereal Wisp</color> when completed which deals <style=cIsDamage>200% damage</style> on hit and restores <style=cIsUtility>1</style> stock to your secondary skill.</style>": "<style=cKeywordName>オーメン</style><style=cSub>このスキルの完了時に<color=#ba8fff>エーテルウィスプ</color>を発射し、命中時に<style=cIsDamage>200%ダメージ</style>を与え、セカンダリスキルのストックを<style=cIsUtility>1</style>回復する。</style>",
     "<style=cKeywordName>Aerodynamic</style><style=cSub>The skill deals more damage the longer the distance traveled before impact.</style>": "<style=cKeywordName>空力</style><style=cSub>着弾までに移動した距離が長いほど、スキルのダメージが増加する。</style>"
   }

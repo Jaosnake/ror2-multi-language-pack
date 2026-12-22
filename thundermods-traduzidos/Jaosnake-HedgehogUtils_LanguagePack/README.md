@@ -1,6 +1,6 @@
 # HedgehogUtils — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [HedgehogUtils](https://thunderstore.io/c/riskofrain2/p/ds_gaming/HedgehogUtils/), by ds_gaming: the shared Hedgehog content: Chaos Emeralds, their lore, the Super form, the Chaos Emeralds artifact, momentum passive and voiceline options. Install it and play in your language. Complete Sonic translation needs both packs: this one and [Sonic the Hedgehog Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SonicTheHedgehog_LanguagePack/).
 

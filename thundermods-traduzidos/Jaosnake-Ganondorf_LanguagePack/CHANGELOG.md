@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Total in this version: about 100 texts corrected, in 19 languages.
+- Fixed translation errors found in a full re-read. Move names now follow the official Super Smash Bros. names, and large numbers follow each language.
+
 ## 1.0.3
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

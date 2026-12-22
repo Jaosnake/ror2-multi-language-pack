@@ -4,7 +4,7 @@
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader는 기동성을 희생하는 대신 높은 생존력을 지닌 거구입니다.<color=#CCD3E0>\n\n< ! > 공격 속도와 이동 속도는 증가하지 않습니다.\n\n< ! > 대신 공격 속도 보너스는 피해로, 이동 속도 보너스는 방어력으로 전환됩니다.\n\n< ! > 해방된 분노는 공격 속도와 이동 속도의 상한을 해제하며, 보너스도 함께 부여합니다.\n\n< ! > 포스는 전방의 원뿔 범위에 있는 모든 대상에게 영향을 줍니다.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "선택받은 자",
     "POPCORN_DARTHVADER_BODY_LORE": "두려움은 어두운 면으로 향하는 길이다. 두려움은 분노를 낳고, 분노는 증오를 낳으며, 증오는 고통을 낳는다.\n\n한때 포스에 균형을 가져올 것이라 예언되었던 유망한 제다이 아나킨 스카이워커는 슬픔과 권력의 유혹에 굴복해 어둠으로 추락했습니다. 사이버네틱 갑옷을 두르고 시스 군주 Darth Vader로 다시 태어난 그는 은하 제국의 궁극적인 집행자가 되었습니다.\n\n이제 이 외계 세계에 갇힌 암흑 군주는 오직 절대적인 굴복만을 추구합니다.",
-    "POPCORN_DARTHVADER_BODY_OUTRO_FLAVOR": "..찰나의 순간 동안, 그는 빛을 느꼈습니다.",
+    "POPCORN_DARTHVADER_BODY_OUTRO_FLAVOR": "..단 1초 더, 그는 빛을 느꼈습니다.",
     "POPCORN_DARTHVADER_BODY_OUTRO_FAILURE": "..그는 분노와 증오를 가슴에 품고, 더 많은 훈련을 위해 떠났습니다.",
     "POPCORN_DARTHVADER_BODY_DEFAULT_SKIN_NAME": "붉은 광선검",
     "POPCORN_DARTHVADER_BODY_BLUESABER_SKIN_NAME": "푸른 광선검",

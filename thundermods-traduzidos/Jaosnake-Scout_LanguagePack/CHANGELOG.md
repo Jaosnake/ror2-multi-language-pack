@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 20 texts corrected, in 11 languages.
+- Official game terms for Agile and Blight fixed, plus one Greek grammar fix, in 11 languages.
+
 ## 1.0.4
 
 - Some profanity and crude wording had been softened in these translations. An author's voice should never be toned down, so those lines are now translated literally, as strong as in the original.

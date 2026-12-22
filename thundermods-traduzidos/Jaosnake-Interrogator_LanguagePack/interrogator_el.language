@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..κι έτσι εξαφανίστηκε, τιμωρημένος για τα εγκλήματά του.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Εναλλακτική",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Μαρτύριο",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "Ο <color=#FFBF66>Interrogator</color> μπορεί να χτυπά και να χτυπιέται τόσο από συμμάχους όσο και από εχθρούς. Οι επιτιθέμενοι που χτυπούν τον <color=#FFBF66>Interrogator</color> επισημαίνονται ως <color=#FFBF66>Ένοχοι</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "Ο <color=#FFBF66>Interrogator</color> μπορεί να χτυπά τόσο συμμάχους όσο και εχθρούς και να χτυπιέται από αυτούς. Οι επιτιθέμενοι που χτυπούν τον <color=#FFBF66>Interrogator</color> επισημαίνονται ως <color=#FFBF66>Ένοχοι</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Βίαιο Χτύπημα",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Χτύπα μπροστά προκαλώντας <style=cIsDamage>320% ζημιά</style>. Αν αστοχήσεις στην επίθεση, δέχεσαι εσύ <style=cIsDamage>ζημιά</style> στη θέση της.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Συμπλοκή",

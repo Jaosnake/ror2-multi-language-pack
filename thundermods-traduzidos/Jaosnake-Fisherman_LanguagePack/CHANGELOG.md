@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 30 texts corrected, in 16 languages.
+- Fixed translation errors found in a full re-read, including number formats in several languages.
+
 ## 1.0.5
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

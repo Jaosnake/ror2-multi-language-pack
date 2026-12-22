@@ -1,6 +1,6 @@
 # Robomando — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.8-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.9-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Robomando](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/), by The_Bozos: skills, skins, achievements and lore. Install it and play in your language.
 

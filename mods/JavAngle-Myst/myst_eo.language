@@ -75,7 +75,7 @@
         "JAVANGLE_MYST_BODY_UI_SORT": "Ordigi",
         "JAVANGLE_MYST_BODY_UI_TUTORIALDESCRIPTION": "Bonvenon al la Magicit-Menuo!\n\n(Cxio cxi tie estas lauxvola kaj povas esti tute ignorata, se gxi ne placxas al vi.)\n\nCxi tie Myst povas krei kaj ekipi novajn Magicitojn, kiuj sxangxas kiajn Sorcxojn, Limojn kaj Finatakojn li povas uzi.\n\nSupre estas la ekipitaj Magicitoj, kaj dekstre estas kie neekipitaj Magicitoj estas konservataj.\nSube estas aro da opcioj por krei novajn Magicitojn.\n\nMagicitoj povas esti 'Malsintezitaj' en Latentajn Magicitojn, kiuj povas esti transformitaj en tute novajn Magicitojn.\n\nPost fino de la evento de la Teleportisto, Staza kampo aperos, frostigante la tempomezurilon de la partio kaj donante tempon al Myst por ordigi siajn magicitojn.",
         "JAVANGLE_MYST_BODY_UI_TUTORIALTITLE": "Sintezo",
-        "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_DESCRIPTION": "Pafas celsercxantan acidobulon al la Celo, kauxzante malgrandan damagxon kaj aplikante Venenon, Putron, Malrapidigon kaj Malfortigon.",
+        "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_DESCRIPTION": "Pafas celsercxantan acidobulon al la Celo, kauxzante malgrandan damagxon kaj aplikante Venenon, Velkon, Malrapidigon kaj Malfortigon.",
         "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_INFO": "MP-Kosto: 33\nDamagxo: 240%\n\nLa tempo estas la fajro, en kiu ili brulos.",
         "JAVANGLE_MYST_MAGICITE_ACIDSPLASH_NAME": "Acida Sxpruco",
         "JAVANGLE_MYST_MAGICITE_ALL_DESCRIPTION": "Ligita Sorcxo pafas al pliaj celoj aux trans pli vasta areo.",
@@ -115,7 +115,7 @@
         "JAVANGLE_MYST_MAGICITE_DOOMBOLT_INFO": "MP-Kosto: 30\nDamagxo: 250%\n\nPruvi Animon..? Li neniam diris, ke gxi devas esti la mia, mi supozas...",
         "JAVANGLE_MYST_MAGICITE_DOOMBOLT_NAME": "Pereosago",
         "JAVANGLE_MYST_MAGICITE_DUST_DESCRIPTION": "Uzata por Sintezi novajn Magicitojn",
-        "JAVANGLE_MYST_MAGICITE_DUST_LORE": "fabelteksto; se vi legas cxi tion, sal, saluton, mi forgesis aldoni fabelon, sed mi ja intencas fari tion, do voku min @JavAngle en la Modding Discord kaj diru al mi, ke mi forgesis",
+        "JAVANGLE_MYST_MAGICITE_DUST_LORE": "fonrakontoteksto; se vi legas cxi tion, sal, saluton, mi forgesis aldoni fonrakonton, sed mi ja intencas fari tion, do voku min @JavAngle en la Modding Discord kaj diru al mi, ke mi forgesis",
         "JAVANGLE_MYST_MAGICITE_DUST_NAME": "Latenta Magicito",
         "JAVANGLE_MYST_MAGICITE_DUST_PICKUP": "Uzata por Sintezi novajn Magicitojn",
         "JAVANGLE_MYST_MAGICITE_ECLIPSEGATE_DESCRIPTION": "Alvokas fragmenton de ombra potenco por kauxzi damagxon al la celo laux la mankanta MP.",
@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "MP-Kosto: 10\n\nNe gravas la ujo, sed gxia enhavo... Same validas por ni cxiuj, mi supozas...",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "Poto",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "Post mallonga Kanaligo: Tuj mortigu la celon.",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Limo-Kosto: 1\nDamagxo: 200% de la maksimuma sano de la celo\nNoto: Ne povas tuj mortigi finajn estrojn kiel Mitrix, Malplenigo aux Torditaj Kasxkaptistoj; anstatauxe kauxzas 35% de ilia maksimuma sano en damagxo.\n\nAntaux la vizagxo de la destino, ni devas lerni dauxrigi malgraux la neevitebla.",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Limo-Kosto: 1\nDamagxo: 200% de la maksimuma sano de la celo\nNoto: Ne povas tuj mortigi finajn estrojn kiel Mitrix, Malplenigo aux Torditaj Kadavromangxantoj; anstatauxe kauxzas 35% de ilia maksimuma sano en damagxo.\n\nAntaux la vizagxo de la destino, ni devas lerni antauxeniri malgraux la neevitebla.",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "Potencvorto: Morto",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "Elvoku eksplodon de pura varmego por erupcii tra la tuta mapo, mortigante cxion.",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "Limo-Kosto: 3\nDamagxo: 150% de la maksimuma sano de la celo\n\nHela ekbrilo de brulanta pasio... kaj poste restas nenio...",
@@ -224,6 +224,6 @@
         "JAVANGLE_MYST_MAGICITE_WILDMAGIC_NAME": "Sovagxa Magio",
         "JAVANGLE_MYST_MAGICITE_ZOOM_DESCRIPTION": "Teleportas la uzanton al la sekva etapo.",
         "JAVANGLE_MYST_MAGICITE_ZOOM_INFO": "Limo-Kosto: 1\nInfo: Havas 10%-an sxancon sendi al kasxita regno\n\nLa marsxo en la nekonaton formas la animon de aventuristo.",
-        "JAVANGLE_MYST_MAGICITE_ZOOM_NAME": "Zumo"
+        "JAVANGLE_MYST_MAGICITE_ZOOM_NAME": "Zoom"
     }
 }

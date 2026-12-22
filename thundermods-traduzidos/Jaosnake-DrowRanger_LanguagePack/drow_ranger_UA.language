@@ -21,7 +21,7 @@
         "DROWRANGER_SECONDARY_NAME": "Град стріл",
         "DROWRANGER_SECONDARY_DESC": "Випускає <style=cIsDamage>3 хвилі</style> пронизливих стріл, що завдають <style=cIsDamage>3x360% шкоди</style>. Кожна хвиля накладає ефект обраної стріли. Швидкість атаки скорочує тривалість підтримування з половинною ефективністю.",
         "DROWRANGER_UTILITY_NAME": "Порив",
-        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>Оглушення</style>. Створює порив вітру, який <style=cIsUtility>відкидає ворогів</style> і накладає <style=cIsUtility>3 заряди</style> ефекту вашої стріли. Надає <style=cIsUtility>50% до швидкості пересування</style> на <style=cIsUtility>4с</style> і змушує відскочити назад, якщо ви не біжите спринтом.",
+        "DROWRANGER_UTILITY_DESC": "<style=cIsDamage>Приголомшливий</style>. Створює порив вітру, який <style=cIsUtility>відкидає ворогів</style> і накладає <style=cIsUtility>3 заряди</style> ефекту вашої стріли. Надає <style=cIsUtility>50% до швидкості пересування</style> на <style=cIsUtility>4с</style> і змушує відскочити назад, якщо ви не біжите спринтом.",
         "DROWRANGER_GLACIER_NAME": "Льодовик",
         "DROWRANGER_GLACIER_DESC": "Підіймає високий <style=cIsUtility>льодовик</style> під вами на <style=cIsUtility>8с</style>, виносячи вас на вершину та <style=cIsUtility>відкидаючи найближчих ворогів</style>.",
         "DROWRANGER_SPECIAL_NAME": "Влучність",
@@ -31,6 +31,6 @@
         "DROWRANGER_KEYWORD_FROST": "<style=cKeywordName>Мороз</style><style=cSub>Знижує залишкову швидкість пересування на 15% за заряд на 3с. Складається до 10 разів. Влучання оновлюють усі заряди. Не заморожує ворогів повністю.</style>",
         "DROWRANGER_KEYWORD_HYPOTHERMIA": "<style=cKeywordName>Гіпотермія</style><style=cSub>Складається до 10 разів на 7с. Після смерті вибухає, завдаючи 150%–600% шкоди в радіусі 2–12м залежно від кількості зарядів. Вибухи поширюють Гіпотермію та викликають ланцюгову реакцію. Не сповільнює ворогів.</style>",
         "DROWRANGER_KEYWORD_RANGE": "<style=cKeywordName>Дальність стріл</style><style=cSub>Шкода основних стріл знижується понад 40м, зберігаючи 60% шкоди на 80м. Hurricane Pike розширює цю дальність.</style>",
-        "DROWRANGER_KEYWORD_ARMOR": "<style=cKeywordName>Бронебійність</style><style=cSub>Ігнорує додаткову броню. Може завдавати критичного удару та зберігає ефект обраної стріли.</style>"
+        "DROWRANGER_KEYWORD_ARMOR": "<style=cKeywordName>Бронебійність</style><style=cSub>Ігнорує додатну броню. Може завдавати критичного удару та зберігає ефект обраної стріли.</style>"
     }
 }

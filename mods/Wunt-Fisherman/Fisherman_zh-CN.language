@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>非致命</style><style=cSub> 无法击杀敌人。</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>拴束</style><style=cSub> 降低移动速度 <style=cIsDamage>30%</style>。</style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>未完成</style><style=cSub>该技能仍在开发中，可能无法正常运行且极有可能发生变化。</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>再生</style><style=cSub>在 0.5 秒内恢复 5% 的最大生命值</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>自我恢复</style><style=cSub>在 0.5 秒内恢复 5% 的最大生命值</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>可被痛击</style><style=cSub>该随从可以受到伤害并被你的技能推开。</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>灵魂绑定</style><style=cSub>该随从不会继承你的物品，但其造成的所有伤害均视作由你造成。</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>可指挥</style><style=cSub> 再次激活此技能以指挥平台移动至目标位置。长按技能以将其摧毁。</style>",
@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "发射一枚黏性炸弹以<style=cIsUtility>拴束</style>鱼类。再次激活可将<style=cIsUtility>拴束</style>的鱼类向内<color=#d299ff>钩拉</color>并引爆，造成 <style=cIsDamage>2x500% 伤害。</style>",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>平复神经</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>眩晕</style>。<style=cIsDamage>再生。</style> 施展强力上勾拳，造成 <style=cIsDamage>400% 伤害</style>。随后投掷一只酒瓶，造成 <style=cIsDamage>150% 伤害。</style>",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>眩晕</style>。<style=cIsDamage>自我恢复。</style> 施展强力上勾拳，造成 <style=cIsDamage>400% 伤害</style>。随后投掷一只酒瓶，造成 <style=cIsDamage>150% 伤害。</style>",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman：精通",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "作为 Fisherman，在 Monsoon 难度下通关游戏或抹除自己。"
   }

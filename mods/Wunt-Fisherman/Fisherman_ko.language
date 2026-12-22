@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>비살상</style><style=cSub> 처치할 수 없습니다.</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>결속</style><style=cSub> 이동 속도를 <style=cIsDamage>30%</style> 감소시킵니다.</style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>미완성</style><style=cSub>능력이 아직 개발 중이므로 제대로 작동하지 않을 수 있으며 변경될 가능성이 높습니다.</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>재생</style><style=cSub>0.5초 동안 최대 생명력의 5%를 회복합니다</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>체력 재생</style><style=cSub>0.5초 동안 최대 생명력의 5%를 회복합니다</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>타격 가능</style><style=cSub>이 하수인은 플레이어의 스킬로 피해를 입거나 밀려날 수 있습니다.</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>영혼 결속</style><style=cSub>이 하수인은 아이템을 계승하지 않지만, 가하는 모든 피해는 플레이어의 피해로 취급됩니다.</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>조종 가능</style><style=cSub> 이 능력을 다시 시전하여 플랫폼을 지정한 위치로 이동시킵니다. 길게 눌러 파괴합니다.</style>",
@@ -32,7 +32,7 @@
     "WUNT_FISHERMAN_SPECIAL_BOMB_NAME": "<color=#152f5b>Man o' War</color>",
     "WUNT_FISHERMAN_SPECIAL_BOMB_DESCRIPTION": "물고기를 <style=cIsUtility>결속</style>하는 점착 폭탄을 발사합니다. 재시전하여 <style=cIsUtility>결속</style>된 물고기를 안쪽으로 <color=#d299ff>낚아채고</color> 폭발시켜 <style=cIsDamage>2x500%의 피해</style>를 입힙니다.",
     "WUNT_FISHERMAN_SPECIAL_DRINK_NAME": "<color=#152f5b>신경 진정</color>",
-    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>기절</style>. <style=cIsDamage>재생.</style> 강력한 어퍼컷을 날려 <style=cIsDamage>400%의 피해</style>를 입힙니다. 그다음 병을 던져 <style=cIsDamage>150%의 피해</style>를 입힙니다.",
+    "WUNT_FISHERMAN_SPECIAL_DRINK_DESCRIPTION": "<style=cIsDamage>마비</style>. <style=cIsDamage>체력 재생.</style> 강력한 어퍼컷을 날려 <style=cIsDamage>400%의 피해</style>를 입힙니다. 그다음 병을 던져 <style=cIsDamage>150%의 피해</style>를 입힙니다.",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_NAME": "Fisherman: 숙련",
     "ACHIEVEMENT_WUNT_FISHERMAN_MASTERYACHIEVEMENT_DESCRIPTION": "Fisherman으로 Monsoon 난이도에서 게임을 클리어하거나 자신을 소멸시키세요."
   }

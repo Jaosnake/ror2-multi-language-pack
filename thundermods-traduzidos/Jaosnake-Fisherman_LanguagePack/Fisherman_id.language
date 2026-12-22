@@ -10,7 +10,7 @@
     "WUNT_FISHERMAN_KEYWORD_NONLETHAL": "<style=cKeywordName>Non-Mematikan</style><style=cSub> Tidak dapat membunuh.</style>",
     "WUNT_FISHERMAN_KEYWORD_TETHER": "<style=cKeywordName>Tambat</style><style=cSub> Mengurangi kecepatan gerak sebesar <style=cIsDamage>30%.</style></style>",
     "WUNT_FISHERMAN_KEYWORD_UNFINISHED": "<style=cKeywordName>BELUM SELESAI</style><style=cSub>Skill ini masih dalam pengembangan, artinya mungkin belum berfungsi dengan baik dan kemungkinan besar akan berubah.</style>",
-    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regeneratif</style><style=cSub>Memulihkan 5% dari nyawa maksimummu selama 0.5s</style>",
+    "WUNT_FISHERMAN_KEYWORD_DAUNTLESS": "<style=cKeywordName>Regeneratif</style><style=cSub>Memulihkan 5% dari nyawa maksimummu selama 0,5s</style>",
     "WUNT_FISHERMAN_KEYWORD_SMACK": "<style=cKeywordName>Bisa Dipukul</style><style=cSub>Minion ini dapat menerima damage dan didorong oleh skill milikmu.</style>",
     "WUNT_FISHERMAN_KEYWORD_LINKED": "<style=cKeywordName>Terikat Jiwa</style><style=cSub>Minion ini tidak mewarisi item milikmu, tetapi semua damage yang dihasilkannya dianggap sebagai milikmu.</style>",
     "WUNT_FISHERMAN_KEYWORD_DIRECT": "<style=cKeywordName>Bisa Diarahkan</style><style=cSub> Aktifkan ulang skill ini untuk mengarahkan platform ke lokasi yang ditargetkan. Tahan skill untuk menghancurkannya.</style>",

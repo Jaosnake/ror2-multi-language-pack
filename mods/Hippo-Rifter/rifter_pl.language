@@ -27,6 +27,7 @@
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_NAME": "Rifter: Mistrzostwo",
     "ACHIEVEMENT_BLAKE_RIFTER_MASTERYACHIEVEMENT_DESCRIPTION": "Jako Rifter ukończ grę lub unicestwij się na poziomie Monsoon.",
     "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_DESCRIPTION": "Teleportuj naraz 10 lub więcej przeciwników!",
-    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Miażdżące</style><style=cSub>Obrażenia zwiększone o <style=cIsDamage>120%</style> za każdego trafionego przeciwnika.</style>"
+    "<style=cKeywordName>Crushing</style><style=cSub>Damage increased by <style=cIsDamage>120%</style> per enemy hit.</style>": "<style=cKeywordName>Miażdżące</style><style=cSub>Obrażenia zwiększone o <style=cIsDamage>120%</style> za każdego trafionego przeciwnika.</style>",
+    "ACHIEVEMENT_BLAKE_RIFTER_BUCKSHOT_ACHIEVEMENT_NAME": "Rifter: Plątanie Rzeczywistości"
   }
 }

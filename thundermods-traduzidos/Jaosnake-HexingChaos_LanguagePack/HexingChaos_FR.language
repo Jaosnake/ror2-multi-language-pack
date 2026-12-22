@@ -25,12 +25,12 @@
     "ITEM_CURSEFASTERSTORM_DESCRIPTION": "La Tempête arrive <style=cDeath>40 secondes</style> plus tôt <style=cStack>(-20 par cumul)</style>.",
     "ITEM_CURSECONVERGENCE_NAME": "Malédiction de la convergence",
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>Réduit</style> le rayon du Téléporteur.",
-    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Réduit de <style=cDeath>30%</style> <style=cStack>(-30% par cumul)</style> le rayon du Téléporteur et des zones à défendre, telles que les Champs du Néant.",
+    "ITEM_CURSECONVERGENCE_DESCRIPTION": "Réduit de <style=cDeath>30%</style> <style=cStack>(-30% par cumul)</style> le rayon du Téléporteur et des zones à défendre, telles que les Champs astraux.",
     "ITEM_CURSEIMMORTALGUP_NAME": "Malédiction de l'inéluctable",
     "ITEM_CURSEIMMORTALGUP_PICKUP": "Un <style=cDeath>Gip immortel</style> vous poursuit.",
     "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Un <style=cDeath>Gip immortel</style> vous poursuit et <style=cDeath>vous tue sur-le-champ</style>. Le <style=cDeath>Gip immortel</style> se déplace <style=cIsUtility>0%</style> plus vite <style=cStack>(+20% par cumul)</style>.",
     "ITEM_CURSEINFESTORSHRINE_NAME": "Malédiction des nuisibles",
-    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Chaque sanctuaire fait apparaître des <style=cDeath>Infesteurs du Néant</style>. L'effet s'applique aussi aux alliés.",
-    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Activer un sanctuaire fait apparaître <style=cIsUtility>1-3</style> <style=cStack>(+1 par cumul)</style> <style=cDeath>Infesteurs du Néant</style>.\nL'effet s'applique aussi aux alliés."
+    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Chaque sanctuaire fait apparaître des <style=cDeath>Infestateurs du vide</style>. L'effet s'applique aussi aux alliés.",
+    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Activer un sanctuaire fait apparaître <style=cIsUtility>1-3</style> <style=cStack>(+1 par cumul)</style> <style=cDeath>Infestateurs du vide</style>.\nL'effet s'applique aussi aux alliés."
   }
 }

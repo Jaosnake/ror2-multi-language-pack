@@ -66,7 +66,7 @@
         "KEYWORD_REDGUY_PUNCH": "<style=cKeywordName>強化効果</style><style=cSub>連続パンチを放ち、大ダメージを与える。</style>",
         "ROB_RAVAGER_BODY_UNLOCKABLE_UNLOCKABLE_NAME": "ハルマゲドンの夢",
         "ROB_RAVAGER_BODY_UNLOCKABLE_ACHIEVEMENT_NAME": "ハルマゲドンの夢",
-        "ROB_RAVAGER_BODY_UNLOCKABLE_ACHIEVEMENT_DESC": "敵 1 人に 50 スタックの流血を適用します。",
+        "ROB_RAVAGER_BODY_UNLOCKABLE_ACHIEVEMENT_DESC": "敵1体に50スタックの流血を適用します。",
         "ROB_RAVAGER_BODY_MONSOONUNLOCKABLE_UNLOCKABLE_NAME": "Ravager：熟達",
         "ROB_RAVAGER_BODY_MONSOONUNLOCKABLE_ACHIEVEMENT_NAME": "Ravager：熟達",
         "ROB_RAVAGER_BODY_MONSOONUNLOCKABLE_ACHIEVEMENT_DESC": "Ravagerとして難易度Monsoonでゲームをクリアまたは自分自身を消す。",

@@ -1,13 +1,13 @@
 {
   "pt-BR": {
-    "GUNSLINGER_RING_ITEM_NAME": "Anel Perverso",
+    "GUNSLINGER_RING_ITEM_NAME": "Anel Maligno",
     "GUNSLINGER_RING_ITEM_DESC": "<style=cIsDamage>+6% de chance de acerto crítico.</style> Eliminar inimigos com um '<style=cIsDamage>Acerto Crítico</style>' <style=cIsDamage>invoca seu espírito sombrio</style> com <style=cIsDamage>25% dos atributos</style> do inimigo eliminado. Recarrega a cada <style=cIsUtility>10s</style>. Dura <style=cIsDamage>30s</style> <style=cStack>(+30s por acúmulo)</style>.",
     "GUNSLINGER_RING_ITEM_PICKUP": "Eliminar um inimigo com um 'Acerto Crítico' invoca seu espírito sombrio.",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerSurvivorAchievement",
     "GUNSLINGER_UNLOCKABLE_REWARD_ID": "GunslingerSurvivorReward",
     "GUNSLINGER_UNLOCKABLE_NAME": "Gunslinger Renascido",
     "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_NAME": "Renascido",
-    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Seja derrotado por um Fogo-fátuo Maior jogando como Bandit.",
+    "GUNSLINGER_UNLOCKABLE_ACHIEVEMENT_DESC": "Seja derrotado por um Espírito Superior jogando como Bandido.",
     "GUNSLINGER_MASTERY_ACHIEVEMENT_ID": "GunslingerMasteryAchievement",
     "GUNSLINGER_MASTERY_REWARD_ID": "GunslingerMasteryReward",
     "GUNSLINGER_MASTERY_NAME": "Gunslinger: Maestria",
@@ -22,7 +22,7 @@
     "GUNSLINGER_DEADEYE_UNLOCKABLE_REWARD_ID": "GunslingerDeadeyeReward",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_NAME": "Gunslinger: Tiro Certeiro",
     "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Eu Mato Com o Coração",
-    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Desfira o golpe fatal em 5 chefes com Soul Piercer em uma única partida.",
+    "GUNSLINGER_DEADEYE_UNLOCKABLE_ACHIEVEMENT_DESC": "Desfira o golpe fatal em 5 chefes com Perfurador de Almas em uma única partida.",
     "GUNSLINGER_PREON_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerPreonAchievement",
     "GUNSLINGER_PREON_UNLOCKABLE_REWARD_ID": "GunslingerPreonReward",
     "GUNSLINGER_PREON_UNLOCKABLE_NAME": "Gunslinger: Preon no Coldre",
@@ -37,7 +37,7 @@
     "GUNSLINGER_UNLOAD_UNLOCKABLE_REWARD_ID": "GunslingerUnloadReward",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_NAME": "Gunslinger: Fim da Linha",
     "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Fim da Linha",
-    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, vença o jogo com pelo menos 5 Shaped Glasses.",
+    "GUNSLINGER_UNLOAD_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, vença o jogo com pelo menos 5 Vidros Configurados.",
     "GUNSLINGER_LORD_UNLOCKABLE_ACHIEVEMENT_ID": "GunslingerLordAchievement",
     "GUNSLINGER_LORD_UNLOCKABLE_REWARD_ID": "GunslingerLordReward",
     "GUNSLINGER_LORD_UNLOCKABLE_NAME": "Gunslinger: Órgãos Elétricos",
@@ -62,7 +62,7 @@
     "GUNSLINGER_GAMBLE_UNLOCKABLE_REWARD_ID": "GunslingerGambleReward",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_NAME": "Gunslinger: Sete da Sorte",
     "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_NAME": "Gunslinger: Sete da Sorte",
-    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, tenha sucesso em um Shrine of Chance 7 vezes seguidas em uma única partida.",
+    "GUNSLINGER_GAMBLE_UNLOCKABLE_ACHIEVEMENT_DESC": "Como Gunslinger, tenha sucesso em um Templo do Acaso 7 vezes seguidas em uma única partida.",
     "GUNSLINGER_GAUNTLET_ITEM_NAME": "Manopla do Infinito",
     "GUNSLINGER_GAUNTLET_ITEM_DESC": "<style=cIsDamage>Elimina 50%</style> de <style=cIsHealth>todos</style> os seres vivos aleatoriamente. Recarrega a cada <style=cIsUtility>60s</style>.",
     "GUNSLINGER_GAUNTLET_ITEM_PICKUP": "Elimine metade de toda a vida aleatoriamente.",
@@ -93,6 +93,6 @@
     "GUNSLINGER_DESCRIPTION": "O esqueleto mais rápido do oeste.<color=#CCD3E0></color>",
     "GUNSLINGER_OUTRO": "..e assim ele partiu, cantando Take Me Home.",
     "GUNSLINGER_FAIL": "..e assim ele desapareceu, nos confins do espaço.",
-    "GUNSLINGER_RING_ITEM_LORE": "Como o último Anel Perverso restante, espero uma quantia substancial."
+    "GUNSLINGER_RING_ITEM_LORE": "Como o último Anel Maligno restante, espero uma quantia substancial."
   }
 }

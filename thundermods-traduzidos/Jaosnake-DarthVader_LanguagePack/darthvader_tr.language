@@ -15,7 +15,7 @@
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_NAME": "Bekleme Süresi Odaklı",
     "POPCORN_DARTHVADER_BODY_PASSIVE_COOLDOWN_DESCRIPTION": "Yeteneklerin bekleme süresi vardır; yakın dövüş saldırıları tüm bekleme sürelerini 1 saniye azaltır.\nDüşüş hızı azaltılmıştır; zıplamaya basılı tutmak hızlı düşüş sağlar.",
     "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_NAME": "Enerji Odaklı",
-    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Yetenekler enerji harcar, saniyede %2.5 enerji yeniler; yakın dövüş saldırıları 10 enerji yeniler (saldırı hızına göre artar).\nYük tabanlı eşyalar toplam enerjiyi artırır. Bekleme süresi tabanlı eşyalar enerji bedellerini azaltır.\nZıplamaya basılı tutmak Darth Vader'ın bir bedel karşılığında süper zıplama yapmasını sağlar; basılı tutmak ayrıca düşüşünü yavaşlatır.",
+    "POPCORN_DARTHVADER_BODY_PASSIVE_ENERGY_DESCRIPTION": "Yetenekler enerji harcar, saniyede %2,5 enerji yeniler; yakın dövüş saldırıları 10 enerji yeniler (saldırı hızına göre artar).\nYük tabanlı eşyalar toplam enerjiyi artırır. Bekleme süresi tabanlı eşyalar enerji bedellerini azaltır.\nZıplamaya basılı tutmak Darth Vader'ın bir bedel karşılığında süper zıplama yapmasını sağlar; basılı tutmak ayrıca düşüşünü de bir bedel karşılığında yavaşlatır.",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_NAME": "Işın Kılıcı",
     "POPCORN_DARTHVADER_BODY_PRIMARY_SLASH_DESCRIPTION": "<style=cIsUtility>Çevik.</style> İleriye doğru savurarak <style=cIsDamage>%200 hasar</style> verin.",
     "POPCORN_DARTHVADER_BODY_SECONDARY_FORCE_NAME": "Güç İtme/Çekme",

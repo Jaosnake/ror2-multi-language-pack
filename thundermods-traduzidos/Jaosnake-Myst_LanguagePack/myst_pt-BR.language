@@ -196,7 +196,7 @@
         "JAVANGLE_MYST_MAGICITE_POT_INFO": "Custo de PM: 10\n\nNão é o recipiente, mas o que há dentro... O mesmo vale para todos nós, suponho...",
         "JAVANGLE_MYST_MAGICITE_POT_NAME": "Pote",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_DESCRIPTION": "Após uma breve Canalização: Abate o alvo instantaneamente.",
-        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Custo de Limite: 1\nDano: 200% da saúde máxima do alvo\nNota: Não pode abater instantaneamente chefes finais como Mithrix, Prole Nula ou Saqueadores Distorcidos; em vez disso, causa 35% de sua saúde máxima em dano.\n\nDiante do destino, devemos aprender a seguir em frente, apesar do inevitável.",
+        "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_INFO": "Custo de Limite: 1\nDano: 200% da saúde máxima do alvo\nNota: Não pode abater instantaneamente chefes finais como Mithrix, Prole Nula ou Saqueadores Deturpados; em vez disso, causa 35% de sua saúde máxima em dano.\n\nDiante do destino, devemos aprender a seguir em frente, apesar do inevitável.",
         "JAVANGLE_MYST_MAGICITE_POWERWORDKILL_NAME": "Palavra de Poder: Matar",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_DESCRIPTION": "Evoque uma onda de calor puro que irrompe por todo o mapa, matando tudo.",
         "JAVANGLE_MYST_MAGICITE_PYROCLASM_INFO": "Custo de Limite: 3\nDano: 150% da saúde máxima do alvo\n\nUm clarão intenso de paixão ardente... e então não resta nada...",

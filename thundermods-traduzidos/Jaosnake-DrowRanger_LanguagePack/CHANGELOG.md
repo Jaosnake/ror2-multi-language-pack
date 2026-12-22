@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 10 texts corrected, in 8 languages.
+- Item and keyword names now match the ones shown in game (Japanese, Korean, German, Ukrainian, Chinese, Turkish, Esperanto, Latin); fixed wording errors in German, Ukrainian, Esperanto and Latin.
+
 ## 1.0.4
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

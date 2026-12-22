@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 1.0.2
+
+- Corrigidos cerca de 40 textos: nomes oficiais do jogo (Ser Intocado, Potencial Nulo, Berço Nulo, Comando, Engenheiro, Salamandra, Prole Nula e outros), concordância e sentido.
+
 ## 1.0.1
 
 - Duas histórias mostravam "\n" escrito na tela; agora a linha quebra no lugar certo.

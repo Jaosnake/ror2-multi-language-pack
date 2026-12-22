@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..і так він зник, покараний за свої злочини.",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "Альтернативний",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "Тортури",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> може завдавати ударів і отримувати їх як від союзників, так і від ворогів. Нападники, які влучили по <color=#FFBF66>Interrogator</color>, позначаються як <color=#FFBF66>Винен</color>.",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> може завдавати ударів як по союзниках, так і по ворогах, і сам може отримувати удари від них. Нападники, які влучили по <color=#FFBF66>Interrogator</color>, позначаються як <color=#FFBF66>Винен</color>.",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "Жорстокий удар",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "Змахніть перед собою, завдаючи <style=cIsDamage>320% шкоди</style>. Промах змусить вас самого отримати <style=cIsDamage>шкоду</style>.",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "Бійка",

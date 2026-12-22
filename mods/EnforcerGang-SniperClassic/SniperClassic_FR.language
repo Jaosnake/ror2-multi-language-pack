@@ -25,7 +25,7 @@
     "SNIPERCLASSIC_SPECIAL_ALT_NAME": "Observateur : PERTURBATION",
     "SNIPERCLASSIC_SPECIAL_ALT_DESCRIPTION": "<style=cIsDamage>Étourdissant</style>. <style=cIsDamage>Analysez un ennemi</style> pendant 7 secondes, <style=cIsUtility>distrayant</style> les ennemis proches tout en infligeant <style=cIsDamage>7x100% de dégâts</style>.",
     "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_NAME": "Observateur : ÉRUPTION",
-    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_DESCRIPTION": "<style=cIsDamage>Électrocutant</style>. <style=cIsDamage>Analysez un ennemi</style> pendant 7 secondes, <style=cIsUtility>distrayant</style> les ennemis proches tout en infligeant <style=cIsDamage>7x200% de dégâts</style>.",
+    "SNIPERCLASSIC_SPECIAL_ALT_SCEPTER_DESCRIPTION": "<style=cIsDamage>Électrochoc</style>. <style=cIsDamage>Analysez un ennemi</style> pendant 7 secondes, <style=cIsUtility>distrayant</style> les ennemis proches tout en infligeant <style=cIsDamage>7x200% de dégâts</style>.",
     "KEYWORD_SNIPERCLASSIC_OVERCHARGE": "<style=cKeywordName>Surcharge</style><style=cSub>Les charges supplémentaires de la <style=cIsUtility>compétence secondaire</style> vous permettent de charger au-delà du maximum pour encore plus de dégâts.</style>",
     "KEYWORD_SNIPERCLASSIC_WEAKPOINT": "<style=cKeywordName>Point faible</style><style=cSub>Certaines zones des ennemis sont identifiées comme contenant des <style=cIsDamage>Points faibles</style>. Frapper un <style=cIsDamage>Point faible</style> inflige <style=cIsDamage>50%</style> de dégâts supplémentaires.</style>",
     "KEYWORD_SNIPERCLASSIC_ANALYZED": "<style=cKeywordName>Analysé</style><style=cSub>Réduit la vitesse de déplacement de <style=cIsDamage>40%</style> et réduit l'armure de <style=cIsDamage>30</style>.</style>",

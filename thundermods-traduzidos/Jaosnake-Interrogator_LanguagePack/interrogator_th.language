@@ -8,7 +8,7 @@
     "KENKO_INTERROGATOR_OUTRO_FAILURE": "..และแล้วเขาก็หายสาบสูญ ถูกลงทัณฑ์จากอาชญากรรมของตน",
     "KENKO_INTERROGATOR_MASTERY_SKIN_NAME": "ทางเลือก",
     "KENKO_INTERROGATOR_PASSIVE_NAME": "ทรมาน",
-    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> สามารถโจมตีและถูกโจมตีได้จากทั้งพวกพ้องและศัตรู ผู้โจมตีที่ทำความเสียหายใส่ <color=#FFBF66>Interrogator</color> จะถูกทำเครื่องหมายว่าเป็น<color=#FFBF66>ผู้กระทำผิด</color>",
+    "KENKO_INTERROGATOR_PASSIVE_DESCRIPTION": "<color=#FFBF66>Interrogator</color> สามารถโจมตีได้ทั้งพวกพ้องและศัตรู และถูกทั้งสองฝ่ายโจมตีได้เช่นกัน ผู้โจมตีที่ทำความเสียหายใส่ <color=#FFBF66>Interrogator</color> จะถูกทำเครื่องหมายว่าเป็น<color=#FFBF66>ผู้กระทำผิด</color>",
     "KENKO_INTERROGATOR_PRIMARY_SWING_NAME": "ฟาดอำมหิต",
     "KENKO_INTERROGATOR_PRIMARY_SWING_DESCRIPTION": "เหวี่ยงโจมตีด้านหน้าสร้าง<style=cIsDamage>ความเสียหาย 320%</style> หากโจมตีพลาด คุณจะได้รับ<style=cIsDamage>ความเสียหาย</style>เองแทน",
     "KENKO_INTERROGATOR_SECONDARY_AFFRAY_NAME": "ทะเลาะวิวาท",

@@ -27,10 +27,10 @@
     "ITEM_CURSECONVERGENCE_PICKUP": "<style=cDeath>Verringert</style> den Radius des Teleporters.",
     "ITEM_CURSECONVERGENCE_DESCRIPTION": "Verringert den Radius des Teleporters und von Verteidigungszonen wie den Feldern der Leere um <style=cDeath>30%</style> <style=cStack>(-30% pro Stapel)</style>.",
     "ITEM_CURSEIMMORTALGUP_NAME": "Fluch der Unausweichlichkeit",
-    "ITEM_CURSEIMMORTALGUP_PICKUP": "Ein <style=cDeath>unsterblicher Gip</style> verfolgt dich.",
-    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Ein <style=cDeath>unsterblicher Gip</style> verfolgt dich und <style=cDeath>tötet dich sofort</style>. Der <style=cDeath>unsterbliche Gip</style> bewegt sich <style=cIsUtility>0%</style> schneller <style=cStack>(+20% pro Stapel)</style>.",
+    "ITEM_CURSEIMMORTALGUP_PICKUP": "Ein <style=cDeath>unsterblicher Glip</style> verfolgt dich.",
+    "ITEM_CURSEIMMORTALGUP_DESCRIPTION": "Ein <style=cDeath>unsterblicher Glip</style> verfolgt dich und <style=cDeath>tötet dich sofort</style>. Der <style=cDeath>unsterbliche Glip</style> bewegt sich <style=cIsUtility>0%</style> schneller <style=cStack>(+20% pro Stapel)</style>.",
     "ITEM_CURSEINFESTORSHRINE_NAME": "Fluch der Schädlinge",
-    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Jeder Schrein lässt <style=cDeath>Leerenparasiten</style> erscheinen. Der Effekt gilt auch für Verbündete.",
-    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Beim Aktivieren eines beliebigen Schreins erscheinen <style=cIsUtility>1-3</style> <style=cStack>(+1 pro Stapel)</style> <style=cDeath>Leerenparasiten</style>.\nDer Effekt gilt auch für Verbündete."
+    "ITEM_CURSEINFESTORSHRINE_PICKUP": "Jeder Schrein lässt <style=cDeath>Leeren-Verseucher</style> erscheinen. Der Effekt gilt auch für Verbündete.",
+    "ITEM_CURSEINFESTORSHRINE_DESCRIPTION": "Beim Aktivieren eines beliebigen Schreins erscheinen <style=cIsUtility>1-3</style> <style=cStack>(+1 pro Stapel)</style> <style=cDeath>Leeren-Verseucher</style>.\nDer Effekt gilt auch für Verbündete."
   }
 }
