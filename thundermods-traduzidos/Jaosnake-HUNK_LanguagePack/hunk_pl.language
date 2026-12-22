@@ -298,7 +298,7 @@
     "ROB_HUNK_CHEST_CONTEXT": "Otwórz skrzynię na broń",
     "ROB_HUNK_CASE_INSPECT_NAME": "Walizka z bronią",
     "ROB_HUNK_CASE_INSPECT_DESC": "Walizka zawierająca nową broń dla HUNK. Wymaga określonej karty dostępu do otwarcia.",
-    "ROB_HUNK_SPECIALCASE_INSPECT_NAME": "Skrzynia na Broń Specjalną",
+    "ROB_HUNK_SPECIALCASE_INSPECT_NAME": "Specjalna walizka z bronią",
     "ROB_HUNK_SPECIALCASE_INSPECT_DESC": "Specjalna walizka zawierająca potężną nową broń dla HUNK. Wymaga określonego poziomu poświadczenia bezpieczeństwa do otwarcia.",
     "ROB_HUNK_STARSBOX_INSPECT_NAME": "Skrzynia S.T.A.R.S.",
     "ROB_HUNK_STARSBOX_INSPECT_DESC": "Specjalne pudełko zawierające potężny sprzęt dla członków S.T.A.R.S. Wymaga odznaki do otwarcia.",

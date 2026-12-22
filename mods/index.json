@@ -1,5 +1,5 @@
 {
-  "serial": 1797965758,
+  "serial": 1797969634,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -510,8 +510,8 @@
       "package": "Jaosnake-Lee_Hyperreal_LanguagePack",
       "version": "1.0.8",
       "file": "PopcornFactory-Lee_Hyperreal/Jaosnake-Lee_Hyperreal_LanguagePack-1.0.8.zip",
-      "sha256": "39a005845594e70d202d99efde2f8abace68f123724b0a512e4e2887aa7a5624",
-      "size": 403165,
+      "sha256": "d5bdca0f509f88d6a3c913e77cf8a0f9baaa7e83cabab6cb22250100683358df",
+      "size": 403225,
       "code": false,
       "for": [
         "PopcornFactory-Lee_Hyperreal"
@@ -630,8 +630,8 @@
       "package": "Jaosnake-HUNK_LanguagePack",
       "version": "1.0.8",
       "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.8.zip",
-      "sha256": "78b9e6d4d032227d3fa1ce782560e4f1ff0712e6683acd6d5297cc7aa19c5808",
-      "size": 431889,
+      "sha256": "5b2e89fb42e07693d25e14f132c536663d5b0b7c4a6f0eb189a37ba7f4003e0d",
+      "size": 431848,
       "code": false,
       "for": [
         "rob-HUNK"
