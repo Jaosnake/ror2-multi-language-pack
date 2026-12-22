@@ -1,10 +1,18 @@
 # 🌍 P.E.L.E — Plugin for Enhanced Language Extension
 
-![Version](https://img.shields.io/badge/Version-1.1.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.1.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
 
 **Risk of Rain 2 speaks 12 languages. P.E.L.E adds 12 more.** It expands the game's language menu with Ukrainian, Esperanto, Latin, Greek, Vietnamese, Arabic, Hindi, Thai, Portuguese (Portugal), Polish, Czech and Indonesian, translating the base game and its DLCs. It depends on the official `RiskofThunder-R2API_Language` package and leaves its DLL intact on disk.
 
 It was created because custom community languages need more than translated text files: they need menu entries, font support, reliable token loading, and a way to keep many mod translations working as one coherent language pack.
+
+## 🆕 New in 1.1.3
+
+- **Text revision of the twelve extra languages: about 7,500 texts corrected**, most of them in Latin, Ukrainian and Esperanto.
+- Fixed wrong meanings, numbers and effects that did not match the English game, text left in English, and machine-sounding sentences.
+- Survivor and character names are kept as in the original, and the official difficulty names (Monsoon, Typhoon, Eclipse) stay untranslated.
+- Swearing and rough language now match the tone of the original instead of being softened.
+- Fixed Dragon Ball tutorial and menu phrases in the KingModUtilities integration.
 
 ## 🆕 New in 1.1.2
 

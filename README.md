@@ -56,7 +56,10 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 | 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita | `el`, `vi` |
 | 🇵🇹 Portuguese (Portugal) / Português (Portugal) · 🇵🇱 Polish / Polonês · 🇨🇿 Czech / Tcheco · 🇮🇩 Indonesian / Indonésio | `pt-PT`, `pl`, `cs`, `id` |
 
-🔖 Version / Versão: **1.1.2** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.2-THUNDERSTORE.zip)).
+🔖 Version / Versão: **1.1.3** on GitHub / no GitHub ([ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip)). Thunderstore: **1.1.2** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)).
+
+✨ **New in 1.1.3**
+- 📝 Text revision of the twelve extra languages: about 7,500 texts corrected, most of them in Latin, Ukrainian and Esperanto.
 
 ✨ **New in 1.1.2**
 - 🐛 Fixed the first tab of the character select screen: it said "Transformations" for every survivor. Now only Goku, Vegeta and Trunks show it; everyone else shows "Overview".
@@ -66,6 +69,9 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 - 🦀 The Arabic, Hindi and Thai renderer was rewritten from scratch in **Rust**.
 - 🧠 **Huge memory improvement:** it stays at about 10 MB for the whole session, instead of growing past 1.3 GB in long sessions (about 130× less).
 - ⚡ Opens about 17× faster; long Thai texts shrink to fit, and Polish, Czech and Vietnamese accented letters match the game's font weight. Full numbers in the [changelog](PELE/CHANGELOG.md).
+
+✨ **Novidades da 1.1.3**
+- 📝 Revisão de texto dos doze idiomas extras: cerca de 7.500 textos corrigidos, a maior parte em latim, ucraniano e esperanto.
 
 ✨ **Novidades da 1.1.2**
 - 🐛 Corrigida a primeira aba da seleção de personagem: dizia "Transformações" para todos. Agora só Goku, Vegeta e Trunks a mostram; os outros mostram "Visão geral".
@@ -80,7 +86,7 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 - Requires the official `RiskofThunder-R2API_Language`; the package does not include or modify its DLL. / Exige o R2API.Language oficial; o pacote não inclui nem altera a DLL dele.
 - Thai, Hindi and Arabic may briefly show question marks while a new screen loads. / Tailandês, hindi e árabe podem mostrar interrogações por um instante ao abrir uma tela.
 - Translations are a work in progress. / As traduções ainda estão em andamento.
-- If the [package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is unavailable (site offline, or a new version waiting for moderation), download the same ZIP from [`mods/PELE`](mods/PELE/) and add it in your mod manager with **Import local mod**. / Se a página do pacote estiver indisponível (site fora do ar ou versão nova aguardando moderação), baixe o mesmo ZIP em [`mods/PELE`](mods/PELE/) e adicione no gerenciador de mods com **Import local mod**.
+- If the [package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) is unavailable (site offline, or a new version waiting for moderation), download the ZIP from [`mods/PELE`](mods/PELE/) and add it in your mod manager with **Import local mod**. / Se a página do pacote estiver indisponível (site fora do ar ou versão nova aguardando moderação), baixe o ZIP em [`mods/PELE`](mods/PELE/) e adicione no gerenciador de mods com **Import local mod**.
 - The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs require P.E.L.E. / Os pacotes de Goku, Vegeta e Trunks exigem o P.E.L.E.
 
 📚 More / Mais: [P.E.L.E. README](PELE/README.md) · [Changelog](PELE/CHANGELOG.md) · [Manual técnico (PT-BR)](docs/PELE.md) · [Source and build](PELE/Source/README.md)

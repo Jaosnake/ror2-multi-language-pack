@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.3
+
+- **Text revision of the twelve extra languages: about 7,500 texts corrected**, most of them in Latin, Ukrainian and Esperanto.
+- Fixed wrong meanings, numbers and effects that did not match the English game, text left in English, and machine-sounding sentences.
+- Survivor and character names are kept as in the original, and the official difficulty names (Monsoon, Typhoon, Eclipse) stay untranslated.
+- Swearing and rough language now match the tone of the original instead of being softened.
+- Fixed Dragon Ball tutorial and menu phrases in the KingModUtilities integration.
+
 ## 1.1.2
 
 - Fixed the first tab of the character select screen. It said "Transformations" for every survivor; now only Goku, Vegeta and Trunks show it, and everyone else shows "Overview" in the chosen language.
