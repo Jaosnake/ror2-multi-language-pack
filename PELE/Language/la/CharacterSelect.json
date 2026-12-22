@@ -1,20 +1,20 @@
 {
     "strings": {
-        "CHARACTER_SELECT_TITLE": "Mores Selecta",
-        "CHARACTER_SELECT_SELECT_SURVIVOR": "Superstes eligere",
+        "CHARACTER_SELECT_TITLE": "Personae Delectus",
+        "CHARACTER_SELECT_SELECT_SURVIVOR": "Superstitem Elige",
         "SURVIVOR_OVERVIEW": "Conspectus",
         "SURVIVOR_SKILLS": "Peritiae",
         "SURVIVOR_LOADOUT": "Armamentum",
         "CHARACTER_SELECT_READY": "Paratus",
-        "CHARACTER_SELECT_LOCKED_IN": "Clausa in",
+        "CHARACTER_SELECT_LOCKED_IN": "Selectum",
         "LOADOUT_SKILL_PRIMARY": "Primarium",
-        "LOADOUT_SKILL_SECONDARY": "secundarium",
-        "LOADOUT_SKILL_UTILITY": "utilitas",
+        "LOADOUT_SKILL_SECONDARY": "Secundaria",
+        "LOADOUT_SKILL_UTILITY": "Auxiliaris",
         "LOADOUT_SKILL_SPECIAL": "Specialis",
         "LOADOUT_SKILL_MISC": "Varia",
         "LOADOUT_SKIN": "Cutis",
         "CHARACTER_DESCRIPTION_AND_UNLOCK_FORMAT": "{0}\n\n{1}",
         "RANDOM_VOTE_NAME": "Randomize",
-        "RANDOM_VOTE_DESCRIPTION": "Votum pro electionibus temere."
+        "RANDOM_VOTE_DESCRIPTION": "Pro electionibus fortuitis suffragium fer."
     }
 }

@@ -155,7 +155,7 @@
     "OPTION_HUD_DESCRIPTION": "Mengaktifkan HUD dalam game, yaitu bilah nyawa, ikon item, dan ikon skill.",
     "OPTION_HUD_SIZE": "Ukuran HUD dalam Game",
     "OPTION_HUD_SIZE_DESCRIPTION": "Mengubah ukuran HUD dalam game.\nDefault: Lebih lega, teks lebih kecil.\nBesar: Teks dan ikon lebih besar, lebih mudah dibaca di layar yang kecil atau jauh.",
-    "OPTION_HUD_SIZE_DESCRIPTION_NX": "Mengubah ukuran HUD dalam game.\nDefault: Lebih lega, teks lebih kecil.\nBesar: Teks dan ikon lebih besar, lebih mudah dibaca di layar yang kecil atau jauh.\nOtomatis: Memakai Default saat terpasang di dok dan Besar saat mode portabel.",
+    "OPTION_HUD_SIZE_DESCRIPTION_NX": "Mengubah ukuran HUD dalam game.\nBawaan: Lebih lega, teks lebih kecil.\nBesar: Teks dan ikon lebih besar, lebih mudah dibaca di layar yang kecil atau jauh.\nOtomatis: Memakai Bawaan saat terpasang di dok dan Besar saat mode portabel.",
     "OPTION_HUD_SIZE_DEFAULT": "Bawaan",
     "OPTION_HUD_SIZE_LARGE": "Besar",
     "OPTION_HUD_SIZE_AUTO": "Otomatis",
@@ -193,6 +193,6 @@
     "OPTION_REBIND_CANCELLED_DIALOG_DESCRIPTION": "Pengaturan ulang dibatalkan.",
     "SETTINGS_PROFILE_NAME_FORMAT": "Pengaturan - <style=cUserSetting>{0}</style>",
     "OPTION_AUTOREVERT_DIALOG_TITLE": "Simpan Perubahan?",
-    "OPTION_DEFAULT_SETTINGS": "Kembalikan ke Default"
+    "OPTION_DEFAULT_SETTINGS": "Kembalikan ke Bawaan"
   }
 }

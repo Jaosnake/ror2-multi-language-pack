@@ -185,7 +185,7 @@
     "TEXT_CHAT_SUBTITLE": "Nhập tin nhắn",
     "PERCENT_FORMAT": "<nobr>{0:0.0%}</nobr>",
     "PERCENT_FORMAT_PARENTHESES": "<nobr>({0:0.0%})</nobr>",
-    "EXPANSION_PURCHASED_REQUIRED_FORMAT": "Yêu cầu đã mua \"{0}\".",
+    "EXPANSION_PURCHASED_REQUIRED_FORMAT": "Yêu cầu mua \"{0}\".",
     "EXPANSION_ENABLED_REQUIRED_FORMAT": "Yêu cầu bật \"{0}\".",
     "FIRST_TIME_CROSSPLAY_POPUP_HEADER": "Những Người sống sót mới đã đến!",
     "FIRST_TIME_CROSSPLAY_POPUP_DESCRIPTION": "Chúng tôi rất hào hứng chào đón những người sống sót mới đến với Petrichor V! Risk of Rain 2 giờ đây đã hỗ trợ chơi chéo giữa tất cả người chơi PC!\n\n Để bật chơi chéo trên PC, hãy nhấp vào nút \"Bật chơi chéo\" bên dưới hoặc vào Cài đặt > Lối chơi bất cứ lúc nào (sẽ cần khởi động lại trò chơi)!\n\nĐể biết thêm thông tin về chơi chéo hoặc nhận hỗ trợ, hãy nhấp vào nút \"Tìm hiểu thêm\" bên dưới",

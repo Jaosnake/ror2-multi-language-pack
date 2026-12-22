@@ -26,7 +26,10 @@ namespace PELE.KingDBZFix
             {
                 var label = OverviewField?.GetValue(__instance) as HGTextMeshProUGUI;
                 if (label == null) return;
-                string value = KingDBZFixPlugin.SafeGetString("KINGMOD_TRANSFORMATIONS", "Transformations");
+                // O mod original acabou de escrever "Transformations" (personagem dele) ou "Overview" (os outros).
+                string value = label.text == "Transformations" ? KingDBZFixPlugin.SafeGetString("KINGMOD_TRANSFORMATIONS", "Transformations")
+                    : label.text == "Overview" ? RoR2.Language.GetString("SURVIVOR_OVERVIEW")
+                    : label.text;
                 if (label.text != value) label.text = value;
             }
             catch (Exception ex) { KingDBZFixPlugin.Log?.LogWarning("Erro ao localizar aba de transformacoes: " + ex.Message); }

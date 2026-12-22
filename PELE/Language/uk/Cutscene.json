@@ -1,10 +1,10 @@
 {
     "strings": {
-        "CUTSCENE_INTRO_FLAVOR_1": "ЄЕС «Безпечні подорожі»",
-        "CUTSCENE_INTRO_FLAVOR_2": "Останні відомі координати ОЕС «Контактний ліхтар»",
-        "CUTSCENE_INTRO_SUBTITLE_1": "Ми тут, капітане. Аварійний маяк прийшов саме з цієї координати.",
+        "CUTSCENE_INTRO_FLAVOR_1": "UES «Safe Travels» ",
+        "CUTSCENE_INTRO_FLAVOR_2": "Останні відомі координати UES «Contact Light»",
+        "CUTSCENE_INTRO_SUBTITLE_1": "Ми тут, Captain. Аварійний маяк прийшов саме з цієї координати.",
         "CUTSCENE_INTRO_SUBTITLE_2": "Ця планета... її немає на жодній із відомих нам зоряних карт. Цей район навіть не на маршруті...",
-        "CUTSCENE_INTRO_SUBTITLE_3": "Будь-яке зображення на контактній лампі?",
+        "CUTSCENE_INTRO_SUBTITLE_3": "Чи видно Contact Light?",
         "CUTSCENE_INTRO_SUBTITLE_4": "Ні, сер... просто уламки.",
         "CUTSCENE_INTRO_SUBTITLE_5": "Є ознаки тих, хто вижив?",
         "CUTSCENE_INTRO_SUBTITLE_6": "...Ні, сер. Біосканер темний.",
@@ -14,7 +14,7 @@
         "CUTSCENE_INTRO_SUBTITLE_10": "сер?",
         "GENERIC_OUTRO_FLAVOR": "..і так воно пішло, з надією на сенс.",
         "GENERIC_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і так воно зникло, так близько до втечі.",
-        "COMMANDO_OUTRO_FLAVOR": "..і так він пішов, з новими замовленнями і новими запитаннями.",
+        "COMMANDO_OUTRO_FLAVOR": "..і так він пішов, з новими наказами і новими запитаннями.",
         "COMMANDO_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і тому він зник, ще один серед зниклих безвісти.",
         "HUNTRESS_OUTRO_FLAVOR": "..і тому вона пішла, прагнучи свого наступного великого полювання.",
         "HUNTRESS_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і так вона зникла, щоб більше ніколи не забирати.",
@@ -38,7 +38,7 @@
         "BANDIT2_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і тому він зник, сповнений жалю.",
         "HERETIC_OUTRO_FLAVOR": "..і так вони пішли, гірко помщені і глибоко загублені.",
         "HERETIC_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і так вони зникли, дві історії закінчилися як одна.",
-        "RAILGUNNER_OUTRO_FLAVOR": "..і тому вона пішла, готова зробити свій удар.",
+        "RAILGUNNER_OUTRO_FLAVOR": "..і так вона пішла, готова зробити свій постріл.",
         "RAILGUNNER_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "..і так вона зникла, зникла з очей.",
         "VOIDSURVIVOR_OUTRO_FLAVOR": "『..і так це приходить】... 「для всіх нас.』",
         "VOIDSURVIVOR_MAIN_ENDING_ESCAPE_FAILURE_FLAVOR": "『..і т?ак воно з??никло』, 「ше?піт у т??емряві』"

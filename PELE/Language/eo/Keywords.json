@@ -1,21 +1,21 @@
 {
-  "strings": {
-    "KEYWORD_POISON": "<style=cKeywordName>Venena</style><style=cSub>Faras damagxon egalan al <style=cIsDamage>10%</style> de ilia maksimuma sano dum 10s. <i>Veneno ne povas mortigi malamikojn.</i></style>",
-    "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regeneranta</style><style=cSub>Resanigxu je <style=cIsHealing>5%</style> de via maksimuma sano dum 0.5s.</style>",
-    "KEYWORD_AGILE": "<style=cKeywordName>Agile</style><style=cSub>La lerteco povas esti uzata dum sprintado.</style>",
-    "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% HP</style><style=cSub>La kapablo kostas <style=cIsHealth>X% de via nuna sano</style>.</style>",
-    "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Sonic Boom</style><style=cSub><style=cIsUtility>Forpusxas</style> cxiuj malamikoj trafas. <style=cIsUtility>Pusxas vin malantauxen</style> se vi estas aero.</style>",
-    "KEYWORD_WEAK": "<style=cKeywordName>Weaken</style><style=cSub>Malduktu movadrapidecon kaj damagxon per <style=cIsDamage>40%</style>. Reduktu kirason per <style=cIsDamage>20</style>.</style>",
-    "KEYWORD_HEAVY": "<style=cKeywordName>Heavy</style><style=cSub>La lerteco faras pli da damagxo ju pli rapide vi movigxas.</style>",
-    "KEYWORD_FREEZING": "<style=cKeywordName>Freezing</style><style=cSub>Frestigu malamikojn surloke. Frostigitaj malamikoj estas <style=cIsHealth>tuj mortigitaj</style> se sub <style=cIsHealth>30%</style> sano.</style>",
-    "KEYWORD_STUNNING": "<style=cKeywordName>Stunning</style><style=cSub>Interrompas malamikojn kaj nelonge miregigas ilin.</style>",
-    "KEYWORD_EXPOSE": "<style=cKeywordName>Eksponi</style><style=cSub>Trafi Ekspoziciajn malamikojn reduktas cxiujn kapablecmalvarmojn je <style=cIsUtility>1.0s</style> kaj kauxzas plian <style=cIsDamage>+350% da damagxo</style>.</style>",
-    "KEYWORD_SHOCKING": "<style=cKeywordName>Shocking</style><style=cSub>Interrompas malamikojn kaj miregigas ilin. La miregigo estas forigita se la celo prenas pli ol <style=cIsHealth>10%</style> de ilia maksimuma sano en damagxo.</style>",
-    "KEYWORD_SLAYER": "<style=cKeywordName>Slayer</style><style=cSub>Ofertas gxis <style=cIsDamage>3x</style> damagxon kontraux malfortaj sanaj malamikoj.</style>",
-    "KEYWORD_SUPERBLEED": "<style=cKeywordName>Hemorrhage</style><style=cSub>Interkonsento <style=cIsDamage>2000%</style> baza damagxo pli ol 15s. <i>Hemoragio povas stakigxi.</i></style>",
-    "KEYWORD_IGNITE": "<style=cKeywordName>Ignite</style><style=cSub>Fargu plian <style=cIsDamage>+50%</style> totalan damagxon lauxlonge de la tempo.</style>",
-    "KEYWORD_WEAKPOINT": "<style=cKeywordName>Malforta Punkto</style><style=cSub>Partoj de malamikoj estas identigitaj kiel <style=cIsDamage>Malfortaj Punktoj</style>. Trafo de <style=cIsDamage>Malforta Punkto</style> garantias <style=cIsDamage>kritan trafon</style>.",
-    "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Aktiva Resxargo</style><style=cSub>Resxargu vian relpafilon post pafo. <style=cIsDamage>Perfekta resxargo</style> faras aldonan <style=cIsDamage>+500% bazan damagxon</style> en via sekva pafo.",
-    "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Corruption</style><style=cSub>Akiru Korupton ricevante damagxon, farante Kritikajn Batojn aux tenante Malplenajn Erojn. Redukti Koruptecon per resanigo.</style>"
-  }
+    "strings": {
+        "KEYWORD_POISON": "<style=cKeywordName>Venena</style><style=cSub>Faras damagxon egalan al <style=cIsDamage>10%</style> de ilia maksimuma sano dum 10s. <i>Veneno ne povas mortigi malamikojn.</i></style>",
+        "KEYWORD_RAPID_REGEN": "<style=cKeywordName>Regeneranta</style><style=cSub>Resanigxu je <style=cIsHealing>5%</style> de via maksimuma sano dum 0.5s.</style>",
+        "KEYWORD_AGILE": "<style=cKeywordName>Lertmova</style><style=cSub>La kapablo povas esti uzata dum kurado.</style>",
+        "KEYWORD_PERCENT_HP": "<style=cKeywordName>X% HP</style><style=cSub>La kapablo kostas <style=cIsHealth>X% de via nuna sano</style>.</style>",
+        "KEYWORD_SONIC_BOOM": "<style=cKeywordName>Sona Eksplodo</style><style=cSub><style=cIsUtility>Forpusxas</style> cxiujn trafitajn malamikojn. <style=cIsUtility>Pusxas vin malantauxen</style>, se vi estas en la aero.</style>",
+        "KEYWORD_WEAK": "<style=cKeywordName>Malfortigo</style><style=cSub>Malpliigas movrapidecon kaj damagxon je <style=cIsDamage>40%</style>. Malpliigas kirason je <style=cIsDamage>20</style>.</style>",
+        "KEYWORD_HEAVY": "<style=cKeywordName>Peza</style><style=cSub>La kapablo faras pli da damagxo, ju pli rapide vi movigxas.</style>",
+        "KEYWORD_FREEZING": "<style=cKeywordName>Frostiga</style><style=cSub>Frostigas malamikojn surloke. Frostigitaj malamikoj estas <style=cIsHealth>tuj mortigitaj</style>, se sub <style=cIsHealth>30%</style> da sano.</style>",
+        "KEYWORD_STUNNING": "<style=cKeywordName>Senkonsciiga</style><style=cSub>Interrompas malamikojn kaj mallonge senkonsciigas ilin.</style>",
+        "KEYWORD_EXPOSE": "<style=cKeywordName>Elmontro</style><style=cSub>Trafo de Elmontritaj malamikoj reduktas cxiujn reuzotempojn de kapabloj je <style=cIsUtility>1.0s</style> kaj faras pliajn <style=cIsDamage>+350% da damagxo</style>.",
+        "KEYWORD_SHOCKING": "<style=cKeywordName>Sxoka</style><style=cSub>Interrompas malamikojn kaj senkonsciigas ilin. La senkonsciigo finigxas, se la celo ricevas damagxon de pli ol <style=cIsHealth>10%</style> de sia maksimuma sano.",
+        "KEYWORD_SLAYER": "<style=cKeywordName>Mortiganto</style><style=cSub>Faras gxis <style=cIsDamage>3x</style> damagxon al malamikoj kun malmulte da sano.</style>",
+        "KEYWORD_SUPERBLEED": "<style=cKeywordName>Hemoragio</style><style=cSub>Faras <style=cIsDamage>2000%</style> da baza damagxo dum 15s. <i>Hemoragio povas amasigxi.</i></style>",
+        "KEYWORD_IGNITE": "<style=cKeywordName>Ekbruligo</style><style=cSub>Faras pliajn <style=cIsDamage>+50%</style> de totala damagxo lauxlonge de la tempo.</style>",
+        "KEYWORD_WEAKPOINT": "<style=cKeywordName>Malforta Punkto</style><style=cSub>Partoj de malamikoj estas identigitaj kiel <style=cIsDamage>Malfortaj Punktoj</style>. Trafo de <style=cIsDamage>Malforta Punkto</style> garantias <style=cIsDamage>kritan trafon</style>.",
+        "KEYWORD_ACTIVERELOAD": "<style=cKeywordName>Aktiva Resxargo</style><style=cSub>Resxargu vian relpafilon post pafo. <style=cIsDamage>Perfekta resxargo</style> faras aldonan <style=cIsDamage>+500% bazan damagxon</style> en via sekva pafo.",
+        "KEYWORD_VOIDCORRUPTION": "<style=cKeywordName>Koruptado</style><style=cSub>Akiru Koruptadon ricevante damagxon, farante Kritikajn Frapojn aux tenante Malplenajn Objektojn. Malpliigu la Koruptadon per resanigo.</style>"
+    }
 }

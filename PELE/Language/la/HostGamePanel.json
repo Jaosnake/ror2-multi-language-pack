@@ -1,11 +1,11 @@
 {
     "strings": {
-        "HOSTGAMEPANEL_TITLE": "Multiplayer Ludus crea",
-        "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Ludus Occasus",
-        "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Ludus nomen",
+        "HOSTGAMEPANEL_TITLE": "Ludum Plurium Lusorum Crea",
+        "HOSTGAMEPANEL_HEADER_SERVER_SETTINGS": "Optiones Ludi",
+        "HOSTGAMEPANEL_OPTION_SERVER_NAME": "Nomen Ludi",
         "HOSTGAMEPANEL_OPTION_SERVER_NAME_DESCRIPTION": "ludi nomen tuum.",
-        "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "{0} Audi Servo",
-        "HOSTGAMEPANEL_OPTION_GAME_MODE": "Ludus Modus",
+        "HOSTGAMEPANEL_DEFAULT_SERVER_NAME_FORMAT": "Servus Auscultans {0}",
+        "HOSTGAMEPANEL_OPTION_GAME_MODE": "Modus Ludi",
         "HOSTGAMEPANEL_OPTION_GAME_MODE_DESCRIPTION": "Ludus modus ludere vis.",
         "HOSTGAMEPANEL_OPTION_PASSWORD": "Tessera",
         "HOSTGAMEPANEL_OPTION_PASSWORD_DESCRIPTION": "Tessera libitum pro ludo tuo. Histriones sine tessera ad ludum tuum iungere non poterunt.",
@@ -14,14 +14,14 @@
         "HOSTGAMEPANEL_MAX_PLAYERS_TOO_MANY_SLOTS_WARNING": "Risk of Rain 2 ad summum 4 lusores designatus est. Celeritas, latitudo transmissionis, stabilitas et aequilibrium ludi detrimentum pati possunt.",
         "HOSTGAMEPANEL_CUSTOM_TAGS": "Notae propriae",
         "HOSTGAMEPANEL_CUSTOM_TAGS_DESCRIPTION": "Notae ad libitum pro ludo tuo. Lusores atrium tuum notis eligere possunt.",
-        "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Patitur dominare Voting",
+        "HOSTGAMEPANEL_ALLOW_RULE_VOTING": "Suffragium de Regulis Permitte",
         "HOSTGAMEPANEL_ALLOW_RULE_VOTING_DESCRIPTION": "Utrum histriones ad difficultatem, artificia suffragium permittantur, et magis in moribus selectis.",
         "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE": "Intermissionem plurium lusorum permitte",
         "HOSTGAMEPANEL_ALLOW_MULTIPLAYER_PAUSE_DESCRIPTION": "Utrum lusores vel non permittantur sibi lusores, sicut alii lusores in VESTIBULUM.",
-        "HOSTGAMEPANEL_LOBBY_TYPE": "VESTIBULUM Visibilitas",
+        "HOSTGAMEPANEL_LOBBY_TYPE": "Visibilitas Vestibuli",
         "HOSTGAMEPANEL_LOBBY_TYPE_DESCRIPTION": "Utrum ludus sit necne publicus, vel privatus, vel solus amicus.\n\nPublice apponi debet pro aliis usoribus proponendum.",
-        "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Visibilis ad Magister Servo",
+        "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER": "Visibile Servo Principali",
         "HOSTGAMEPANEL_ADVERTISE_TO_MASTER_SERVER_DESCRIPTION": "Utrum ludus sit necne aliis histriones in suo Servo Pasco apparet.",
-        "HOSTGAMEPANEL_HOST": "Satus Ludus"
+        "HOSTGAMEPANEL_HOST": "Ludum Incipe"
     }
 }

@@ -15,7 +15,7 @@
     "LOGBOOK_UNLOCK_ITEM_MONSTER": "Poraz toto monstrum a máš šanci odemknout tento záznam.",
     "LOGBOOK_UNLOCK_ITEM_STAGE": "Najdi a oprav na úrovni Radarovou věž a odemkneš tento záznam.",
     "LOGBOOK_UNLOCK_ITEM_SURVIVOR": "Dohraj hru s tímto Přeživším a odemkneš tento záznam.",
-    "LOGBOOK_UNLOCK_ITEM_DRONE": "Naverbuj tohoto dronu ve světě a odemkneš tento záznam.",
+    "LOGBOOK_UNLOCK_ITEM_DRONE": "Naverbuj tento dron ve světě a odemkneš tento záznam.",
     "LOGBOOK_UNLOCK_ITEM_FRAGMENT": "Podmínka odemčení tohoto záznamu je neznámá.",
     "LOGBOOK_HOVER_DESCRIPTION_FORMAT": "<mark=#{2}><b>[ {0} ]</b>\n\n</mark><style=cSub>{1}</style>",
     "LOGBOOK_ZOOMINOUT": "Přiblížit/Oddálit",

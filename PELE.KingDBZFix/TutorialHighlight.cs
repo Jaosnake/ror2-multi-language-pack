@@ -79,7 +79,7 @@ namespace PELE.KingDBZFix
                 ["20 % deiner Gesundheit"] = "#00FF00",
                 ["belastet"] = "#FF0000",
                 ["Belastung"] = "#FF0000",
-                ["leichte Ladung"] = "#097CFF",
+                ["Lichtladung"] = "#097CFF",
             },
             ["es-419"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
@@ -102,7 +102,7 @@ namespace PELE.KingDBZFix
                 ["aturdido"] = "#E5C962",
                 ["20% de salud"] = "#00FF00",
                 ["esfuerzo"] = "#FF0000",
-                ["carga ligera"] = "#097CFF",
+                ["carga de luz"] = "#097CFF",
             },
             ["es-ES"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
@@ -125,7 +125,7 @@ namespace PELE.KingDBZFix
                 ["aturdido"] = "#E5C962",
                 ["20% de salud"] = "#00FF00",
                 ["esfuerzo"] = "#FF0000",
-                ["carga ligera"] = "#097CFF",
+                ["carga de luz"] = "#097CFF",
             },
             ["FR"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
@@ -147,7 +147,7 @@ namespace PELE.KingDBZFix
                 ["étourdi"] = "#E5C962",
                 ["20% de santé"] = "#00FF00",
                 ["tension"] = "#FF0000",
-                ["charge légère"] = "#097CFF",
+                ["charge de lumière"] = "#097CFF",
             },
             ["IT"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
@@ -170,7 +170,7 @@ namespace PELE.KingDBZFix
                 ["stordito"] = "#E5C962",
                 ["20% di salute"] = "#00FF00",
                 ["sforzo"] = "#FF0000",
-                ["Carica leggera"] = "#097CFF",
+                ["Carica di luce"] = "#097CFF",
             },
             ["ja"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {
@@ -236,7 +236,7 @@ namespace PELE.KingDBZFix
                 ["здоровьем ниже 20%"] = "#00FF00",
                 ["нагрузку"] = "#FF0000",
                 ["нагрузки"] = "#FF0000",
-                ["легкий заряд"] = "#097CFF",
+                ["заряд света"] = "#097CFF",
             },
             ["UA"] = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
             {

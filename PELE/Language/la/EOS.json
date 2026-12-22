@@ -6,7 +6,7 @@
         "EOS_RETRY_LOGIN": "Iterum conare",
         "EOS_DEACTIVATE_CROSSPLAY_RESTART": "Omitte",
         "EOS_SERVER_BROWSER_INFO": "Sola vestibula trans suggesta ostenduntur.",
-        "EOS_TOGGLE_POPUP_TITLE": "Sileo required",
+        "EOS_TOGGLE_POPUP_TITLE": "Ludus Denuo Incipiendus",
         "EOS_TOGGLE_POPUP_MESSAGE": "Ludus denuo incipiendus est ut mutationes lusus trans suggesta valeant. Preme Nunc ut ludum claudas vel Postea ut ludere pergas.",
         "EOS_TOGGLE_CLOSE_NOW": "Nunc",
         "EOS_TOGGLE_CLOSE_LATER": "Postea",
@@ -15,7 +15,7 @@
         "EOS_CANNOT_JOIN_STEAM_LOBBY_MESSAGE": "Vestibulum Steam sine lusu trans suggesta intrare non potes quia lusus trans suggesta activus est.  Haec optio in tabula optionum mutari potest.",
         "EOS_INVALID_LOBBY_REQUIRES_CROSSPLAY_DESCRIPTION": "VESTIBULUM quem conaris coniungere crucem-ludere requirit. Admitte crucem-ludere in occasus menu ad iungere VESTIBULUM (requirit a sileo)",
         "EOS_INVALID_LOBBY_NO_CROSSPLAY_DESCRIPTION": "Vestibulum quod intrare conaris lusum trans suggesta exstinctum habet. Lusum trans suggesta in optionibus exstingue ut vestibulum intres (ludus denuo incipiendus est)",
-        "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Ite ad Occasus",
+        "EOS_INVALID_LOBBY_CROSSPLAY_GO_TO_SETTINGS": "Ad Optiones I",
         "EOS_LINK_ACCOUNT_DESCRIPTION": "Coniungendo vel creando rationem Epic Games, amicos tuos ex Epic Games Store invitare et invitationes ab eis accipere potes.",
         "OPTION_EOS_LINK_ACCOUNT": "Rationem Epic Games tuam coniunge"
     }
