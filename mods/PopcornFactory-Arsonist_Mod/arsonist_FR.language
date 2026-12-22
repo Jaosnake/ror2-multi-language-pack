@@ -48,7 +48,7 @@
     "POPCORN_ARSONIST_BODY_KEYWORD_CLEANSEHEAT": "<style=cKeywordName>Chaleur</style>Refroidit <style=cIsUtility>la moitié de la chaleur TOTALE</style>. Accélère le refroidissement en surchauffe, mais n'enflamme pas.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASOCHISMHEAT": "<style=cKeywordName>Chaleur</style>Coûte <style=cIsDamage>50 de chaleur</style>. Moitié des soins en surchauffe.",
     "POPCORN_ARSONIST_BODY_KEYWORD_FLARENOTE": "La fusée ne se divise pas à moins de toucher une cible, d'être piétinée ou qu'un ennemi soit touché par l'explosion.",
-    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Pyromanie n'affecte pas les dégâts de chute à moins que Fragilité ne soit actif.",
+    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Pyromanie n'affecte pas les dégâts de chute à moins que l'Artefact de fragilité ne soit actif.",
     "POPCORN_ARSONIST_BODY_KEYWORD_BASEGAUGEPASSIVE": "Les objets basés sur les charges augmentent la chaleur maximale. Augmenter la vitesse d'attaque augmente la dissipation de chaleur.",
     "POPCORN_ARSONIST_BODY_KEYWORD_SUPERCRITICALPASSIVE": "Les objets basés sur les charges augmentent la partie bleue. Augmenter la vitesse d'attaque augmente la dissipation de chaleur.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASO_ANTICIPATION": "<style=cKeywordName>Anticipation</style>Pour chaque tranche de 100 de chaleur perdue et/ou gagnée, Arsonist gagne 1 cumul d'Anticipation ; après avoir gagné 5 cumuls, il peut activer Masochisme ; les cumuls supplémentaires augmentent les dégâts et la durée ; tous les cumuls sont consommés à la fin.",

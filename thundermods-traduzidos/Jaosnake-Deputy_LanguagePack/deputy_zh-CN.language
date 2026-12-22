@@ -15,7 +15,7 @@
         "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "流星",
         "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>眩晕</style>。向前跳跃并向身下的敌人射击，造成<style=cIsDamage>4x150%伤害</style>。",
         "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "撞击彗星",
-        "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>沉重</style>。<style=cIsUtility>猛冲</style>并从敌人身上弹开，造成<style=cIsDamage>800%伤害</style>。<style=cIsUtility>击杀重置你的辅助技能冷却时间</style>。",
+        "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>重型</style>。<style=cIsUtility>猛冲</style>并从敌人身上弹开，造成<style=cIsDamage>800%伤害</style>。<style=cIsUtility>击杀重置你的辅助技能冷却时间</style>。",
         "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "弹幕天堂",
         "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_DESCRIPTION": "高高跃入空中，疯狂向下倾泻子弹，每发造成<style=cIsDamage>150%伤害</style>。射击次数随攻击速度提升。",
         "BOG_DEPUTY_BODY_MASTERYUNLOCKABLE_ACHIEVEMENT_NAME": "Deputy：精通",

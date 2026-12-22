@@ -48,7 +48,7 @@
     "POPCORN_ARSONIST_BODY_KEYWORD_CLEANSEHEAT": "<style=cKeywordName>Нагрів</style>Охолоджує <style=cIsUtility>половину ЗАГАЛЬНОГО нагріву</style>. Прискорює охолодження під час перегріву, однак без підпалу.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASOCHISMHEAT": "<style=cKeywordName>Нагрів</style>Коштує <style=cIsDamage>50 нагріву</style>. Половинне лікування під час перегріву.",
     "POPCORN_ARSONIST_BODY_KEYWORD_FLARENOTE": "Ракета не розділиться, якщо не влучить у ціль, на неї не наступлять або ворог не потрапить під вибух.",
-    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "«Піроманія» не впливає на шкоду від падіння, якщо не активна «Крихкість».",
+    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "«Піроманія» не впливає на шкоду від падіння, якщо не активний «Артефакт слабкості».",
     "POPCORN_ARSONIST_BODY_KEYWORD_BASEGAUGEPASSIVE": "Предмети із зарядами збільшують максимальний нагрів. Підвищення швидкості атаки прискорює розсіювання тепла.",
     "POPCORN_ARSONIST_BODY_KEYWORD_SUPERCRITICALPASSIVE": "Предмети із зарядами збільшують синю зону. Підвищення швидкості атаки прискорює розсіювання тепла.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASO_ANTICIPATION": "<style=cKeywordName>Передчуття</style>За кожні 100 втраченого та/або отриманого нагріву Arsonist отримує 1 заряд «Передчуття»; накопичивши 5 зарядів, він може активувати «Мазохізм»; додаткові заряди збільшують шкоду та тривалість; наприкінці всі заряди витрачаються.",

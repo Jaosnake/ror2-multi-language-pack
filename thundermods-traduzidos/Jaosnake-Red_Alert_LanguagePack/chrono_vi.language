@@ -20,7 +20,7 @@
     "HABIBI_CHRONO_SPECIAL_VANISH_NAME": "Đang Phân Rã",
     "HABIBI_CHRONO_SPECIAL_VANISH_DESCRIPTION": "Gây <style=cIsDamage>240% sát thương</style> và áp dụng <style=cIsUtility>Chứng Bệnh Thời Gian</style> trong 1 giây. Nếu máu của kẻ địch dưới ngưỡng <style=cIsUtility>Chứng Bệnh Thời Gian</style>, chúng sẽ biến mất khỏi sự tồn tại.",
     "ACHIEVEMENT_HABIBI_CHRONO_MASTERYACHIEVEMENT_NAME": "Chrono Legionnaire: Thành Thạo",
-    "ACHIEVEMENT_HABIBI_CHRONO_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Chrono Legionnaire, phá đảo trò chơi hoặc xóa sổ trên Monsoon.",
+    "ACHIEVEMENT_HABIBI_CHRONO_MASTERYACHIEVEMENT_DESCRIPTION": "Với tư cách Chrono Legionnaire, phá đảo trò chơi hoặc tự xóa sổ trên Monsoon.",
     "HABIBI_CHRONO_CANCEL_NAME": "Hủy",
     "HABIBI_CHRONO_CANCEL_DESC": "Hủy kỹ năng hiện tại.",
     "HABIBI_CHRONO_DRIVER_GUN_NAME": "Súng Chrono",

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 150 texts corrected, in 22 languages.
+- Frailty artifact, Anticipation and Lifesteal names now match the rest of the game and each other.
+- Fixed wrong meanings and grammar in several skill descriptions and the lore text.
+- Removed a stray "%s" shown in the gauge description in some languages.
+
 ## 1.0.5
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai, Vietnamese.

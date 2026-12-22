@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Total in this version: about 200 texts corrected, in 23 languages.
+- Translated the Ancient Scepter label that was left in English.
+
 ## 1.0.4
 
 - Adds 9 languages: Arabic, Czech, Greek, Hindi, Indonesian, Polish, Portuguese (Portugal), Thai, Vietnamese.

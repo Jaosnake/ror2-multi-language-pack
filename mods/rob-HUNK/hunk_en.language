@@ -9,7 +9,7 @@
     "ROB_HUNK_BODY_OUTRO_FLAVOR": "..and so he left, fine.",
     "ROB_HUNK_BODY_OUTRO_FAILURE": "..and so he vanished, human unit now killed.",
     "ROB_ARTIFACT_PURSUER_NAME": "Artifact of the Pursuer",
-    "ROB_ARTIFACT_PURSUER_DESC": "Players start the run with a S.T.A.R.S. Badge.",
+    "ROB_ARTIFACT_PURSUER_DESC": "<color=#C80202>You can't run forever.</color>",
     "ROB_ARTIFACT_CONTAMINATION_NAME": "Artifact of Contamination",
     "ROB_ARTIFACT_CONTAMINATION_DESC": "Each player gets a random Virus event each stage.",
     "ROB_ARTIFACT_STRIKETEAM_NAME": "Artifact of Assault",

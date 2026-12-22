@@ -48,7 +48,7 @@
     "POPCORN_ARSONIST_BODY_KEYWORD_CLEANSEHEAT": "<style=cKeywordName>Calor</style>Resfria <style=cIsUtility>metade do calor TOTAL</style>. Acelera o resfriamento em superaquecimento, porém não incendeia.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASOCHISMHEAT": "<style=cKeywordName>Calor</style>Custa <style=cIsDamage>50 de calor</style>. Metade da cura em superaquecimento.",
     "POPCORN_ARSONIST_BODY_KEYWORD_FLARENOTE": "O sinalizador não se dividirá a menos que acerte um alvo, seja pisado ou um inimigo seja atingido pela explosão.",
-    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Piromania não afeta dano de queda, a menos que Fragilidade esteja ativo.",
+    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Piromania não afeta dano de queda, a menos que o Artefato da Fragilidade esteja ativo.",
     "POPCORN_ARSONIST_BODY_KEYWORD_BASEGAUGEPASSIVE": "Itens baseados em cargas aumentam o calor máximo. Aumentar a velocidade de ataque aumenta a dissipação de calor.",
     "POPCORN_ARSONIST_BODY_KEYWORD_SUPERCRITICALPASSIVE": "Itens baseados em cargas aumentam a parte azul. Aumentar a velocidade de ataque aumenta a dissipação de calor.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASO_ANTICIPATION": "<style=cKeywordName>Antecipação</style>A cada 100 de calor perdido e/ou ganho, Arsonist ganha 1 acúmulo de Antecipação; após ganhar 5 acúmulos, ele pode ativar Masoquismo; acúmulos adicionais aumentam o dano e a duração; todos os acúmulos são consumidos ao final.",

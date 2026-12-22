@@ -116,7 +116,7 @@
         "JAVANGLE_HOUSE_JUDGEMENT_NAME": "Das Gericht",
         "JAVANGLE_HOUSE_JUDGEMENT_DESCRIPTION": "<style=cIsUtility>Ersetzt das Deck vollständig durch die ursprüngliche Version</style> und macht alle daran vorgenommenen Änderungen rückgängig. <style=cSub>(als wärst du neu erschienen oder hättest das Level gewechselt)</style>\n<style=cSub>(Dieser Effekt kann nicht durch andere Karten ausgelöst werden)</style>.\n<style=cIsUtility>[Unzerstörbar]</style>",
         "JAVANGLE_HOUSE_KINGOFWANDS_NAME": "König der Stäbe",
-        "JAVANGLE_HOUSE_KINGOFWANDS_DESCRIPTION": "<style=cIsUtility>Verbraucht bis zu 4 Stapel 'Ante'</style> und <style=cIsHealing>gewährt bis zu 70% Heilung</style>, abhängig davon, wie viel 'Ante' ausgegeben wurde.\n<style=cIsHealing>Alle kontrollierten Verbündeten werden um die Hälfte geheilt</style>.",
+        "JAVANGLE_HOUSE_KINGOFWANDS_DESCRIPTION": "<style=cIsUtility>Verbraucht bis zu 4 Stapel 'Ante'</style> und <style=cIsHealing>gewährt bis zu 70% Heilung</style>, abhängig davon, wie viel 'Ante' ausgegeben wurde.\n<style=cIsHealing>Alle kontrollierten Verbündeten erhalten Heilung in halber Höhe</style>.",
         "JAVANGLE_HOUSE_QUEENOFCUPS_NAME": "Königin der Kelche",
         "JAVANGLE_HOUSE_QUEENOFCUPS_DESCRIPTION": "<style=cIsUtility>Verbraucht bis zu 4 Stapel 'Ante'</style> und gewährt eine Stärkung, die es House erlaubt, <style=cIsUtility>geladene Schüsse abzufeuern, ohne sie zu verbrauchen</style>.\nDiese Stärkung hält bis zu 15 Sekunden an, abhängig davon, wie viel 'Ante' ausgegeben wird.",
         "JAVANGLE_HOUSE_KNIGHTOFSWORDS_NAME": "Ritter der Schwerter",

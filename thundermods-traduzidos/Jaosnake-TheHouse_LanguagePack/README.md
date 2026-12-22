@@ -1,6 +1,6 @@
 # TheHouse — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.5-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [TheHouse](https://thunderstore.io/c/riskofrain2/p/JavAngle/TheHouse/), by JavAngle: skills, skins, achievements and lore. Install it and play in your language.
 

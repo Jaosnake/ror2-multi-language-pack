@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 200 texts corrected, in 20 languages.
+- Hindi: two weapon descriptions that were still in English are now translated.
+
 ## 1.0.6
 
 - Korean: fixed three texts so they match the original mod.

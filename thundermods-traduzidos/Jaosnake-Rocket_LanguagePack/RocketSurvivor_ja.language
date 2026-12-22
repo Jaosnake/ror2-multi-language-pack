@@ -9,7 +9,7 @@
     "MOFFEIN_ROCKET_BODY_PASSIVE_NAME": "ブラストオフ",
     "MOFFEIN_ROCKET_BODY_PASSIVE_DESCRIPTION": "爆発物は <style=cIsUtility>ブラストジャンプ </style> に使用できます。",
     "MOFFEIN_ROCKET_BODY_PRIMARY_NAME": "HG4 ロケットランチャー",
-    "MOFFEIN_ROCKET_BODY_PRIMARY_DESCRIPTION": "<style=cIsUtility>敏捷</style>。ロケットを発射して<style=cIsDamage>600%のダメージ</style>。 4個まで収納可能。",
+    "MOFFEIN_ROCKET_BODY_PRIMARY_DESCRIPTION": "<style=cIsUtility>敏捷</style>。ロケットを発射して<style=cIsDamage>600%のダメージ</style>。4個まで収納可能。",
     "MOFFEIN_ROCKET_BODY_PRIMARY_ALT_NAME": "HG4 SAMランチャー",
     "MOFFEIN_ROCKET_BODY_PRIMARY_ALT_DESCRIPTION": "<style=cIsUtility>敏捷</style>。<style=cIsUtility>熱を追尾する</style>ミサイルを発射し、<style=cIsHealth>小さな爆発範囲</style>で<style=cIsDamage>600%のダメージ</style>を与える。最大4発まで保持できる。",
     "MOFFEIN_ROCKET_BODY_SECONDARY_NAME": "リモートデトネーター",

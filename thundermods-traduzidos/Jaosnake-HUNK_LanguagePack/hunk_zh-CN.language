@@ -9,7 +9,7 @@
     "ROB_HUNK_BODY_OUTRO_FLAVOR": "..于是他离开了，安然无恙。",
     "ROB_HUNK_BODY_OUTRO_FAILURE": "..于是他消失了，人类单位现已阵亡。",
     "ROB_ARTIFACT_PURSUER_NAME": "追踪者神器",
-    "ROB_ARTIFACT_PURSUER_DESC": "玩家开局即携带一枚 S.T.A.R.S. 徽章。",
+    "ROB_ARTIFACT_PURSUER_DESC": "<color=#C80202>你不可能永远逃下去。</color>",
     "ROB_ARTIFACT_CONTAMINATION_NAME": "污染神器",
     "ROB_ARTIFACT_CONTAMINATION_DESC": "每位玩家每关都会触发一个随机病毒事件。",
     "ROB_ARTIFACT_STRIKETEAM_NAME": "强袭神器",

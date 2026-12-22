@@ -15,7 +15,7 @@
     "MOFFEIN_ROCKET_BODY_SECONDARY_NAME": "Uzaktan Patlatıcı",
     "MOFFEIN_ROCKET_BODY_SECONDARY_DESCRIPTION": "<style=cIsDamage>Tüm patlayıcıları</style> patlat. Patlatılan <style=cIsDamage>roketler</style> <style=cIsDamage>%50</style> ek <style=cIsDamage>hasar</style> ve <style=cIsDamage>patlama yarıçapı</style> kazanır.",
     "MOFFEIN_ROCKET_BODY_UTILITY_NAME": "Nitro Şarjı",
-    "MOFFEIN_ROCKET_BODY_UTILITY_DESCRIPTION": "<style=cIsDamage>Sersemletici</style>. Patlayıcı yükü yerleştirin. <style=cIsDamage>%1200 hasar</style> için onu patlatmak için <style=cIsDamage>Uzaktan Patlatıcı</style> kullanın.",
+    "MOFFEIN_ROCKET_BODY_UTILITY_DESCRIPTION": "<style=cIsDamage>Sersemletici</style>. Patlayıcı yükü yerleştirin. <style=cIsDamage>Uzaktan Patlatıcı</style> ile patlatarak <style=cIsDamage>%1200 hasar</style> verin.",
     "MOFFEIN_ROCKET_BODY_UTILITY_ALT_NAME": "Bombalama Koşusu",
     "MOFFEIN_ROCKET_BODY_UTILITY_ALT_DESCRIPTION": "<style=cIsUtility>Ağır</style>. <style=cIsDamage>Sersemletici</style>. <style=cIsDamage>%1200 hasar</style> için patlayıcı küreğinizi bir düşmana doğru savurun. <style=cIsUtility>patlama atlaması</style> sırasında <style=cIsDamage>Kritik Saldırı</style> sağlar.",
     "MOFFEIN_ROCKET_BODY_UTILITY_ALT_SCEPTER_NAME": "Büyük Slam",

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 750 texts corrected, in 23 languages.
+- Rewrote broken machine translations, mostly in Japanese, Korean, Turkish, German, Ukrainian and Italian.
+- Enforcer, monster, map and skill names now match inside each language and with the base game.
+- Fixed achievements that told the player to obliterate the game instead of themselves.
+- Restored the original crude wording of the Nemesis Enforcer description.
+
 ## 1.0.6
 
 - Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.

@@ -13,7 +13,7 @@
     "BOG_DEPUTY_BODY_SECONDARY_SLING_NAME": "Ρίψη Περιστρόφων",
     "BOG_DEPUTY_BODY_SECONDARY_SLING_DESCRIPTION": "<style=cIsUtility>Ευέλικτο</style>. Πέτα δύο περίστροφα. Κάθε περίστροφο πυροβολεί έναν κοντινό εχθρό για <style=cIsDamage>6x100%</style> ζημιά</style> και έπειτα εκρήγνυται για <style=cIsDamage>300% ζημιά</style>.",
     "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_NAME": "Πεφταστέρι",
-    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Ζαλιστικό</style>. Πήδηξε μπροστά και πυροβόλησε έναν εχθρό από κάτω σου για <style=cIsDamage>4x150% ζημιά</style>.",
+    "BOG_DEPUTY_BODY_UTILITY_SHOOTINGSTAR_DESCRIPTION": "<style=cIsDamage>Αναισθητοποίηση</style>. Πήδηξε μπροστά και πυροβόλησε έναν εχθρό από κάτω σου για <style=cIsDamage>4x150% ζημιά</style>.",
     "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_NAME": "Κομήτης που Συντρίβεται",
     "BOG_DEPUTY_BODY_SPECIAL_SKULLBREAKER_DESCRIPTION": "<style=cIsUtility>Βαρύ</style>. <style=cIsUtility>Όρμησε</style> μπροστά και αναπήδησε από έναν εχθρό, προκαλώντας <style=cIsDamage>800% ζημιά</style>. <style=cIsUtility>Οι εξοντώσεις μηδενίζουν τον χρόνο επαναφόρτισης της βοηθητικής σου δεξιότητας</style>.",
     "BOG_DEPUTY_BODY_SPECIAL_BULLETHEAVEN_NAME": "Παράδεισος Σφαιρών",

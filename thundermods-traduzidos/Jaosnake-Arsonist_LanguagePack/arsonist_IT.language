@@ -48,7 +48,7 @@
     "POPCORN_ARSONIST_BODY_KEYWORD_CLEANSEHEAT": "<style=cKeywordName>Calore</style>Raffredda <style=cIsUtility>metà del calore TOTALE</style>. Accelera il raffreddamento in surriscaldamento, tuttavia non incendia.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASOCHISMHEAT": "<style=cKeywordName>Calore</style>Costa <style=cIsDamage>50 di calore</style>. Cure dimezzate in surriscaldamento.",
     "POPCORN_ARSONIST_BODY_KEYWORD_FLARENOTE": "Il razzo non si dividerà a meno che non colpisca un bersaglio, venga calpestato o un nemico venga colpito dall'esplosione.",
-    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Piromania non influisce sui danni da caduta a meno che Fragilità non sia attivo.",
+    "POPCORN_ARSONIST_BODY_KEYWORD_PYROMANIAPASSIVE": "Piromania non influisce sui danni da caduta a meno che l'Artefatto della Fragilità non sia attivo.",
     "POPCORN_ARSONIST_BODY_KEYWORD_BASEGAUGEPASSIVE": "Gli oggetti basati sulle cariche aumentano il calore massimo. Aumentare la velocità d'attacco aumenta la dissipazione del calore.",
     "POPCORN_ARSONIST_BODY_KEYWORD_SUPERCRITICALPASSIVE": "Gli oggetti basati sulle cariche aumentano la parte blu. Aumentare la velocità d'attacco aumenta la dissipazione del calore.",
     "POPCORN_ARSONIST_BODY_KEYWORD_MASO_ANTICIPATION": "<style=cKeywordName>Anticipazione</style>Per ogni 100 di calore perso e/o guadagnato, Arsonist ottiene 1 accumulo di Anticipazione; dopo aver ottenuto 5 accumuli, può attivare Masochismo; accumuli aggiuntivi aumentano danni e durata; tutti gli accumuli vengono esauriti alla fine.",

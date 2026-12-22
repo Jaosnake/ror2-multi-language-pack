@@ -1,6 +1,6 @@
 # Driver — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.9-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.10-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Driver](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/), by public_ParticleSystem: weapons, special ammo, upgrades, syringes, skins and achievements. Install it and play in your language.
 

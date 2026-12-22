@@ -1,5 +1,5 @@
 {
-  "serial": 1797872938,
+  "serial": 1797914579,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -28,10 +28,10 @@
     {
       "mod": "Bog-Deputy",
       "package": "Jaosnake-Deputy_LanguagePack",
-      "version": "1.0.6",
-      "file": "Bog-Deputy/Jaosnake-Deputy_LanguagePack-1.0.6.zip",
-      "sha256": "8fd779e67555a980f90d4ba2f9d470cfade31015af2ebee4c7703eb2a369dae0",
-      "size": 142100,
+      "version": "1.0.7",
+      "file": "Bog-Deputy/Jaosnake-Deputy_LanguagePack-1.0.7.zip",
+      "sha256": "fb9dde030a4a25b528b5ea066a72c846701a862dbd2e31cc68c2f2b66eb1c040",
+      "size": 142291,
       "code": false,
       "for": [
         "Bog-Deputy"
@@ -184,10 +184,10 @@
     {
       "mod": "EnforcerGang-Enforcer",
       "package": "Jaosnake-Enforcer_LanguagePack",
-      "version": "1.0.6",
-      "file": "EnforcerGang-Enforcer/Jaosnake-Enforcer_LanguagePack-1.0.6.zip",
-      "sha256": "6d3f61f790b05edac8e9d68a2c8dc0b6198eb32bbc1afada59c3d0326c36124b",
-      "size": 222224,
+      "version": "1.0.7",
+      "file": "EnforcerGang-Enforcer/Jaosnake-Enforcer_LanguagePack-1.0.7.zip",
+      "sha256": "ef0344f1744fdd8cd0d7739c7247bbb97473d3634287a90c708434ea3857f4b8",
+      "size": 221224,
       "code": false,
       "for": [
         "EnforcerGang-Enforcer"
@@ -196,10 +196,10 @@
     {
       "mod": "EnforcerGang-HAND_OVERCLOCKED",
       "package": "Jaosnake-HAND_OVERCLOCKED_LanguagePack",
-      "version": "1.0.8",
-      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.8.zip",
-      "sha256": "6ba77aa5804e3d6579cc8d2f6e068c2c41f2958f190a52ff8e07e5b173c17e90",
-      "size": 168873,
+      "version": "1.0.9",
+      "file": "EnforcerGang-HAND_OVERCLOCKED/Jaosnake-HAND_OVERCLOCKED_LanguagePack-1.0.9.zip",
+      "sha256": "ca846f3213f57baf2d9f39d0720a03266753c0e755094f43a3749d353f2aa33f",
+      "size": 169022,
       "code": false,
       "for": [
         "EnforcerGang-HAND_OVERCLOCKED"
@@ -232,10 +232,10 @@
     {
       "mod": "EnforcerGang-Rocket",
       "package": "Jaosnake-Rocket_LanguagePack",
-      "version": "1.0.7",
-      "file": "EnforcerGang-Rocket/Jaosnake-Rocket_LanguagePack-1.0.7.zip",
-      "sha256": "d22380a41235db7e39aa344e940221430bb0e382afac28ffc47592a109a2e5ae",
-      "size": 161445,
+      "version": "1.0.8",
+      "file": "EnforcerGang-Rocket/Jaosnake-Rocket_LanguagePack-1.0.8.zip",
+      "sha256": "19f68e44ac80a8edbaf41aedd9128bbd652a267b9f3adabb343bd040cd281a67",
+      "size": 161601,
       "code": false,
       "for": [
         "EnforcerGang-Rocket"
@@ -340,10 +340,10 @@
     {
       "mod": "JavAngle-TheHouse",
       "package": "Jaosnake-TheHouse_LanguagePack",
-      "version": "1.0.5",
-      "file": "JavAngle-TheHouse/Jaosnake-TheHouse_LanguagePack-1.0.5.zip",
-      "sha256": "43278703d324f5bbe499dfb99e42c861e32bcd0486b3e381f0d93231693f3a0c",
-      "size": 250193,
+      "version": "1.0.6",
+      "file": "JavAngle-TheHouse/Jaosnake-TheHouse_LanguagePack-1.0.6.zip",
+      "sha256": "568a3ee74e363a1bd3fad81145d0947d7f2aee4652d3379bc3196def475d6421",
+      "size": 250072,
       "code": false,
       "for": [
         "JavAngle-TheHouse"
@@ -496,10 +496,10 @@
     {
       "mod": "PopcornFactory-Arsonist_Mod",
       "package": "Jaosnake-Arsonist_LanguagePack",
-      "version": "1.0.5",
-      "file": "PopcornFactory-Arsonist_Mod/Jaosnake-Arsonist_LanguagePack-1.0.5.zip",
-      "sha256": "9e990c665500df79ae9f6549fa852fdaf5db453eafe9b2dda31b6a4b2e88ec64",
-      "size": 208571,
+      "version": "1.0.6",
+      "file": "PopcornFactory-Arsonist_Mod/Jaosnake-Arsonist_LanguagePack-1.0.6.zip",
+      "sha256": "c784f8209c5ad65218083322fee34cad0fbf73da9f8cfec976e38208dbdb8daf",
+      "size": 208738,
       "code": false,
       "for": [
         "PopcornFactory-Arsonist_Mod"
@@ -520,10 +520,10 @@
     {
       "mod": "public_ParticleSystem-Driver",
       "package": "Jaosnake-Driver_LanguagePack",
-      "version": "1.0.9",
-      "file": "public_ParticleSystem-Driver/Jaosnake-Driver_LanguagePack-1.0.9.zip",
-      "sha256": "b9a7e2ed47c1732b315dfa6d6a5a06b72a2faaa8e91ff685e3e3ed15433000db",
-      "size": 259182,
+      "version": "1.0.10",
+      "file": "public_ParticleSystem-Driver/Jaosnake-Driver_LanguagePack-1.0.10.zip",
+      "sha256": "a2d6a166c85bbae83ef0ca6558f6a153974c731aaab55235bf6301474b10a822",
+      "size": 258976,
       "code": false,
       "for": [
         "public_ParticleSystem-Driver"
@@ -592,10 +592,10 @@
     {
       "mod": "rob-Dante",
       "package": "Jaosnake-Dante_LanguagePack",
-      "version": "1.0.6",
-      "file": "rob-Dante/Jaosnake-Dante_LanguagePack-1.0.6.zip",
-      "sha256": "2100d9692bc7e76b31d0fda558762ed1945cb7a37b5bcc0aaa51d21a222d4675",
-      "size": 244820,
+      "version": "1.0.7",
+      "file": "rob-Dante/Jaosnake-Dante_LanguagePack-1.0.7.zip",
+      "sha256": "cd0891b4528f22db5a542bd6e91ac1765e2f714f7bac0d261a9d2ab199d9f97b",
+      "size": 244580,
       "code": false,
       "for": [
         "rob-Dante"
@@ -628,10 +628,10 @@
     {
       "mod": "rob-HUNK",
       "package": "Jaosnake-HUNK_LanguagePack",
-      "version": "1.0.7",
-      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.7.zip",
-      "sha256": "163d5f6cdb5b55dec5451edfded4f5c0a899f8d937182b66300464d4ebcaf5c1",
-      "size": 432078,
+      "version": "1.0.8",
+      "file": "rob-HUNK/Jaosnake-HUNK_LanguagePack-1.0.8.zip",
+      "sha256": "78b9e6d4d032227d3fa1ce782560e4f1ff0712e6683acd6d5297cc7aa19c5808",
+      "size": 431889,
       "code": false,
       "for": [
         "rob-HUNK"
@@ -833,10 +833,10 @@
     {
       "mod": "TheTimesweeper-Red_Alert",
       "package": "Jaosnake-Red_Alert_LanguagePack",
-      "version": "1.0.4",
-      "file": "TheTimesweeper-Red_Alert/Jaosnake-Red_Alert_LanguagePack-1.0.4.zip",
-      "sha256": "dff8d198dd9e104100ce90fc88901cd52900137c57dbf081c47b84f0e7d7bb52",
-      "size": 409979,
+      "version": "1.0.5",
+      "file": "TheTimesweeper-Red_Alert/Jaosnake-Red_Alert_LanguagePack-1.0.5.zip",
+      "sha256": "ad89e47cfcd29761581a015ee11993a7f3d9af2c00e7631888f60417c615b09d",
+      "size": 411663,
       "code": false,
       "for": [
         "TheTimesweeper-Red_Alert"
@@ -893,10 +893,10 @@
     {
       "mod": "tsuyoikenko-Seamstress",
       "package": "Jaosnake-Seamstress_LanguagePack",
-      "version": "1.0.7",
-      "file": "tsuyoikenko-Seamstress/Jaosnake-Seamstress_LanguagePack-1.0.7.zip",
-      "sha256": "35d559f58a6a1b00fa6b980a58753db72e0b3b4fcd27167f12a465adbf8cf1b0",
-      "size": 179297,
+      "version": "1.0.8",
+      "file": "tsuyoikenko-Seamstress/Jaosnake-Seamstress_LanguagePack-1.0.8.zip",
+      "sha256": "ccd70a6bad9c8d800cb82a84edb8c37fe0e2ff15e836f069bdd5a1b7abef82a9",
+      "size": 179367,
       "code": false,
       "for": [
         "tsuyoikenko-Seamstress"

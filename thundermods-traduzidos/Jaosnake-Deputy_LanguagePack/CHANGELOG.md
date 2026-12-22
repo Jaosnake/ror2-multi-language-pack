@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 60 texts corrected, in 18 languages.
+- Skill keywords (Agile, Stunning, Heavy) now use the same words as the base game.
+- Fixed wrong grammar in several skill descriptions and tips.
+
 ## 1.0.6
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

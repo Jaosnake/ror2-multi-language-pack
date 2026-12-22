@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 200 texts corrected, in 16 languages.
+- Translated card, deck and shot names that were still in English in Czech, Polish, Indonesian, Vietnamese, Greek, Arabic, Hindi and Thai.
+- Greek: the Clubs and Spades cards were swapped.
+- Achievements now say that you obliterate yourself, not the game.
+- Fixed smaller mistakes in Portuguese, German, Japanese, Korean, Turkish, Esperanto and Latin.
+
 ## 1.0.5
 
 - Spanish (Spain): restored the curse word ("damn") that had been softened to "gadget" in one line of the lore.

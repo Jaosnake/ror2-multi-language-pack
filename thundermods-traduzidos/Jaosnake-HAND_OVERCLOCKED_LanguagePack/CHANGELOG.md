@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: about 80 texts corrected, in 22 languages.
+- Item, monster and artifact names in the HAN-D logbook entry now match the game.
+- Fixed wrong meanings and grammar in several skill descriptions.
+- Translated the Handyman achievement name and the Escape Pod mentions that were left in English.
+
 ## 1.0.8
 
 - Spanish: the SWARM_ARMOR passive now means swarm armor in both Spanish versions (one said "war armor", the other was half in English).

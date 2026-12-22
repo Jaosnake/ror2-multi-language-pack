@@ -98,7 +98,7 @@
         "ROB_DANTE_MITHRIX_LORE": "",
         "ROB_DANTE_BROTHERSOUL_NAME": "Душа Короля",
         "ROB_DANTE_BROTHERSOUL_DESC": "Кожен <style=cIsUtility>ляскіт батога</style> створює <style=cIsDamage>стовп місячного полум'я</style>, кожен <style=cIsUtility>змах меча</style> — <style=cIsDamage>місячний уламок</style>, кожен <style=cIsUtility>удар батогом об землю</style> пускає <style=cIsDamage>ударні хвилі</style>, а кожен <style=cIsUtility>ривок</style> дає <style=cIsHealing>20% бар'єра</style>.",
-        "ROB_DANTE_BROTHERSOUL_PICKUP": "Опануйте силу Короля Нічого.",
+        "ROB_DANTE_BROTHERSOUL_PICKUP": "Опануйте силу Короля Нічого як свою власну.",
         "ROB_DANTE_BROTHERSOUL_LORE": "",
         "ROB_DANTE_ITEM_EFFECT_TITLE": "Додатковий ефект",
         "ROB_DANTE_ITEM_EFFECT_BACKUPMAG": "Дає змогу накопичувати додаткові заряджені постріли.",

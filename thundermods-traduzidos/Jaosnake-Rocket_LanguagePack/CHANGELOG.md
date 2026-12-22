@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: a few texts corrected, in 4 languages.
+- Spanish: fixed mistranslations in the lore (an explosion, a blown-up dinner, flattened bases and an English line left at the end).
+- Turkish: fixed the Nitro Charge description.
+- Japanese: removed a stray space in the rocket launcher description.
+
 ## 1.0.7
 
 - German: the HG4 SAM Launcher name is now translated, as in the other languages.
