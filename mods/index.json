@@ -1,5 +1,5 @@
 {
-  "serial": 1798054400,
+  "serial": 1798054501,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -308,6 +308,18 @@
       "file": "Gobo-The_Helldiver/Jaosnake-The_Helldiver_LanguagePack-1.1.2.zip",
       "sha256": "73dfcc1e1ee62c421066bde6675f6a61fa69aeaac83ec099b691cd52fd4eb1f0",
       "size": 5764916,
+      "code": true,
+      "for": [
+        "Gobo-The_Helldiver"
+      ]
+    },
+    {
+      "mod": "Gobo-The_Helldiver",
+      "package": "Jaosnake-The_Helldiver_ptBR_Dub",
+      "version": "1.0.0",
+      "file": "Gobo-The_Helldiver/Jaosnake-The_Helldiver_ptBR_Dub-1.0.0.zip",
+      "sha256": "2025dcb56ba7eaa9a5d4eff543f21225658669e07519e8f915b6c71f618dfdcc",
+      "size": 5836252,
       "code": true,
       "for": [
         "Gobo-The_Helldiver"
