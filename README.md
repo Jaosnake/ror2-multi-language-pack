@@ -22,7 +22,15 @@ Pacotes de tradução para mods de **Risk of Rain 2**, e o **P.E.L.E.**, plugin 
 [🇨🇳 简体中文](docs/idiomas/README.md#-简体中文-zh-cn) ·
 [🇹🇷 Türkçe](docs/idiomas/README.md#-türkçe-tr) ·
 [🇻🇦 Latina](docs/idiomas/README.md#-latina-la) ·
-[🟩 Esperanto](docs/idiomas/README.md#-esperanto-eo)
+[🟩 Esperanto](docs/idiomas/README.md#-esperanto-eo) ·
+[🇬🇷 Ελληνικά](docs/idiomas/README.md#-ελληνικά-el) ·
+[🇻🇳 Tiếng Việt](docs/idiomas/README.md#-tiếng-việt-vi) ·
+[🇸🇦 العربية](docs/idiomas/README.md#-العربية-ar) ·
+[🇮🇳 हिन्दी](docs/idiomas/README.md#-हिन्दी-hi) ·
+[🇹🇭 ไทย](docs/idiomas/README.md#-ไทย-th) ·
+[🇵🇹 Português (Portugal)](docs/idiomas/README.md#-português-portugal-pt-pt) ·
+[🇨🇿 Čeština](docs/idiomas/README.md#-čeština-cs) ·
+[🇮🇩 Bahasa Indonesia](docs/idiomas/README.md#-bahasa-indonesia-id)
 
 ## 🇺🇸 English
 

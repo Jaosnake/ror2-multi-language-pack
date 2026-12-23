@@ -81,9 +81,61 @@
 2. Elektu Esperanton en la ludo.
 3. Por aperigi la lingvon en la menuo, instalu ankaŭ P.E.L.E.
 
+## 🇬🇷 Ελληνικά (`el`)
+
+1. Εγκαταστήστε το πακέτο γλώσσας του mod σας με το r2modman ή το Thunderstore Mod Manager.
+2. Επιλέξτε Ελληνικά μέσα στο παιχνίδι.
+3. Εγκαταστήστε και το P.E.L.E.: προσθέτει τα ελληνικά στο μενού του παιχνιδιού.
+
+## 🇻🇳 Tiếng Việt (`vi`)
+
+1. Cài đặt gói ngôn ngữ cho mod của bạn bằng r2modman hoặc Thunderstore Mod Manager.
+2. Chọn Tiếng Việt trong trò chơi.
+3. Cài thêm P.E.L.E. để ngôn ngữ này xuất hiện trong menu của trò chơi.
+
+## 🇸🇦 العربية (`ar`)
+
+<div dir="rtl">
+
+1. ثبّت حزمة اللغة الخاصة بالمود عبر r2modman أو Thunderstore Mod Manager.
+2. اختر العربية داخل اللعبة.
+3. ثبّت أيضًا P.E.L.E لتظهر هذه اللغة في قائمة اللعبة.
+
+</div>
+
+## 🇮🇳 हिन्दी (`hi`)
+
+1. r2modman या Thunderstore Mod Manager से अपने मॉड का भाषा पैक इंस्टॉल करें।
+2. गेम में हिन्दी चुनें।
+3. इस भाषा को गेम के मेनू में लाने के लिए P.E.L.E. भी इंस्टॉल करें।
+
+## 🇹🇭 ไทย (`th`)
+
+1. ติดตั้งแพ็กภาษาของม็อดด้วย r2modman หรือ Thunderstore Mod Manager
+2. เลือกภาษาไทยในเกม
+3. ติดตั้ง P.E.L.E. ด้วย เพื่อให้ภาษานี้ปรากฏในเมนูของเกม
+
+## 🇵🇹 Português (Portugal) (`pt-PT`)
+
+1. Instala o pacote do teu mod através do r2modman ou do Thunderstore Mod Manager.
+2. No jogo, seleciona Português (Portugal).
+3. Instala também o P.E.L.E.: acrescenta este idioma ao menu do jogo.
+
+## 🇨🇿 Čeština (`cs`)
+
+1. Nainstalujte jazykový balíček pro svůj mod pomocí r2modman nebo Thunderstore Mod Manager.
+2. Ve hře vyberte češtinu.
+3. Nainstalujte také P.E.L.E.: přidá češtinu do nabídky hry.
+
+## 🇮🇩 Bahasa Indonesia (`id`)
+
+1. Pasang paket bahasa untuk mod Anda melalui r2modman atau Thunderstore Mod Manager.
+2. Pilih Bahasa Indonesia di dalam game.
+3. Pasang juga P.E.L.E. agar bahasa ini muncul di menu game.
+
 ## R2API.Language IDs
 
-`en`, `pt-BR`, `FR`/`fr`, `RU`/`ru`, `IT`/`it`, `de`, `ja`, `ko`, `tr`, `es-419`, `es-ES`, `zh-CN`; custom: `UA`/`ua`/`uk`, `pl`, `la`, `eo`.
+`en`, `pt-BR`, `FR`/`fr`, `RU`/`ru`, `IT`/`it`, `de`, `ja`, `ko`, `tr`, `es-419`, `es-ES`, `zh-CN`; custom: `UA`/`ua`/`uk`, `pl`, `la`, `eo`, `el`, `vi`, `ar`, `hi`, `th`, `pt-PT`, `cs`, `id`.
 
 - `.language` files may use a `strings` section as fallback. Do not remove it.
 - Use the identifier the mod's loader actually reads; do not rename folders or JSON keys to match the vanilla menu.
