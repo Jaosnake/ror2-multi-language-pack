@@ -168,6 +168,8 @@ You are free to use, copy and adapt these translations. Just credit **Jaosnake**
 - Packs for mods whose license requires it (Starstorm 2 and Sandswept, GPL-3.0) follow that license.
 - Texts by the original mod authors and community translators keep their own terms.
 
-**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
+## 🐍 More mods by Jaosnake
 
-🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+Enjoyed these translations? [See my other mods on Thunderstore](https://thunderstore.io/c/riskofrain2/?section=01a18fb6-adbb-bfd0-ec3e-c83e3a3e9137&search=Jaosnake).
+
+<p align="center"><strong>⏳ IDEAS HAVE NO COPYRIGHT ⏳</strong></p>
