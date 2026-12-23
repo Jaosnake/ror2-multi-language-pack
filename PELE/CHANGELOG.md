@@ -7,6 +7,12 @@
 - Survivor and character names are kept as in the original, and the official difficulty names (Monsoon, Typhoon, Eclipse) stay untranslated.
 - Swearing and rough language now match the tone of the original instead of being softened.
 - Fixed Dragon Ball tutorial and menu phrases in the KingModUtilities integration.
+- Latin and Ukrainian: lore entries that were garbled, machine translated or partly in English were rewritten.
+- Arabic, Hindi and Thai: small text in mod panels is no longer shrunk.
+- Dragon Ball: the Transformations panel is now drawn correctly in Arabic, and the first tab keeps its name after changing the language.
+- Arabic, Hindi and Thai: text that changes all the time (such as stats panels) no longer flashes question marks, and new text appears on screen sooner.
+- Arabic, Hindi and Thai: if the text renderer stops, it can now be restarted more than once per session.
+- Lighter during play: the text conflict report is now off by default (`ConflictReport` in the config file), and the Dragon Ball integration no longer searches unchanged text every second.
 
 ## 1.1.2
 

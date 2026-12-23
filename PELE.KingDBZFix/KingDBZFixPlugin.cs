@@ -64,6 +64,8 @@ namespace PELE.KingDBZFix
             _harmony?.UnpatchSelf();
         }
 
+        private void LateUpdate() => MenuHudPatches.KeepTabName();
+
         private static void OnLanguageChanged()
         {
             InjectFallbackTokens();
@@ -106,7 +108,9 @@ namespace PELE.KingDBZFix
             {
                 string language = RoR2.Language.currentLanguageName;
                 if (TutorialTranslations.TryGet(language, token, out string translated)) return translated;
-                return fallback ?? token;
+                // Languages this DLL has no text for: use the character's translation pack, if installed.
+                string fromPack = RoR2.Language.GetString(token);
+                return !string.IsNullOrEmpty(fromPack) && fromPack != token ? fromPack : fallback ?? token;
             }
             try
             {
@@ -355,10 +359,24 @@ namespace PELE.KingDBZFix
         private static float _nextHudCheckTime = 0f;
         private sealed class TutorialSnapshot { internal string Source; internal string Last; }
         private static readonly ConditionalWeakTable<UnityEngine.Object, TutorialSnapshot> Sources = new ConditionalWeakTable<UnityEngine.Object, TutorialSnapshot>();
+        // What was already checked on each label, so an unchanged text is not searched again every second.
+        private sealed class CheckedText { internal string Text; internal string Language; }
+        private static readonly ConditionalWeakTable<UnityEngine.Object, CheckedText> Checked = new ConditionalWeakTable<UnityEngine.Object, CheckedText>();
 
         private static string TranslateComponent(UnityEngine.Object component, string current)
         {
             if (component == null || string.IsNullOrEmpty(current)) return current;
+            var done = Checked.GetValue(component, _ => new CheckedText());
+            string selected = RoR2.Language.currentLanguageName;
+            if (done.Text == current && done.Language == selected) return current;
+            string result = TranslateText(component, current);
+            done.Text = result;
+            done.Language = selected;
+            return result;
+        }
+
+        private static string TranslateText(UnityEngine.Object component, string current)
+        {
             Sources.TryGetValue(component, out var snapshot);
             string source = snapshot != null && (current == snapshot.Last || current == snapshot.Source) ? snapshot.Source : current;
             string token = TutorialMatcher.FindToken(source);

@@ -65,7 +65,7 @@
         "DIFFICULTY_NORMAL_DESCRIPTION": "Sic ludus ludendus est! Facultates et peritias tuas contra hostes formidolosos experire.",
         "DIFFICULTY_HARD_NAME": "Monsoon",
         "DIFFICULTY_HARD_DESCRIPTION": "Lusoribus peritissimis. Quisque flexus dolorem et horrores planetae affert. Morieris.<style=cStack>\n\n>Regeneratio valetudinis lusoris: <style=cIsHealth>-40%</style> \n>Incrementum difficultatis: <style=cIsHealth>+50%</style></style>",
-        "ENABLE_TUTORIAL": "Institutionem Admitte",
+        "ENABLE_TUTORIAL": "Tirocinium",
         "USER_PROFILE_DELETE_HEADER": "Rationem dele",
         "USER_PROFILE_DELETE_DESCRIPTION": "Visne certo rationem \"<color=\"orange\">{0}</color>\" delere? Deletio rationis revocari nequit, et omnia reserata, statisticae, optiones et moderationes in ratione <style=cDeath>in perpetuum peribunt</style>.",
         "USER_PROFILE_DELETE_YES": "Ita sum certus!",

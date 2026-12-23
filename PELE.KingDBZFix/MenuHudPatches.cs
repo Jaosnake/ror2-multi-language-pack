@@ -18,6 +18,26 @@ namespace PELE.KingDBZFix
         private sealed class LabelSnapshot { internal string Source; internal string Last; }
         private static readonly ConditionalWeakTable<Text, LabelSnapshot> Sources = new ConditionalWeakTable<Text, LabelSnapshot>();
 
+        private static HGTextMeshProUGUI _tabLabel;
+        private static string _tabText;
+        private static string _tabLanguage;
+
+        // The game writes "Overview" over the first tab again when the language changes or the menu is
+        // reopened, and the original mod only writes its own name when a character is picked.
+        internal static void KeepTabName()
+        {
+            if (_tabLabel == null || _tabText == null) return;
+            if (_tabLanguage == RoR2.Language.currentLanguageName)
+            {
+                if (_tabLabel.text != _tabText) _tabLabel.text = _tabText;
+                return;
+            }
+            _tabText = null;
+            // Also rebuilds the list of forms in the new language.
+            try { MainPlugin.GetMainPlugin()?.GetTrainingMenuUI()?.OnCharacterSelected(); }
+            catch (Exception ex) { KingDBZFixPlugin.Log?.LogWarning("Erro ao atualizar aba de transformacoes: " + ex.Message); }
+        }
+
         [HarmonyPatch(typeof(TrainingMenuUI), "OnCharacterSelected")]
         [HarmonyPostfix]
         private static void OnCharacterSelected(TrainingMenuUI __instance)
@@ -30,7 +50,11 @@ namespace PELE.KingDBZFix
                 string value = label.text == "Transformations" ? KingDBZFixPlugin.SafeGetString("KINGMOD_TRANSFORMATIONS", "Transformations")
                     : label.text == "Overview" ? RoR2.Language.GetString("SURVIVOR_OVERVIEW")
                     : label.text;
+                bool transformations = label.text == "Transformations";
                 if (label.text != value) label.text = value;
+                _tabLabel = label;
+                _tabText = transformations ? value : null;
+                _tabLanguage = RoR2.Language.currentLanguageName;
             }
             catch (Exception ex) { KingDBZFixPlugin.Log?.LogWarning("Erro ao localizar aba de transformacoes: " + ex.Message); }
         }

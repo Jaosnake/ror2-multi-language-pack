@@ -7,7 +7,8 @@ namespace PELE.KingDBZFix
     {
         internal static string FindToken(string text)
         {
-            if (string.IsNullOrEmpty(text)) return null;
+            // The shortest phrase below has 11 characters; skip numbers and short labels.
+            if (string.IsNullOrEmpty(text) || text.Length < 11) return null;
             string visible = Regex.Replace(Regex.Replace(text, @"<[^>]*>", ""), @"\s+", " ").Trim();
             if (visible.Contains("Enable/Disable Tutorials")) return "KINGMOD_TUTORIAL_F1";
             if (visible.Contains("With Form Mastery")) return "KINGMOD_TUTORIAL_FORM_MASTERY";

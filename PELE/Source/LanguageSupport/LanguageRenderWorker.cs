@@ -15,7 +15,11 @@ internal sealed class LanguageRenderWorker : IDisposable
 {
     private const int MaxPending = 64;
     private const float ResponseTimeoutSeconds = 12f;
-    private static readonly HashSet<string> measured = new HashSet<string>();
+    // A session that ran this long was healthy, so a later failure starts a new count.
+    private const float HealthySeconds = 60f;
+    private const int MaxRestarts = 3;
+    // Time per frame spent turning finished drawings into textures (at least one is always done).
+    private const long MaxDecodeMilliseconds = 4;
     private const int MaxTextureBytes = 48 * 1024 * 1024;
     private static readonly Regex StyleTags = new Regex(@"<style=([^>]+)>|</style>", RegexOptions.IgnoreCase);
     private static readonly Regex SpriteTags = new Regex(@"<sprite(?:\s|=)[^>]*>", RegexOptions.IgnoreCase);
@@ -36,7 +40,10 @@ internal sealed class LanguageRenderWorker : IDisposable
     private readonly string path;
     private Session session;
     private float? waitingSince;
-    private bool restartAttempted;
+    private int restarts;
+    private float sessionStarted;
+    private float nextCleanup;
+    private string suspect;
     private int nextId;
     private int textureBytes;
     private bool closed;
@@ -110,11 +117,13 @@ internal sealed class LanguageRenderWorker : IDisposable
         catch (InvalidOperationException) { current.Failed = true; }
     }
 
-    internal void Update(float now)
+    // Called every frame. Returns true when at least one drawing became ready.
+    internal bool Update(float now)
     {
         string response;
-        int count = 0;
-        while (session != null && count++ < 12 && session.Results.TryDequeue(out response))
+        bool ready = false;
+        var clock = Stopwatch.StartNew();
+        while (session != null && (!ready || clock.ElapsedMilliseconds < MaxDecodeMilliseconds) && session.Results.TryDequeue(out response))
         {
             var tab = response.IndexOf('\t');
             if (tab < 0) continue;
@@ -147,9 +156,11 @@ internal sealed class LanguageRenderWorker : IDisposable
                 Bytes = texture == null ? 0 : texture.width * texture.height * 4 };
             cache.Add(key, item);
             textureBytes += item.Bytes;
+            ready = true;
         }
-        if (cache.Count > 512 || textureBytes > MaxTextureBytes)
+        if (now >= nextCleanup && (cache.Count > 512 || textureBytes > MaxTextureBytes))
         {
+            nextCleanup = now + 0.25f;
             foreach (var entry in cache.Where(p => now - p.Value.LastUsed > 2f).OrderBy(p => p.Value.LastUsed).ToArray())
             {
                 if (cache.Count <= 384 && textureBytes <= MaxTextureBytes) break;
@@ -158,21 +169,24 @@ internal sealed class LanguageRenderWorker : IDisposable
                 cache.Remove(entry.Key);
             }
         }
-        if (session == null || closed) return;
+        if (session == null || closed) return ready;
         if (session.Failed || (waitingSince.HasValue && now - waitingSince.Value >= ResponseTimeoutSeconds))
         {
             warn(session.Failed ? "O processo ShapeText foi interrompido." : "O processo ShapeText deixou de responder.");
             StopSession(session);
             session = null;
+            SkipRepeatedFailure(now);
             pending.Clear();
             queued.Clear();
             waitingSince = null;
-            if (restartAttempted)
+            if (now - sessionStarted >= HealthySeconds) restarts = 0;
+            if (restarts >= MaxRestarts)
             {
                 warn("ShapeText indisponível. Textos já renderizados continuam no cache.");
-                return;
+                return ready;
             }
-            restartAttempted = true;
+            restarts++;
+            sessionStarted = now;
             try
             {
                 session = StartSession();
@@ -183,35 +197,47 @@ internal sealed class LanguageRenderWorker : IDisposable
                 warn("Falha ao reiniciar ShapeText: " + error.Message);
             }
         }
+        return ready;
     }
 
-    internal bool TryGet(TextMeshProUGUI label, string lang, int alignment, float now, out Texture2D texture)
+    // The renderer answers in order, so the oldest request is the one it stopped on. If the same
+    // text stops it twice, leave that text to the game font instead of losing every other text.
+    private void SkipRepeatedFailure(float now)
+    {
+        if (pending.Count == 0) return;
+        var oldest = pending.OrderBy(p => int.Parse(p.Key, CultureInfo.InvariantCulture)).First().Value;
+        if (oldest == suspect && !cache.ContainsKey(oldest))
+            cache.Add(oldest, new Cached { LastUsed = now });
+        suspect = oldest;
+    }
+
+    // waiting: the drawing was not refused, it is just not ready yet.
+    internal bool TryGet(ScreenText label, string lang, float now, out Texture2D texture, out bool waiting)
     {
         texture = null;
+        waiting = false;
         if (closed) return false;
-        var area = LanguagePreview.RenderArea(label);
+        var area = label.Area;
         var width = Mathf.Clamp(Mathf.RoundToInt(area.x / 2) * 4, 16, 2048);
         var height = Mathf.Clamp(Mathf.RoundToInt(area.y / 2) * 4, 8, Mathf.Min(8192, SystemInfo.maxTextureSize));
-        var size = Mathf.Clamp(Mathf.RoundToInt(label.fontSize * 2), 8, 220);
-        var markup = label.richText ? ExpandStyles(label) : label.text;
+        var size = Mathf.Clamp(Mathf.RoundToInt(label.FontSize * 2), 8, 220);
+        var markup = label.Rich && label.Tmp != null ? ExpandStyles(label.Tmp) : label.Text;
         // Some game and mod texts close a style they never opened. TextMeshPro
         // ignores it; the renderer would reject the whole label.
-        if (label.richText) markup = Regex.Replace(markup, "</style>", "", RegexOptions.IgnoreCase);
-        if (lang == "ar" && (label.text.Contains("الصاعقة الغلفانية") || label.text.Contains("Commando مقاتل")) && measured.Add(label.text))
-            log("PELE SIZE DIAGNOSTIC: text=" + label.text.Substring(0, Math.Min(60, label.text.Length)) + " rect=" + label.rectTransform.rect + " font=" + label.fontSize + " min=" + label.fontSizeMin + " max=" + label.fontSizeMax + " auto=" + label.enableAutoSizing + " wrap=" + label.enableWordWrapping + " request=" + width + "x" + height + "/" + size + " alignment=" + alignment + " markup=" + markup.Replace("\r", "[CR]").Replace("\n", "[LF]"));
+        if (label.Rich) markup = Regex.Replace(markup, "</style>", "", RegexOptions.IgnoreCase);
         if (markup.Length > 32768) return false;
-        if (SpriteTags.IsMatch(markup))
+        if (label.Tmp != null && SpriteTags.IsMatch(markup))
         {
             string withSprites;
-            if (!TryEmbedSprites(label, markup, out withSprites)) return false;
+            if (!TryEmbedSprites(label.Tmp, markup, out withSprites)) return false;
             markup = withSprites;
         }
-        if ((label.fontStyle & FontStyles.Bold) != 0) markup = "<b>" + markup + "</b>";
-        if ((label.fontStyle & FontStyles.Italic) != 0) markup = "<i>" + markup + "</i>";
+        if (label.Bold) markup = "<b>" + markup + "</b>";
+        if (label.Italic) markup = "<i>" + markup + "</i>";
         var key = string.Join("\t", lang, width.ToString(CultureInfo.InvariantCulture),
             height.ToString(CultureInfo.InvariantCulture), size.ToString(CultureInfo.InvariantCulture),
-            label.enableWordWrapping ? "1" : "0", alignment.ToString(CultureInfo.InvariantCulture),
-            "#" + ColorUtility.ToHtmlStringRGBA(label.color), markup);
+            label.Wrap ? "1" : "0", label.Alignment.ToString(CultureInfo.InvariantCulture),
+            "#" + ColorUtility.ToHtmlStringRGBA(label.Color), markup);
         Cached existing;
         if (cache.TryGetValue(key, out existing))
         {
@@ -219,7 +245,9 @@ internal sealed class LanguageRenderWorker : IDisposable
             texture = existing.Texture;
             return texture != null;
         }
-        if (session == null || pending.Count >= MaxPending || queued.Contains(key) || markup.Length > 262144) return false;
+        if (session == null || markup.Length > 262144) return false;
+        waiting = true;
+        if (pending.Count >= MaxPending || queued.Contains(key)) return false;
         var id = (++nextId).ToString(CultureInfo.InvariantCulture);
         var payload = id + "\t" + key.Substring(0, key.Length - markup.Length) +
             Convert.ToBase64String(Encoding.UTF8.GetBytes(markup));

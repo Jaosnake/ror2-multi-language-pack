@@ -10,7 +10,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-[BepInPlugin("jaosnake.pele.language.support", "PELE Language Support", "1.0.1")]
+[BepInPlugin("jaosnake.pele.language.support", "PELE Language Support", "1.0.2")]
 [BepInDependency("jaosnake.pele.language.core", "2.0.0")]
 public sealed partial class LanguagePreview : BaseUnityPlugin
 {
@@ -18,14 +18,15 @@ public sealed partial class LanguagePreview : BaseUnityPlugin
     private ExtendedScriptFont FallbackFont;
     private bool settingsLoaded;
     private float next;
+    private float lastScan;
     private string lastLanguage;
     private string renderer;
     private bool renderAttempted;
     private LanguageRenderWorker worker;
-    private readonly Dictionary<TextMeshProUGUI, RawImage> rendered =
-        new Dictionary<TextMeshProUGUI, RawImage>();
-    private readonly Dictionary<TextMeshProUGUI, float> originalAlpha =
-        new Dictionary<TextMeshProUGUI, float>();
+    private readonly Dictionary<Graphic, RawImage> rendered =
+        new Dictionary<Graphic, RawImage>();
+    private readonly Dictionary<Graphic, float> originalAlpha =
+        new Dictionary<Graphic, float>();
 
     private void Awake()
     {
@@ -43,10 +44,15 @@ public sealed partial class LanguagePreview : BaseUnityPlugin
 
     private void LateUpdate()
     {
-        if (!ready || Time.unscaledTime < next || Language.currentLanguage == null) return;
-        next = Time.unscaledTime + 0.25f;
+        if (!ready || Language.currentLanguage == null) return;
+        var now = Time.unscaledTime;
+        // Collect finished drawings every frame and show them right away; looking for new text on
+        // the whole screen is the expensive part, so that stays on a timer.
+        if (worker != null && worker.Update(now)) next = Mathf.Min(next, lastScan + 0.05f);
+        if (now < next) return;
+        lastScan = now;
+        next = now + 0.25f;
         var lang = Language.currentLanguage.name;
-        if (worker != null) worker.Update(Time.unscaledTime);
         if (lastLanguage != lang)
         {
             Logger.LogInfo("Idioma ativo: " + lang);

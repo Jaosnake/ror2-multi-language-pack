@@ -65,7 +65,7 @@ public sealed partial class LanguagePreview
         foreach (var font in nativeFallbacks.Values) font.Dispose();
     }
 
-    private void RemoveOverlay(TextMeshProUGUI label)
+    private void RemoveOverlay(Graphic label)
     {
         RawImage image;
         if (!rendered.TryGetValue(label, out image)) return;

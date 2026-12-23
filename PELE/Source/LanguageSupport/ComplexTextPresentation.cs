@@ -20,60 +20,68 @@ public sealed partial class LanguagePreview
     {
         foreach (var label in rendered.Keys.ToArray())
             if (label == null || !label.isActiveAndEnabled) RemoveOverlay(label);
-        foreach (var label in FindObjectsOfType<TextMeshProUGUI>())
+        foreach (var label in FindObjectsOfType<TextMeshProUGUI>()) RenderLabel(label, lang);
+        foreach (var label in FindObjectsOfType<Text>()) RenderLabel(label, lang);
+    }
+
+    private void RenderLabel(Graphic label, string lang)
+    {
+        var content = ScreenText.ContentOf(label);
+        bool requiresRenderer = label.isActiveAndEnabled && !string.IsNullOrWhiteSpace(content) && HasNewScript(content, lang);
+        if (!requiresRenderer)
         {
-            var area = label.isActiveAndEnabled && !string.IsNullOrWhiteSpace(label.text) ? RenderArea(label) : Vector2.zero;
-            if (area.x <= 0 || area.y <= 0)
-            {
-                RemoveOverlay(label);
-                continue;
-            }
-            Texture2D texture;
-            var horizontal = label.horizontalAlignment;
-            // Preserve each control's own alignment: forcing Arabic to the right
-            // makes labels collide with badges and checkboxes in the original layout.
-            // The renderer still shapes Arabic with right-to-left flow.
-            int alignment = horizontal == HorizontalAlignmentOptions.Center ? 1 :
-                horizontal == HorizontalAlignmentOptions.Right ? 2 : 0;
-            bool requiresRenderer = HasNewScript(label.text, lang);
-            if (requiresRenderer && settingsLoaded) StartRenderer();
-            if (!requiresRenderer || worker == null ||
-                !worker.TryGet(label, lang, alignment, Time.unscaledTime, out texture))
-            {
-                if (requiresRenderer && renderAttempted && (worker == null || worker.Unavailable))
-                    EnableNativeFallback(lang);
-                RemoveOverlay(label);
-                continue;
-            }
-            RawImage image;
-            if (!rendered.TryGetValue(label, out image))
-            {
-                var child = new GameObject("PELE language glyphs", typeof(RectTransform), typeof(RawImage));
-                image = child.GetComponent<RawImage>();
-                image.raycastTarget = false;
-                var rect = image.rectTransform;
-                rect.SetParent(label.rectTransform, false);
-                rect.anchorMin = rect.anchorMax = new Vector2(0.5f,0.5f);
-                rect.anchoredPosition = Vector2.zero;
-                rendered.Add(label, image);
-                originalAlpha.Add(label, label.canvasRenderer.GetAlpha());
-            }
-            image.texture = texture;
-            var anchor = alignment * 0.5f;
-            var vertical = label.verticalAlignment == VerticalAlignmentOptions.Top ? 1f :
-                label.verticalAlignment == VerticalAlignmentOptions.Bottom ? 0f : 0.5f;
-            image.rectTransform.anchorMin = image.rectTransform.anchorMax = new Vector2(anchor, vertical);
-            image.rectTransform.pivot = new Vector2(anchor, vertical);
-            image.color = Color.white;
-            var fontHeight = texture.height * 0.5f;
-            var height = Mathf.Min(area.y, Mathf.Min(fontHeight, area.x * texture.height / texture.width));
-            image.rectTransform.sizeDelta = new Vector2(height * texture.width / texture.height, height);
-            label.canvasRenderer.SetAlpha(0);
-            // Bold or fallback-font runs are drawn by separate sub-meshes; hide
-            // them too, or the original text shows through the rendered glyphs.
-            foreach (var part in label.GetComponentsInChildren<TMP_SubMeshUI>())
-                part.canvasRenderer.SetAlpha(0);
+            RemoveOverlay(label);
+            return;
         }
+        var source = ScreenText.From(label);
+        var area = source.Area;
+        if (area.x <= 0 || area.y <= 0)
+        {
+            RemoveOverlay(label);
+            return;
+        }
+        Texture2D texture;
+        bool waiting = false;
+        if (settingsLoaded) StartRenderer();
+        if (worker == null || !worker.TryGet(source, lang, Time.unscaledTime, out texture, out waiting))
+        {
+            // Text that changes all the time (a stats panel) needs a new drawing every time.
+            // While the new one is being prepared, keep the previous drawing instead of
+            // dropping back to the game font, which would flash question marks.
+            if (waiting && rendered.ContainsKey(label))
+                return;
+            if (renderAttempted && (worker == null || worker.Unavailable))
+                EnableNativeFallback(lang);
+            RemoveOverlay(label);
+            return;
+        }
+        RawImage image;
+        if (!rendered.TryGetValue(label, out image))
+        {
+            var child = new GameObject("PELE language glyphs", typeof(RectTransform), typeof(RawImage));
+            image = child.GetComponent<RawImage>();
+            image.raycastTarget = false;
+            var rect = image.rectTransform;
+            rect.SetParent(label.rectTransform, false);
+            rect.anchorMin = rect.anchorMax = new Vector2(0.5f,0.5f);
+            rect.anchoredPosition = Vector2.zero;
+            rendered.Add(label, image);
+            originalAlpha.Add(label, label.canvasRenderer.GetAlpha());
+        }
+        image.texture = texture;
+        var anchor = source.Alignment * 0.5f;
+        var vertical = source.Vertical;
+        image.rectTransform.anchorMin = image.rectTransform.anchorMax = new Vector2(anchor, vertical);
+        image.rectTransform.pivot = new Vector2(anchor, vertical);
+        image.color = Color.white;
+        var fontHeight = texture.height * 0.5f;
+        var height = Mathf.Min(area.y, Mathf.Min(fontHeight, area.x * texture.height / texture.width));
+        image.rectTransform.sizeDelta = new Vector2(height * texture.width / texture.height, height);
+        label.canvasRenderer.SetAlpha(0);
+        // Bold or fallback-font runs are drawn by separate sub-meshes; hide
+        // them too, or the original text shows through the rendered glyphs.
+        foreach (var part in label.GetComponentsInChildren<TMP_SubMeshUI>())
+            part.canvasRenderer.SetAlpha(0);
     }
 
     // Space available to the rendered glyphs. A label with no size of its own, or a

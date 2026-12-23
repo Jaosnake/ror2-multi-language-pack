@@ -27,6 +27,7 @@ public sealed class LanguagePlugin : BaseUnityPlugin
     private static ConfigEntry<bool> _enableHotReload;
     private static ConfigEntry<bool> _packPriority;
     private static ConfigEntry<bool> _englishFallback;
+    private static ConfigEntry<bool> _conflictReport;
     private bool _conflictReportDone;
 
     // Beta: translation packs (and mods' own .language files) win over P.E.L.E. JSONs for the same token.
@@ -129,8 +130,9 @@ public sealed class LanguagePlugin : BaseUnityPlugin
 
     private void Update()
     {
+        // Diagnostic, off by default: it reads every .language file again and can freeze the game for a moment.
         // One conflict report per session, after the other mods had time to register their texts.
-        if (!_conflictReportDone && Time.realtimeSinceStartup > 25f)
+        if (!_conflictReportDone && _conflictReport.Value && Time.realtimeSinceStartup > 25f)
         {
             _conflictReportDone = true;
             try { Logger.LogInfo(LanguageAPI.WriteConflictReport("startup")); }
@@ -174,6 +176,12 @@ public sealed class LanguagePlugin : BaseUnityPlugin
             "EnglishFallback",
             true,
             "Show the English text for a token no language has (instead of the raw token). Used only after every translation had its chance.");
+
+        _conflictReport = Config.Bind(
+            "PELE",
+            "ConflictReport",
+            false,
+            "Write a report of texts that P.E.L.E. and other mods both define, 25 seconds after the game starts. For translators; can freeze the game for a moment.");
 
         _enableHotReload = Config.Bind(
             "PELE",
