@@ -1,3 +1,5 @@
+![Risk of Rain 2 Multi-Language Pack](docs/header.png)
+
 # 🎮 Risk of Rain 2 Multi-Language Pack 🌎
 
 Translation packs for **Risk of Rain 2** mods, plus **P.E.L.E.**, a plugin that adds extra languages to the game.
