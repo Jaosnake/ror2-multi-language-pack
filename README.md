@@ -56,7 +56,7 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 | 🇬🇷 Greek / Grego · 🇻🇳 Vietnamese / Vietnamita | `el`, `vi` |
 | 🇵🇹 Portuguese (Portugal) / Português (Portugal) · 🇵🇱 Polish / Polonês · 🇨🇿 Czech / Tcheco · 🇮🇩 Indonesian / Indonésio | `pt-PT`, `pl`, `cs`, `id` |
 
-🔖 Version / Versão: **1.1.3** on GitHub / no GitHub ([ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip)). Thunderstore: **1.1.2** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)).
+🔖 Version / Versão: **1.1.3** on GitHub / no GitHub ([ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip)). Thunderstore: **1.1.3** ([package page](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)).
 
 ✨ **New in 1.1.3**
 - 📝 Text revision of the twelve extra languages: about 7,500 texts corrected, most of them in Latin, Ukrainian and Esperanto.
@@ -95,17 +95,18 @@ A cobertura de idiomas varia entre os pacotes; confira a página de cada um. �
 
 ## 📦 Published on Thunderstore / Publicados no Thunderstore
 
-Versions checked on 10 December 2026. The package page always has the latest one.
-Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a mais recente.
+Versions checked on 23 December 2026. The package page always has the latest one.
+Versões conferidas em 23 de dezembro de 2026. A página do pacote sempre tem a mais recente.
 
 <details>
-<summary>📦 <b>81 translation packs / pacotes de tradução</b></summary>
+<summary>📦 <b>82 translation packs / pacotes de tradução</b></summary>
 
 | Translation for / Tradução de | Version / Versão | Mod dependencies / Dependências de mod |
 |---|---|---|
 | [Aetherium](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Aetherium_LanguagePack/) | `1.0.6` | [KomradeSpectre-Aetherium 0.9.24](https://thunderstore.io/c/riskofrain2/p/KomradeSpectre/Aetherium/v/0.9.24/) |
 | [Alloyed_Armorer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Alloyed_Armorer_LanguagePack/) | `1.0.6` | [TatertotticusSquad-Alloyed_Armorer 1.3.3](https://thunderstore.io/c/riskofrain2/p/TatertotticusSquad/Alloyed_Armorer/v/1.3.3/) |
 | [Arsonist](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Arsonist_LanguagePack/) | `1.0.6` | [PopcornFactory-Arsonist_Mod 3.0.9](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Arsonist_Mod/v/3.0.9/) |
+| [AncientScepter](https://thunderstore.io/c/riskofrain2/p/Jaosnake/AncientScepter_LanguagePack/) | `1.0.0` | [amogus_lovers-StandaloneAncientScepter 1.1.39](https://thunderstore.io/c/riskofrain2/p/amogus_lovers/StandaloneAncientScepter/v/1.1.39/) |
 | [ArtificerExtended](https://thunderstore.io/c/riskofrain2/p/Jaosnake/ArtificerExtended_LanguagePack/) | `1.0.1` | [duckduckgreyduck-ArtificerExtended 4.0.37](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/ArtificerExtended/v/4.0.37/) |
 | [Assassin](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Assassin_LanguagePack/) | `1.0.7` | [HasteReapr-AssassinMod 2.2.4](https://thunderstore.io/c/riskofrain2/p/HasteReapr/AssassinMod/v/2.2.4/) |
 | [Banshee](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Banshee_LanguagePack/) | `1.0.7` | [tsuyoikenko-Banshee 1.0.2](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Banshee/v/1.0.2/) |
@@ -140,11 +141,11 @@ Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a 
 | [Interrogator](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Interrogator_LanguagePack/) | `1.0.7` | [tsuyoikenko-Interrogator 0.8.2](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Interrogator/v/0.8.2/) |
 | [Lee_Hyperreal](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lee_Hyperreal_LanguagePack/) | `1.0.8` | [PopcornFactory-Lee_Hyperreal 2.2.3](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/Lee_Hyperreal/v/2.2.3/) |
 | [Lemurian](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Lemurian_LanguagePack/) | `1.0.1` | [Tymmey-Lemurian 8.1.5](https://thunderstore.io/c/riskofrain2/p/Tymmey/Lemurian/v/8.1.5/) |
-| [LookingGlass](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LookingGlass_LanguagePack/) | `1.0.2` | [DropPod-LookingGlass 1.16.4](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/v/1.16.4/) |
+| [LookingGlass](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LookingGlass_LanguagePack/) | `1.0.3` | [DropPod-LookingGlass 1.16.4](https://thunderstore.io/c/riskofrain2/p/DropPod/LookingGlass/v/1.16.4/) |
 | [LunarDragon](https://thunderstore.io/c/riskofrain2/p/Jaosnake/LunarDragon_LanguagePack/) | `1.0.3` | [mwmw-LunarDragon 1.2.5](https://thunderstore.io/c/riskofrain2/p/mwmw/LunarDragon/v/1.2.5/) |
 | [MegamanXMod](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MegamanXMod_LanguagePack/) | `1.0.3` | [BLKNeko-MegamanXMod 4.1.1](https://thunderstore.io/c/riskofrain2/p/BLKNeko/MegamanXMod/v/4.1.1/) |
 | [MinerUnearthed](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MinerUnearthed_LanguagePack/) | `1.0.7` | [EnforcerGang-MinerUnearthed 1.10.1](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/MinerUnearthed/v/1.10.1/) |
-| [MonsterHunter](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MonsterHunter_LanguagePack/) | `1.0.1` | [rob-MonsterHunter 0.0.1](https://thunderstore.io/c/riskofrain2/p/rob/MonsterHunter/v/0.0.1/) |
+| [MonsterHunter](https://thunderstore.io/c/riskofrain2/p/Jaosnake/MonsterHunter_LanguagePack/) | `1.0.1` | [rob-MonsterHunter 0.0.4](https://thunderstore.io/c/riskofrain2/p/rob/MonsterHunter/v/0.0.4/) |
 | [Mortician](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Mortician_LanguagePack/) | `1.0.7` | [Bog-Mortician 0.1.6](https://thunderstore.io/c/riskofrain2/p/Bog/Mortician/v/0.1.6/) |
 | [Myst](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Myst_LanguagePack/) | `1.0.7` | [JavAngle-Myst 1.2.18](https://thunderstore.io/c/riskofrain2/p/JavAngle/Myst/v/1.2.18/) |
 | [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Jaosnake/NarutoCollection_LanguagePack/) | `1.0.3` | [Zerneas-NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) |
@@ -157,33 +158,33 @@ Versões conferidas em 10 de dezembro de 2026. A página do pacote sempre tem a 
 | [Rifter](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Rifter_LanguagePack/) | `1.0.8` | [Hippo-Rifter 2.1.1](https://thunderstore.io/c/riskofrain2/p/Hippo/Rifter/v/2.1.1/) |
 | [RiskOfRoutes](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RiskOfRoutes_LanguagePack/) | `1.0.3` | [burboni4-RiskOfRoutes 1.1.1](https://thunderstore.io/c/riskofrain2/p/burboni4/RiskOfRoutes/v/1.1.1/) |
 | [RiskyTweaks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/RiskyTweaks_LanguagePack/) | `1.0.6` | [Risky_Lives-RiskyTweaks 1.12.2](https://thunderstore.io/c/riskofrain2/p/Risky_Lives/RiskyTweaks/v/1.12.2/) |
-| [Robomando](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Robomando_LanguagePack/) | `1.0.9` | [The_Bozos-RobomandoMod 1.0.22](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/v/1.0.22/) |
+| [Robomando](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Robomando_LanguagePack/) | `1.0.8` | [The_Bozos-RobomandoMod 1.0.22](https://thunderstore.io/c/riskofrain2/p/The_Bozos/RobomandoMod/v/1.0.22/) |
 | [Rocket](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Rocket_LanguagePack/) | `1.0.8` | [EnforcerGang-Rocket 1.1.6](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/v/1.1.6/) |
 | [Sandswept](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_LanguagePack/) | `1.0.14` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
-| [Sandswept_ptBR](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_ptBR_LanguagePack/) | `1.0.6` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
-| [Scout](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Scout_LanguagePack/) | `1.0.5` | [tsuyoikenko-Scout 0.9.11](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Scout/v/0.9.11/) |
-| [Seamstress](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Seamstress_LanguagePack/) | `1.0.8` | [tsuyoikenko-Seamstress 1.7.4](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Seamstress/v/1.7.4/) |
+| [Sandswept_ptBR](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sandswept_ptBR_LanguagePack/) | `1.0.5` | [SandsweptTeam-Sandswept 1.4.6](https://thunderstore.io/c/riskofrain2/p/SandsweptTeam/Sandswept/v/1.4.6/) |
+| [Scout](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Scout_LanguagePack/) | `1.0.4` | [tsuyoikenko-Scout 0.9.11](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Scout/v/0.9.11/) |
+| [Seamstress](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Seamstress_LanguagePack/) | `1.0.7` | [tsuyoikenko-Seamstress 1.7.4](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Seamstress/v/1.7.4/) |
 | [SettMod](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SettMod_LanguagePack/) | `1.0.5` | [lemonlust-SettMod 4.9.2](https://thunderstore.io/c/riskofrain2/p/lemonlust/SettMod/v/4.9.2/) |
-| [Shock_Trooper](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Shock_Trooper_LanguagePack/) | `1.0.3` | [The_Constellate-Shock_Trooper 1.2.8](https://thunderstore.io/c/riskofrain2/p/The_Constellate/Shock_Trooper/v/1.2.8/) |
+| [Shock_Trooper](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Shock_Trooper_LanguagePack/) | `1.0.2` | [The_Constellate-Shock_Trooper 1.2.8](https://thunderstore.io/c/riskofrain2/p/The_Constellate/Shock_Trooper/v/1.2.8/) |
 | [Skarner](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Skarner_LanguagePack/) | `1.0.0` | [DragonycksModdingComms-Skarner 1.0.3](https://thunderstore.io/c/riskofrain2/p/DragonycksModdingComms/Skarner/v/1.0.3/) |
-| [SniperClassic](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SniperClassic_LanguagePack/) | `1.0.6` | [EnforcerGang-SniperClassic 2.1.0](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/SniperClassic/v/2.1.0/) |
-| [SonicTheHedgehog](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SonicTheHedgehog_LanguagePack/) | `1.0.5` | [ds_gaming-SonicTheHedgehog 5.0.4](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/v/5.0.4/) · [Jaosnake-HedgehogUtils_LanguagePack 1.0.4](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/v/1.0.4/) |
-| [Sorceress](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sorceress_LanguagePack/) | `1.0.8` | [Frosthex-SorceressMod 0.7.5](https://thunderstore.io/c/riskofrain2/p/Frosthex/SorceressMod/v/0.7.5/) |
+| [SniperClassic](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SniperClassic_LanguagePack/) | `1.0.5` | [EnforcerGang-SniperClassic 2.1.0](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/SniperClassic/v/2.1.0/) |
+| [SonicTheHedgehog](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SonicTheHedgehog_LanguagePack/) | `1.0.4` | [ds_gaming-SonicTheHedgehog 5.0.4](https://thunderstore.io/c/riskofrain2/p/ds_gaming/SonicTheHedgehog/v/5.0.4/) · [Jaosnake-HedgehogUtils_LanguagePack 1.0.4](https://thunderstore.io/c/riskofrain2/p/Jaosnake/HedgehogUtils_LanguagePack/v/1.0.4/) |
+| [Sorceress](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Sorceress_LanguagePack/) | `1.0.7` | [Frosthex-SorceressMod 0.7.5](https://thunderstore.io/c/riskofrain2/p/Frosthex/SorceressMod/v/0.7.5/) |
 | [Spearman](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Spearman_LanguagePack/) | `1.0.4` | [SaucySquash-Spearman 1.0.7](https://thunderstore.io/c/riskofrain2/p/SaucySquash/Spearman/v/1.0.7/) |
-| [Spy](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Spy_LanguagePack/) | `1.0.5` | [tsuyoikenko-Spy 1.3.4](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Spy/v/1.3.4/) |
+| [Spy](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Spy_LanguagePack/) | `1.0.4` | [tsuyoikenko-Spy 1.3.4](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Spy/v/1.3.4/) |
 | [Starstorm2](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_LanguagePack/) | `2.0.15` | [TeamMoonstorm-Starstorm2 0.6.50](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/v/0.6.50/) · [TeamMoonstorm-MoonstormSharedUtils 2.6.3](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/v/2.6.3/) |
-| [Starstorm2_ptBR](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/) | `1.0.12` | [TeamMoonstorm-Starstorm2 0.6.50](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/v/0.6.50/) · [TeamMoonstorm-MoonstormSharedUtils 2.6.3](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/v/2.6.3/) |
+| [Starstorm2_ptBR](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Starstorm2_ptBR_LanguagePack/) | `1.0.11` | [TeamMoonstorm-Starstorm2 0.6.50](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/v/0.6.50/) · [TeamMoonstorm-MoonstormSharedUtils 2.6.3](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/v/2.6.3/) |
 | [Submariner](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Submariner_LanguagePack/) | `1.0.1` | [tsuyoikenko-Submariner 1.1.5](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Submariner/v/1.1.5/) |
 | [StormyItems](https://thunderstore.io/c/riskofrain2/p/Jaosnake/StormyItems_LanguagePack/) | `1.0.1` | [Quickstraw-StormyItems 0.10.2](https://thunderstore.io/c/riskofrain2/p/Quickstraw/StormyItems/v/0.10.2/) |
-| [SwanSongExtended](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SwanSongExtended_LanguagePack/) | `1.0.6` | [RiskOfBrainrot-SwanSongExtended 1.1.10](https://thunderstore.io/c/riskofrain2/p/RiskOfBrainrot/SwanSongExtended/v/1.1.10/) |
-| [The_Helldiver](https://thunderstore.io/c/riskofrain2/p/Jaosnake/The_Helldiver_LanguagePack/) | `1.1.2` | [Gobo-The_Helldiver 1.0.4](https://thunderstore.io/c/riskofrain2/p/Gobo/The_Helldiver/v/1.0.4/) |
+| [SwanSongExtended](https://thunderstore.io/c/riskofrain2/p/Jaosnake/SwanSongExtended_LanguagePack/) | `1.0.5` | [RiskOfBrainrot-SwanSongExtended 1.1.10](https://thunderstore.io/c/riskofrain2/p/RiskOfBrainrot/SwanSongExtended/v/1.1.10/) |
+| [The_Helldiver](https://thunderstore.io/c/riskofrain2/p/Jaosnake/The_Helldiver_LanguagePack/) | `1.1.1` | [Gobo-The_Helldiver 1.0.4](https://thunderstore.io/c/riskofrain2/p/Gobo/The_Helldiver/v/1.0.4/) |
 | [TheHouse](https://thunderstore.io/c/riskofrain2/p/Jaosnake/TheHouse_LanguagePack/) | `1.0.6` | [JavAngle-TheHouse 2.3.3](https://thunderstore.io/c/riskofrain2/p/JavAngle/TheHouse/v/2.3.3/) |
-| [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) | `1.0.3` | [kinggrinyov-Trunks 1.3.2](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Trunks/v/1.3.2/) · [Jaosnake-PELE 1.1.0](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/v/1.1.0/) |
-| [UltronSurvivor](https://thunderstore.io/c/riskofrain2/p/Jaosnake/UltronSurvivor_LanguagePack/) | `1.0.5` | [Kimchi-UltronSurvivor 1.3.1](https://thunderstore.io/c/riskofrain2/p/Kimchi/UltronSurvivor/v/1.3.1/) |
-| [VanillaVoid](https://thunderstore.io/c/riskofrain2/p/Jaosnake/VanillaVoid_LanguagePack/) | `1.0.1` | [Zenithrium-VanillaVoid 1.7.2](https://thunderstore.io/c/riskofrain2/p/Zenithrium/VanillaVoid/v/1.7.2/) |
-| [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) | `1.0.3` | [kinggrinyov-Vegeta 1.5.2](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/v/1.5.2/) · [Jaosnake-PELE 1.1.0](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/v/1.1.0/) |
-| [Wanderer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Wanderer_LanguagePack/) | `1.0.8` | [tsuyoikenko-Wanderer 1.0.1](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Wanderer/v/1.0.1/) |
-| [WolfoQualityOfLife](https://thunderstore.io/c/riskofrain2/p/Jaosnake/WolfoQualityOfLife_LanguagePack/) | `1.0.3` | [Wolfo-WolfoQualityOfLife 5.2.7](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/v/5.2.7/) |
+| [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) | `1.0.2` | [kinggrinyov-Trunks 1.3.2](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Trunks/v/1.3.2/) · [Jaosnake-PELE 1.1.0](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/v/1.1.0/) |
+| [UltronSurvivor](https://thunderstore.io/c/riskofrain2/p/Jaosnake/UltronSurvivor_LanguagePack/) | `1.0.4` | [Kimchi-UltronSurvivor 1.3.1](https://thunderstore.io/c/riskofrain2/p/Kimchi/UltronSurvivor/v/1.3.1/) |
+| [VanillaVoid](https://thunderstore.io/c/riskofrain2/p/Jaosnake/VanillaVoid_LanguagePack/) | `1.0.0` | [Zenithrium-VanillaVoid 1.7.2](https://thunderstore.io/c/riskofrain2/p/Zenithrium/VanillaVoid/v/1.7.2/) |
+| [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) | `1.0.2` | [kinggrinyov-Vegeta 1.5.2](https://thunderstore.io/c/riskofrain2/p/kinggrinyov/Vegeta/v/1.5.2/) · [Jaosnake-PELE 1.1.0](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/v/1.1.0/) |
+| [Wanderer](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Wanderer_LanguagePack/) | `1.0.7` | [tsuyoikenko-Wanderer 1.0.1](https://thunderstore.io/c/riskofrain2/p/tsuyoikenko/Wanderer/v/1.0.1/) |
+| [WolfoQualityOfLife](https://thunderstore.io/c/riskofrain2/p/Jaosnake/WolfoQualityOfLife_LanguagePack/) | `1.0.2` | [Wolfo-WolfoQualityOfLife 5.2.7](https://thunderstore.io/c/riskofrain2/p/Wolfo/WolfoQualityOfLife/v/5.2.7/) |
 
 </details>
 
@@ -192,7 +193,7 @@ Para a tradução completa do Sonic, o pacote do Sonic usa também o do Hedgehog
 
 | Other projects / Outros projetos | Version / Versão |
 |---|---|
-| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.2` |
+| 🌍 [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) | `1.1.3` |
 | 💾 [CENI RELOAD](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) ([source and releases / código e versões](https://github.com/Jaosnake/CENI_Reload)) | `1.0.7` |
 
 ## 📁 Repository layout / Organização do repositório
