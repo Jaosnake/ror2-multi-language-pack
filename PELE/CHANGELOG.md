@@ -13,6 +13,7 @@
 - Arabic, Hindi and Thai: text that changes all the time (such as stats panels) no longer flashes question marks, and new text appears on screen sooner.
 - Arabic, Hindi and Thai: if the text renderer stops, it can now be restarted more than once per session.
 - Lighter during play: the text conflict report is now off by default (`ConflictReport` in the config file), and the Dragon Ball integration no longer searches unchanged text every second.
+- Latin: fixed the aim settings and one broken transcript frame, and translated the credits job titles, most of which were still wholly or partly in English. Ukrainian: fixed one broken frame.
 
 ## 1.1.2
 
