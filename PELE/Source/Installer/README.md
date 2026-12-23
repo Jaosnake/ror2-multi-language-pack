@@ -4,7 +4,7 @@
 
 # P.E.L.E Installer
 
-<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER"></a>
 
 **👆 Click the green button · Clique no botão verde**
 
@@ -205,7 +205,7 @@ The installer is **not code-signed**, so Windows SmartScreen may show a warning 
 
 <div align="center">
 
-<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER / BAIXAR O INSTALADOR"></a>
+<a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER"></a>
 
 **Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE](LICENSE)
 
