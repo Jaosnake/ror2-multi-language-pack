@@ -13,7 +13,9 @@ Jogue **Risk of Rain 2** e os mods dele no seu idioma. Este projeto tem duas par
 
 O **Plugin for Enhanced Language Extension** coloca os idiomas extras no menu principal e no de pausa, com as fontes necessárias e a tradução do jogo base e das DLCs. O texto de cada mod continua vindo do pacote de tradução dele.
 
-<a href="https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme"><img src="docs/installer_button.png" width="560" alt="Download installer"></a>
+<p align="center">
+  <a href="https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme"><img src="docs/installer_button.png" width="560" alt="Download installer"></a>
+</p>
 
 **Cansou de instalar na mão? Fizemos um instalador.** É um aplicativo para Windows que encontra o seu jogo, instala o P.E.L.E. e baixa os pacotes de tradução dos mods que você já tem. Ele faz um backup antes de mudar qualquer coisa.
 
