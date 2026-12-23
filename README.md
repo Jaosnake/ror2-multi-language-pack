@@ -30,13 +30,17 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 - With many translation packs installed, the game may take a little longer to load.
 - The Thunderstore page of P.E.L.E. is unavailable for now. Download the ZIP from [`mods/PELE`](mods/PELE/) and use **Import local mod** in your mod manager.
 
-## Translation packs
+## C.E.N.I RELOAD
 
-<a href="docs/PACKS.md"><img src="docs/banner_mods_en.png" alt="Translation Packs"></a>
+<a href="https://github.com/Jaosnake/CENI_Reload"><img src="docs/banner_ceni.png" alt="C.E.N.I RELOAD"></a>
 
-Each pack translates one mod: characters, skills, items and descriptions. There are 82 so far, and the installer finds the ones for your mods by itself.
+A separate mod that saves checkpoints of your run, so you can go back to a stage later.
 
-**[See the 82 packs](docs/PACKS.md)**
+<p align="center">
+  <a href="https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/"><img src="docs/ceni_button.png" width="560" alt="Download C.E.N.I RELOAD"></a>
+</p>
+
+[Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) · [Page and source code](https://github.com/Jaosnake/CENI_Reload)
 
 ## Install with a mod manager
 
@@ -103,13 +107,13 @@ Click a language to read the instructions in it. Most packs have all 24, but not
 </tr>
 </table>
 
-## Also by Jaosnake: C.E.N.I RELOAD
+## Translation packs
 
-<a href="https://github.com/Jaosnake/CENI_Reload"><img src="docs/banner_ceni.png" alt="C.E.N.I RELOAD"></a>
+<a href="docs/PACKS.md"><img src="docs/banner_mods_en.png" alt="Translation Packs"></a>
 
-A separate mod that saves checkpoints of your run, so you can go back to a stage later.
+Each pack translates one mod: characters, skills, items and descriptions. There are 82 so far, and the installer finds the ones for your mods by itself.
 
-[Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) · [Page and source code](https://github.com/Jaosnake/CENI_Reload)
+**[See the 82 packs](docs/PACKS.md)**
 
 ## Help and contributing
 

@@ -30,13 +30,17 @@ O **Plugin for Enhanced Language Extension** coloca os idiomas extras no menu pr
 - Com muitos pacotes de tradução instalados, o jogo pode demorar um pouco mais para carregar.
 - A página do P.E.L.E. no Thunderstore está indisponível no momento. Baixe o ZIP em [`mods/PELE`](mods/PELE/) e use **Import local mod** no gerenciador de mods.
 
-## Pacotes de tradução
+## C.E.N.I RELOAD
 
-<a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
+<a href="https://github.com/Jaosnake/CENI_Reload"><img src="docs/banner_ceni.png" alt="C.E.N.I RELOAD"></a>
 
-Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 82, e o instalador encontra sozinho os dos seus mods.
+Um mod à parte que salva checkpoints da sua partida, para você voltar a uma fase depois.
 
-**[Veja os 82 pacotes](docs/PACKS.md)**
+<p align="center">
+  <a href="https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/"><img src="docs/ceni_button.png" width="560" alt="Download C.E.N.I RELOAD"></a>
+</p>
+
+[Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) · [Página e código-fonte](https://github.com/Jaosnake/CENI_Reload)
 
 ## Instalar por um gerenciador de mods
 
@@ -103,13 +107,13 @@ Clique em um idioma para ler as instruções nele. A maioria dos pacotes tem os 
 </tr>
 </table>
 
-## Também do Jaosnake: C.E.N.I RELOAD
+## Pacotes de tradução
 
-<a href="https://github.com/Jaosnake/CENI_Reload"><img src="docs/banner_ceni.png" alt="C.E.N.I RELOAD"></a>
+<a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
 
-Um mod à parte que salva checkpoints da sua partida, para você voltar a uma fase depois.
+Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 82, e o instalador encontra sozinho os dos seus mods.
 
-[Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/CENI_RELOAD/) · [Página e código-fonte](https://github.com/Jaosnake/CENI_Reload)
+**[Veja os 82 pacotes](docs/PACKS.md)**
 
 ## Ajuda e contribuições
 
