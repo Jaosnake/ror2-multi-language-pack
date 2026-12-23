@@ -1,5 +1,5 @@
 {
-  "serial": 1798024809,
+  "serial": 1798054400,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -11,6 +11,18 @@
       "code": false,
       "for": [
         "TatertotticusSquad-Alloyed_Armorer"
+      ]
+    },
+    {
+      "mod": "amogus_lovers-StandaloneAncientScepter",
+      "package": "Jaosnake-AncientScepter_LanguagePack",
+      "version": "1.0.0",
+      "file": "amogus_lovers-StandaloneAncientScepter/Jaosnake-AncientScepter_LanguagePack-1.0.0.zip",
+      "sha256": "f8137bbe41cad4b639fb39fa3d8a23f81cb103e88d965733778326fc6e10f63e",
+      "size": 185890,
+      "code": true,
+      "for": [
+        "amogus_lovers-StandaloneAncientScepter"
       ]
     },
     {
@@ -124,10 +136,10 @@
     {
       "mod": "DropPod-LookingGlass",
       "package": "Jaosnake-LookingGlass_LanguagePack",
-      "version": "1.0.2",
-      "file": "DropPod-LookingGlass/Jaosnake-LookingGlass_LanguagePack-1.0.2.zip",
-      "sha256": "acdc5a7f2ff473e8840e3802952d30d7b6eefccf58f6e1e3d05fdc04ac25e0be",
-      "size": 291681,
+      "version": "1.0.3",
+      "file": "DropPod-LookingGlass/Jaosnake-LookingGlass_LanguagePack-1.0.3.zip",
+      "sha256": "93e0558d541f521ebf08bc2450c16c9aabf5576eff3e9cd75c537b4e0859026e",
+      "size": 291896,
       "code": true,
       "for": [
         "DropPod-LookingGlass"
