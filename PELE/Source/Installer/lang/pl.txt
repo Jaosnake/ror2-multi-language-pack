@@ -108,3 +108,4 @@ whats_new=Co nowego
 packs_pending=Do instalacji lub aktualizacji
 packs_done=Już przetłumaczone
 pack_translation=tłumaczenie
+proton_hint=W Steamie otwórz Właściwości gry i wpisz to w opcjach uruchamiania, inaczej BepInEx się nie załaduje:

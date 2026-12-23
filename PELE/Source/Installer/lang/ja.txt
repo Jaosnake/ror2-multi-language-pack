@@ -108,3 +108,4 @@ whats_new=更新内容
 packs_pending=インストールまたは更新
 packs_done=翻訳済み
 pack_translation=翻訳
+proton_hint=Steam でゲームのプロパティを開き、起動オプションにこれを入力してください。入力しないと BepInEx は読み込まれません：

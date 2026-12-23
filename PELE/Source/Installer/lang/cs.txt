@@ -108,3 +108,4 @@ whats_new=Co je nového
 packs_pending=K instalaci nebo aktualizaci
 packs_done=Již přeložené
 pack_translation=překlad
+proton_hint=Ve Steamu otevřete Vlastnosti hry a vložte toto do možností spuštění, jinak se BepInEx nenačte:

@@ -1,6 +1,6 @@
 [package]
 name = "pele-installer"
-version = "1.0.2"
+version = "1.1.0"
 edition = "2024"
 license = "MIT"
 description = "Installer for P.E.L.E (Risk of Rain 2 language mod)"
@@ -13,10 +13,18 @@ serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 sha2 = "0.11.3"
 sys-locale = "0.3.2"
+zip = { version = "9.9.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[target.'cfg(windows)'.dependencies]
 ureq = { version = "3.6.0", default-features = false, features = ["native-tls-no-default"] }
 winreg = "0.56.0"
 windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_Diagnostics_ToolHelp", "Win32_UI_WindowsAndMessaging"] }
-zip = { version = "9.9.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+# Linux: TLS built in (rustls, with the certificates of the system), X11 and Wayland windows.
+[target.'cfg(not(windows))'.dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["wayland", "x11", "default_fonts"] }
+libc = "0.2"
+ureq = { version = "3.6.0", default-features = false, features = ["rustls", "platform-verifier"] }
 
 [profile.release]
 opt-level = "z"

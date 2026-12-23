@@ -108,3 +108,4 @@ whats_new=更新内容
 packs_pending=待安装或更新
 packs_done=已有翻译
 pack_translation=翻译
+proton_hint=在 Steam 中打开游戏的“属性”，把下面这行填入启动选项，否则 BepInEx 不会加载：

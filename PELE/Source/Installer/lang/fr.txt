@@ -108,3 +108,4 @@ whats_new=Nouveautés
 packs_pending=À installer ou mettre à jour
 packs_done=Déjà traduits
 pack_translation=traduction
+proton_hint=Dans Steam, ouvrez les Propriétés du jeu et mettez ceci dans les options de lancement, sinon BepInEx ne se chargera pas :

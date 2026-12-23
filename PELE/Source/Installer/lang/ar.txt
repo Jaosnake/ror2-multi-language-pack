@@ -108,3 +108,4 @@ whats_new=ما الجديد
 packs_pending=للتثبيت أو التحديث
 packs_done=مترجمة بالفعل
 pack_translation=الترجمة
+proton_hint=في Steam، افتح خصائص اللعبة وضع هذا في خيارات التشغيل، وإلا فلن يُحمَّل BepInEx:

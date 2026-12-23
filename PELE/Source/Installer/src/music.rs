@@ -3,8 +3,11 @@
 //! MCI call; the window only flips the "muted" flag.
 
 use std::sync::Arc;
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::AtomicBool;
+#[cfg(windows)]
+use std::sync::atomic::Ordering;
 
+#[cfg(windows)]
 const THEME: &[u8] = include_bytes!("../assets/pele_tema.mid");
 
 #[cfg(windows)]

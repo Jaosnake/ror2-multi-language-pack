@@ -108,3 +108,4 @@ whats_new=नया क्या है
 packs_pending=इंस्टॉल या अपडेट करने के लिए
 packs_done=पहले से अनुवादित
 pack_translation=अनुवाद
+proton_hint=Steam में गेम की Properties खोलें और इसे लॉन्च विकल्पों में डालें, वरना BepInEx लोड नहीं होगा:

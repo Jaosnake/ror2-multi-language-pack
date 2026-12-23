@@ -108,3 +108,4 @@ whats_new=Quid novi
 packs_pending=Instituenda vel renovanda
 packs_done=Iam translati
 pack_translation=translatio
+proton_hint=In Steam, aperi Proprietates ludi et hoc in optionibus initii pone, aliter BepInEx non onerabitur:

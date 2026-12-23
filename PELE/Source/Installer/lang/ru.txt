@@ -108,3 +108,4 @@ whats_new=Что нового
 packs_pending=Установить или обновить
 packs_done=Уже переведены
 pack_translation=перевод
+proton_hint=В Steam откройте «Свойства» игры и впишите это в параметры запуска, иначе BepInEx не загрузится:

@@ -24,6 +24,8 @@ const HELP_PELE_URL: &str =
     "https://github.com/Jaosnake/ror2-multi-language-pack/blob/main/PELE/README.md";
 const KOFI_URL: &str = "https://ko-fi.com/jaosnake";
 const ISSUES_NEW_URL: &str = "https://github.com/Jaosnake/ror2-multi-language-pack/issues/new";
+/// Launch option of the game in Steam, for BepInEx in the game folder under Proton.
+const PROTON_OPTION: &str = "WINEDLLOVERRIDES=\"winhttp=n,b\" %command%";
 const ICON_PNG: &[u8] = include_bytes!("../assets/icon_128.png");
 
 type Slot<T> = Arc<Mutex<Option<Result<T, String>>>>;
@@ -164,8 +166,146 @@ struct App {
     muted: Arc<std::sync::atomic::AtomicBool>,
 }
 
+/// Linux: the fonts of the system, found by fontconfig (every desktop has it). The program
+/// brings only egui's own fonts, enough for the Latin, Greek and Cyrillic letters.
+#[cfg(not(windows))]
+mod linux_fonts {
+    use std::path::PathBuf;
+    use std::sync::OnceLock;
+
+    /// Scripts egui's own fonts do not have. Vietnamese stands for all the Latin accents.
+    pub const SCRIPTS: &[&str] = &["vi", "th", "hi", "ar", "ko", "ja", "zh-cn"];
+
+    /// Name of the entry with the check mark and the cross (✔ ✖).
+    pub const MARKS: &str = "marks";
+
+    /// How good a font is for the window: a plain sans serif, not a bold, serif or mono one.
+    fn score(family: &str, style: &str) -> i32 {
+        let (f, s) = (family.to_lowercase(), style.to_lowercase());
+        let mut n = 0;
+        if s.contains("regular") || s.contains("book") {
+            n += 20;
+        }
+        for bad in ["bold", "italic", "oblique", "light", "thin", "black", "condensed"] {
+            if s.contains(bad) {
+                n -= 10;
+            }
+        }
+        if f.contains("noto sans") {
+            n += 8;
+        } else if f.contains("sans") {
+            n += 4;
+        }
+        for bad in ["mono", "serif", "emoji", "symbol", "math"] {
+            if f.contains(bad) && !(bad == "serif" && f.contains("sans serif")) {
+                n -= 15;
+            }
+        }
+        n
+    }
+
+    /// The best line of `fc-list -f "%{file}\t%{index}\t%{family}\t%{style}\n"`.
+    pub fn best(list: &str) -> Option<(PathBuf, u32)> {
+        let mut found: Vec<(i32, PathBuf, u32)> = list
+            .lines()
+            .filter_map(|l| {
+                let mut p = l.split('\t');
+                let (file, index) = (p.next()?, p.next()?.parse::<u32>().ok()?);
+                let (family, style) = (p.next()?, p.next().unwrap_or(""));
+                let lower = file.to_lowercase();
+                let known = [".ttf", ".otf", ".ttc", ".otc"].iter().any(|e| lower.ends_with(e));
+                // Above 0xFFFF: a named variation of a variable font, not a file of its own.
+                (known && index <= 0xFFFF).then(|| (score(family, style), PathBuf::from(file), index))
+            })
+            .collect();
+        found.sort_by(|a, b| b.0.cmp(&a.0).then(a.1.cmp(&b.1)).then(a.2.cmp(&b.2)));
+        found.into_iter().next().map(|(_, p, i)| (p, i))
+    }
+
+    /// (script, font file, number of the font in the file), once per run.
+    pub fn found() -> &'static [(&'static str, PathBuf, u32)] {
+        static FOUND: OnceLock<Vec<(&'static str, PathBuf, u32)>> = OnceLock::new();
+        FOUND.get_or_init(|| {
+            SCRIPTS
+                .iter()
+                .chain(&[MARKS])
+                .filter_map(|s| {
+                    let wanted = if *s == MARKS {
+                        ":charset=2714 2716".to_string()
+                    } else {
+                        format!(":lang={s}")
+                    };
+                    let out = std::process::Command::new("fc-list")
+                        .args(["-f", "%{file}\t%{index}\t%{family}\t%{style}\n"])
+                        .arg(wanted)
+                        .output()
+                        .ok()?;
+                    let (p, i) = best(&String::from_utf8_lossy(&out.stdout))?;
+                    Some((*s, p, i))
+                })
+                .collect()
+        })
+    }
+
+    /// False when the installer language needs letters that no font here has.
+    pub fn can_show(lang: &str) -> bool {
+        let l = lang.to_lowercase();
+        !["th", "hi", "ar", "ko", "ja", "zh-cn"].contains(&l.as_str())
+            || found().iter().any(|f| f.0 == l)
+    }
+}
+
+#[cfg(not(windows))]
+fn install_fonts(ctx: &egui::Context, lang: &str) {
+    let mut defs = egui::FontDefinitions::default();
+    let lang = lang.to_lowercase();
+    // The language in use right after the Latin letters, as on Windows.
+    let mut list: Vec<_> = linux_fonts::found().iter().collect();
+    list.sort_by_key(|f| (f.0 != "vi", f.0 != lang));
+    let mut added = Vec::new();
+    for (script, file, index) in list {
+        if let Some(bytes) = map_font(file) {
+            let mut data = egui::FontData::from_static(bytes);
+            data.index = *index;
+            defs.font_data.insert(script.to_string(), Arc::new(data));
+            added.push(script.to_string());
+        }
+    }
+    let v = defs
+        .families
+        .entry(egui::FontFamily::Proportional)
+        .or_default();
+    for (pos, n) in added.iter().enumerate() {
+        v.insert(pos, n.clone());
+    }
+    defs.families
+        .entry(egui::FontFamily::Monospace)
+        .or_default()
+        .extend(added);
+    ctx.set_fonts(defs);
+}
+
+/// Check mark or cross; plain letters on a Linux without a font that has them.
+fn mark(ok: bool) -> &'static str {
+    #[cfg(not(windows))]
+    if !linux_fonts::found().iter().any(|f| f.0 == linux_fonts::MARKS) {
+        return if ok { "OK" } else { "X" };
+    }
+    if ok { "✔" } else { "✖" }
+}
+
+/// False when no font here has the letters of this installer language. Windows has them all.
+fn can_show(lang: &str) -> bool {
+    #[cfg(windows)]
+    let ok = !lang.is_empty();
+    #[cfg(not(windows))]
+    let ok = linux_fonts::can_show(lang);
+    ok
+}
+
 /// Fonts that Windows already has, so the installer does not ship any.
 /// The language in use comes first, so Chinese and Japanese get their own glyph forms.
+#[cfg(windows)]
 fn install_fonts(ctx: &egui::Context, lang: &str) {
     let dir = PathBuf::from(std::env::var("WINDIR").unwrap_or_else(|_| "C:\\Windows".into()))
         .join("Fonts");
@@ -401,6 +541,12 @@ impl App {
             .and_then(|c| i18n::LANGS.iter().position(|l| l.code == c));
         let lang = chosen
             .unwrap_or_else(|| i18n::from_locale(&sys_locale::get_locale().unwrap_or_default()));
+        // Without a font for it, English: the window would only show empty squares.
+        let lang = if can_show(i18n::LANGS[lang].code) {
+            lang
+        } else {
+            0
+        };
         let mut a = App {
             lang,
             text: i18n::table(lang),
@@ -454,7 +600,7 @@ impl App {
             a.muted
                 .store(a.settings.muted, std::sync::atomic::Ordering::Relaxed);
             music::start(a.muted.clone());
-            if let Ok(exe) = std::env::current_exe() {
+            if let Ok(exe) = own_exe() {
                 remove_old_exe(&exe);
             }
         } else {
@@ -1484,7 +1630,8 @@ impl App {
             } else {
                 self.t("music_mute")
             };
-            if ui.button(label).clicked() {
+            // The music uses the synthesizer of Windows; Linux has none by default.
+            if cfg!(windows) && ui.button(label).clicked() {
                 self.settings.muted = !self.settings.muted;
                 self.muted
                     .store(self.settings.muted, std::sync::atomic::Ordering::Relaxed);
@@ -1595,7 +1742,7 @@ fn notes_lines(ui: &mut egui::Ui, notes: &str) {
 
 impl App {
     fn start_self_update(&mut self, info: InstallerInfo) {
-        let exe = match std::env::current_exe() {
+        let exe = match own_exe() {
             Ok(p) => p,
             Err(e) => {
                 self.log.push(format!("{} {e}", self.t("error")));
@@ -1614,7 +1761,7 @@ impl App {
             false,
         );
         self.log.push(msg);
-        begin_progress(info.size.unwrap_or(0));
+        begin_progress(info.file().map_or(0, |f| f.0));
         let slot = self.update_slot.clone();
         let ctx = self.ctx.clone();
         std::thread::spawn(move || {
@@ -1634,8 +1781,7 @@ impl App {
         self.busy = false;
         match r {
             Ok(()) => {
-                let opened =
-                    std::env::current_exe().and_then(|exe| std::process::Command::new(exe).spawn());
+                let opened = own_exe().and_then(|exe| std::process::Command::new(exe).spawn());
                 match opened {
                     Ok(_) => {
                         self.record(&[self.t("summary_ok")], None, false);
@@ -1688,7 +1834,11 @@ impl App {
                 .num_columns(3)
                 .spacing([14.0, 10.0])
                 .show(ui, |ui| {
-                    for (i, l) in i18n::LANGS.iter().enumerate() {
+                    let shown = i18n::LANGS
+                        .iter()
+                        .enumerate()
+                        .filter(|(_, l)| can_show(l.code));
+                    for (n, (i, l)) in shown.enumerate() {
                         let mut label = egui::RichText::new(l.name);
                         if i == chosen {
                             label = label.strong();
@@ -1707,7 +1857,7 @@ impl App {
                         if ui.add(button).clicked() {
                             chosen = i;
                         }
-                        if i % 3 == 2 {
+                        if n % 3 == 2 {
                             ui.end_row();
                         }
                     }
@@ -1760,7 +1910,7 @@ impl App {
                 format!("{} {v} → {}", self.t("pack_update"), e.version),
                 Some(amber),
             ),
-            Some(_) => (format!("✔ {}", self.t("pack_installed_same")), Some(green)),
+            Some(_) => (format!("{} {}", mark(true), self.t("pack_installed_same")), Some(green)),
         };
         let mut on = self.packs_sel.contains(&e.package);
         egui::Frame::group(ui.style())
@@ -2112,8 +2262,8 @@ impl App {
                 }
             }
             _ => match self.summary {
-                Some(true) => ("✔".into(), Some(green)),
-                Some(false) => ("✖".into(), Some(red)),
+                Some(true) => (mark(true).into(), Some(green)),
+                Some(false) => (mark(false).into(), Some(red)),
                 None => (String::new(), None),
             },
         }
@@ -2328,6 +2478,18 @@ impl App {
                 ui.colored_label(c.unwrap(), self.t("no_bepinex"));
             }
         }
+        // Proton only loads BepInEx from the game folder with this option; r2modman sets it
+        // by itself for its profiles.
+        if cfg!(not(windows)) && self.selected.is_some() && !is_profile {
+            ui.add_space(6.0);
+            ui.label(self.t("proton_hint"));
+            row(ui, rtl, |ui| {
+                ui.monospace(PROTON_OPTION);
+                if ui.small_button(self.t("logs_copy")).clicked() {
+                    ui.ctx().copy_text(PROTON_OPTION.to_string());
+                }
+            });
+        }
     }
 
     /// Step 2: the five dependencies, installed or not.
@@ -2351,7 +2513,7 @@ impl App {
             let ok = !missing.contains(&d.name);
             row(ui, rtl, |ui| {
                 ui.label(
-                    egui::RichText::new(if ok { "✔" } else { "✖" })
+                    egui::RichText::new(mark(ok))
                         .color(if ok { green } else { red })
                         .size(15.0),
                 );
@@ -2763,13 +2925,31 @@ fn local_time_stamp() -> String {
     {
         let mut t = [0u16; 8]; // year, month, weekday, day, hour, minute, second, ms
         unsafe { GetLocalTime(&mut t) };
-        return format!(
+        format!(
             "{:04}-{:02}-{:02} {:02}:{:02}:{:02}",
             t[0], t[1], t[3], t[4], t[5], t[6]
-        );
+        )
     }
-    #[allow(unreachable_code)]
-    String::new()
+    #[cfg(not(windows))]
+    {
+        // SAFETY: localtime_r only writes into `t`, which is ours.
+        unsafe {
+            let now = libc::time(std::ptr::null_mut());
+            let mut t: libc::tm = std::mem::zeroed();
+            if libc::localtime_r(&now, &mut t).is_null() {
+                return String::new();
+            }
+            format!(
+                "{:04}-{:02}-{:02} {:02}:{:02}:{:02}",
+                t.tm_year + 1900,
+                t.tm_mon + 1,
+                t.tm_mday,
+                t.tm_hour,
+                t.tm_min,
+                t.tm_sec
+            )
+        }
+    }
 }
 
 fn main() -> eframe::Result {
@@ -2822,6 +3002,9 @@ mod ui_tests {
         h.run();
         assert_eq!(i18n::LANGS[h.state().lang].code, "pt-BR");
         assert!(!h.state().show_langs);
+        if !can_show("ja") {
+            return;
+        }
         h.get_by_label("Português (Brasil)  ▼").click();
         h.run();
         h.get_by_label("日本語").click();
@@ -2879,7 +3062,7 @@ mod ui_tests {
     fn every_language_can_be_picked() {
         let mut h = harness();
         h.state_mut().set_lang(1);
-        for i in (0..i18n::LANGS.len()).filter(|&i| i != 1) {
+        for i in (0..i18n::LANGS.len()).filter(|&i| i != 1 && can_show(i18n::LANGS[i].code)) {
             h.run();
             let current = format!("{}  ▼", i18n::LANGS[h.state().lang].name);
             h.get_by_label(&current).click();
@@ -3014,6 +3197,7 @@ mod ui_tests {
             version: "9.9.9".into(),
             size: None,
             sha256: None,
+            linux: None,
             changes: vec![
                 VersionNotes {
                     version: "9.9.9".into(),
@@ -3087,19 +3271,38 @@ mod ui_tests {
         h.get_by_label(&kofi);
     }
 
-    /// The Windows fonts loaded at run time cover every character of every language.
+    #[cfg(not(windows))]
+    #[test]
+    fn picks_a_plain_font_and_skips_variations() {
+        let l = "/f/NotoSerifThai-Regular.ttf\t0\tNoto Serif Thai\tRegular\n\
+                 /f/NotoSansThai-Bold.ttf\t0\tNoto Sans Thai\tBold\n\
+                 /f/NotoSansThai-VF.ttf\t131072\tNoto Sans Thai\tRegular\n\
+                 /f/NotoSansThai-Regular.ttf\t0\tNoto Sans Thai\tRegular\n\
+                 /f/old.pcf.gz\t0\tNoto Sans Thai\tRegular\n";
+        assert_eq!(
+            linux_fonts::best(l),
+            Some((PathBuf::from("/f/NotoSansThai-Regular.ttf"), 0))
+        );
+        assert_eq!(linux_fonts::best(""), None);
+    }
+
+    /// The system fonts loaded at run time cover every character of every language offered.
     #[test]
     fn windows_fonts_cover_every_language() {
         let mut h = harness();
         let mut missing = Vec::new();
-        for i in 0..i18n::LANGS.len() {
+        let offered = || (0..i18n::LANGS.len()).filter(|&i| can_show(i18n::LANGS[i].code));
+        if cfg!(windows) {
+            assert_eq!(offered().count(), i18n::LANGS.len());
+        }
+        for i in offered() {
             h.state_mut().set_lang(i);
             h.run();
             h.run();
             let mut texts: Vec<String> = i18n::KEYS.iter().map(|k| h.state().t(k)).collect();
-            texts.extend(i18n::LANGS.iter().map(|l| l.name.to_string()));
+            texts.extend(offered().map(|j| i18n::LANGS[j].name.to_string()));
             // Symbols written in the code itself.
-            texts.push("▼ ✔ ✖ → — … · •".to_string());
+            texts.push(format!("▼ {} {} → — … · •", mark(true), mark(false)));
             let font = egui::FontId::proportional(14.0);
             h.ctx.fonts_mut(|f| {
                 for t in &texts {

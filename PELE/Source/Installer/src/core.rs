@@ -32,6 +32,8 @@ pub const PUBLIC_KEY_HEX: &str = "8d2bd6f6070e356325a69f1d72cf273d970d2560509cce
 
 #[derive(Clone, Debug, PartialEq)]
 pub enum Source {
+    // Only for Windows.
+    #[cfg_attr(not(windows), allow(dead_code))]
     ThunderstoreModManager,
     R2modman,
     Steam,
@@ -96,8 +98,71 @@ pub fn is_game_folder(p: &Path) -> bool {
     p.join(GAME_EXE).is_file()
 }
 
+/// The player's home folder.
+#[cfg(not(windows))]
+fn home() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| ".".into())
+}
+
+/// A folder given by an XDG variable, or its usual place in the home folder.
+#[cfg(not(windows))]
+fn xdg_dir(var: &str, usual: &str) -> PathBuf {
+    std::env::var_os(var)
+        .map(PathBuf::from)
+        .filter(|p| p.is_absolute())
+        .unwrap_or_else(|| home().join(usual))
+}
+
+/// Where Steam may be on Linux: the usual places, Flatpak and Snap.
+#[cfg(not(windows))]
+fn steam_roots(home: &Path) -> Vec<PathBuf> {
+    [
+        ".local/share/Steam",
+        ".steam/steam",
+        ".steam/root",
+        ".steam/debian-installation",
+        ".var/app/com.valvesoftware.Steam/.local/share/Steam",
+        ".var/app/com.valvesoftware.Steam/data/Steam",
+        "snap/steam/common/.local/share/Steam",
+    ]
+    .iter()
+    .map(|p| home.join(p))
+    .filter(|p| p.is_dir())
+    .collect()
+}
+
+/// r2modman's profiles on Linux: the settings folder of the player and, for a Flatpak
+/// install, the settings folder of each Flatpak program.
+#[cfg(not(windows))]
+fn r2modman_profile_dirs(config: &Path, home: &Path) -> Vec<PathBuf> {
+    let mut configs = vec![config.to_path_buf()];
+    if let Ok(rd) = fs::read_dir(home.join(".var").join("app")) {
+        let mut v: Vec<PathBuf> = rd.flatten().map(|e| e.path().join("config")).collect();
+        v.sort();
+        configs.extend(v);
+    }
+    configs
+        .iter()
+        .map(|c| {
+            c.join("r2modmanPlus-local")
+                .join("RiskOfRain2")
+                .join("profiles")
+        })
+        .filter(|p| p.is_dir())
+        .collect()
+}
+
 fn steam_libraries() -> Vec<PathBuf> {
     let mut libs = Vec::new();
+    #[cfg(not(windows))]
+    for r in steam_roots(&home()) {
+        libs.push(r.clone());
+        if let Ok(txt) = fs::read_to_string(r.join("steamapps").join("libraryfolders.vdf")) {
+            libs.extend(parse_library_folders(&txt));
+        }
+    }
     #[cfg(windows)]
     {
         use winreg::RegKey;
@@ -177,6 +242,11 @@ fn epic_games() -> Vec<PathBuf> {
 
 pub fn find_targets() -> Vec<Target> {
     let mut out = Vec::new();
+    #[cfg(not(windows))]
+    for dir in r2modman_profile_dirs(&xdg_dir("XDG_CONFIG_HOME", ".config"), &home()) {
+        profiles_in(&dir, Source::R2modman, &mut out);
+    }
+    #[cfg(windows)]
     if let Ok(appdata) = std::env::var("APPDATA") {
         let a = PathBuf::from(appdata);
         profiles_in(
@@ -220,6 +290,14 @@ pub fn find_targets() -> Vec<Target> {
     out
 }
 
+/// Linux tells upper and lower case apart, and Steam's folder is often a link to another one.
+#[cfg(not(windows))]
+fn same_path(a: &Path, b: &Path) -> bool {
+    let n = |p: &Path| fs::canonicalize(p).unwrap_or_else(|_| p.components().collect());
+    n(a) == n(b)
+}
+
+#[cfg(windows)]
 fn same_path(a: &Path, b: &Path) -> bool {
     let n = |p: &Path| {
         p.to_string_lossy()
@@ -385,7 +463,11 @@ pub fn installed_mods(t: &Target) -> std::collections::HashMap<String, Option<St
 /// (process list and window titles): no other program is started and no other process
 /// is opened or read.
 pub fn blocking_processes() -> Vec<String> {
-    let wanted = ["Risk of Rain 2.exe", "r2modman.exe"];
+    #[cfg(windows)]
+    let wanted = [GAME_EXE, "r2modman.exe"];
+    // The game is the Windows one, run by Proton.
+    #[cfg(not(windows))]
+    let wanted = [GAME_EXE, "r2modman"];
     let procs = running_processes();
     let mut found: Vec<String> = wanted
         .iter()
@@ -440,9 +522,45 @@ pub fn running_processes() -> Vec<(u32, String)> {
     out
 }
 
+/// The same on Linux, read from /proc: the name of each process and the program it was started
+/// with (Proton keeps the Windows path there).
 #[cfg(not(windows))]
 pub fn running_processes() -> Vec<(u32, String)> {
-    Vec::new()
+    let mut out = Vec::new();
+    let Ok(rd) = fs::read_dir("/proc") else {
+        return out;
+    };
+    for e in rd.flatten() {
+        let Ok(pid) = e.file_name().to_string_lossy().parse::<u32>() else {
+            continue;
+        };
+        let comm = fs::read(e.path().join("comm")).unwrap_or_default();
+        let cmd = fs::read(e.path().join("cmdline")).unwrap_or_default();
+        for n in linux_process_names(&comm, &cmd) {
+            out.push((pid, n));
+        }
+    }
+    out
+}
+
+/// Names of one process from /proc/<pid>/comm (cut at 15 letters by Linux) and the first item
+/// of /proc/<pid>/cmdline, without its folders.
+#[cfg(not(windows))]
+fn linux_process_names(comm: &[u8], cmdline: &[u8]) -> Vec<String> {
+    let mut v = Vec::new();
+    let comm = String::from_utf8_lossy(comm).trim_end().to_string();
+    if comm.len() == 15 && GAME_EXE.starts_with(&comm) {
+        v.push(GAME_EXE.to_string());
+    } else if !comm.is_empty() {
+        v.push(comm);
+    }
+    let first = cmdline.split(|b| *b == 0).next().unwrap_or_default();
+    let first = String::from_utf8_lossy(first);
+    let name = first.rsplit(['/', '\\']).next().unwrap_or("").to_string();
+    if !name.is_empty() && !v.contains(&name) {
+        v.push(name);
+    }
+    v
 }
 
 /// (process id, title) of every top-level window that has a title.
@@ -557,10 +675,19 @@ pub struct InstallerInfo {
     pub size: Option<u64>,
     #[serde(default)]
     pub sha256: Option<String>,
+    /// The same for the Linux program of that Release.
+    #[serde(default)]
+    pub linux: Option<InstallerFile>,
     /// Release notes of each version, newest first (English, plain text), from the installer's
     /// CHANGELOG.md. They come inside the signed index, so nothing unsigned is shown.
     #[serde(default)]
     pub changes: Vec<VersionNotes>,
+}
+
+#[derive(Deserialize, Serialize, Debug, Clone, PartialEq)]
+pub struct InstallerFile {
+    pub size: u64,
+    pub sha256: String,
 }
 
 #[derive(Deserialize, Serialize, Debug, Clone, PartialEq)]
@@ -592,18 +719,33 @@ impl InstallerInfo {
 }
 
 impl InstallerInfo {
+    /// Size and SHA-256 of the new installer for the system this one runs on.
+    pub fn file(&self) -> Option<(u64, &str)> {
+        if cfg!(windows) {
+            Some((self.size?, self.sha256.as_deref()?))
+        } else {
+            self.linux.as_ref().map(|f| (f.size, f.sha256.as_str()))
+        }
+    }
+
     /// True when the new version can be downloaded and checked by the installer itself.
     pub fn can_self_update(&self) -> bool {
-        self.size.is_some_and(|s| s > 0)
-            && self.sha256.as_deref().is_some_and(|h| h.len() == 64)
-            && plain_version(&self.version)
+        self.file().is_some_and(|(s, h)| s > 0 && h.len() == 64) && plain_version(&self.version)
     }
 }
 
 /// Where a new version of the installer is published.
 pub const INSTALLER_RELEASES_URL: &str =
     "https://github.com/Jaosnake/ror2-multi-language-pack/releases";
+#[cfg(windows)]
 const INSTALLER_FILE: &str = "PELE-Installer.exe";
+#[cfg(not(windows))]
+const INSTALLER_FILE: &str = "PELE-Installer-linux-x86_64";
+/// The first bytes of a program of this system.
+#[cfg(windows)]
+const PROGRAM_START: &[u8] = b"MZ";
+#[cfg(not(windows))]
+const PROGRAM_START: &[u8] = b"\x7fELF";
 
 /// Only digits and dots: the version goes into the download address.
 fn plain_version(v: &str) -> bool {
@@ -625,15 +767,15 @@ pub fn download_installer(info: &InstallerInfo) -> Result<Vec<u8>, String> {
 }
 
 fn download_installer_from(url: &str, info: &InstallerInfo) -> Result<Vec<u8>, String> {
-    let (Some(size), Some(sha)) = (info.size, info.sha256.as_deref()) else {
+    let Some((size, sha)) = info.file() else {
         return Err("the index has no SHA-256 for the new installer".into());
     };
     if !info.can_self_update() {
         return Err("the index entry of the new installer is not valid".into());
     }
     let data = fetch_checked(url, INSTALLER_FILE, Some(size), sha)?;
-    if !data.starts_with(b"MZ") {
-        return Err("the downloaded installer is not a Windows program".into());
+    if !data.starts_with(PROGRAM_START) {
+        return Err("the downloaded installer is not a program of this system".into());
     }
     Ok(data)
 }
@@ -644,6 +786,17 @@ fn with_suffix(p: &Path, suffix: &str) -> PathBuf {
     PathBuf::from(s)
 }
 
+/// Path of the running program, remembered from the first call: on Linux the system would
+/// answer with the renamed file after an update.
+pub fn own_exe() -> std::io::Result<PathBuf> {
+    static EXE: std::sync::OnceLock<PathBuf> = std::sync::OnceLock::new();
+    if let Some(p) = EXE.get() {
+        return Ok(p.clone());
+    }
+    let p = std::env::current_exe()?;
+    Ok(EXE.get_or_init(|| p).clone())
+}
+
 /// Puts `data` in place of the running program. Windows lets a running `.exe` be renamed but
 /// not deleted, so: write `<exe>.new`, rename the running one to `<exe>.old`, rename the new
 /// one to the original name. Any failure puts the old one back.
@@ -652,6 +805,14 @@ pub fn replace_exe(exe: &Path, data: &[u8]) -> Result<(), String> {
     let old = with_suffix(exe, ".old");
     let _ = fs::remove_file(&old);
     fs::write(&new, data).map_err(|e| format!("{}: {e}", new.display()))?;
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::PermissionsExt;
+        if let Err(e) = fs::set_permissions(&new, fs::Permissions::from_mode(0o755)) {
+            let _ = fs::remove_file(&new);
+            return Err(format!("{}: {e}", new.display()));
+        }
+    }
     if let Err(e) = fs::rename(exe, &old) {
         let _ = fs::remove_file(&new);
         return Err(format!("{}: {e}", exe.display()));
@@ -959,9 +1120,14 @@ fn agent() -> ureq::Agent {
 }
 
 fn new_agent() -> ureq::Agent {
-    // Windows' own TLS (SChannel) and certificate store.
+    // Windows: its own TLS (SChannel) and certificate store. Linux: rustls, with the
+    // certificates of the system.
+    #[cfg(windows)]
+    let provider = ureq::tls::TlsProvider::NativeTls;
+    #[cfg(not(windows))]
+    let provider = ureq::tls::TlsProvider::Rustls;
     let tls = ureq::tls::TlsConfig::builder()
-        .provider(ureq::tls::TlsProvider::NativeTls)
+        .provider(provider)
         .root_certs(ureq::tls::RootCerts::PlatformVerifier)
         .build();
     ureq::Agent::config_builder()
@@ -1429,18 +1595,27 @@ pub fn backups_root() -> PathBuf {
     data_dir().join("backups")
 }
 
-/// %LOCALAPPDATA%/PELE-Installer: backups, logs and settings. The tests use a temporary
+/// %LOCALAPPDATA%/PELE-Installer (Linux: ~/.local/share/PELE-Installer): backups, logs and settings. The tests use a temporary
 /// folder so they never write into the player's real backups or settings.
 pub fn data_dir() -> PathBuf {
     if cfg!(test) {
         return std::env::temp_dir().join(format!("pele-installer-tests-{}", std::process::id()));
     }
-    PathBuf::from(std::env::var("LOCALAPPDATA").unwrap_or_else(|_| ".".into()))
-        .join("PELE-Installer")
+    #[cfg(windows)]
+    let base = PathBuf::from(std::env::var("LOCALAPPDATA").unwrap_or_else(|_| ".".into()));
+    #[cfg(not(windows))]
+    let base = xdg_dir("XDG_DATA_HOME", ".local/share");
+    base.join("PELE-Installer")
 }
 
 fn target_key(t: &Target) -> String {
-    let s = t.root.to_string_lossy().to_lowercase();
+    let s = t.root.to_string_lossy();
+    // Windows does not tell upper and lower case apart.
+    let s = if cfg!(windows) {
+        s.to_lowercase()
+    } else {
+        s.into_owned()
+    };
     let name: String = t
         .root
         .file_name()
@@ -1953,12 +2128,146 @@ pub fn verify_package(t: &Target, pkg: &Package) -> VerifyReport {
 /// Opens a folder in the File Explorer.
 pub fn open_folder(p: &Path) {
     let _ = std::fs::create_dir_all(p);
-    let _ = std::process::Command::new(
+    #[cfg(windows)]
+    let program =
         PathBuf::from(std::env::var("SystemRoot").unwrap_or_else(|_| "C:\\Windows".into()))
-            .join("explorer.exe"),
-    )
-    .arg(p)
-    .spawn();
+            .join("explorer.exe");
+    #[cfg(not(windows))]
+    let program = "xdg-open";
+    let _ = std::process::Command::new(program).arg(p).spawn();
+}
+
+#[cfg(all(test, not(windows)))]
+mod linux_tests {
+    use super::*;
+
+    fn temp(name: &str) -> PathBuf {
+        let d = std::env::temp_dir().join(format!("pele-linux-{name}-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&d);
+        fs::create_dir_all(&d).unwrap();
+        d
+    }
+
+    #[test]
+    fn finds_steam_and_r2modman_folders() {
+        let home = temp("home");
+        let steam = home.join(".local/share/Steam");
+        fs::create_dir_all(steam.join("steamapps")).unwrap();
+        fs::create_dir_all(home.join(".steam")).unwrap();
+        std::os::unix::fs::symlink(&steam, home.join(".steam/steam")).unwrap();
+        let roots = steam_roots(&home);
+        assert_eq!(roots.len(), 2);
+        assert!(same_path(&roots[0], &roots[1]), "a link to the same folder");
+        for p in [
+            ".config/r2modmanPlus-local/RiskOfRain2/profiles",
+            ".var/app/org.example.manager/config/r2modmanPlus-local/RiskOfRain2/profiles",
+        ] {
+            fs::create_dir_all(home.join(p)).unwrap();
+        }
+        assert_eq!(
+            r2modman_profile_dirs(&home.join(".config"), &home).len(),
+            2
+        );
+        let _ = fs::remove_dir_all(&home);
+    }
+
+    #[test]
+    fn reads_a_linux_library_list() {
+        let v = parse_library_folders("\"0\"\n{\n\t\"path\"\t\t\"/run/media/deck/SD\"\n}\n");
+        assert_eq!(v, vec![PathBuf::from("/run/media/deck/SD")]);
+    }
+
+    #[test]
+    fn recognizes_the_game_under_proton_and_r2modman() {
+        let game = linux_process_names(
+            b"Risk of Rain 2.\n",
+            b"Z:\\home\\deck\\Risk of Rain 2\\Risk of Rain 2.exe\0-x\0",
+        );
+        assert_eq!(game, vec![GAME_EXE.to_string()]);
+        let by_path = linux_process_names(b"wine64\n", b"/games/Risk of Rain 2.exe\0");
+        assert!(by_path.contains(&GAME_EXE.to_string()));
+        let manager = linux_process_names(b"r2modman\n", b"/tmp/.mount_r2/r2modman\0--x\0");
+        assert_eq!(manager, vec!["r2modman".to_string()]);
+        // Proton's own launcher only has the game among its arguments.
+        let launcher = linux_process_names(b"python3\n", b"python3\0proton\0run\0Risk of Rain 2.exe\0");
+        assert!(!launcher.contains(&GAME_EXE.to_string()));
+        assert!(!running_processes().is_empty());
+    }
+
+    /// The whole way with the real files: `cargo test -- --ignored full_install`.
+    #[test]
+    #[ignore]
+    fn full_install_from_github_and_back() {
+        let root = temp("full").join("My Profile");
+        fs::create_dir_all(root.join("BepInEx/plugins/Gobo-The_Helldiver")).unwrap();
+        fs::write(root.join("mods.yml"), "[]\n").unwrap();
+        let t = Target {
+            source: Source::R2modman,
+            profile: "My Profile".into(),
+            root: root.clone(),
+        };
+        let index = fetch_index().unwrap();
+        let deps: Vec<DepPackage> = plan_deps(&t, &index.deps)
+            .iter()
+            .map(|e| read_dep(&download_dep(e).unwrap(), e).unwrap())
+            .collect();
+        install_deps(&t, &deps).unwrap();
+        assert!(missing_deps(&t).is_empty());
+        let latest = fetch_latest().unwrap();
+        let pele = read_package(&download(&latest).unwrap()).unwrap();
+        install(&t, &pele).unwrap();
+        let mods = installed_mods(&t);
+        let packs: Vec<&IndexEntry> = index
+            .packs
+            .iter()
+            .filter(|e| e.matching_mod(&mods).is_some())
+            .collect();
+        assert!(!packs.is_empty());
+        for e in &packs {
+            let p = read_pack(&download_pack(e).unwrap(), e).unwrap();
+            install(&t, &p).unwrap();
+            let r = verify_package(&t, &p);
+            assert!(r.checked > 0 && r.missing.is_empty() && r.changed.is_empty());
+        }
+        let r = verify_package(&t, &pele);
+        assert!(r.missing.is_empty() && r.changed.is_empty());
+        assert_eq!(installed_version(&t), Some(latest.version.clone()));
+        eprintln!(
+            "deps {}, P.E.L.E {} ({} files), packs {:?}",
+            deps.len(),
+            latest.version,
+            r.checked,
+            packs.iter().map(|e| &e.package).collect::<Vec<_>>()
+        );
+        uninstall(&t).unwrap();
+        assert_eq!(installed_version(&t), None);
+        restore(&t).unwrap();
+        assert_eq!(installed_version(&t), Some(latest.version));
+        assert!(yml_has_entry(&fs::read_to_string(t.mods_yml()).unwrap()));
+        let _ = fs::remove_dir_all(root.parent().unwrap());
+    }
+
+    #[test]
+    fn upper_and_lower_case_folders_are_different() {
+        let d = temp("case");
+        fs::create_dir_all(d.join("Mods")).unwrap();
+        fs::create_dir_all(d.join("mods")).unwrap();
+        assert!(!same_path(&d.join("Mods"), &d.join("mods")));
+        assert!(same_path(&d.join("Mods/"), &d.join("Mods")));
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn a_new_version_can_be_run() {
+        use std::os::unix::fs::PermissionsExt;
+        let d = temp("exe");
+        let exe = d.join("PELE-Installer");
+        fs::write(&exe, b"old").unwrap();
+        replace_exe(&exe, b"\x7fELFnew").unwrap();
+        assert_eq!(fs::read(&exe).unwrap(), b"\x7fELFnew");
+        assert_eq!(fs::metadata(&exe).unwrap().permissions().mode() & 0o777, 0o755);
+        let _ = fs::remove_dir_all(&d);
+    }
 }
 
 #[cfg(test)]
@@ -2671,37 +2980,39 @@ mod tests {
         format!("http://{addr}/PELE-Installer.exe")
     }
 
+    /// The index entry of a new installer made of `data`, for this system only.
+    fn info_of(data: &[u8], sha: &str) -> InstallerInfo {
+        let size = data.len() as u64;
+        InstallerInfo {
+            version: "9.9.9".into(),
+            size: cfg!(windows).then_some(size),
+            sha256: cfg!(windows).then(|| sha.to_string()),
+            linux: (!cfg!(windows)).then(|| InstallerFile {
+                size,
+                sha256: sha.to_string(),
+            }),
+            changes: Vec::new(),
+        }
+    }
+
     #[test]
     fn self_update_downloads_checks_and_swaps_the_exe() {
-        let new_exe = b"MZ new installer".to_vec();
-        let info = InstallerInfo {
-            version: "9.9.9".into(),
-            size: Some(new_exe.len() as u64),
-            sha256: Some(sha256_hex(&new_exe)),
-            changes: Vec::new(),
-        };
+        let new_exe = [PROGRAM_START, b" new installer"].concat();
+        let info = info_of(&new_exe, &sha256_hex(&new_exe));
         assert!(info.can_self_update());
         let got = download_installer_from(&serve(new_exe.clone(), 1), &info).unwrap();
         assert_eq!(got, new_exe);
 
         // A wrong SHA-256 is refused (three tries, all rejected).
-        let bad = InstallerInfo {
-            sha256: Some("0".repeat(64)),
-            ..info.clone()
-        };
+        let bad = info_of(&new_exe, &"0".repeat(64));
         assert!(
             download_installer_from(&serve(new_exe.clone(), 3), &bad)
                 .unwrap_err()
                 .contains("SHA-256")
         );
-        // Not a Windows program: refused even with matching size and SHA-256.
+        // Not a program: refused even with matching size and SHA-256.
         let txt = b"<html>not found</html>".to_vec();
-        let html = InstallerInfo {
-            version: "9.9.9".into(),
-            size: Some(txt.len() as u64),
-            sha256: Some(sha256_hex(&txt)),
-            changes: Vec::new(),
-        };
+        let html = info_of(&txt, &sha256_hex(&txt));
         assert!(download_installer_from(&serve(txt, 1), &html).is_err());
         // A version that is not just digits and dots never goes into the address.
         assert!(
@@ -2714,6 +3025,7 @@ mod tests {
         assert!(
             !InstallerInfo {
                 sha256: None,
+                linux: None,
                 ..info.clone()
             }
             .can_self_update()

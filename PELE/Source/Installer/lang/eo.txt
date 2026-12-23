@@ -108,3 +108,4 @@ whats_new=Novajxoj
 packs_pending=Instalendaj aux gxisdatigendaj
 packs_done=Jam tradukitaj
 pack_translation=traduko
+proton_hint=En Steam, malfermu la Ecojn de la ludo kaj metu ĉi tion en la lanĉajn opciojn, alie BepInEx ne ŝargiĝos:

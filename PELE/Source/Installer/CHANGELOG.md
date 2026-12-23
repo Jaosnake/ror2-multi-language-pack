@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+### Added
+- Linux and Steam Deck: the installer now has its own program for them. It finds the r2modman profiles (also from Flatpak) and the game in Steam (also from Flatpak, Snap or an SD card), for the Windows game running through Proton.
+- On Linux, for the game folder, it shows the launch option BepInEx needs in Steam.
+
+### Changed
+- Nothing changes in how it works on Windows.
+
 ## 1.0.2
 
 ### Security

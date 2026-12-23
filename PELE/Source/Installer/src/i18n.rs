@@ -264,6 +264,7 @@ pub const KEYS: &[&str] = &[
     "installer_update",
     "installer_updating",
     "whats_new",
+    "proton_hint",
 ];
 
 pub fn english(key: &str) -> &'static str {
@@ -305,6 +306,9 @@ pub fn english(key: &str) -> &'static str {
         "installer_update" => "Update the installer",
         "installer_updating" => "Downloading the new version of the installer:",
         "whats_new" => "What's new",
+        "proton_hint" => {
+            "In Steam, open the game's Properties and put this in Launch Options, or BepInEx will not load:"
+        }
         "language" => "Language",
         "where" => "1. Where to install",
         "none_found" => "No profile or game folder was found. Choose the game folder.",

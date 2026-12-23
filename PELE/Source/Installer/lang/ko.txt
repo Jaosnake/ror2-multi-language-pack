@@ -108,3 +108,4 @@ whats_new=새로운 기능
 packs_pending=설치 또는 업데이트 대상
 packs_done=번역 적용됨
 pack_translation=번역
+proton_hint=Steam에서 게임의 속성을 열고 시작 옵션에 이것을 넣으세요. 그러지 않으면 BepInEx가 로드되지 않습니다:

@@ -1,7 +1,7 @@
 fn main() {
-    // Static imports are searched in System32 only (not in the folder of the .exe).
-    println!("cargo:rustc-link-arg-bins=/DEPENDENTLOADFLAG:0x800");
     if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
+        // Static imports are searched in System32 only (not in the folder of the .exe).
+        println!("cargo:rustc-link-arg-bins=/DEPENDENTLOADFLAG:0x800");
         let mut res = winresource::WindowsResource::new();
         res.set_icon("assets/icon.ico");
         res.set("ProductName", "P.E.L.E Installer");

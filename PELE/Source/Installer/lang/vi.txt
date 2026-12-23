@@ -108,3 +108,4 @@ whats_new=Có gì mới
 packs_pending=Cần cài hoặc cập nhật
 packs_done=Đã có bản dịch
 pack_translation=bản dịch
+proton_hint=Trong Steam, mở Thuộc tính của trò chơi và đặt dòng này vào tùy chọn khởi chạy, nếu không BepInEx sẽ không được tải:

@@ -108,3 +108,4 @@ whats_new=Yang baru
 packs_pending=Untuk dipasang atau diperbarui
 packs_done=Sudah diterjemahkan
 pack_translation=terjemahan
+proton_hint=Di Steam, buka Properti game dan masukkan ini ke opsi peluncuran, jika tidak BepInEx tidak akan dimuat:

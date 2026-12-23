@@ -1,4 +1,6 @@
-target/
-testdata/
+/target
+/testdata
+/tools/pele-sign/target
 *.key
 *.pem
+private*

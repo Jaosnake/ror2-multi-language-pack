@@ -108,3 +108,4 @@ whats_new=Yenilikler
 packs_pending=Yüklenecek veya güncellenecek
 packs_done=Zaten çevrilmiş
 pack_translation=çeviri
+proton_hint=Steam'de oyunun Özellikler penceresini açıp bunu başlatma seçeneklerine yazın, yoksa BepInEx yüklenmez:
