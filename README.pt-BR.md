@@ -7,9 +7,11 @@ Jogue **Risk of Rain 2** e os mods dele no seu idioma. Este projeto tem duas par
 - **Pacotes de tradução** para 82 mods. [Veja a lista completa](docs/PACKS.md).
 - **P.E.L.E.**, um plugin que adiciona 12 idiomas que o jogo não tem, chegando a 24 no total.
 
-## Como instalar
+## P.E.L.E.
 
-### Opção 1: o instalador (mais fácil)
+<a href="mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
+
+O **Plugin for Enhanced Language Extension** coloca os idiomas extras no menu principal e no de pausa, com as fontes necessárias e a tradução do jogo base e das DLCs. O texto de cada mod continua vindo do pacote de tradução dele.
 
 <a href="https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme"><img src="docs/installer_button.png" width="560" alt="Download installer"></a>
 
@@ -18,7 +20,23 @@ Jogue **Risk of Rain 2** e os mods dele no seu idioma. Este projeto tem duas par
 > [!NOTE]
 > O Windows pode mostrar um aviso na primeira vez, porque o aplicativo não é assinado. A [página do instalador](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explica como prosseguir e mostra o resultado dos antivírus.
 
-### Opção 2: um gerenciador de mods
+**Versão atual: 1.1.3** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) · [Novidades](PELE/CHANGELOG.md) · [Mais detalhes](PELE/README.md)
+
+- Os pacotes de [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) e [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) precisam do P.E.L.E. em qualquer idioma.
+- Ele exige o `RiskofThunder-R2API_Language` oficial, e não inclui nem altera a DLL dele.
+- Tailandês, hindi e árabe podem mostrar interrogações por um instante ao abrir uma tela.
+- Com muitos pacotes de tradução instalados, o jogo pode demorar um pouco mais para carregar.
+- A página do P.E.L.E. no Thunderstore está indisponível no momento. Baixe o ZIP em [`mods/PELE`](mods/PELE/) e use **Import local mod** no gerenciador de mods.
+
+## Pacotes de tradução
+
+<a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
+
+Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 82, e o instalador encontra sozinho os dos seus mods.
+
+**[Veja os 82 pacotes](docs/PACKS.md)**
+
+## Instalar por um gerenciador de mods
 
 1. No r2modman ou no Thunderstore Mod Manager, instale o pacote do seu mod. Todos estão na [lista de pacotes](docs/PACKS.md). As dependências são instaladas junto.
 2. Se o seu idioma for um dos [12 extras](#adicionados-pelo-pele), instale também o [P.E.L.E.](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) (ZIP)
@@ -82,28 +100,6 @@ Clique em um idioma para ler as instruções nele. A maioria dos pacotes tem os 
 <td><img src="PELE/Source/Installer/assets/flags/id.png" width="26" alt="">&nbsp; <a href="docs/idiomas/README.md#-bahasa-indonesia-id">Bahasa Indonesia</a></td>
 </tr>
 </table>
-
-## Pacotes de tradução
-
-<a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
-
-Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 82, e o instalador encontra sozinho os dos seus mods.
-
-**[Veja os 82 pacotes](docs/PACKS.md)**
-
-## P.E.L.E.
-
-<a href="mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
-
-O **Plugin for Enhanced Language Extension** coloca os idiomas extras no menu principal e no de pausa, com as fontes necessárias e a tradução do jogo base e das DLCs. O texto de cada mod continua vindo do pacote de tradução dele.
-
-**Versão atual: 1.1.3** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) · [Novidades](PELE/CHANGELOG.md) · [Mais detalhes](PELE/README.md)
-
-- Os pacotes de [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) e [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) precisam do P.E.L.E. em qualquer idioma.
-- Ele exige o `RiskofThunder-R2API_Language` oficial, e não inclui nem altera a DLL dele.
-- Tailandês, hindi e árabe podem mostrar interrogações por um instante ao abrir uma tela.
-- Com muitos pacotes de tradução instalados, o jogo pode demorar um pouco mais para carregar.
-- A página do P.E.L.E. no Thunderstore está indisponível no momento. Baixe o ZIP em [`mods/PELE`](mods/PELE/) e use **Import local mod** no gerenciador de mods.
 
 ## Também do Jaosnake: C.E.N.I RELOAD
 

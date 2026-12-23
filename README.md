@@ -7,9 +7,11 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 - **Translation packs** for 82 mods. [See the full list](docs/PACKS.md).
 - **P.E.L.E.**, a plugin that adds 12 languages the game does not have, for a total of 24.
 
-## Install
+## P.E.L.E.
 
-### Option 1: the installer (easiest)
+<a href="mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
+
+**Plugin for Enhanced Language Extension** adds the extra languages to the main and pause menus, with the fonts they need and the translation of the base game and DLCs. The text of each mod still comes from its translation pack.
 
 <a href="https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme"><img src="docs/installer_button.png" width="560" alt="Download installer"></a>
 
@@ -18,7 +20,23 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 > [!NOTE]
 > Windows may show a warning the first time, because the app is not code-signed. The [installer page](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explains how to proceed and shows the antivirus results.
 
-### Option 2: a mod manager
+**Current version: 1.1.3** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
+
+- The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs need P.E.L.E. in any language.
+- It requires the official `RiskofThunder-R2API_Language`, and does not include or change its DLL.
+- Thai, Hindi and Arabic may show question marks for a moment when a new screen opens.
+- With many translation packs installed, the game may take a little longer to load.
+- The Thunderstore page of P.E.L.E. is unavailable for now. Download the ZIP from [`mods/PELE`](mods/PELE/) and use **Import local mod** in your mod manager.
+
+## Translation packs
+
+<a href="docs/PACKS.md"><img src="docs/banner_mods_en.png" alt="Translation Packs"></a>
+
+Each pack translates one mod: characters, skills, items and descriptions. There are 82 so far, and the installer finds the ones for your mods by itself.
+
+**[See the 82 packs](docs/PACKS.md)**
+
+## Install with a mod manager
 
 1. In r2modman or Thunderstore Mod Manager, install the pack for your mod. All of them are in the [pack list](docs/PACKS.md). Dependencies are installed automatically.
 2. If your language is one of the [12 extra ones](#added-by-pele), also install [P.E.L.E.](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) (ZIP)
@@ -82,28 +100,6 @@ Click a language to read the instructions in it. Most packs have all 24, but not
 <td><img src="PELE/Source/Installer/assets/flags/id.png" width="26" alt="">&nbsp; <a href="docs/idiomas/README.md#-bahasa-indonesia-id">Bahasa Indonesia</a></td>
 </tr>
 </table>
-
-## Translation packs
-
-<a href="docs/PACKS.md"><img src="docs/banner_mods_en.png" alt="Translation Packs"></a>
-
-Each pack translates one mod: characters, skills, items and descriptions. There are 82 so far, and the installer finds the ones for your mods by itself.
-
-**[See the 82 packs](docs/PACKS.md)**
-
-## P.E.L.E.
-
-<a href="mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
-
-**Plugin for Enhanced Language Extension** adds the extra languages to the main and pause menus, with the fonts they need and the translation of the base game and DLCs. The text of each mod still comes from its translation pack.
-
-**Current version: 1.1.3** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
-
-- The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs need P.E.L.E. in any language.
-- It requires the official `RiskofThunder-R2API_Language`, and does not include or change its DLL.
-- Thai, Hindi and Arabic may show question marks for a moment when a new screen opens.
-- With many translation packs installed, the game may take a little longer to load.
-- The Thunderstore page of P.E.L.E. is unavailable for now. Download the ZIP from [`mods/PELE`](mods/PELE/) and use **Import local mod** in your mod manager.
 
 ## Also by Jaosnake: C.E.N.I RELOAD
 
