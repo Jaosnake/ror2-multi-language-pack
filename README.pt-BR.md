@@ -17,10 +17,10 @@ O **Plugin for Enhanced Language Extension** coloca os idiomas extras no menu pr
   <a href="https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme"><img src="docs/installer_button.png" width="560" alt="Download installer"></a>
 </p>
 
-**Cansou de instalar na mão? Fizemos um instalador.** É um aplicativo para Windows que encontra o seu jogo, instala o P.E.L.E. e baixa os pacotes de tradução dos mods que você já tem. Ele faz um backup antes de mudar qualquer coisa.
+**Cansou de instalar na mão? Fizemos um instalador.** É um aplicativo para **Windows, Linux e Steam Deck** que encontra o seu jogo, instala o P.E.L.E. e baixa os pacotes de tradução dos mods que você já tem. Ele faz um backup antes de mudar qualquer coisa.
 
 > [!NOTE]
-> O Windows pode mostrar um aviso na primeira vez, porque o aplicativo não é assinado. A [página do instalador](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explica como prosseguir e mostra o resultado dos antivírus.
+> A versão de Linux é nova e ainda não foi testada no jogo em um Linux ou Steam Deck de verdade. O Windows pode mostrar um aviso na primeira vez, porque o aplicativo não é assinado. A [página do instalador](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explica como prosseguir e mostra o resultado dos antivírus.
 
 **Versão atual: 1.1.4** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) · [Novidades](PELE/CHANGELOG.md) · [Mais detalhes](PELE/README.md)
 

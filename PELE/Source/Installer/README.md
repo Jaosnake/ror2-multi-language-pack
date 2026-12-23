@@ -6,7 +6,9 @@
 
 <a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER"></a>
 
-**👆 Click the green button · Clique no botão verde**
+**👆 Windows: click the green button · Windows: clique no botão verde**
+
+**🐧 Linux and Steam Deck · Linux e Steam Deck: [PELE-Installer-linux.tar.gz](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer-linux.tar.gz)** ([how to use](#linux-and-steam-deck) · [como usar](#linux-e-steam-deck))
 
 **Install P.E.L.E and the Risk of Rain 2 translation packs in a few clicks, in 24 languages.**<br>
 **Instale o P.E.L.E e os pacotes de tradução de Risk of Rain 2 em poucos cliques, em 24 idiomas.**
@@ -14,6 +16,7 @@
 ![Version](https://img.shields.io/github/v/release/Jaosnake/ror2-multi-language-pack?label=release&color=2f7bc4)
 ![Downloads](https://img.shields.io/github/downloads/Jaosnake/ror2-multi-language-pack/PELE-Installer.exe?label=downloads&color=2f7bc4)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-2f7bc4)
+![Linux](https://img.shields.io/badge/Linux-Steam_Deck-2f7bc4)
 ![Languages](https://img.shields.io/badge/languages-24-2f7bc4)
 ![License](https://img.shields.io/badge/license-MIT-2f7bc4)
 
@@ -81,10 +84,10 @@
 
 ### 🛡️ Checked by 69 antivirus engines · Verificado por 69 antivírus
 
-**Version 1.0.2: 0 / 69 detections on [VirusTotal](https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd).**<br>
-**Versão 1.0.2: 0 / 69 detecções no [VirusTotal](https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd).**
+**Version 1.1.0: 0 / 69 detections on [VirusTotal](https://www.virustotal.com/gui/file/86fc0f609be2ca54a760cb3338681873fa208a0d628c52314dd3759768891d42).**<br>
+**Versão 1.1.0: 0 / 69 detecções no [VirusTotal](https://www.virustotal.com/gui/file/86fc0f609be2ca54a760cb3338681873fa208a0d628c52314dd3759768891d42).**
 
-<a href="https://www.virustotal.com/gui/file/0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd"><img src="screenshots/virustotal.png" width="620" alt="VirusTotal result for PELE-Installer.exe 1.0.2: 0 of 69 security vendors flagged it"></a>
+<a href="https://www.virustotal.com/gui/file/86fc0f609be2ca54a760cb3338681873fa208a0d628c52314dd3759768891d42"><img src="screenshots/virustotal.png" width="620" alt="VirusTotal result for PELE-Installer.exe 1.1.0: 0 of 69 security vendors flagged it"></a>
 
 <sub>Result of the exact file published in the Release; its SHA-256 is written in the Release notes and in `index.json`. Each new version is checked again. · Resultado do arquivo exato publicado no Release; o SHA-256 está nas notas do Release e no `index.json`. Cada versão nova é conferida de novo.</sub>
 
@@ -100,9 +103,24 @@
 | 🌍 **Adds translations** | Finds your installed mods and installs their translation packs from this repository. |
 | 💾 **Backs up first** | A backup is made before anything changes. |
 | 🔄 **Updates itself** | One click, with release notes of every version you skipped. |
+| 🐧 **Windows, Linux and Steam Deck** | One program for each. On Linux it is for the Windows game running through Proton. |
 | 🗣 **24 languages** | Pick yours at the top of the window. |
 
 **Before you start:** close the game and the mod manager.
+
+### Linux and Steam Deck
+
+> [!NOTE]
+> New in 1.1.0. It was tested on Linux (installing, uninstalling and restoring), but **not yet in the game on a real Linux PC or Steam Deck**. If something fails, please [tell us](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new).
+
+1. On Steam Deck, switch to **Desktop Mode**.
+2. Download [`PELE-Installer-linux.tar.gz`](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer-linux.tar.gz) and extract it.
+3. Open the `PELE-Installer` file and choose **Execute**.
+4. Pick your r2modman profile, or the game folder in Steam.
+
+- For the game folder, set this in Steam, in the game's **Properties → Launch Options**: `WINEDLLOVERRIDES="winhttp=n,b" %command%`. r2modman does it by itself.
+- Needs a 64-bit system with glibc 2.39 or newer (for example Ubuntu 24.04).
+- No background music on Linux.
 
 <details>
 <summary><b>⚠ How to run it past the SmartScreen warning</b></summary>
@@ -121,15 +139,15 @@ If Windows 11 **Smart App Control** blocks it with no "Run anyway" button, insta
 
 - On start it reads `mods/PELE/latest.json` and `mods/index.json` (and their signatures) from this GitHub repository. Packs, P.E.L.E and new installer versions come from GitHub. Dependencies come from Thunderstore, only when you ask. Those sites see your IP address, like any download.
 - No telemetry, no account, nothing about your computer is sent.
-- Settings, logs, backups and the music file stay in `%LOCALAPPDATA%/PELE-Installer/`.
+- Settings, logs, backups and the music file stay in `%LOCALAPPDATA%/PELE-Installer/`. On Linux, in `~/.local/share/PELE-Installer/`.
 
 </details>
 
 <details>
 <summary><b>✅ Verify what you download</b></summary>
 
-- Each release lists the SHA-256 of `PELE-Installer.exe`. In PowerShell: `Get-FileHash PELE-Installer.exe -Algorithm SHA256`.
-- The release `.exe` is built by [GitHub Actions](../../../.github/workflows/installer.yml) from this folder.
+- Each release lists the SHA-256 of its files. In PowerShell: `Get-FileHash PELE-Installer.exe -Algorithm SHA256`. On Linux: `sha256sum PELE-Installer-linux.tar.gz`.
+- The release files are built by [GitHub Actions](../../../.github/workflows/installer.yml) from this folder.
 - `mods/index.json` and `mods/PELE/latest.json` are signed with Ed25519. The public key is built into the installer; the private key is never on GitHub.
 - Hashes of the ZIPs: [`mods/SHA256SUMS.txt`](../../../mods/SHA256SUMS.txt).
 
@@ -138,7 +156,7 @@ If Windows 11 **Smart App Control** blocks it with no "Run anyway" button, insta
 <details>
 <summary><b>🗑 Uninstall</b></summary>
 
-Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer itself, delete the `.exe` and the folder `%LOCALAPPDATA%/PELE-Installer/`.
+Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer itself, delete the `.exe` and the folder `%LOCALAPPDATA%/PELE-Installer/` (on Linux, the program and `~/.local/share/PELE-Installer/`).
 
 </details>
 
@@ -152,9 +170,24 @@ Use **Uninstall** in the last step to remove P.E.L.E. To remove the installer it
 | 🌍 **Põe as traduções** | Encontra os mods instalados e instala os pacotes de tradução deles a partir deste repositório. |
 | 💾 **Faz backup antes** | Nada muda sem um backup feito. |
 | 🔄 **Atualiza sozinho** | Um clique, com as novidades de todas as versões que você pulou. |
+| 🐧 **Windows, Linux e Steam Deck** | Um programa para cada. No Linux, é para o jogo de Windows rodando pelo Proton. |
 | 🗣 **24 idiomas** | Escolha o seu no alto da janela. |
 
 **Antes de começar:** feche o jogo e o gerenciador de mods.
+
+### Linux e Steam Deck
+
+> [!NOTE]
+> Novidade da 1.1.0. Foi testado no Linux (instalar, desinstalar e restaurar), mas **ainda não no jogo em um Linux ou Steam Deck de verdade**. Se algo falhar, [avise a gente](https://github.com/Jaosnake/ror2-multi-language-pack/issues/new).
+
+1. No Steam Deck, mude para o **Modo Desktop**.
+2. Baixe o [`PELE-Installer-linux.tar.gz`](https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer-linux.tar.gz) e extraia.
+3. Abra o arquivo `PELE-Installer` e escolha **Executar**.
+4. Escolha o seu perfil do r2modman, ou a pasta do jogo na Steam.
+
+- Na pasta do jogo, ponha isto na Steam, em **Propriedades → Opções de inicialização** do jogo: `WINEDLLOVERRIDES="winhttp=n,b" %command%`. O r2modman faz isso sozinho.
+- Precisa de um sistema de 64 bits com glibc 2.39 ou mais nova (por exemplo, Ubuntu 24.04).
+- Sem música de fundo no Linux.
 
 <details>
 <summary><b>⚠ Como executar apesar do aviso do SmartScreen</b></summary>
@@ -173,15 +206,15 @@ Se o **Controle Inteligente de Aplicativos** do Windows 11 bloquear sem o botão
 
 - Ao abrir, lê `mods/PELE/latest.json` e `mods/index.json` (e as assinaturas) deste repositório. Pacotes, P.E.L.E e versões novas do instalador vêm do GitHub. As dependências vêm do Thunderstore, só quando você pede. Esses sites veem o seu endereço IP, como em qualquer download.
 - Sem telemetria, sem conta, nada do seu computador é enviado.
-- Configurações, registros, backups e a música ficam em `%LOCALAPPDATA%/PELE-Installer/`.
+- Configurações, registros, backups e a música ficam em `%LOCALAPPDATA%/PELE-Installer/`. No Linux, em `~/.local/share/PELE-Installer/`.
 
 </details>
 
 <details>
 <summary><b>✅ Conferir o que você baixou</b></summary>
 
-- Cada versão publica o SHA-256 do `PELE-Installer.exe`. No PowerShell: `Get-FileHash PELE-Installer.exe -Algorithm SHA256`.
-- O `.exe` das versões é compilado pelo [GitHub Actions](../../../.github/workflows/installer.yml) a partir desta pasta.
+- Cada versão publica o SHA-256 dos arquivos. No PowerShell: `Get-FileHash PELE-Installer.exe -Algorithm SHA256`. No Linux: `sha256sum PELE-Installer-linux.tar.gz`.
+- Os arquivos das versões são compilados pelo [GitHub Actions](../../../.github/workflows/installer.yml) a partir desta pasta.
 - `mods/index.json` e `mods/PELE/latest.json` são assinados com Ed25519. A chave pública vai dentro do instalador; a privada nunca vai para o GitHub.
 - Hashes dos ZIPs: [`mods/SHA256SUMS.txt`](../../../mods/SHA256SUMS.txt).
 
@@ -190,7 +223,7 @@ Se o **Controle Inteligente de Aplicativos** do Windows 11 bloquear sem o botão
 <details>
 <summary><b>🗑 Desinstalar</b></summary>
 
-Use **Desinstalar** no último passo para tirar o P.E.L.E. Para tirar o instalador, apague o `.exe` e a pasta `%LOCALAPPDATA%/PELE-Installer/`.
+Use **Desinstalar** no último passo para tirar o P.E.L.E. Para tirar o instalador, apague o `.exe` e a pasta `%LOCALAPPDATA%/PELE-Installer/` (no Linux, o programa e a pasta `~/.local/share/PELE-Installer/`).
 
 </details>
 
@@ -207,6 +240,6 @@ The installer is **not code-signed**, so Windows SmartScreen may show a warning 
 
 <a href="https://github.com/Jaosnake/ror2-multi-language-pack/releases/latest/download/PELE-Installer.exe"><img src="assets/download_button.png" width="560" alt="DOWNLOAD INSTALLER"></a>
 
-**Build:** `cargo build --release` on Windows (see the workflow for the exact flags) · **License:** MIT, see [LICENSE](LICENSE)
+**Build:** `cargo build --release` on Windows or Linux (see the workflow for the exact flags) · **License:** MIT, see [LICENSE](LICENSE)
 
 </div>

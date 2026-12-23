@@ -1,5 +1,5 @@
 {
-  "serial": 1798054501,
+  "serial": 1798064087,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -1069,8 +1069,12 @@
     }
   ],
   "installer": {
-    "version": "1.0.2",
+    "version": "1.1.0",
     "changes": [
+      {
+        "version": "1.1.0",
+        "notes": "### Added\n- Linux and Steam Deck: the installer now has its own program for them. It finds the r2modman profiles (also from Flatpak) and the game in Steam (also from Flatpak, Snap or an SD card), for the Windows game running through Proton.\n- On Linux, for the game folder, it shows the launch option BepInEx needs in Steam.\n\n### Changed\n- Nothing changes in how it works on Windows."
+      },
       {
         "version": "1.0.2",
         "notes": "### Security\n- The check for open programs (game, r2modman, Thunderstore Mod Manager) reads the process list and window titles straight from Windows. It no longer runs PowerShell or tasklist in the background, which some antivirus heuristics flagged.\n- The window icon is stored as plain bitmaps and the file carries its full version information (original file name, product version) and a manifest that runs it as the current user.\n- With the music muted, the theme is no longer written to disk.\n\n### Fixed\n- Translation packs with dubbed voices (The Helldiver) were refused; installing them works now.\n\n### Improved\n- Translations step: one card per mod, with its icon, readable name, author and translation version.\n- The status now says it is about the translation (\"translation installed\", \"translation not installed\", \"update\").\n- What needs installing or updating comes first; mods that are already translated are folded away."
@@ -1084,7 +1088,11 @@
         "notes": "- First version: installs, updates, checks, uninstalls and restores P.E.L.E in Thunderstore Mod Manager and r2modman profiles, or in the game folder.\n- Installs the missing dependencies, pinned by SHA-256 in the signed index.\n- Finds the installed mods and installs their translation packs.\n- Signed index (Ed25519) and SHA-256 check of every download; a backup before every change.\n- Step-by-step window in 24 languages, with background music that can be muted.\n- Updates itself: downloads the new version, checks it and opens it."
       }
     ],
-    "size": 5029888,
-    "sha256": "0227e6bea3c69563d558749eca4e900e49cd84ecb8087160160adef9fdb2dcdd"
+    "size": 5037056,
+    "sha256": "86fc0f609be2ca54a760cb3338681873fa208a0d628c52314dd3759768891d42",
+    "linux": {
+      "size": 9793520,
+      "sha256": "b14c23fb9a956cc1aba3fd19a92020a0f712576b1e182dede7cbc95dde3be169"
+    }
   }
 }
