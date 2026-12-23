@@ -64,11 +64,6 @@
 1. 使用 r2modman 或 Thunderstore Mod Manager 安装对应模组的语言包。
 2. 在游戏中选择简体中文。
 
-## 🇹🇼 繁體中文 (`zh-TW`)
-
-1. 使用 r2modman 或 Thunderstore Mod Manager 安裝對應模組的語言包。
-2. 在遊戲中選擇繁體中文。
-
 ## 🇹🇷 Türkçe (`tr`)
 
 1. Modunuzun dil paketini r2modman veya Thunderstore Mod Manager ile kurun.
@@ -88,7 +83,7 @@
 
 ## R2API.Language IDs
 
-`en`, `pt-BR`, `FR`/`fr`, `RU`/`ru`, `IT`/`it`, `de`, `ja`, `ko`, `tr`, `es-419`, `es-ES`, `zh-CN`, `zh-TW`; custom: `UA`/`ua`/`uk`, `pl`, `la`, `eo`.
+`en`, `pt-BR`, `FR`/`fr`, `RU`/`ru`, `IT`/`it`, `de`, `ja`, `ko`, `tr`, `es-419`, `es-ES`, `zh-CN`; custom: `UA`/`ua`/`uk`, `pl`, `la`, `eo`.
 
 - `.language` files may use a `strings` section as fallback. Do not remove it.
 - Use the identifier the mod's loader actually reads; do not rename folders or JSON keys to match the vanilla menu.

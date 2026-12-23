@@ -20,7 +20,6 @@ Pacotes de tradução para mods de **Risk of Rain 2**, e o **P.E.L.E.**, plugin 
 [🇰🇷 한국어](docs/idiomas/README.md#-한국어-ko) ·
 [🇯🇵 日本語](docs/idiomas/README.md#-日本語-ja) ·
 [🇨🇳 简体中文](docs/idiomas/README.md#-简体中文-zh-cn) ·
-[🇹🇼 繁體中文](docs/idiomas/README.md#-繁體中文-zh-tw) ·
 [🇹🇷 Türkçe](docs/idiomas/README.md#-türkçe-tr) ·
 [🇻🇦 Latina](docs/idiomas/README.md#-latina-la) ·
 [🟩 Esperanto](docs/idiomas/README.md#-esperanto-eo)
