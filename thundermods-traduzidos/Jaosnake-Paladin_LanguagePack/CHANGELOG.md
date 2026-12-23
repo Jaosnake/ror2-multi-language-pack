@@ -4,6 +4,7 @@
 
 - Total in this version: a few texts corrected, in 1 language.
 - Indonesian: the Ancient Scepter line of the skill descriptions was still labelled in English.
+- Esperanto: two texts used the word for "pity" where they meant "damage".
 
 ## 1.0.9
 

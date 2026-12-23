@@ -339,7 +339,7 @@
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_EMP_DESCRIPTION": "Zapal svůj štít a vytvoř EMP za <style=cIsDamage>2000% poškození</style>, který elektrizuje nepřátele!",
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_CALLIOPE_NAME": "Calliope",
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_CALLIOPE_DESCRIPTION": "Měj obrovskou zásobu až 22 raket! Každá z nich způsobuje od <style=cIsDamage>1100% poškození</style> do <style=cIsDamage>1800% poškození</style>.",
-    "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_AUTOCANNONTURRET_NAME": "Rychlý automatický kanón",
+    "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_AUTOCANNONTURRET_NAME": "Rychlé automatické dělo",
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_PRIMARY_AUTOCANNONTURRET_DESCRIPTION": "Střílej na nepřátele výbušné náboje za <style=cIsDamage>500% poškození</style>. Musíš přebíjet každé 4 sekundy.",
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_SECONDARY_ROGUECANNON_NAME": "Mohutný kanón",
     "CHEESEWITHHOLES_BASICTANK_XTRA_BODY_SECONDARY_ROGUECANNON_DESCRIPTION": "Vypal za <style=cIsDamage>7500% poškození</style> a sraž nepřátele.\n\nStatistiky schopnosti:\n- <style=cIsUtility>Doba obnovy: 16s</style>\n- <style=cIsDamage>Poloměr výbuchu: 12.5m</style>",

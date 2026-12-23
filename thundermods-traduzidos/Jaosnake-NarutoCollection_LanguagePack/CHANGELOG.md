@@ -1,11 +1,13 @@
 # Changelog
 
+## 1.0.3
+
+- About 2,400 texts fixed in several languages. Character, skill and place names now use the official script in Japanese, Korean and Chinese, and many names are now in Cyrillic in Russian.
+- Skill and place names that had been left in English are now translated, and grammar and wording errors were corrected.
+- Turkish: percent sign moved before the number in about 80 texts, as the game does.
+
 ## 1.0.2
 
-- Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
-- Adds Arabic, Hindi and Thai. These need P.E.L.E.
-- Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
-- Adds Arabic, Hindi and Thai. These need P.E.L.E.
 - Updated to NarutoCollection 1.11.0 (all thirteen mods): new and changed texts (skills, achievements, skins and the KIZUNA panel) translated in every language; texts that no longer exist were removed.
 - Adds Arabic, Hindi and Thai. These need P.E.L.E.
 - Fixed Korean particles (이/가, 은/는, 을/를, (으)로) after tagged words.

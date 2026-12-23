@@ -1,6 +1,6 @@
 # Naruto Collection — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.2-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [NarutoCollection](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/), by Zerneas: the descriptions, skills, transformations, skins, achievements and items of all twelve survivors, plus Kizuna (the Final Valley, its rivals and Ichiraku). Install it and play in your language.
 

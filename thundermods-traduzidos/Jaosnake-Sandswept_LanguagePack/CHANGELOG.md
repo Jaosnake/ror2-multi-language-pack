@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.14
+
+- Total in this version: a few texts corrected, in 2 languages.
+- Turkish: the percent sign now comes before the number, as in the game.
+
 ## 1.0.13
 
 - Total in this version: about 850 texts corrected, in 23 languages.

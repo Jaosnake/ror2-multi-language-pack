@@ -20,7 +20,7 @@
         "MINER_UTILITY_BACKBLAST_DESCRIPTION": "<style=cIsDamage>眩晕</style>。向后爆炸,击中附近的敌人,造成<style=cIsDamage>600%伤害</style>。按住后距离更远。<style=cIsUtility>在此期间不能被击中。</style>",
         "MINER_UTILITY_CAVEIN_NAME": "塌陷",
         "MINER_UTILITY_CAVEIN_DESCRIPTION": "<style=cIsUtility>眩晕</style>。向后爆炸,<style=cIsUtility>拉动</style>大范围内的所有敌人。<style=cIsUtility>在此期间不能被击中。</style>",
-        "MINER_SPECIAL_TOTHESTARSCLASSIC_NAME": "星之闪烁",
+        "MINER_SPECIAL_TOTHESTARSCLASSIC_NAME": "直上星空",
         "MINER_SPECIAL_TOTHESTARSCLASSIC_DESCRIPTION": "跳到空中,直接击中下方的敌人,造成<style=cIsDamage>6x300%伤害</style>。",
         "MINER_SPECIAL_TOTHESTARS_NAME": "陨石降落",
         "MINER_SPECIAL_TOTHESTARS_DESCRIPTION": "跳到空中,向下射出一团弹片,造成<style=cIsDamage>15x160%伤害</style>。",

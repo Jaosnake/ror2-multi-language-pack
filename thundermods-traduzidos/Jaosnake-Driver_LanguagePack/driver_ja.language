@@ -152,7 +152,7 @@
         "ROB_DRIVER_BODY_SPECIAL_GRENADE_SCEPTER_DESCRIPTION": "敵を<style=cIsUtility>混乱</style>させるグレネードを投げ、<style=cIsDamage>500%ダメージ</style>を与える。<style=cIsUtility>混乱した敵は10秒間、ランダムな方向へ照準を向ける。</style>\n<color=#d299ff>セプター: 代わりに炎上する火炎瓶を投げる。</color>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_NAME": "供給ドロップ",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_DESCRIPTION": "<color=#00FF66>ランダムな武器</color>が入ったブリーフケースを呼び出す。<style=cIsHealth>武器の弾薬は通常の半分のみ。</style>",
-        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "サプライドロップ (レガシー)",
+        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "供給ドロップ (レガシー)",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_DESCRIPTION": "<color=#FFFF00>試作ロケットランチャー</color>が入ったブリーフケースを呼び出す。<style=cIsUtility>各ステージにつき一度のみ要請可能。</style>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_NAME": "虚空の呼び声",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_DESCRIPTION": "<color=#00FF66>ランダムな武器</color>が入ったブリーフケースを呼び出す。<style=cIsHealth>武器の弾薬は通常の半分のみ。</style>\n<color=#d299ff>セプター: 代わりに<color=#C678B4>虚空生まれの武器</color>を召喚する。</color>",

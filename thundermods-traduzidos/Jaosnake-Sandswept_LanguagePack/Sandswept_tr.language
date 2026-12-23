@@ -206,7 +206,7 @@
     "SANDSWEPT_ELECTR_OUTRO": "Ve böylece manevi borcunu ödeyerek ayrıldı.",
     "SANDSWEPT_ELECTR_FAIL": "Ve böylece son kıvılcımları sönerken ortadan kayboldu.",
     "SANDSWEPT_ELECTR_PASSIVE_NAME": "Uçucu Kalkanlar",
-    "SANDSWEPT_ELECTR_PASSIVE_DESC": "<style=cIsUtility>Doğuştan kalkan</style> ile başlar. Kalkan <style=cDeath>kırıldığında</style>, yakındaki hedefleri şok ederek <style=cIsDamage>2x250% hasar</style> verir ve <style=cIsDamage>7</style> saniye boyunca <style=cIsUtility>+%40 hareket hızı</style> kazanır.",
+    "SANDSWEPT_ELECTR_PASSIVE_DESC": "<style=cIsUtility>Doğuştan kalkan</style> ile başlar. Kalkan <style=cDeath>kırıldığında</style>, yakındaki hedefleri şok ederek <style=cIsDamage>2x%250 hasar</style> verir ve <style=cIsDamage>7</style> saniye boyunca <style=cIsUtility>+%40 hareket hızı</style> kazanır.",
     "SANDSWEPT_SKILL_GALVANICBOLT_NAME": "Galvanik Cıvata",
     "SANDSWEPT_SKILL_GALVANICBOLT_DESC": "Araziye <style=cIsUtility>saplanan</style> ve yakındaki düşmanları belirli aralıklarla <style=cIsDamage>%100 hasarla</style> <style=cIsDamage>çarpan</style> bir <style=cIsDamage>galvanik top</style> fırlat. Çarpınca <style=cIsDamage>%400 hasarla</style> <style=cIsDamage>patlar</style>.",
     "SANDSWEPT_SKILL_TEMPESTSPHERE_NAME": "Fırtına Küresi",

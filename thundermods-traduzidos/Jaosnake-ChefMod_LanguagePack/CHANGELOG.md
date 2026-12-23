@@ -2,7 +2,7 @@
 
 ## 1.0.5
 
-- Total in this version: about 100 texts corrected, in 10 languages.
+- Total in this version: about 100 texts corrected, in 11 languages.
 - Fixed translation errors in Spanish (Spain), French, German, Japanese, Chinese, Russian, Ukrainian, Hindi, Indonesian and Esperanto.
 
 ## 1.0.4

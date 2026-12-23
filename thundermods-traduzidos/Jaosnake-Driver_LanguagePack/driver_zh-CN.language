@@ -152,7 +152,7 @@
         "ROB_DRIVER_BODY_SPECIAL_GRENADE_SCEPTER_DESCRIPTION": "投掷一枚手榴弹，<style=cIsUtility>晕眩</style>敌人并造成<style=cIsDamage>500%伤害</style>。<style=cIsUtility>被晕眩的敌人在10秒内会朝随机方向瞄准。</style>\n<color=#d299ff>权杖：改为投掷一枚会爆燃起火的燃烧瓶。</color>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_NAME": "补给空投",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_DESCRIPTION": "呼叫一个装有<color=#00FF66>随机武器</color>的手提箱。<style=cIsHealth>该武器仅附带一半弹药。</style>",
-        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "空投补给（旧版）",
+        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "补给空投（旧版）",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_DESCRIPTION": "呼叫一个装有<color=#FFFF00>原型火箭发射器</color>的手提箱。<style=cIsUtility>每个关卡仅能请求一次。</style>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_NAME": "虚空召唤",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_DESCRIPTION": "呼叫一个装有<color=#00FF66>随机武器</color>的手提箱。<style=cIsHealth>该武器仅附带一半弹药。</style>\n<color=#d299ff>权杖：改为召唤一把<color=#C678B4>虚空武器</color>。</color>",

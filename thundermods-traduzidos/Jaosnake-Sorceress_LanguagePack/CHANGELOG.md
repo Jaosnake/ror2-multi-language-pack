@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: a few texts corrected, in 2 languages.
+- Names mentioned in descriptions, lore and achievements now match the names shown in game.
+
 ## 1.0.7
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

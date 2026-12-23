@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.15
+
+- Total in this version: about 60 texts corrected, in 10 languages.
+- Names mentioned in descriptions, lore and achievements now match the names shown in game.
+
 ## 2.0.14
 
 - Total in this version: about 2300 texts corrected, in 22 languages.

@@ -152,7 +152,7 @@
         "ROB_DRIVER_BODY_SPECIAL_GRENADE_SCEPTER_DESCRIPTION": "Lanza una granada que <style=cIsUtility>desorienta</style> a los enemigos e inflige un <style=cIsDamage>500% de daño</style>. <style=cIsUtility>Los enemigos desorientados apuntan en direcciones aleatorias durante 10 segundos.</style>\n<color=#d299ff>CETRO: En su lugar, lanza un molotov que estalla en llamas.</color>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_NAME": "Suministro aéreo",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_DESCRIPTION": "Solicita un maletín con un <color=#00FF66>arma aleatoria</color>. <style=cIsHealth>El arma solo trae la mitad de su munición.</style>",
-        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "Caída de suministros (heredado)",
+        "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_NAME": "Suministro aéreo (heredado)",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_LEGACY_DESCRIPTION": "Solicita un maletín con un <color=#FFFF00>Prototipo de lanzacohetes</color>. <style=cIsUtility>Solo puedes pedir uno por fase.</style>",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_NAME": "Llamada del Vacío",
         "ROB_DRIVER_BODY_SPECIAL_SUPPLY_DROP_SCEPTER_DESCRIPTION": "Solicita un maletín con un <color=#00FF66>arma aleatoria</color>. <style=cIsHealth>El arma solo trae la mitad de su munición.</style>\n<color=#d299ff>CETRO: En su lugar, invoca un <color=#C678B4>arma del Vacío</color>.</color>",

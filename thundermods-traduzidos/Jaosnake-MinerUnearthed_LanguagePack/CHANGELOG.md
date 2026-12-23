@@ -5,6 +5,7 @@
 - Total in this version: about 400 texts corrected, in 23 languages.
 - Rewrote the Miner and Direseeker lore, fixed wrong skill descriptions and skill names left in English.
 - Unlock names now match their achievements and use the official stage names.
+- Latin: fixed the stage name in one unlock description.
 
 ## 1.0.6
 

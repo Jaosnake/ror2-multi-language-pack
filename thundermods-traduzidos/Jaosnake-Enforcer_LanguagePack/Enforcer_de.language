@@ -9,7 +9,7 @@
         "ENFORCER_PRIMARY_SHOTGUN_NAME": "Riot-Schrotflinte",
         "ENFORCER_PRIMARY_SHOTGUN_DESCRIPTION": "Feuern Sie eine Explosion aus kurzer Distanz ab, die <style=cIsUtility>durchdringt</style> und <style=cIsDamage>6x60 % Schaden verursacht.</style>",
         "ENFORCER_PRIMARY_SUPERSHOTGUN_NAME": "Super Schrotflinte",
-        "ENFORCER_PRIMARY_SUPERSHOTGUN_DESCRIPTION": "Feuern Sie bis zu 2 Schrotflintenschüsse für <style=cIsDamage>8x80 % Schaden</style> ab.\nWährend <style=cIsUtility>Schützen und Dienen</style> aktiv ist, feuern Sie <style=cIsDamage>beide Läufe auf einmal</style> ab.",
+        "ENFORCER_PRIMARY_SUPERSHOTGUN_DESCRIPTION": "Feuern Sie bis zu 2 Schrotflintenschüsse für <style=cIsDamage>8x80 % Schaden</style> ab.\nWährend <style=cIsUtility>Beschützen und dienen</style> aktiv ist, feuern Sie <style=cIsDamage>beide Läufe auf einmal</style> ab.",
         "ENFORCER_PRIMARY_RIFLE_NAME": "Schweres Maschinengewehr",
         "ENFORCER_PRIMARY_RIFLE_DESCRIPTION": "Feuern Sie eine Kugelsalve für <style=cIsDamage>130 % Schaden</style> ab.\nWährend <style=cIsUtility>Beschützen und dienen</style> aktiv ist, erhalten Sie <style=cIsDamage>erhöhte Genauigkeit</style>, aber <style=cIsHealth>geringere Bewegungsgeschwindigkeit</style>.",
         "ENFORCER_PRIMARY_HAMMER_NAME": "Brechhammer",

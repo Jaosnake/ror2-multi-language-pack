@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: a few texts corrected, in 1 language.
+- Turkish: the percent sign now comes before the number, as in the game.
+
 ## 1.0.6
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

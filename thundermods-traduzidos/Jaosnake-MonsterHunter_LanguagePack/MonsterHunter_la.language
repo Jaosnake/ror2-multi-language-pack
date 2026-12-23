@@ -1,7 +1,7 @@
 {
     "la": {
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
-        "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> est moles robusta cum gladio ingenti, qui ictibus comminus commutandis excellit.<color=#CCD3E0>\n\n< ! > Motu Fauces Leonis utere, ut circumsaltes et damnum vites.\n\n< ! > Res valetudinis additae praefer, ut sanationem Vis Latens et damnum Flagellum Saevum augeas.\n\n< ! > Impetus Explosivus utere, ut pugnam e longinquo incipias, periculum effugias aut hostem periculosum obstupefacias.\n\n< ! > Lunifragus Flagellum Saevum tuum renovat, ut brevi tempore plurimum damni inferas.",
+        "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> est moles robusta cum gladio ingenti, qui ictibus comminus commutandis excellit.<color=#CCD3E0>\n\n< ! > Motu Fauces Leonis utere, ut circumsaltes et damnum vites.\n\n< ! > Res valetudinis additae praefer, ut sanationem Vis Latens et damnum Flagellum Saevum augeas.\n\n< ! > Impetu Explosivo utere, ut pugnam e longinquo incipias, periculum effugias aut hostem periculosum obstupefacias.\n\n< ! > Lunifragus Flagellum Saevum tuum renovat, ut brevi tempore plurimum damni inferas.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Tertii ordinis et ineptus",
         "ROB_MONSTERHUNTER_BODY_LORE": "<color=#F1EBAA>Mentulis nostris omnia quatiamus.</color>",
         "ROB_MONSTERHUNTER_BODY_OUTRO_FLAVOR": "..et sic ille Rathalos.",
@@ -21,7 +21,7 @@
         "ROB_MONSTERHUNTER_BODY_SILVER_SKIN_DESC": "Haec lorica <color=#F1EBAA>Rathalos Argentei</color> sicut chalybs frigidus nitet et furorem ignis saevientis continet.",
         "ROB_MONSTERHUNTER_BODY_BERSERK_SKIN_DESC": "Noli oblivisci... cum in tenebras intueris... tenebrae te vicissim intuentur.",
         "ROB_MONSTERHUNTER_BODY_PASSIVE_NAME": "<color=#F1EBAA>Vis Latens</color>",
-        "ROB_MONSTERHUNTER_BODY_PASSIVE_DESCRIPTION": "<style=cIsDamage>Damnum acceptum</style> ut <color=#FFB223>Constantia</color> servatur. <style=cIsUtility>Sectio onerata</style> quae ferit totam <color=#FFB223>Constantia</color> consumit, ut per <style=cIsUtility>3s</style> <style=cIsHealing>5%-50%</style> valetudinis maximae <style=cIsHealing>sanet</style> et <style=cIsUtility>motum secundum</style> emittat, qui <style=cIsDamage>300%-2000% damni</style> infert.",
+        "ROB_MONSTERHUNTER_BODY_PASSIVE_DESCRIPTION": "<style=cIsDamage>Damnum acceptum</style> ut <color=#FFB223>Constantia</color> servatur. <style=cIsUtility>Sectio onerata</style> quae ferit totam <color=#FFB223>Constantiam</color> consumit, ut per <style=cIsUtility>3s</style> <style=cIsHealing>5%-50%</style> valetudinis maximae <style=cIsHealing>sanet</style> et <style=cIsUtility>motum secundum</style> emittat, qui <style=cIsDamage>300%-2000% damni</style> infert.",
         "ROB_MONSTERHUNTER_BODY_CONFIRM_NAME": "Confirmare",
         "ROB_MONSTERHUNTER_BODY_CONFIRM_DESCRIPTION": "Cum facultate praesenti pergere.",
         "ROB_MONSTERHUNTER_BODY_CANCEL_NAME": "Rescindere",
@@ -38,7 +38,7 @@
         "ROB_MONSTERHUNTER_BODY_MOONBREAKERSCEPTER_DESCRIPTION": "In aerem <style=cIsUtility>sali</style>, deinde <style=cIsDamage>3x350% damni</style> feri. Si feris, <style=cIsDamage>facultas secundaria</style> <style=cIsDamage>renovatur</style>.\n<color=#d299ff>SCEPTRUM: Sexies ferit, 6x650%. Renovatio brevior.</color>",
         "KEYWORD_MIGHTY": "<style=cKeywordName>Potens</style><style=cSub><style=cIsDamage>Damnum</style> cum <style=cIsHealth>valetudine addita</style> crescit.",
         "ROB_SWAXEHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
-        "ROB_SWAXEHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> Gladio-Securi versatili armatus est, qua varios impetus in omni casu facere potest.<color=#CCD3E0>\n\n< ! > Fauces Leonis turmas facile dissecat.\n\n< ! > Flagellum Saevum inter onerandum armaturam additam praebet.\n\n< ! > Impetus Explosivus utere, ut pugnam e longinquo incipias aut periculum effugias.\n\n< ! > Lunifragus utere, ut Flagellum Saevum tuum renoves et brevi tempore plurimum damni effundas.",
+        "ROB_SWAXEHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> Gladio-Securi versatili armatus est, qua varios impetus in omni casu facere potest.<color=#CCD3E0>\n\n< ! > Fauces Leonis turmas facile dissecant.\n\n< ! > Flagellum Saevum inter onerandum armaturam additam praebet.\n\n< ! > Impetu Explosivo utere, ut pugnam e longinquo incipias aut periculum effugias.\n\n< ! > Lunifrago utere, ut Flagellum Saevum tuum renoves et brevi tempore plurimum damni effundas.",
         "ROB_SWAXEHUNTER_BODY_SUBTITLE": "Tertii ordinis et ineptus",
         "ROB_SWAXEHUNTER_BODY_LORE": "<color=#F1EBAA>Mentulis nostris omnia quatiamus.</color>",
         "ROB_SWAXEHUNTER_BODY_OUTRO_FLAVOR": "..et sic ille Rathalos.",

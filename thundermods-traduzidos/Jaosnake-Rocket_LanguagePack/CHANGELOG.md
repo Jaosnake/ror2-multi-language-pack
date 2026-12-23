@@ -2,10 +2,11 @@
 
 ## 1.0.8
 
-- Total in this version: a few texts corrected, in 4 languages.
+- Total in this version: a few texts corrected, in 5 languages.
 - Spanish: fixed mistranslations in the lore (an explosion, a blown-up dinner, flattened bases and an English line left at the end).
 - Turkish: fixed the Nitro Charge description.
 - Japanese: removed a stray space in the rocket launcher description.
+- Japanese and German: translated a leftover "End Log".
 
 ## 1.0.7
 

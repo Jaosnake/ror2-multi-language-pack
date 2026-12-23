@@ -3,6 +3,7 @@
 ## 1.0.7
 
 - Total in this version: about 150 texts corrected, in 23 languages.
+- One skin name the author wrote in Russian now stays in Russian in all languages (about 20 texts).
 
 ## 1.0.6
 

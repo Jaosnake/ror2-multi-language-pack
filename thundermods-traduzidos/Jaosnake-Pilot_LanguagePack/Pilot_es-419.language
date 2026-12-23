@@ -18,7 +18,7 @@
         "MOFFEIN_PILOT_BODY_SECONDARY_DESCRIPTION": "Transforma tu arma en una <style=cIsDamage>pistola inteligente perforante</style> que inflige <style=cIsDamage>3x160 % de daño</style>. Inflige <style=cIsDamage>50 %</style> más daño a objetivos <style=cIsUtility>en el aire</style>. Almacena hasta 2 cargas.",
         "MOFFEIN_PILOT_BODY_SECONDARY_ALT_NAME": "¡Bombas fuera!",
         "MOFFEIN_PILOT_BODY_SECONDARY_ALT_DESCRIPTION": "Transforma tu arma en un <style=cIsDamage>lanzagranadas de energía</style> que inflige <style=cIsDamage>480 % de daño</style>. Mientras estás <style=cIsUtility>en el aire</style>, inflige <style=cIsDamage>3x220 % de daño</style>. Almacena hasta 2 cargas.",
-        "MOFFEIN_PILOT_BODY_UTILITY_NAME": "Implementación rápida",
+        "MOFFEIN_PILOT_BODY_UTILITY_NAME": "Despliegue rápido",
         "MOFFEIN_PILOT_BODY_UTILITY_DESCRIPTION": "<style=cIsDamage>Aturdidor</style>. Lánzate al aire y <style=cIsUtility>activa tu paracaídas</style>. Al usarlo en el aire, <style=cIsHealth>reduce la elevación</style> a cambio de más <style=cIsUtility>impulso hacia delante</style>.",
         "MOFFEIN_PILOT_BODY_UTILITY_ALT_NAME": "Acrobacia aérea",
         "MOFFEIN_PILOT_BODY_UTILITY_ALT_DESCRIPTION": "<style=cIsUtility>Avanza rápidamente</style> y <style=cIsUtility>aférrate a una pared</style> mientras obtienes <style=cIsDamage>30 % de velocidad de ataque</style>. Impúlsate hacia delante al <style=cIsUtility>saltar de la pared</style>.",

@@ -1,6 +1,6 @@
 # ArtificerExtended — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [ArtificerExtended](https://thunderstore.io/c/riskofrain2/p/duckduckgreyduck/ArtificerExtended/), by duckduckgreyduck: Artificer skills, passive, keywords and achievements. Install it and play in your language.
 

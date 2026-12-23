@@ -1,5 +1,5 @@
 {
-  "serial": 1797969634,
+  "serial": 1798024809,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -18,8 +18,8 @@
       "package": "Jaosnake-MegamanXMod_LanguagePack",
       "version": "1.0.3",
       "file": "BLKNeko-MegamanXMod/Jaosnake-MegamanXMod_LanguagePack-1.0.3.zip",
-      "sha256": "7961b105b62aa6d26e26d8350dd1b1f87c2f5a6bb4a0f736f6a6e8f614954572",
-      "size": 230764,
+      "sha256": "277e9f7ccc99c99b075be101e00211a655da2695f5437c3cf026e1a5da69d9a2",
+      "size": 230767,
       "code": false,
       "for": [
         "BLKNeko-MegamanXMod"
@@ -90,8 +90,8 @@
       "package": "Jaosnake-Celestial_War_Tank_LanguagePack",
       "version": "1.0.4",
       "file": "CheeseWithHoles-Celestial_War_Tank/Jaosnake-Celestial_War_Tank_LanguagePack-1.0.4.zip",
-      "sha256": "805649e6d542ca39a680726b6015d68f031168c5c87a2f43eec713adca53cc10",
-      "size": 433933,
+      "sha256": "d9c5bcace87706a0af674344d1879c506b3b18c3e7a33fbbc808a31af087517b",
+      "size": 433918,
       "code": false,
       "for": [
         "CheeseWithHoles-Celestial_War_Tank"
@@ -160,10 +160,10 @@
     {
       "mod": "duckduckgreyduck-ArtificerExtended",
       "package": "Jaosnake-ArtificerExtended_LanguagePack",
-      "version": "1.0.0",
-      "file": "duckduckgreyduck-ArtificerExtended/Jaosnake-ArtificerExtended_LanguagePack-1.0.0.zip",
-      "sha256": "8ff28340eee92a852ab73d96fb649a2e57c124ea38e04e70ac53f7aa1cc71873",
-      "size": 191886,
+      "version": "1.0.1",
+      "file": "duckduckgreyduck-ArtificerExtended/Jaosnake-ArtificerExtended_LanguagePack-1.0.1.zip",
+      "sha256": "5333714ccff0967009245a805405a54ae7d5814d6fe3741903d67a7e6df492b2",
+      "size": 191969,
       "code": false,
       "for": [
         "duckduckgreyduck-ArtificerExtended"
@@ -186,8 +186,8 @@
       "package": "Jaosnake-Enforcer_LanguagePack",
       "version": "1.0.7",
       "file": "EnforcerGang-Enforcer/Jaosnake-Enforcer_LanguagePack-1.0.7.zip",
-      "sha256": "ef0344f1744fdd8cd0d7739c7247bbb97473d3634287a90c708434ea3857f4b8",
-      "size": 221224,
+      "sha256": "21cd22afaf198c4ff8d847c3e6b7925823ebf3fb017011d9c9666d7c225e5c4c",
+      "size": 221193,
       "code": false,
       "for": [
         "EnforcerGang-Enforcer"
@@ -210,8 +210,8 @@
       "package": "Jaosnake-MinerUnearthed_LanguagePack",
       "version": "1.0.7",
       "file": "EnforcerGang-MinerUnearthed/Jaosnake-MinerUnearthed_LanguagePack-1.0.7.zip",
-      "sha256": "76a8c1fbb329d42ceb0837bb883a6ddd2bfe9557ab046f443a0ccff8effe388d",
-      "size": 207544,
+      "sha256": "1e94d5132e1cf2c25dfae8b4a219ecbf1b72336e3e8105ab4311f585becbf86d",
+      "size": 207558,
       "code": false,
       "for": [
         "EnforcerGang-MinerUnearthed"
@@ -220,10 +220,10 @@
     {
       "mod": "EnforcerGang-Pilot",
       "package": "Jaosnake-Pilot_LanguagePack",
-      "version": "1.0.6",
-      "file": "EnforcerGang-Pilot/Jaosnake-Pilot_LanguagePack-1.0.6.zip",
-      "sha256": "37dfefe43f9f46554e84759ede79671213fb9d4dc0667c42fa4cb2566d2c9d9c",
-      "size": 150760,
+      "version": "1.0.7",
+      "file": "EnforcerGang-Pilot/Jaosnake-Pilot_LanguagePack-1.0.7.zip",
+      "sha256": "04e0f826b410bd192284e8aab12e20602341b652ba62bbb45decfc26f7030979",
+      "size": 150823,
       "code": false,
       "for": [
         "EnforcerGang-Pilot"
@@ -234,8 +234,8 @@
       "package": "Jaosnake-Rocket_LanguagePack",
       "version": "1.0.8",
       "file": "EnforcerGang-Rocket/Jaosnake-Rocket_LanguagePack-1.0.8.zip",
-      "sha256": "19f68e44ac80a8edbaf41aedd9128bbd652a267b9f3adabb343bd040cd281a67",
-      "size": 161601,
+      "sha256": "589cd428d3aae17481f8e6ed68b8decfe88d90f7b77c84176c86232199f0d1b6",
+      "size": 161618,
       "code": false,
       "for": [
         "EnforcerGang-Rocket"
@@ -268,10 +268,10 @@
     {
       "mod": "Frosthex-SorceressMod",
       "package": "Jaosnake-Sorceress_LanguagePack",
-      "version": "1.0.7",
-      "file": "Frosthex-SorceressMod/Jaosnake-Sorceress_LanguagePack-1.0.7.zip",
-      "sha256": "f6ed3d2e32515c48919ed7c5952257fba90b0d9736973602d89f8dd83762d1c8",
-      "size": 187288,
+      "version": "1.0.8",
+      "file": "Frosthex-SorceressMod/Jaosnake-Sorceress_LanguagePack-1.0.8.zip",
+      "sha256": "3a7fa8eb87e1e49575aef5a90960cf1f89e1de7fd88cd613ac64d420c0601bb1",
+      "size": 187361,
       "code": false,
       "for": [
         "Frosthex-SorceressMod"
@@ -282,8 +282,8 @@
       "package": "Jaosnake-ChefMod_LanguagePack",
       "version": "1.0.5",
       "file": "Gnome-ChefMod/Jaosnake-ChefMod_LanguagePack-1.0.5.zip",
-      "sha256": "ee589b0ff68482091d20be1414897f52969b9be142ce991128b642b25ebf8f7b",
-      "size": 151443,
+      "sha256": "6bbe335395de2677e02ff9adc8f7c46679c8c5497747adbe8a152e456caf7719",
+      "size": 151450,
       "code": false,
       "for": [
         "Gnome-ChefMod"
@@ -474,8 +474,8 @@
       "package": "Jaosnake-Paladin_LanguagePack",
       "version": "1.0.10",
       "file": "Paladin_Alliance-PaladinMod/Jaosnake-Paladin_LanguagePack-1.0.10.zip",
-      "sha256": "b7191d2309b35007492caacf1464074754b9d055e0f8706801e88dc293200095",
-      "size": 208287,
+      "sha256": "205c55d4ddea393b7c4e3257140997aa2702d8e37576915ed0edbaa1495463b2",
+      "size": 208313,
       "code": false,
       "for": [
         "Paladin_Alliance-PaladinMod"
@@ -498,8 +498,8 @@
       "package": "Jaosnake-Arsonist_LanguagePack",
       "version": "1.0.6",
       "file": "PopcornFactory-Arsonist_Mod/Jaosnake-Arsonist_LanguagePack-1.0.6.zip",
-      "sha256": "c784f8209c5ad65218083322fee34cad0fbf73da9f8cfec976e38208dbdb8daf",
-      "size": 208738,
+      "sha256": "73bbceaa9b0798e9586a5a8c3902e2a1a1a59c0db83b9839edac1af0596fc767",
+      "size": 208740,
       "code": false,
       "for": [
         "PopcornFactory-Arsonist_Mod"
@@ -522,8 +522,8 @@
       "package": "Jaosnake-Driver_LanguagePack",
       "version": "1.0.10",
       "file": "public_ParticleSystem-Driver/Jaosnake-Driver_LanguagePack-1.0.10.zip",
-      "sha256": "a2d6a166c85bbae83ef0ca6558f6a153974c731aaab55235bf6301474b10a822",
-      "size": 258976,
+      "sha256": "cd073965f8af69fdc7c4bab69fc44bd64b145a02c4694580e3e08be4820129ae",
+      "size": 258937,
       "code": false,
       "for": [
         "public_ParticleSystem-Driver"
@@ -534,8 +534,8 @@
       "package": "Jaosnake-Ravager_LanguagePack",
       "version": "1.0.7",
       "file": "public_ParticleSystem-Ravager/Jaosnake-Ravager_LanguagePack-1.0.7.zip",
-      "sha256": "d5d8629c4981203861683ade481da32a130019a82794965adfb88ef5bdb8ebf7",
-      "size": 188231,
+      "sha256": "f149a2c3a2e48d08a0fef7d7229ccfa5e1727e11ba7a87f9c740d0809796b6ff",
+      "size": 188616,
       "code": false,
       "for": [
         "public_ParticleSystem-Ravager"
@@ -594,8 +594,8 @@
       "package": "Jaosnake-Dante_LanguagePack",
       "version": "1.0.7",
       "file": "rob-Dante/Jaosnake-Dante_LanguagePack-1.0.7.zip",
-      "sha256": "cd0891b4528f22db5a542bd6e91ac1765e2f714f7bac0d261a9d2ab199d9f97b",
-      "size": 244580,
+      "sha256": "efa3df72e565eb66216494845aed9bbe104b9a49c03718fcf3274f3b9ad7b176",
+      "size": 244522,
       "code": false,
       "for": [
         "rob-Dante"
@@ -640,10 +640,10 @@
     {
       "mod": "rob-MonsterHunter",
       "package": "Jaosnake-MonsterHunter_LanguagePack",
-      "version": "1.0.0",
-      "file": "rob-MonsterHunter/Jaosnake-MonsterHunter_LanguagePack-1.0.0.zip",
-      "sha256": "1b5318f6c2717941c7519ba09cc43e1eb9ac2047e848f59d700933c105e904e2",
-      "size": 195661,
+      "version": "1.0.1",
+      "file": "rob-MonsterHunter/Jaosnake-MonsterHunter_LanguagePack-1.0.1.zip",
+      "sha256": "28a27e6195db5b177c442846b473f22f6a2676d87716f349ee90ee553d26491b",
+      "size": 195754,
       "code": false,
       "for": [
         "rob-MonsterHunter"
@@ -665,10 +665,10 @@
     {
       "mod": "SandsweptTeam-Sandswept",
       "package": "Jaosnake-Sandswept_LanguagePack",
-      "version": "1.0.13",
-      "file": "SandsweptTeam-Sandswept/Jaosnake-Sandswept_LanguagePack-1.0.13.zip",
-      "sha256": "b06e1bc4d3e701a49c8558f5087aeb78dffeb2d135a298b3254b4f38b6fa877e",
-      "size": 1003299,
+      "version": "1.0.14",
+      "file": "SandsweptTeam-Sandswept/Jaosnake-Sandswept_LanguagePack-1.0.14.zip",
+      "sha256": "52a6300c4f4fe091aa201daa17c674f3734c96caf5ac4616448aa974b30b3a4d",
+      "size": 1003322,
       "code": true,
       "for": [
         "SandsweptTeam-Sandswept"
@@ -735,10 +735,10 @@
     {
       "mod": "TeamMoonstorm-Starstorm2",
       "package": "Jaosnake-Starstorm2_LanguagePack",
-      "version": "2.0.14",
-      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.14.zip",
-      "sha256": "cec8f8ef3519dddb0fb91897c2923fdd95efc1f11533eca5e58d7d6dbb08240b",
-      "size": 1449410,
+      "version": "2.0.15",
+      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.15.zip",
+      "sha256": "8e52fa04e4906e5f651bbca1ec5537e06be29c689b6151f735a8b6a691f29621",
+      "size": 1449254,
       "code": true,
       "for": [
         "TeamMoonstorm-Starstorm2",
@@ -857,10 +857,10 @@
     {
       "mod": "tsuyoikenko-Cadet",
       "package": "Jaosnake-Cadet_LanguagePack",
-      "version": "1.0.6",
-      "file": "tsuyoikenko-Cadet/Jaosnake-Cadet_LanguagePack-1.0.6.zip",
-      "sha256": "71d5947d2f90d639eef2a7d77808f68d634285f2ebaacccece7cd9341da6bd1c",
-      "size": 153488,
+      "version": "1.0.7",
+      "file": "tsuyoikenko-Cadet/Jaosnake-Cadet_LanguagePack-1.0.7.zip",
+      "sha256": "ed5def13ffc4acb50c4f250ad1de985cda6fc290e9d08c800421c6e5f7c5856f",
+      "size": 153561,
       "code": false,
       "for": [
         "tsuyoikenko-Cadet"
@@ -883,8 +883,8 @@
       "package": "Jaosnake-Scout_LanguagePack",
       "version": "1.0.5",
       "file": "tsuyoikenko-Scout/Jaosnake-Scout_LanguagePack-1.0.5.zip",
-      "sha256": "9918fee0a14d93b1f94cf1286a28c36923ccf547ef6fd13b048ee2c41de00fcf",
-      "size": 175792,
+      "sha256": "536c3ecb112717d01e0325724e6c39f518bdfd2672749e602f0b3bca3813476f",
+      "size": 175788,
       "code": false,
       "for": [
         "tsuyoikenko-Scout"
@@ -989,10 +989,10 @@
     {
       "mod": "Zerneas-NarutoCollection",
       "package": "Jaosnake-NarutoCollection_LanguagePack",
-      "version": "1.0.2",
-      "file": "Zerneas-NarutoCollection/Jaosnake-NarutoCollection_LanguagePack-1.0.2.zip",
-      "sha256": "5341fa6efb9b7b2bae6f47f98f729f3ca2d0276b4470525dd32bcb2a5ce181d3",
-      "size": 1316461,
+      "version": "1.0.3",
+      "file": "Zerneas-NarutoCollection/Jaosnake-NarutoCollection_LanguagePack-1.0.3.zip",
+      "sha256": "58d0b9fa87d184fa40313fbe8a615d8bc5fbf11b17cdcb4c8871a68b376177e2",
+      "size": 1314914,
       "code": true,
       "for": []
     }
