@@ -1,6 +1,6 @@
 # 🌍 P.E.L.E — Plugin for Enhanced Language Extension
 
-![Version](https://img.shields.io/badge/Version-1.1.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.1.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4) ![Languages](https://img.shields.io/badge/Languages-24-brightgreen)
 
 **Risk of Rain 2 speaks 12 languages. P.E.L.E adds 12 more.** It expands the game's language menu with Ukrainian, Esperanto, Latin, Greek, Vietnamese, Arabic, Hindi, Thai, Portuguese (Portugal), Polish, Czech and Indonesian, translating the base game and its DLCs. It depends on the official `RiskofThunder-R2API_Language` package and leaves its DLL intact on disk.
 
@@ -182,7 +182,11 @@ Enjoyed this mod? [See my other mods on Thunderstore](https://thunderstore.io/c/
 
 🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
+It works on **Windows, Linux and Steam Deck**. The Linux version is new and has not been tested in the game on a real Linux PC or Steam Deck yet.
+
 🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
+
+Funciona no **Windows, no Linux e no Steam Deck**. A versão de Linux é nova e ainda não foi testada no jogo em um Linux ou Steam Deck de verdade.
 
 ## ☕ Support
 

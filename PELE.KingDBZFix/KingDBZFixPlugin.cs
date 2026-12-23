@@ -29,6 +29,8 @@ namespace PELE.KingDBZFix
             if (!BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey("com.Kingpinush.KingModUtilities"))
             {
                 Log.LogInfo("KingModUtilities não detectado. Patch de localização DBZ ignorado.");
+                // Without KingModUtilities, LateUpdate below would fail on every frame.
+                enabled = false;
                 return;
             }
 

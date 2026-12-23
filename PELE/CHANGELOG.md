@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4
+
+- Fixed an error that repeated on every frame, and filled the log file, when KingModUtilities (the base mod for Goku, Vegeta and Trunks) was not installed.
+
 ## 1.1.3
 
 - **Text revision of the twelve extra languages: about 7,500 texts corrected**, most of them in Latin, Ukrainian and Esperanto.

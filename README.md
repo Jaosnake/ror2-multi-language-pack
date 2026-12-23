@@ -9,7 +9,7 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 
 ## P.E.L.E.
 
-<a href="mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
+<a href="mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip"><img src="docs/banner_pele.png" alt="P.E.L.E."></a>
 
 **Plugin for Enhanced Language Extension** adds the extra languages to the main and pause menus, with the fonts they need and the translation of the base game and DLCs. The text of each mod still comes from its translation pack.
 
@@ -22,7 +22,7 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 > [!NOTE]
 > Windows may show a warning the first time, because the app is not code-signed. The [installer page](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explains how to proceed and shows the antivirus results.
 
-**Current version: 1.1.3** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
+**Current version: 1.1.4** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
 
 - The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs need P.E.L.E. in any language.
 - It requires the official `RiskofThunder-R2API_Language`, and does not include or change its DLL.
@@ -45,7 +45,7 @@ A separate mod that saves checkpoints of your run, so you can go back to a stage
 ## Install with a mod manager
 
 1. In r2modman or Thunderstore Mod Manager, install the pack for your mod. All of them are in the [pack list](docs/PACKS.md). Dependencies are installed automatically.
-2. If your language is one of the [12 extra ones](#added-by-pele), also install [P.E.L.E.](mods/PELE/Jaosnake-PELE-1.1.3-THUNDERSTORE.zip) (ZIP)
+2. If your language is one of the [12 extra ones](#added-by-pele), also install [P.E.L.E.](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) (ZIP)
 3. Start the game and select your language.
 
 <details>
