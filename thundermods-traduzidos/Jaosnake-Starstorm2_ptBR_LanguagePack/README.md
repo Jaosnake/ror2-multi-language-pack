@@ -20,7 +20,7 @@ Seguem algumas capturas de tela in-game:
 
 ## Requisitos
 
-- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.50`
+- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.51`
 - [MoonstormSharedUtils](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/) `2.6.3`
 
 ## Créditos

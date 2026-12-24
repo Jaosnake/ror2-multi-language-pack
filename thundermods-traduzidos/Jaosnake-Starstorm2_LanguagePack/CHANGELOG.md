@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.16
+
+- Updated for Starstorm 2 0.6.51: translated the new Chirr skins and achievements and the reworked Isopod achievement (about 500 texts).
+
 ## 2.0.15
 
 - Total in this version: about 60 texts corrected, in 10 languages.

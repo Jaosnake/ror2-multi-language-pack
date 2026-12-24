@@ -1,5 +1,5 @@
 {
-  "serial": 1798064087,
+  "serial": 1798126673,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -640,10 +640,10 @@
     {
       "mod": "rob-HEL_P",
       "package": "Jaosnake-HEL_P_LanguagePack",
-      "version": "1.0.6",
-      "file": "rob-HEL_P/Jaosnake-HEL_P_LanguagePack-1.0.6.zip",
-      "sha256": "3830f9d20098bc49993e2f1735b70076da6aa956011a749c031f83d46177a05a",
-      "size": 178796,
+      "version": "1.0.7",
+      "file": "rob-HEL_P/Jaosnake-HEL_P_LanguagePack-1.0.7.zip",
+      "sha256": "d130ece4a5d4c8f96f6b26abac168142f488d8069f3b792b554bdf08aa2f394a",
+      "size": 211415,
       "code": false,
       "for": [
         "rob-HEL_P"
@@ -759,10 +759,10 @@
     {
       "mod": "TeamMoonstorm-Starstorm2",
       "package": "Jaosnake-Starstorm2_LanguagePack",
-      "version": "2.0.15",
-      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.15.zip",
-      "sha256": "8e52fa04e4906e5f651bbca1ec5537e06be29c689b6151f735a8b6a691f29621",
-      "size": 1449254,
+      "version": "2.0.16",
+      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_LanguagePack-2.0.16.zip",
+      "sha256": "38723cc4e06075823ef39106c135ef509759307383bef839e65dc5505310e026",
+      "size": 1460848,
       "code": true,
       "for": [
         "TeamMoonstorm-Starstorm2",
@@ -772,10 +772,10 @@
     {
       "mod": "TeamMoonstorm-Starstorm2",
       "package": "Jaosnake-Starstorm2_ptBR_LanguagePack",
-      "version": "1.0.12",
-      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_ptBR_LanguagePack-1.0.12.zip",
-      "sha256": "0baa3b697a633b47a67618e02cd918895f606fb123538d587dbbcf090f63dfff",
-      "size": 226121,
+      "version": "1.0.13",
+      "file": "TeamMoonstorm-Starstorm2/Jaosnake-Starstorm2_ptBR_LanguagePack-1.0.13.zip",
+      "sha256": "6d92c264cfd637c689c866856b03417c2d57927f47428780d5b7bd063963ad16",
+      "size": 226695,
       "code": true,
       "for": [
         "TeamMoonstorm-Starstorm2",

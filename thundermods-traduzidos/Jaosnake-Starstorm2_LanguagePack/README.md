@@ -1,6 +1,6 @@
 # Starstorm 2 — Translations
 
-![Version](https://img.shields.io/badge/Version-2.0.15-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-2.0.16-blue) ![MoonstormSharedUtils](https://img.shields.io/badge/MoonstormSharedUtils-required-ff69b4)
 
 Translates [Starstorm 2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/), by TeamMoonstorm: items, equipment, survivors, enemies, interactables, achievements and logbook stories. Install it and play in your language.
 
@@ -40,7 +40,7 @@ These twelve need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PEL
 
 ## Requirements
 
-- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.50`
+- [Starstorm2](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/Starstorm2/) `0.6.51`
 - [MoonstormSharedUtils](https://thunderstore.io/c/riskofrain2/p/TeamMoonstorm/MoonstormSharedUtils/) `2.6.3`
 
 ## Credits

@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 1.0.13
+
+- Atualizado para o Starstorm 2 0.6.51: novas skins e conquistas da Chirr e a conquista Isopod refeita (cerca de 20 textos).
+
 ## 1.0.12
 
 - Total in this version: about 50 texts corrected, in 1 language.

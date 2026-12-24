@@ -1,6 +1,6 @@
 # 🌍 Jaosnake-HEL_P_LanguagePack
 
-![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.6-blue)
+![Version](https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F%20Version-1.0.7-blue)
 ![R2API](https://img.shields.io/badge/%F0%9F%93%A6%20R2API__Language-required-ff69b4)
 
 Multi-language translation pack for **HEL_P** by **rob**, reviewed and updated for version 3.1.0 / 3.1.1.
@@ -41,12 +41,6 @@ The original mod uses the generic tokens `Jellyfish` and `Wisp` for skins. Their
 |------|------|
 | Original Mod | [rob](https://thunderstore.io/c/riskofrain2/p/rob/HEL_P/) |
 | Translations | Jaosnake |
-
-**⏳ IDEAS HAVE NO COPYRIGHT. / IDEIAS NÃO TÊM COPYRIGHT. ⏳**
-
-🚀 **Tired of installing by hand? We built an installer.** [Click here](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
-
-🚀 **Cansou de instalar na mão? Fizemos um instalador.** [Clique aqui](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme)
 
 ---
 
