@@ -7,7 +7,7 @@ Todos os pacotes de tradução num só: 75 mods e o modpack Naruto Collection, e
 **[Download / Baixar](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.0.zip)** (ZIP, 17 MB), then add it in your mod manager with **Import local mod** / depois adicione no gerenciador de mods em **Import local mod**.
 
 - Version / Versão: `1.0.0`
-- SHA-256: `49d9fc2c145199d56be8e5b841fca0b942426f9409168724581b1dbb89b9a8c1`
+- SHA-256: `d4d2421cec27f23120fb6d0326b7ca7894dea0138318c29ebf642e0ba53b4d69`
 - Requirements / Requisitos: BepInExPack, R2API_Language. [P.E.L.E](../mods/PELE) for the twelve extra languages / para os doze idiomas extras.
 - The full list of mods is in the README inside the ZIP. / A lista completa de mods está no README de dentro do ZIP.
 
