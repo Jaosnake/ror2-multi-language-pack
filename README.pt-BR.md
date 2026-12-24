@@ -107,6 +107,12 @@ Clique em um idioma para ler as instruções nele. A maioria dos pacotes tem os 
 </tr>
 </table>
 
+## Mega Pack
+
+**Todos os pacotes de tradução num só:** 75 mods e o modpack Naruto Collection, em até 24 idiomas. Ele só traduz os mods que você já tem instalados.
+
+**[Baixar o Mega Pack](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.0.zip)** (ZIP, 17 MB) e adicionar no gerenciador de mods em **Import local mod**. O nome do pacote é **Multi Language Pack**. [Detalhes](mega-pack/README.md)
+
 ## Pacotes de tradução
 
 <a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
