@@ -2,9 +2,9 @@
 
 [← English](../README.md) · [← Português](../README.pt-BR.md)
 
-**82 packs.** Versions checked on 23 December 2026; the Thunderstore page of each pack always has the latest one.
+**83 packs.** Versions checked on 23 December 2026; the Thunderstore page of each pack always has the latest one.
 
-**82 pacotes.** Versões conferidas em 23 de dezembro de 2026; a página de cada pacote no Thunderstore sempre tem a mais recente.
+**83 pacotes.** Versões conferidas em 23 de dezembro de 2026; a página de cada pacote no Thunderstore sempre tem a mais recente.
 
 | Mod | Version · Versão | Requires · Requer |
 |---|---|---|
@@ -27,6 +27,7 @@
 | [Dante](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Dante_LanguagePack/) | `1.0.7` | [rob-Dante 1.1.3](https://thunderstore.io/c/riskofrain2/p/rob/Dante/v/1.1.3/) |
 | [DarthVader](https://thunderstore.io/c/riskofrain2/p/Jaosnake/DarthVader_LanguagePack/) | `1.0.4` | [PopcornFactory-DarthVaderMod 2.2.4](https://thunderstore.io/c/riskofrain2/p/PopcornFactory/DarthVaderMod/v/2.2.4/) |
 | [Deputy](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Deputy_LanguagePack/) | `1.0.7` | [Bog-Deputy 0.3.7](https://thunderstore.io/c/riskofrain2/p/Bog/Deputy/v/0.3.7/) |
+| [Doctor_Doom](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/mods/VelVoxelRaptor-Doctor_Doom) | `1.0.0` | [VelVoxelRaptor-Doctor_Doom 1.0.0](https://thunderstore.io/c/riskofrain2/p/VelVoxelRaptor/Doctor_Doom/v/1.0.0/) |
 | [Driver](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Driver_LanguagePack/) | `1.0.10` | [public_ParticleSystem-Driver 2.4.5](https://thunderstore.io/c/riskofrain2/p/public_ParticleSystem/Driver/v/2.4.5/) |
 | [DrowRanger](https://thunderstore.io/c/riskofrain2/p/Jaosnake/DrowRanger_LanguagePack/) | `1.0.5` | [DDL-DrowRanger 0.4.0](https://thunderstore.io/c/riskofrain2/p/DDL/DrowRanger/v/0.4.0/) |
 | [EclipsedShores](https://thunderstore.io/c/riskofrain2/p/Jaosnake/EclipsedShores_LanguagePack/) | `1.0.2` | pt-BR for mods of the [Eclipsed Shores](https://thunderstore.io/c/riskofrain2/p/Smxrez/Eclipsed_Shores/) modpack |

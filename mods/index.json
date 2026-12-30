@@ -1,5 +1,5 @@
 {
-  "serial": 1798126673,
+  "serial": 1798637007,
   "packs": [
     {
       "mod": "AlloyedTeam-Alloyed_Armorer",
@@ -972,6 +972,18 @@
       "code": false,
       "for": [
         "Tymmey-Lemurian"
+      ]
+    },
+    {
+      "mod": "VelVoxelRaptor-Doctor_Doom",
+      "package": "Jaosnake-Doctor_Doom_LanguagePack",
+      "version": "1.0.0",
+      "file": "VelVoxelRaptor-Doctor_Doom/Jaosnake-Doctor_Doom_LanguagePack-1.0.0.zip",
+      "sha256": "31eec7d5f14ea8fb7e78424c45e187db924e8c867b80b9423298c1fbd1991c17",
+      "size": 192851,
+      "code": false,
+      "for": [
+        "VelVoxelRaptor-Doctor_Doom"
       ]
     },
     {

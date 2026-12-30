@@ -1,0 +1,11 @@
+{
+    "author": "Jaosnake",
+    "name": "Doctor_Doom_LanguagePack",
+    "description": "Multi-language translation pack for Doctor Doom by VelVoxelRaptor.",
+    "version_number": "1.0.0",
+    "dependencies": [
+        "VelVoxelRaptor-Doctor_Doom-1.0.0",
+        "RiskofThunder-R2API_Language-1.1.0"
+    ],
+    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+}
