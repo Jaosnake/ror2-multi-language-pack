@@ -4,7 +4,7 @@
 
 Play **Risk of Rain 2** and its mods in your language. This project has two parts:
 
-- **Translation packs** for 82 mods. [See the full list](docs/PACKS.md).
+- **Translation packs** for 83 mods. [See the full list](docs/PACKS.md).
 - **P.E.L.E.**, a plugin that adds 12 languages the game does not have, for a total of 24.
 
 ## P.E.L.E.
@@ -22,13 +22,13 @@ Play **Risk of Rain 2** and its mods in your language. This project has two part
 > [!NOTE]
 > The Linux version is new and has not been tested in the game on a real Linux PC or Steam Deck yet. Windows may show a warning the first time, because the app is not code-signed. The [installer page](https://github.com/Jaosnake/ror2-multi-language-pack/tree/main/PELE/Source/Installer#readme) explains how to proceed and shows the antivirus results.
 
-**Current version: 1.1.4** · [ZIP](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
+**Current version: 1.1.4** · [Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/) · [ZIP](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) · [What's new](PELE/CHANGELOG.md) · [More details](PELE/README.md)
 
 - The [Goku](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Goku_LanguagePack/), [Vegeta](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Vegeta_LanguagePack/) and [Trunks](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Trunks_LanguagePack/) packs need P.E.L.E. in any language.
 - It requires the official `RiskofThunder-R2API_Language`, and does not include or change its DLL.
 - Thai, Hindi and Arabic may show question marks for a moment when a new screen opens.
 - With many translation packs installed, the game may take a little longer to load.
-- The Thunderstore page of P.E.L.E. is unavailable for now. Download the ZIP from [`mods/PELE`](mods/PELE/) and use **Import local mod** in your mod manager.
+- If its Thunderstore page is ever unavailable, download the ZIP from [`mods/PELE`](mods/PELE/) and use **Import local mod** in your mod manager.
 
 ## C.E.N.I RELOAD
 
@@ -44,16 +44,18 @@ A separate mod that saves checkpoints of your run, so you can go back to a stage
 
 ## Install with a mod manager
 
-1. In r2modman or Thunderstore Mod Manager, install the pack for your mod. All of them are in the [pack list](docs/PACKS.md). Dependencies are installed automatically.
-2. If your language is one of the [12 extra ones](#added-by-pele), also install [P.E.L.E.](mods/PELE/Jaosnake-PELE-1.1.4-THUNDERSTORE.zip) (ZIP)
+1. In r2modman or Thunderstore Mod Manager, install the [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/). It brings the translations together in one package and only translates the mods you have. Dependencies are installed automatically.
+2. If your language is one of the [12 extra ones](#added-by-pele), also install [P.E.L.E.](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/)
 3. Start the game and select your language.
+
+Want the translation of just one mod? Download its ZIP from [`mods/`](mods/) and use **Import local mod**.
 
 <details>
 <summary>Installing by hand, without a mod manager</summary>
 
-Download the pack's ZIP from its Thunderstore page and extract it into its own folder inside `BepInEx/plugins/`. You also have to install the dependencies yourself.
+Download the ZIP of the pack from [`mods/`](mods/) and extract it into its own folder inside `BepInEx/plugins/`. You also have to install the dependencies yourself.
 
-Do not copy the folders of `mods/` from this repository: they are not ready to use in the game.
+Use only the ZIP. The loose files in the folders of `mods/` are old and not ready to use in the game.
 
 </details>
 
@@ -113,15 +115,17 @@ Click a language to read the instructions in it. Most packs have all 24, but not
 
 **All the translation packs in one package:** 75 mods and the Naruto Collection modpack, in up to 24 languages. It only translates the mods you already have installed.
 
-**[Download the Mega Pack](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.0.zip)** (ZIP, 17 MB) and add it in your mod manager with **Import local mod**. Its package name is **Multi Language Pack**. [Details](mega-pack/README.md)
+**[Get it on Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/)**, or **[download it here](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.0.zip)** (ZIP, 17 MB) and add it in your mod manager with **Import local mod**. Its package name is **Multi Language Pack**. [Details](mega-pack/README.md)
+
+The [Doctor Doom pack](mods/VelVoxelRaptor-Doctor_Doom/) is newer than version 1.0.0 and is not in it yet: use its separate ZIP.
 
 ## Translation packs
 
 <a href="docs/PACKS.md"><img src="docs/banner_mods_en.png" alt="Translation Packs"></a>
 
-Each pack translates one mod: characters, skills, items and descriptions. There are 82 so far, and the installer finds the ones for your mods by itself.
+Each pack translates one mod: characters, skills, items and descriptions. There are 83 so far, and the installer finds the ones for your mods by itself.
 
-**[See the 82 packs](docs/PACKS.md)**
+**[See the 83 packs](docs/PACKS.md)**
 
 ## Help and contributing
 
@@ -161,7 +165,7 @@ Some translations were created with AI assistance and then reviewed and edited b
 <details>
 <summary>Mod authors and community translators</summary>
 
-**Original mod authors include** TeamMoonstorm, SandsweptTeam, Bog, EnforcerGang, Frosthex, HasteReapr, JavAngle, nayDPz, Paladin_Alliance, PopcornFactory, public_ParticleSystem, Risky_Lives, rob, SaucySquash, TatertotticusSquad, TeamCloudburst, TeamSillyGuy, The_Bozos, TheTimesweeper, toastyTeam, and tsuyoikenko.
+**Original mod authors include** TeamMoonstorm, SandsweptTeam, Bog, EnforcerGang, Frosthex, HasteReapr, JavAngle, nayDPz, Paladin_Alliance, PopcornFactory, public_ParticleSystem, Risky_Lives, rob, SaucySquash, TatertotticusSquad, TeamCloudburst, TeamSillyGuy, The_Bozos, TheTimesweeper, toastyTeam, tsuyoikenko, and VelVoxelRaptor.
 
 **Community translators credited in the original files include** Kauzok, Donitodorito, StyleMyk, Meteorite1014, Lecarde/lecarde, punch, Bagre, WockyTheWolf/JunJun_w, FyreBW/Fyrebw, Damglador, CaffeinePain, Juhnter, Lonerdev, JunJun_W, Hexxedude, tymmey, Dice, Nikto0o, Rody/FallenTroop,锅巴, and PlNK.
 
