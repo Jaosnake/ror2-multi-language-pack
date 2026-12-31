@@ -2,6 +2,10 @@
 
 [← English](../README.md) · [← Português](../README.pt-BR.md)
 
+<!-- DOWNLOADS:START -->
+![Total Downloads](https://img.shields.io/badge/Total%20Downloads-63%2C206-brightgreen?style=flat-square)
+<!-- DOWNLOADS:END -->
+
 **83 packs.** Versions checked on 30 December 2026. The ZIP of each one is in [`mods/`](../mods/). On Thunderstore, they now come together in the [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), and most of the old separate pages only point to it.
 
 **83 pacotes.** Versões conferidas em 30 de dezembro de 2026. O ZIP de cada um está em [`mods/`](../mods/). No Thunderstore, eles agora vêm juntos no [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), e a maioria das páginas separadas antigas só aponta para ele.

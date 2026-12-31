@@ -2,6 +2,10 @@
 
 [English](README.md) · **Português**
 
+<!-- DOWNLOADS:START -->
+![Total de Downloads](https://img.shields.io/badge/Total%20de%20Downloads-63.206-brightgreen?style=flat-square)
+<!-- DOWNLOADS:END -->
+
 Jogue **Risk of Rain 2** e os mods dele no seu idioma. Este projeto tem duas partes:
 
 - **Pacotes de tradução** para 83 mods. [Veja a lista completa](docs/PACKS.md).
