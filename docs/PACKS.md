@@ -6,9 +6,9 @@
 ![Total Downloads](https://img.shields.io/badge/Total%20Downloads-63%2C206-brightgreen?style=flat-square)
 <!-- DOWNLOADS:END -->
 
-**86 packs.** Versions checked on 1 January 2027. The ZIP of each one is in [`mods/`](../mods/). On Thunderstore, they now come together in the [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), and most of the old separate pages only point to it.
+**86 packs.** Versions checked on 1 January 2027. The ZIP of each one is in [`mods/`](../mods/). On Thunderstore, they now come together in the [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), and 78 of the old separate pages are now deprecated and only point to it.
 
-**86 pacotes.** Versões conferidas em 1 de janeiro de 2027. O ZIP de cada um está em [`mods/`](../mods/). No Thunderstore, eles agora vêm juntos no [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), e a maioria das páginas separadas antigas só aponta para ele.
+**86 pacotes.** Versões conferidas em 1 de janeiro de 2027. O ZIP de cada um está em [`mods/`](../mods/). No Thunderstore, eles agora vêm juntos no [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), e 78 das páginas separadas antigas agora estão descontinuadas e só apontam para ele.
 
 | Mod | Version · Versão | Requires · Requer |
 |---|---|---|
