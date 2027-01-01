@@ -3,7 +3,7 @@
 [← English](../README.md) · [← Português](../README.pt-BR.md)
 
 <!-- DOWNLOADS:START -->
-![Total Downloads](https://img.shields.io/badge/Total%20Downloads-63%2C206-brightgreen?style=flat-square)
+![Total Downloads](https://img.shields.io/badge/Total%20Downloads-64%2C042-brightgreen?style=flat-square)
 <!-- DOWNLOADS:END -->
 
 **86 packs.** Versions checked on 1 January 2027. The ZIP of each one is in [`mods/`](../mods/). On Thunderstore, they now come together in the [Multi Language Pack](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/), and 78 of the old separate pages are now deprecated and only point to it.
