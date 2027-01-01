@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspect volé : Étrange",
     "DOOM_ASPECT_OTHER_DESC": "Pris à un ennemi d'élite étrange grâce à Absorption de pouvoir. Vous portez son pouvoir pour le reste de la partie : le pouvoir d'un ennemi d'élite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom : Empereur-Dieu",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "En tant que Doctor Doom, détenir tous les aspects d'élite à la fois au cours d'une même partie."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "En tant que Doctor Doom, vaincre Mithrix et s'échapper par le portail vers le multivers.",
+    "DOOM_LANCE_NAME": "Lance à particules",
+    "DOOM_LANCE_DESC": "Chargez brièvement, puis tirez un mince rayon qui <style=cIsUtility>transperce</style> tous les ennemis sur sa trajectoire et inflige <style=cIsDamage>300%-900% de dégâts</style>. Plus l'ennemi est <style=cIsDamage>proche</style>, plus le coup est puissant.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

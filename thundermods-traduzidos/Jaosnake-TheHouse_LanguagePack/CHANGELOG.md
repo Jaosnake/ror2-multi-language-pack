@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 1 text changed, in Vietnamese: "barrier" and "shield" now use the official words of the game.
+- About 23 new texts, in 23 languages: the name of the Tower. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.6
 
 - Total in this version: about 200 texts corrected, in 16 languages.

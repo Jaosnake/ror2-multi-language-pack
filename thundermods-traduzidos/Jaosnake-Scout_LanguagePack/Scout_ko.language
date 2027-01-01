@@ -1,5 +1,7 @@
 {
   "ko": {
+    "Passive": "패시브",
+    "Swap": "교체",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "자연의 힘",
     "KENKO_SCOUT_DESCRIPTION": "Scout는 압도적인 기동력과 폭발적인 순간 피해량을 지닌 생존자로, 단일 적을 손쉽게 집중 공격해 처치할 수 있습니다.<color=#CCD3E0>\n\n< ! > Splattergun의 밀쳐냄 효과를 이용해 높은 곳으로 올라가거나 적의 공격을 회피하세요.\n\n< ! > 야구공과 식칼을 연계하면 원거리에서 막대한 피해를 입힐 수 있습니다.\n\n< ! > 대규모 적 무리를 상대로는 야구방망이가 가장 많은 Atomic Core 충전량을 얻을 수 있습니다.\n\n< ! > Atomic Blast의 추가 충전 횟수는 지속 시간을 늘려주며, 재사용 대기시간 감소는 Atomic Core 충전 속도를 가속합니다.</color>",

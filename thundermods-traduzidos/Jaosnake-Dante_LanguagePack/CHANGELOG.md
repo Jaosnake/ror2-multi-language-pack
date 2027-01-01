@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: about 2 texts changed, in Chinese and Thai: "barrier" and "shield" now use the official words of the game.
+- About 320 new texts, in 23 languages: the boss lines and the Devil Arm row. The mod writes them inside its program, so they were still in English.
+- The Shrine of the Night now uses the game's own word for "shrine" in Arabic: 2 texts corrected.
+
 ## 1.0.7
 
 - Total in this version: about 200 texts corrected, in 20 languages.

@@ -1,5 +1,7 @@
 {
   "cs": {
+    "Bon Apetit": "Dobrou chuť",
+    "Regen health for each nearby ignited enemy": "Regeneruje zdraví za každého hořícího nepřítele poblíž",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Kuchař",
     "GNOMECHEF_DESCRIPTION": "CHEF je robotický kuchař schopný naservírovat štědré porce i těm největším davům.<style=cSub>\n\n< ! > Sekáčky mohou zasáhnout zákazníky i na cestě zpět.\n\n< ! > Používej Glazování k rychlému pohybu po kuchyni a vyhýbání se srážkám se zákazníky.\n\n< ! > Kombinuj Glazování a Opékání pro efektivní vaření velkých várek.\n\n< ! > Servíruj různé schopnosti s Nášupem, aby vyhovovaly chutím tvých zákazníků.</style>",

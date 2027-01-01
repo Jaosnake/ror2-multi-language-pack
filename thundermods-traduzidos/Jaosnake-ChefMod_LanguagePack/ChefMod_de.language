@@ -1,5 +1,7 @@
 {
   "de": {
+    "Bon Apetit": "Guten Appetit",
+    "Regen health for each nearby ignited enemy": "Regeneriert Leben für jeden brennenden Gegner in der Nähe",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Der Koch",
     "GNOMECHEF_DESCRIPTION": "CHEF ist ein Roboterkoch, der selbst für die größten Menschenmengen großzügige Portionen zubereiten kann.<style=cSub>\n\n< ! > Hackmesser können Gäste auch auf dem Rückweg treffen.\n\n< ! > Nutze Glasieren, um dich schnell in der Küche zu bewegen und Zusammenstöße mit Gästen zu vermeiden.\n\n< ! > Kombiniere Glasieren und Anbraten, um große Portionen effizient zuzubereiten.\n\n< ! > Serviere verschiedene Fähigkeiten mit Nachschlag, um den Geschmack deiner Gäste zu treffen.</style>",

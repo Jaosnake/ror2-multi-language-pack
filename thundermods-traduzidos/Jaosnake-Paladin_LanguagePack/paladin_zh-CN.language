@@ -1,5 +1,7 @@
 {
   "zh-CN": {
+    "smite a motherfucker": "重击一个狗娘养的",
+    "smite a motherfucker for 10,000,000% damage": "重击一个狗娘养的，造成10,000,000%伤害",
     "PALADIN_NAME": "圣骑士",
     "PALADIN_DESCRIPTION": "圣骑士是一位全能的魔法剑士，可以使用超凡的魔法或毁灭性的剑术来协助盟友并摧毁敌人。<color=#CCD3E0>\n\n< ! > 你的被动技能占据了你相当大一部分的伤害，尽量保持它处于生效状态。\n\n< ! > 横扫之刃既可以作为强大的控场手段，也可以作为有限的位移技能。\n\n< ! > 疾行的冷却时间会随每次命中而减少，鼓励你置身于战斗中心。\n\n< ! > 沉默誓言是对付飞行敌人的好办法，因为它会把所有受影响的敌人拖到地面上。</color>\n",
     "PALADIN_SUBTITLE": "天命侍僧",
@@ -18,7 +20,7 @@
     "PALADINBODY_DRIP_SKIN_NAME": "Drip",
     "PALADINBODY_MINECRAFT_SKIN_NAME": "我的世界",
     "PALADIN_PASSIVE_NAME": "坚定信仰",
-    "PALADIN_PASSIVE_DESCRIPTION": "当生命值超过<style=cIsHealth> 90% </style> 或拥有 <style=cIsHealth> 护盾 </style>时,圣骑士将被<style=cIsHealing>祝福</style>,强化所有剑技并<style=cIsHealing>祝福</style>周围盟友。",
+    "PALADIN_PASSIVE_DESCRIPTION": "当生命值超过<style=cIsHealth> 90% </style> 或拥有 <style=cIsHealth> 屏障 </style>时,圣骑士将被<style=cIsHealing>祝福</style>,强化所有剑技并<style=cIsHealing>祝福</style>周围盟友。",
     "PALADIN_PRIMARY_SLASH_NAME": "神圣之剑",
     "PALADIN_PRIMARY_SLASH_DESCRIPTION": "挥剑造成<style=cIsDamage> 300% 伤害</style>。当被<style=cIsHealing>祝福</style>时,可以发射<style=cIsUtility>剑光</style>造成<style=cIsDamage> 300% 伤害</style>。",
     "PALADIN_PRIMARY_CURSESLASH_NAME": "诅咒之剑",
@@ -32,13 +34,13 @@
     "PALADIN_SECONDARY_LUNARSHARDLEGACY_NAME": "月之碎片",
     "PALADIN_SECONDARY_LUNARSHARDLEGACY_DESCRIPTION": "<style=cIsUtility>灵巧。</style>发射一连串<style=cIsUtility>月之碎片</style>，每个造成<style=cIsDamage>75%伤害</style>。最多可储存<style=cIsDamage>12</style>枚碎片。",
     "PALADIN_UTILITY_DASH_NAME": "疾行",
-    "PALADIN_UTILITY_DASH_DESCRIPTION": "<style=cIsUtility>前冲</style>一段距离并获得<style=cIsHealing> 15% 护盾</style>。<style=cIsDamage>神圣之剑</style>命中敌人时 <style=cIsUtility>减少</style><style=cIsDamage>1 秒</style>冷却。<style=cIsUtility>最多持有 2 次。</style>",
+    "PALADIN_UTILITY_DASH_DESCRIPTION": "<style=cIsUtility>前冲</style>一段距离并获得<style=cIsHealing> 15% 屏障</style>。<style=cIsDamage>神圣之剑</style>命中敌人时 <style=cIsUtility>减少</style><style=cIsDamage>1 秒</style>冷却。<style=cIsUtility>最多持有 2 次。</style>",
     "PALADIN_UTILITY_HEAL_NAME": "补充",
-    "PALADIN_UTILITY_HEAL_DESCRIPTION": "恢复<style=cIsHealing> 15% 最大生命值</style>并给予周围盟友<style=cIsHealing> 15% 护盾</style>。",
+    "PALADIN_UTILITY_HEAL_DESCRIPTION": "恢复<style=cIsHealing> 15% 最大生命值</style>并给予周围盟友<style=cIsHealing> 15% 屏障</style>。",
     "PALADIN_SPECIAL_HEALZONE_NAME": "祝福之光",
-    "PALADIN_SPECIAL_HEALZONE_DESCRIPTION": "<style=cIsUtility>引导</style><style=cIsDamage> 1.5 </style>秒，然后释放以<style=cIsUtility>祝福</style>一片区域<style=cIsDamage> 12 秒</style>，逐渐为区域内所有盟友<style=cIsHealing>恢复生命</style>并赋予<style=cIsHealing>护盾</style>。",
+    "PALADIN_SPECIAL_HEALZONE_DESCRIPTION": "<style=cIsUtility>引导</style><style=cIsDamage> 1.5 </style>秒，然后释放以<style=cIsUtility>祝福</style>一片区域<style=cIsDamage> 12 秒</style>，逐渐为区域内所有盟友<style=cIsHealing>恢复生命</style>并赋予<style=cIsHealing>屏障</style>。",
     "PALADIN_SPECIAL_SCEPTERHEALZONE_NAME": "圣化之光",
-    "PALADIN_SPECIAL_SCEPTERHEALZONE_DESCRIPTION": "<style=cIsUtility>引导</style><style=cIsDamage> 1.5 </style>秒，然后释放以<style=cIsUtility>祝福</style>一片区域<style=cIsDamage> 12 秒</style>，逐渐为区域内所有盟友<style=cIsHealing>恢复生命</style>并赋予<style=cIsHealing>护盾</style>。\n<color=#d299ff>权杖：双倍治疗。双倍护盾。范围增大。清除减益。</color>",
+    "PALADIN_SPECIAL_SCEPTERHEALZONE_DESCRIPTION": "<style=cIsUtility>引导</style><style=cIsDamage> 1.5 </style>秒，然后释放以<style=cIsUtility>祝福</style>一片区域<style=cIsDamage> 12 秒</style>，逐渐为区域内所有盟友<style=cIsHealing>恢复生命</style>并赋予<style=cIsHealing>屏障</style>。\n<color=#d299ff>权杖：双倍治疗。双倍屏障。范围增大。清除减益。</color>",
     "PALADIN_SPECIAL_TORPOR_NAME": "沉默誓言",
     "PALADIN_SPECIAL_TORPOR_DESCRIPTION": "<style=cIsUtility>引导</style><style=cIsDamage> 2 </style>秒，然后释放以<style=cIsUtility>沉默</style>一片区域<style=cIsDamage> 10 秒</style>，对区域内所有敌人施加<style=cIsHealth>迟缓</style>。",
     "PALADIN_SPECIAL_SCEPTERTORPOR_NAME": "沉默律令",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "回归虚无,愚蠢的奉献者。",
     "FALSESON_SEE_PALADIN_1": "熟悉的...",
     "FALSESON_SEE_PALADIN_2": "那把剑...",
-    "FALSESON_SEE_PALADIN_3": "回声？"
+    "FALSESON_SEE_PALADIN_3": "回声？",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "灵魂羁绊",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "与一名盟友连接以共享<style=cIsHealing>治疗和获得的屏障</style>，或与一名敌人连接，将其所受伤害的<style=cIsHealing>10%</style>转化为<style=cIsHealing>生命值和屏障</style>。当连接的目标死亡时，<style=cIsUtility>窃取其灵魂</style>，使其成为永久盟友。"
   }
 }

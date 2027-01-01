@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: about 390 new texts, in 23 languages: the boss lines, the objectives, the relics and Whip Throw. The mod writes them inside its program, so they were still in English.
+- The Shrine of the Night now uses the game's own word for "shrine" in Arabic and Polish: 8 texts corrected.
+
 ## 1.0.7
 
 - Total in this version: about 400 texts corrected, in 23 languages.

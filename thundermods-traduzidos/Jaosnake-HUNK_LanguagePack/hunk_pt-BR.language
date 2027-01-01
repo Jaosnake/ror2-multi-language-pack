@@ -1,5 +1,11 @@
 {
   "pt-BR": {
+    "Passive": "Passiva",
+    "Sidearm": "Arma secundária",
+    "Tool": "Ferramenta",
+    "Perk": "Vantagem",
+    "Knife": "Faca",
+    "Biomass": "Biomassa",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Jovem",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Helicóptero de Ataque",
     "ROB_HUNK_BODY_NAME": "HUNK",

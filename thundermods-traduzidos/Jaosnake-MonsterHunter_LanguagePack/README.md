@@ -1,6 +1,6 @@
 # MonsterHunter — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.3-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [MonsterHunter](https://thunderstore.io/c/riskofrain2/p/rob/MonsterHunter/), by rob: Hunter skills, skins, weapons, enchantments, monster materials and achievements. Install it and play in your language.
 

@@ -1,5 +1,7 @@
 {
   "id": {
+    "smite a motherfucker": "hantam seorang bajingan",
+    "smite a motherfucker for 10,000,000% damage": "hantam seorang bajingan sebesar 10.000.000% damage",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Paladin adalah pendekar sihir serbaguna yang bisa memilih sihir dari dunia lain atau ilmu pedang yang dahsyat untuk membantu sekutu dan membantai musuh.<color=#CCD3E0>\n\n< ! > Pasif milikmu menyumbang sebagian besar damage, jadi usahakan agar tetap aktif sebisa mungkin.\n\n< ! > Tebasan Berputar bisa berfungsi sebagai kendali massa yang kuat atau bentuk mobilitas terbatas.\n\n< ! > Cooldown Langkah Cepat berkurang setiap kali menghantam, menghargai kamu yang bertahan di tengah pertempuran.\n\n< ! > Sumpah Keheningan adalah cara hebat menghadapi musuh terbang, karena menyeret semua yang terkena ke tanah.</color>\n",
     "PALADIN_SUBTITLE": "Akolit Penyelenggaraan Ilahi",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Kembalilah ke ketiadaan, penganut bodoh.",
     "FALSESON_SEE_PALADIN_1": "Familier...",
     "FALSESON_SEE_PALADIN_2": "Pedang itu...",
-    "FALSESON_SEE_PALADIN_3": "Sebuah gema?"
+    "FALSESON_SEE_PALADIN_3": "Sebuah gema?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Ikatan Jiwa",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Terhubung dengan sekutu untuk berbagi <style=cIsHealing>penyembuhan dan barrier yang didapat</style>, atau dengan musuh untuk mendapatkan <style=cIsHealing>10%</style> damage yang diterimanya sebagai <style=cIsHealing>nyawa dan barrier</style>. Saat target yang terhubung mati, <style=cIsUtility>curi jiwanya</style> sebagai sekutu permanen."
   }
 }

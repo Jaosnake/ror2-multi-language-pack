@@ -1,5 +1,7 @@
 {
     "en": {
+        "Beetle Carapace": "Beetle Carapace",
+        "Beetle Queen material.": "Beetle Queen material.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> is a bulky juggernaut with a massive sword who excels at trading blows in close quarters.<color=#CCD3E0>\n\n< ! > Use Lion's Maw's movement to dance around and avoid damage.\n\n< ! > Prioritize bonus health items to maximize Latent Power healing and Savage Lash damage.\n\n< ! > Use Blast Dash to initiate a fight from a distance, escape a bad situation or stun a dangerous enemy.\n\n< ! > Moonbreaker resets your Savage Lash, allowing you to dish out tons of damage in a short time.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Third-Rate and Clumsy",

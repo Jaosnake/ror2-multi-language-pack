@@ -1,5 +1,7 @@
 {
   "la": {
+    "Passive": "Passiva",
+    "Swap": "Mutare",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Vis Naturae",
     "KENKO_SCOUT_DESCRIPTION": "Scout est superstes impetuosus ac mobilissimus qui singulos hostes facile delere potest.<color=#CCD3E0>\n\n< ! > Repercussu Sclopeti Dispersorii utere ad loca excelsa petenda vel ad impetus hostium evitandos.\n\n< ! > Pila et Culter coniuncti magnum damnum e longinquo inferre possunt.\n\n< ! > Clava plurimum impetum Nuclei Atomici contra densas hostium copias colligere potest.\n\n< ! > Copiae addititiae pro Explosione Atomica durationem augent, dum reductio temporis recreationis celeritatem impetendi Nuclei Atomici auget.</color>",

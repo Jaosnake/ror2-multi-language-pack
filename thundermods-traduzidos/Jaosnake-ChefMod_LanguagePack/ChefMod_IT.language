@@ -1,5 +1,7 @@
 {
   "IT": {
+    "Bon Apetit": "Buon Appetito",
+    "Regen health for each nearby ignited enemy": "Rigenera salute per ogni nemico in fiamme nelle vicinanze",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Il Cuoco",
     "GNOMECHEF_DESCRIPTION": "CHEF è un robot cuoco capace di servire porzioni generose anche alle folle più numerose.<style=cSub>\n\n< ! > Le mannaie possono colpire i clienti anche al ritorno.\n\n< ! > Usa Glassare per muoverti rapidamente in cucina ed evitare di scontrarti con i clienti.\n\n< ! > Combina Glassare e Scottare per cucinare grandi porzioni in modo efficiente.\n\n< ! > Servi abilità diverse con Secondo Piatto per soddisfare i gusti dei clienti.</style>",

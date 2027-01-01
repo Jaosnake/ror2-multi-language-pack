@@ -1,5 +1,6 @@
 {
   "es-419": {
+    "There was too much Sand.": "Había demasiada arena.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader es un coloso con alta capacidad de supervivencia a costa de movilidad.<color=#CCD3E0>\n\n< ! > La velocidad de ataque y la velocidad de movimiento no aumentan.\n\n< ! > En su lugar, las bonificaciones de velocidad de ataque se convierten en daño y las bonificaciones de velocidad de movimiento se convierten en armadura.\n\n< ! > Furia Desatada elimina el límite de velocidad de ataque y velocidad de movimiento, además de otorgar también esas bonificaciones.\n\n< ! > La Fuerza afecta todo lo que está frente a ti en forma de cono.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "El Elegido",

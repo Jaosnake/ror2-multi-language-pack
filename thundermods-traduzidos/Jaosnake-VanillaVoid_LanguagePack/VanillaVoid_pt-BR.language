@@ -2,7 +2,7 @@
     "pt-BR": {
         "VV_COST_VOIDITEM_FORMAT": "1 Item(ns)",
         "VV_INTERACTABLE_SHATTERED_SHRINE_CONTEXT": "Rasgar uma fenda na realidade?",
-        "VV_INTERACTABLE_SHATTERED_SHRINE_INSPECT": "Permite que sobreviventes sacrifiquem um item do Vazio aleatório para criar um portal para os Campos do Vazio.",
+        "VV_INTERACTABLE_SHATTERED_SHRINE_INSPECT": "Permite que sobreviventes sacrifiquem um item nulo aleatório para criar um portal para os Campos Astrais.",
         "VV_INTERACTABLE_SHATTERED_SHRINE_NAME": "Monólito Estilhaçado",
         "VV_INTERACTABLE_SHATTERED_SHRINE_TITLE": "Monólito Estilhaçado",
         "VV_ITEM_ADZE_ITEM_DESCRIPTION": "Causa até <style=cIsDamage>+30%</style> <style=cStack>(+30% por acúmulo)</style> de dano a inimigos com pouca vida. <style=cIsVoid>Corrompe todos os Pés de Cabra</style>.",
@@ -12,7 +12,7 @@
         "VV_ITEM_BARRIERLOTUS_ITEM_DESCRIPTION": "Libera um <style=cIsUtility>pulso desacelerador</style> durante o evento do Teletransportador, <style=cIsUtility>desacelerando inimigos e projéteis</style> em até <style=cIsUtility>100%</style> por <style=cIsUtility>25</style> segundos. Ocorre <style=cIsHealing>1</style> <style=cStack>(+1 por acúmulo)</style> vez(es). <style=cIsVoid>Corrompe todas as Margaridas de Lépton</style>.",
         "VV_ITEM_BARRIERLOTUS_ITEM_LORE": "\"Estou entocado aqui há... Deus sabe quanto tempo. Eu achei... eu achei que essas plantas seriam... valiosas, que..que não teria problema se eu fosse lá e só... pegasse uma — a natureza não se importaria... né? Mas desde que eu peguei... eu só me sinto.. tão lento.. O que... eu fiz de errado?\"\n\n- Gravação Perdida, Recuperada de Petrichor V",
         "VV_ITEM_BARRIERLOTUS_ITEM_NAME": "Lótus Cristalino",
-        "VV_ITEM_BARRIERLOTUS_ITEM_PICKUP": "Libera periodicamente pulsos desaceleradores durante o evento do Teletransportador e em 'Zonas de Resistência' como os Campos do Vazio. <style=cIsVoid>Corrompe todas as Margaridas de Lépton</style>.",
+        "VV_ITEM_BARRIERLOTUS_ITEM_PICKUP": "Libera periodicamente pulsos desaceleradores durante o evento do Teletransportador e em 'Zonas de Resistência' como os Campos Astrais. <style=cIsVoid>Corrompe todas as Margaridas de Lépton</style>.",
         "VV_ITEM_BROKEN_MESS_DESCRIPTION": "Seu tempo se esgotou...",
         "VV_ITEM_BROKEN_MESS_LORE": "Faça isso parar!\n\nNão está nas minhas mãos, sou apenas um relógio \nNão se preocupe, tenho certeza de que você vai ficar bem \nMas, no fim, o tempo de todo mundo acaba",
         "VV_ITEM_BROKEN_MESS_NAME": "Bagunça Quebrada",

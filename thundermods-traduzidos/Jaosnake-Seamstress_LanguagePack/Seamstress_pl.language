@@ -1,5 +1,7 @@
 {
   "pl": {
+    "Expunge": "Wypędzenie",
+    "Expunge your core.": "Wypędź swój rdzeń.",
     "KENKO_SEAMSTRESS_NAME": "Seamstress",
     "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress to mobilna ocalała, która wykorzystuje swoje zdrowie do zadawania obrażeń. Zyskuje mniej podstawowych obrażeń na poziom, więc zbieraj przedmioty zwiększające zdrowie, aby wykorzystać jej zamianę zdrowia na obrażenia.<color=#CCD3E0>\n\n< ! > Igły to świetne źródło dodatkowych obrażeń. Używaj ich mądrze, by zadawać obrażenia i zwiększać mobilność.\n\n< ! > Pamiętaj, by używać Cięcia z jak największą liczbą igieł. Podczas Nienasycenia może szybko nakładać krwawienie.\n\n< ! > Lecz się jak najwięcej podczas Nienasycenia. Bariera, którą zapewnia, może zdecydować o życiu lub śmierci.\n\n< ! > Brutalizacja to świetny sposób na zwiększenie obrażeń, ale pilnuj swojego zdrowia.\n\n< ! > Rzucaj i podnoś swoje Symbiotyczne nożyce, aby zdobywać igły poza Nienasyceniem.</color>",
     "KENKO_SEAMSTRESS_SUBTITLE": "Poszarpana Panna",

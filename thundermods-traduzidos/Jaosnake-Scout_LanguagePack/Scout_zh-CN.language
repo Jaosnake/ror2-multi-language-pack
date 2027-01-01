@@ -1,5 +1,7 @@
 {
   "zh-CN": {
+    "Passive": "被动",
+    "Swap": "切换",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "自然之力",
     "KENKO_SCOUT_DESCRIPTION": "Scout 是一名机动性极强、爆发伤害极高的幸存者，能够轻松针对并歼灭单个敌人。<color=#CCD3E0>\n\n< ! > 利用 Splattergun 的击退力跳上高处或躲避敌方攻击。\n\n< ! > 连携使用棒球与切肉刀，可在远距离造成巨额伤害。\n\n< ! > 面对大群敌人时，使用球棒能够获取最多的 Atomic Core 充能。\n\n< ! > 拥有额外的 Atomic Blast 充能层数可延长其持续时间，而冷却缩减则能加快 Atomic Core 的充能速度。</color>",

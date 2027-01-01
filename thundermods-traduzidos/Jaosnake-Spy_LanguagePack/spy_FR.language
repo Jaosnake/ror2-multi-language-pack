@@ -1,5 +1,6 @@
 {
   "FR": {
+    "Passive": "Passif",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Le Spy est un assassin de mêlée fragile qui excelle à éliminer les cibles prioritaires avec aisance.<color=#CCD3E0>\n\n< ! > Cumulez des charges d'Espionnage avec le couteau de Spy et déclenchez des coups critiques avec le Diamondback.\n\n< ! > Poignarder est une capacité dévastatrice capable d'exécuter instantanément les ennemis les plus faibles.\n\n< ! > Saper est un excellent outil pour se placer à portée de Coup dans le dos tout en étourdissant les ennemis proches.\n\n< ! > Camouflage est idéal pour engager le combat ou fuir, mais nécessite une bonne gestion de ses ressources.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Maître de l'espionnage",

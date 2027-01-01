@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 23 new texts, in 23 languages: the sand joke in the chat. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.4
 
 - Total in this version: about 40 texts corrected, in 19 languages.

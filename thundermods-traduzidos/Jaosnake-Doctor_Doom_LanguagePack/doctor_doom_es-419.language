@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspecto robado: extraño",
     "DOOM_ASPECT_OTHER_DESC": "Obtenido de un élite extraño usando Absorber poder. Llevas su poder por el resto de la partida: el poder de un élite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Emperador Dios",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Como Doctor Doom, conserva todos los aspectos de élite a la vez en una sola partida."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Como Doctor Doom, derrota a Mithrix y escapa por el portal al multiverso.",
+    "DOOM_LANCE_NAME": "Lanza de partículas",
+    "DOOM_LANCE_DESC": "Carga brevemente y dispara un rayo fino que <style=cIsUtility>atraviesa</style> a todos los enemigos en su trayectoria e inflige <style=cIsDamage>300%-900% de daño</style>. Cuanto más <style=cIsDamage>cerca</style> esté el enemigo, más fuerte golpea.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

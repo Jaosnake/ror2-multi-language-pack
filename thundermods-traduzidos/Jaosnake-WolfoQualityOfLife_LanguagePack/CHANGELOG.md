@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Updated compatibility for WolfoQualityOfLife 5.2.8 (no text changes).
+
 ## 1.0.3
 
 - Total in this version: about 150 texts corrected, in 23 languages.

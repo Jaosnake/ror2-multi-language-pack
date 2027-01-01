@@ -1,5 +1,6 @@
 {
   "pt-PT": {
+    "Passive": "Passiva",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Adiciona ao jogo o conteúdo da expansão 'Sandswept' <3. Diverte-te <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Faca de Âmbar",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Obtém até <style=cIsUtility>{0} itens</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Investida da Pena Rasgada",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Abre um Baú Camuflado."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Abre um Baú Camuflado.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Crescente</style><style=cIsUtility>O dano e o raio da explosão aumentam com a distância.</style>"
   }
 }

@@ -1,5 +1,7 @@
 {
     "pl": {
+        "Beetle Carapace": "Pancerz Żuka",
+        "Beetle Queen material.": "Materiał: Królowa Żuków.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> to potężny osiłek z ogromnym mieczem, który celuje w wymianie ciosów w zwarciu.<color=#CCD3E0>\n\n< ! > Wykorzystuj ruch umiejętności Lwia Paszcza, by tańczyć wokół wrogów i unikać obrażeń.\n\n< ! > Stawiaj na przedmioty z dodatkowym zdrowiem, by zwiększyć leczenie umiejętności Uśpiona Moc i obrażenia umiejętności Dzikie Smagnięcie.\n\n< ! > Użyj umiejętności Wybuchowy Zryw, by rozpocząć walkę z dystansu, uciec z opresji lub ogłuszyć groźnego wroga.\n\n< ! > Łamacz Księżyca resetuje Dzikie Smagnięcie, dzięki czemu w krótkim czasie zadasz ogromne obrażenia.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Trzeciorzędny i niezdarny",

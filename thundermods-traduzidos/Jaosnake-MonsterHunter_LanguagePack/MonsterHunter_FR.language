@@ -1,5 +1,7 @@
 {
     "FR": {
+        "Beetle Carapace": "Carapace de scarabée",
+        "Beetle Queen material.": "Matériau : Reine scarabée.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> est un colosse massif armé d'une énorme épée, qui excelle à échanger des coups au corps à corps.<color=#CCD3E0>\n\n< ! > Utilisez le mouvement de Gueule du lion pour virevolter et éviter les dégâts.\n\n< ! > Privilégiez les objets de santé bonus pour maximiser les soins de Force latente et les dégâts de Cinglement sauvage.\n\n< ! > Utilisez Ruée explosive pour engager un combat à distance, fuir une mauvaise situation ou étourdir un ennemi dangereux.\n\n< ! > Brise-lune réinitialise Cinglement sauvage, ce qui permet d'infliger énormément de dégâts en peu de temps.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "De troisième ordre et maladroit",

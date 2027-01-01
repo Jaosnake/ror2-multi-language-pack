@@ -1,5 +1,6 @@
 {
   "UA": {
+    "Passive": "Пасивна навичка",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Додає вміст із доповнення «Sandswept» до гри <3. Веселіться <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Янтарний ніж",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Отримайте до <style=cIsUtility>{0} предметів</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Ривок Рваного пера",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Відкрийте замасковану скриню."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Відкрийте замасковану скриню.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Сплеск</style><style=cIsUtility>Шкода та радіус вибуху збільшуються з відстанню.</style>"
   }
 }

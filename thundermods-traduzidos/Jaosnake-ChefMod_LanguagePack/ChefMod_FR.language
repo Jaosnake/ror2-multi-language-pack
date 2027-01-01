@@ -1,5 +1,7 @@
 {
   "FR": {
+    "Bon Apetit": "Bon Appétit",
+    "Regen health for each nearby ignited enemy": "Régénère de la santé pour chaque ennemi enflammé à proximité",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Le Cuisinier",
     "GNOMECHEF_DESCRIPTION": "CHEF est un robot cuisinier capable de servir des portions généreuses même aux foules les plus nombreuses.<style=cSub>\n\n< ! > Les couperets peuvent toucher les clients lorsqu'ils reviennent.\n\n< ! > Utilisez Huiler pour vous déplacer rapidement dans la cuisine et éviter de heurter les clients.\n\n< ! > Combinez Huiler et Griller pour cuisiner efficacement de grandes quantités.\n\n< ! > Servez différentes compétences avec Deuxième Service pour satisfaire les goûts de vos clients.</style>",

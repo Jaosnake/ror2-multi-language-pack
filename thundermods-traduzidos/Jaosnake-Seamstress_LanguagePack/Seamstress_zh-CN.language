@@ -1,5 +1,7 @@
 {
     "zh-CN": {
+        "Expunge": "排除",
+        "Expunge your core.": "排除你的核心。",
         "KENKO_SEAMSTRESS_NAME": "Seamstress",
         "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress是一个使用生命值造成伤害的机动性幸存者。她每级获得的基础伤害较少,因此要堆叠生命物品来利用她的生命值转伤害机制。<color=#CCD3E0>\n\n< ! > 针是很好的额外伤害来源。请明智地用它们输出和机动。\n\n< ! > 使用剪断时尽量携带更多针。Insatiable期间它能快速施加流血。\n\n< ! > 在Insatiable期间尽量多回复生命。它提供的屏障可能决定生死。\n\n< ! > 残暴能大幅提高伤害，但要注意生命值。\n\n< ! > 使用并回收你的共生剪刀，可在非Insatiable状态下获得针。</color>",
         "KENKO_SEAMSTRESS_SUBTITLE": "褴褛少女",

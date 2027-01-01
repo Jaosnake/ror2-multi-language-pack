@@ -1,5 +1,7 @@
 {
   "eo": {
+    "smite a motherfucker": "frakasi patrinfikulon",
+    "smite a motherfucker for 10,000,000% damage": "frakasas patrinfikulon por 10 000 000% da damagxo",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "La Paladin estas multflanka magia-bladisto kiu povas elekti ekstermondan magion aux detruan skermarton por helpi aliancanojn kaj ekstermi malamikojn.<color=#CCD3E0>\n\n< ! > Via pasiva faras bonan parton de via dano, provu teni gxin kiel eble plej aktiva.\n\n< ! > Rotacianta Trancxo povas servi kiel potenca amas-kontrolilo aux kiel limigita movebleco.\n\n< ! > La malvarmigo de Rapida Pasxo malaltigxas cxe cxiu frapo, rekompencante vin por resti meze de la batalo.\n\n< ! > Voto de Silento estas bona maniero trakti flugantajn malamikojn, cxar gxi tiras cxiujn trafitajn malsupren al la tero.</color>\n",
     "PALADIN_SUBTITLE": "Akolito de Providenco",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Revenu al nenio, malsagxa devoto.",
     "FALSESON_SEE_PALADIN_1": "Familiara...",
     "FALSESON_SEE_PALADIN_2": "Tiu spado...",
-    "FALSESON_SEE_PALADIN_3": "Ehxo?"
+    "FALSESON_SEE_PALADIN_3": "Ehxo?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Anima Ligo",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Ligu vin al aliancano por kunhavi <style=cIsHealing>resanigojn kaj akiratan barieron</style>, aux al malamiko por akiri <style=cIsHealing>10%</style> de la damagxo, kiun gxi ricevas, kiel <style=cIsHealing>sanon kaj barieron</style>. Kiam la ligita celo mortas, <style=cIsUtility>sxtelu gxian animon</style> kiel dauxran aliancanon."
   }
 }

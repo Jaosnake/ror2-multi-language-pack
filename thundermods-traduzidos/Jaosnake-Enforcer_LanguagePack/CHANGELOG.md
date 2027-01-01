@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: 3 texts. The Void and its places now use the game's own names in Polish, Portuguese (Brazil).
+
 ## 1.0.7
 
 - Total in this version: about 750 texts corrected, in 23 languages.

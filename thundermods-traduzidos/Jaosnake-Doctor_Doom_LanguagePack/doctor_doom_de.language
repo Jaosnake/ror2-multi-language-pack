@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Gestohlener Aspekt: Seltsam",
     "DOOM_ASPECT_OTHER_DESC": "Mit „Kraft absorbieren“ von einem seltsamen Elitegegner genommen. Du trägst seine Kraft für den Rest des Durchlaufs: die Kraft eines Elitegegners.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Gottkaiser",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Halte als Doctor Doom in einem einzigen Durchlauf alle Elite-Aspekte gleichzeitig."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Besiege als Doctor Doom Mithrix und entkomme durch das Portal ins Multiversum.",
+    "DOOM_LANCE_NAME": "Partikellanze",
+    "DOOM_LANCE_DESC": "Lade kurz auf und feuere dann einen dünnen Strahl, der jeden Gegner in seiner Bahn <style=cIsUtility>durchbohrt</style> und <style=cIsDamage>300%-900% Schaden</style> verursacht. Je <style=cIsDamage>näher</style> der Gegner, desto härter der Treffer.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

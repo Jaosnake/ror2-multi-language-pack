@@ -1,5 +1,11 @@
 {
   "el": {
+    "Passive": "Παθητική",
+    "Sidearm": "Πιστόλι",
+    "Tool": "Εργαλείο",
+    "Perk": "Προνόμιο",
+    "Knife": "Μαχαίρι",
+    "Biomass": "Βιομάζα",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Επιθετικό Ελικόπτερο",
     "ROB_HUNK_BODY_NAME": "HUNK",

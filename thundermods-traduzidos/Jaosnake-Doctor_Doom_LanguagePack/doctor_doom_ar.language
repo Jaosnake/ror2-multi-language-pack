@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "السمة المسروقة: الغريب",
     "DOOM_ASPECT_OTHER_DESC": "مأخوذ من عدوّ نخبة غريب باستخدام امتصاص القوة. أنت تحمل قوته لبقية الجولة: قوة عدوّ نخبة.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: الإمبراطور الإلهي",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "بصفتك Doctor Doom، احتفظ بكل سمات النخبة في وقت واحد خلال جولة واحدة."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "بصفتك Doctor Doom، اهزم Mithrix واهرب عبر البوابة إلى الأكوان المتعددة.",
+    "DOOM_LANCE_NAME": "رمح الجسيمات",
+    "DOOM_LANCE_DESC": "اشحن لفترة وجيزة، ثم أطلق شعاعاً رفيعاً <style=cIsUtility>يخترق</style> كل عدو في مساره ويلحق <style=cIsDamage>300%-900% ضرراً</style>. كلما كان العدو <style=cIsDamage>أقرب</style>، كانت الضربة أقوى.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

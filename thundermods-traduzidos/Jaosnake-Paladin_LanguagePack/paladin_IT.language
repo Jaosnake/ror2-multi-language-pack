@@ -1,5 +1,7 @@
 {
   "IT": {
+    "smite a motherfucker": "fulmina un figlio di puttana",
+    "smite a motherfucker for 10,000,000% damage": "fulmina un figlio di puttana per il 10.000.000% di danni",
     "PALADIN_NAME": "Paladino",
     "PALADIN_DESCRIPTION": "Il Paladino è uno spadaccino arcano versatile che può optare per la magia ultraterrena o per una devastante abilità con la spada per aiutare gli alleati e decimare i nemici.<color=#CCD3E0>\n\n< ! > La tua passiva costituisce una buona parte dei tuoi danni, cerca di mantenerla attiva il più possibile.\n\n< ! > Taglio Rotante può fungere sia da potente strumento di controllo dei nemici che da abilità di mobilità limitata.\n\n< ! > Il tempo di recupero di Passo Veloce si abbassa a ogni colpo, ricompensandoti per essere rimasto nel bel mezzo del combattimento.\n\n< ! > Voto del Silenzio è un ottimo modo per affrontare i nemici volanti, poiché trascina a terra tutti coloro che ne sono colpiti.</color>\n",
     "PALADIN_SUBTITLE": "Accolito della Provvidenza",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Torna al nulla, stolto devoto.",
     "FALSESON_SEE_PALADIN_1": "Familiare...",
     "FALSESON_SEE_PALADIN_2": "Quella spada...",
-    "FALSESON_SEE_PALADIN_3": "Un'eco?"
+    "FALSESON_SEE_PALADIN_3": "Un'eco?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Legame dell'Anima",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Legati a un alleato per condividere <style=cIsHealing>le cure e la barriera ottenuta</style>, oppure a un nemico per ottenere il <style=cIsHealing>10%</style> del danno che subisce sotto forma di <style=cIsHealing>salute e barriera</style>. Quando il bersaglio legato muore, <style=cIsUtility>rubi la sua anima</style> come alleato permanente."
   }
 }

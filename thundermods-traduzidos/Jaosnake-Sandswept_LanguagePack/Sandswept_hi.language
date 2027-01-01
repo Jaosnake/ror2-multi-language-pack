@@ -1,5 +1,6 @@
 {
   "hi": {
+    "Passive": "निष्क्रिय",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "गेम में 'Sandswept' विस्तार की सामग्री जोड़ता है <3। मज़े करो <3।",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "अंबर की छुरी",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "<style=cIsUtility>{0} वस्तुओं</style> तक प्राप्त करें।",
     "SANDSWEPT_INPUT_FEATHER": "फटा हुआ पंख झपट्टा",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "अँधेरी चमक",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "एक छिपी हुई पेटी खोलें।"
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "एक छिपी हुई पेटी खोलें।",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>उछाल</style><style=cIsUtility>दूरी के साथ क्षति और विस्फोट का दायरा बढ़ता है।</style>"
   }
 }

@@ -1,5 +1,7 @@
 {
   "ja": {
+    "Bon Apetit": "ボナペティ",
+    "Regen health for each nearby ignited enemy": "近くの炎上している敵1体ごとに体力を回復する",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "料理人",
     "GNOMECHEF_DESCRIPTION": "シェフは大勢のお客様に気前よく料理を振る舞うことができるロボット料理人だ。<style=cSub>\n\n< ! > クレーバーが戻って来る際にお客様に当たってしまうこともあるだろう。\n\n< ! > 油引きを使って、調理場を手際よく移動してお客様との衝突を避けよう。\n\n< ! > 油引きと焼き付けを組み合わせたら一度に効率良く大量調理ができる。\n\n< ! > お客様の好みに合わせ おかわりで、多彩なスキルをご提供しよう。</style>",

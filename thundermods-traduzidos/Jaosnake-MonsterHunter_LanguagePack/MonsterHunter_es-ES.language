@@ -1,5 +1,7 @@
 {
     "es-ES": {
+        "Beetle Carapace": "Caparazón de escarabajo",
+        "Beetle Queen material.": "Material de Escarabajo reina.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> es un coloso robusto con una espada enorme que destaca intercambiando golpes cuerpo a cuerpo.<color=#CCD3E0>\n\n< ! > Usa el movimiento de Fauces del león para bailar alrededor y evitar daño.\n\n< ! > Prioriza los objetos de salud adicional para maximizar la curación de Poder latente y el daño de Latigazo salvaje.\n\n< ! > Usa Carrera explosiva para iniciar un combate a distancia, escapar de una mala situación o aturdir a un enemigo peligroso.\n\n< ! > Rompelunas reinicia tu Latigazo salvaje, lo que te permite causar muchísimo daño en poco tiempo.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "De tercera y torpe",

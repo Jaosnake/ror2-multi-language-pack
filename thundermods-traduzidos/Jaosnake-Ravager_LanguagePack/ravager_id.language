@@ -1,5 +1,7 @@
 {
   "id": {
+    "BLOOD RUSH!": "AMUKAN DARAH!",
+    "Blood Well": "Sumur Darah",
     "ROB_RAVAGER_BODY_NAME": "Ravager",
     "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager adalah petarung jarak dekat lincah yang memulihkan diri dari musuh yang dibunuh untuk tetap bertahan di pertempuran.<color=#CCD3E0>\n\n< ! > Mengisi lompatan dinding adalah cara terbaik untuk menghadapi musuh terbang.\n\n< ! > Tebas berguna untuk membatalkan serangan berdamage tinggi sekaligus menjaga output damage.\n\n< ! > Menggumpal bisa membantu saat terdesak jika kamu tidak yakin bisa mengisi Sumur Darah, tapi juga bisa dipakai secara pasif agar tetap penuh.\n\n< ! > Brutalkan memulihkan sesuai kebutuhan jadi pastikan ambil dan konsumsi sesuatu jika HP-mu rendah.",
     "ROB_RAVAGER_BODY_SUBTITLE": "Perampas Keji",

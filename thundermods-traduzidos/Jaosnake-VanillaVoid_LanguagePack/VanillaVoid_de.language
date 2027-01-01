@@ -2,7 +2,7 @@
     "de": {
         "VV_COST_VOIDITEM_FORMAT": "1 Gegenstand/Gegenstände",
         "VV_INTERACTABLE_SHATTERED_SHRINE_CONTEXT": "Ein Loch in die Realität reißen?",
-        "VV_INTERACTABLE_SHATTERED_SHRINE_INSPECT": "Ermöglicht Überlebenden, einen zufälligen Leere-Gegenstand zu opfern, um ein Portal zu den Feldern der Leere zu öffnen.",
+        "VV_INTERACTABLE_SHATTERED_SHRINE_INSPECT": "Ermöglicht Überlebenden, einen zufälligen Leerengegenstand zu opfern, um ein Portal zu den Feldern der Leere zu öffnen.",
         "VV_INTERACTABLE_SHATTERED_SHRINE_NAME": "Zerschmetterter Monolith",
         "VV_INTERACTABLE_SHATTERED_SHRINE_TITLE": "Zerschmetterter Monolith",
         "VV_ITEM_ADZE_ITEM_DESCRIPTION": "Fügt Gegnern mit geringerer Gesundheit bis zu <style=cIsDamage>+30%</style> <style=cStack>(+30% pro Stapel)</style> Schaden zu. <style=cIsVoid>Korrumpiert alle Brechstangen</style>.",

@@ -1,5 +1,7 @@
 {
     "ja": {
+        "Beetle Carapace": "ビートルの甲殻",
+        "Beetle Queen material.": "ビートル クイーンの素材。",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color>は巨大な剣を持つ屈強な重戦士で、接近戦での打ち合いを得意とする。<color=#CCD3E0>\n\n< ! > 獅子の顎の動きで敵の周りを舞うように移動し、ダメージを避けよう。\n\n< ! > 体力が増えるアイテムを優先し、力の解放の回復量と蛮勇の一閃のダメージを最大化しよう。\n\n< ! > 爆裂ダッシュを使えば、遠くから戦いを仕掛けたり、危機を脱したり、危険な敵をスタンさせたりできる。\n\n< ! > 月砕きは蛮勇の一閃をリセットし、短時間で大量のダメージを叩き込める。",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "三流の不器用者",

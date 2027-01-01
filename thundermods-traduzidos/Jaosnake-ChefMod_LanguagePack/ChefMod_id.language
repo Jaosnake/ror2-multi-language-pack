@@ -1,5 +1,7 @@
 {
   "id": {
+    "Bon Apetit": "Selamat Makan",
+    "Regen health for each nearby ignited enemy": "Memulihkan kesehatan untuk setiap musuh terbakar di sekitar",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Sang Juru Masak",
     "GNOMECHEF_DESCRIPTION": "CHEF adalah robot juru masak yang mampu menyajikan porsi melimpah bahkan untuk kerumunan terbesar sekalipun.<style=cSub>\n\n< ! > Golok dapat mengenai pelanggan saat kembali.\n\n< ! > Gunakan Lumuri untuk bergerak cepat di dapur dan menghindari bertabrakan dengan pelanggan.\n\n< ! > Kombinasikan Lumuri dan Panggang untuk memasak dalam jumlah besar secara efisien.\n\n< ! > Sajikan berbagai skill dengan Porsi Kedua agar sesuai dengan selera pelangganmu.</style>",

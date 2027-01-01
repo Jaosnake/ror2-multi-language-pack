@@ -1,5 +1,6 @@
 {
   "en": {
+    "Passive": "Passive",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "The Spy is a squishy melee assassin who excels at killing high priority targets with ease.<color=#CCD3E0>\n\n< ! > Build up stacks of Espionage with Spy's knife and unleash crits with The Diamondback.\n\n< ! > Stab is a devastating ability that can instantly kill weaker enemies.\n\n< ! > Sap can be a great tool to get into Backstab range while stunning nearby enemies.\n\n< ! > Cloak can be a great way to both engage and escape enemies but requires proper resource management.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Master of Espionage",

@@ -1,5 +1,7 @@
 {
     "id": {
+        "Beetle Carapace": "Cangkang Kumbang",
+        "Beetle Queen material.": "Material dari Ratu Kumbang.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> adalah petarung bertubuh besar dengan pedang raksasa yang unggul dalam adu pukul jarak dekat.<color=#CCD3E0>\n\n< ! > Gunakan gerakan Rahang Singa untuk menari di sekitar musuh dan menghindari kerusakan.\n\n< ! > Utamakan item kesehatan bonus untuk memaksimalkan penyembuhan Kekuatan Terpendam dan kerusakan Cambuk Buas.\n\n< ! > Gunakan Terjangan Ledak untuk memulai pertarungan dari jauh, lolos dari situasi buruk, atau melumpuhkan musuh berbahaya.\n\n< ! > Pemecah Bulan mengatur ulang Cambuk Buas, sehingga kamu bisa menghujani kerusakan besar dalam waktu singkat.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Kelas tiga dan ceroboh",

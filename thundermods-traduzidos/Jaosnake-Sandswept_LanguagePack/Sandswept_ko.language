@@ -1,5 +1,6 @@
 {
   "ko": {
+    "Passive": "패시브",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "'Sandswept' 확장팩의 콘텐츠를 게임에 추가합니다 <3. 재미있게 보내세요 <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "호박색 칼",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "최대 <style=cIsUtility>{0} 아이템</style>을 얻으세요.",
     "SANDSWEPT_INPUT_FEATHER": "찢어진 깃털 질주",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "위장된 상자를 여세요."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "위장된 상자를 여세요.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>급류</style><style=cIsUtility>거리에 따라 피해와 폭발 반경이 증가합니다.</style>"
   }
 }

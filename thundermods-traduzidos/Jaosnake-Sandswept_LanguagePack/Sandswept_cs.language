@@ -1,5 +1,6 @@
 {
   "cs": {
+    "Passive": "Pasivní",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Přidává do hry obsah z rozšíření 'Sandswept' <3. Bavte se <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Jantarový nůž",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Získej až <style=cIsUtility>{0} předmětů</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Výpad Roztrženého pera",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Otevři Maskovanou truhlu."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Otevři Maskovanou truhlu.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Nápor</style><style=cIsUtility>Poškození a poloměr výbuchu rostou se vzdáleností.</style>"
   }
 }

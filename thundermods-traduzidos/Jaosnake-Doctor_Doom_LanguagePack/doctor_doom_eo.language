@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Sxtelita Aspekto: Stranga",
     "DOOM_ASPECT_OTHER_DESC": "Prenita de Stranga elito per Potencosorbo. Vi portas lian potencon gxis la fino de la trairo: potencon de elito.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Dia Imperiestro",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Kiel Doctor Doom, tenu cxiujn elitajn aspektojn samtempe en unu trairo."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Kiel Doctor Doom, venku Mithrix kaj eskapu tra la portalo al la multuniverso.",
+    "DOOM_LANCE_NAME": "Partikla Lanco",
+    "DOOM_LANCE_DESC": "Sxargu mallonge, poste pafu maldikan radion, kiu <style=cIsUtility>trapikas</style> cxiun malamikon sur sia vojo kaj faras <style=cIsDamage>300%-900% da damagxo</style>. Ju pli <style=cIsDamage>proksima</style> la malamiko, des pli forte gxi trafas.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

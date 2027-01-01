@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "चुराया हुआ पहलू: विचित्र",
     "DOOM_ASPECT_OTHER_DESC": "शक्ति अवशोषण का उपयोग करके एक विचित्र एलीट से लिया गया। आप रन के बाकी समय तक उसकी शक्ति धारण किए रहते हैं: एक एलीट की शक्ति।",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: देव सम्राट",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom के रूप में, एक ही रन में एक साथ हर एलीट पहलू को धारण करें।"
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom के रूप में, Mithrix को हराएँ और बहुब्रह्मांड के पोर्टल से बच निकलें।",
+    "DOOM_LANCE_NAME": "कण भाला",
+    "DOOM_LANCE_DESC": "थोड़ी देर चार्ज करें, फिर एक पतली किरण दागें जो अपने रास्ते के हर दुश्मन को <style=cIsUtility>भेदती</style> है और <style=cIsDamage>300%-900% क्षति</style> करती है। दुश्मन जितना <style=cIsDamage>पास</style> होगा, वार उतना ही ज़ोरदार होगा।",
+    "DOOM_SKIN_2099": "2099"
   }
 }

@@ -1,5 +1,6 @@
 {
   "th": {
+    "Passive": "ติดตัว",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "เพิ่มเนื้อหาจากส่วนเสริม 'Sandswept' เข้าสู่เกม <3 ขอให้สนุกนะ <3",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "มีดอำพัน",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "รับ<style=cIsUtility>ไอเทมสูงสุด {0} ชิ้น</style>",
     "SANDSWEPT_INPUT_FEATHER": "พุ่งด้วยขนนกฉีกขาด",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "แสงวาบในความมืด",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "เปิดหีบพรางตัว"
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "เปิดหีบพรางตัว",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>แรงกระชาก</style><style=cIsUtility>ความเสียหายและรัศมีการระเบิดเพิ่มขึ้นตามระยะทาง</style>"
   }
 }

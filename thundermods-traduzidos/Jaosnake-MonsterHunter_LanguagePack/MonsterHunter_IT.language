@@ -1,5 +1,7 @@
 {
     "IT": {
+        "Beetle Carapace": "Carapace di Insetto",
+        "Beetle Queen material.": "Materiale: Regina Insetto.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> è un colosso massiccio con un'enorme spada, che eccelle nello scambio di colpi ravvicinato.<color=#CCD3E0>\n\n< ! > Usa il movimento di Fauci del leone per danzare attorno ai nemici ed evitare danni.\n\n< ! > Dai priorità agli oggetti che danno salute bonus per massimizzare la cura di Forza latente e i danni di Sferzata selvaggia.\n\n< ! > Usa Scatto esplosivo per iniziare uno scontro a distanza, fuggire da una brutta situazione o stordire un nemico pericoloso.\n\n< ! > Spezzaluna ripristina Sferzata selvaggia, permettendoti di infliggere tantissimi danni in poco tempo.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Di terz'ordine e maldestro",
@@ -58,9 +60,9 @@
         "ROB_SWAXEHUNTER_BODY_SPECIAL_AXE_NAME": "<color=#F1EBAA>Metamorfosi esplosiva</color>",
         "ROB_SWAXEHUNTER_BODY_SPECIAL_AXE_DESCRIPTION": "Scatta ed esegui ampie spazzate infliggendo <style=cIsDamage>3x400% danni</style>, poi <style=cIsUtility>trasforma</style> l'arma.<line-height=20%>\n</line-height>\nIn <style=cIsUtility>modalità Spada</style>, scarica infliggendo <style=cIsDamage>5x100% danni</style> ed esplodi infliggendo <style=cIsDamage>1000% danni</style>.",
         "KEYWORD_MORPH": "<style=cKeywordName>Trasformazione</style><style=cSub><style=cIsUtility>Trasforma</style> la tua arma dalla <style=cIsUtility>modalità Ascia</style> alla <style=cIsUtility>modalità Spada</style> o viceversa, sostituendo tutte le abilità.",
-        "ROB_BEETLECARAPACE_NAME": "Carapace di coleottero",
+        "ROB_BEETLECARAPACE_NAME": "Carapace di Insetto",
         "ROB_BEETLECARAPACE_DESC": "Materiale: Regina Insetto.",
-        "ROB_BEETLEPLATE_NAME": "Piastra di coleottero",
+        "ROB_BEETLEPLATE_NAME": "Piastra di Insetto",
         "ROB_BEETLEPLATE_DESC": "Materiale molto raro: Regina Insetto.",
         "ROB_IMPFEELER_NAME": "Antenna di Imp",
         "ROB_IMPFEELER_DESC": "Materiale: Padrone degli Imp.",

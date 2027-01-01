@@ -1,5 +1,7 @@
 {
     "ja": {
+        "Expunge": "排出",
+        "Expunge your core.": "自身のコアを排出する。",
         "KENKO_SEAMSTRESS_NAME": "Seamstress",
         "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstressは自身のライフを消費してダメージを与える機動型サバイバーです。レベルごとの基礎ダメージ上昇が低いため、ライフアイテムを集めてライフからダメージへの変換を活用しましょう。<color=#CCD3E0>\n\n< ! > 針は追加ダメージの優れた手段。火力と機動力のために賢く使おう。\n\n< ! > カットはできるだけ多くの針と一緒に使おう。Insatiable中は素早く出血を付与できる。\n\n< ! > Insatiable中はできるだけ回復しよう。得られるバリアが生死を分けることもある。\n\n< ! > ブルータライズはダメージを大きく増やせるが、体力に注意しよう。\n\n< ! > Symbioticのハサミを使って回収し、Insatiable状態でない時にも針を獲得しよう。</color>",
         "KENKO_SEAMSTRESS_SUBTITLE": "ぼろ布の乙女",

@@ -1,5 +1,6 @@
 {
   "FR": {
+    "Passive": "Passif",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Ajoute du contenu de l'extension 'Sandswept' au jeu <3. Amusez-vous bien <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Couteau d'Ambre",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Obtenez jusqu'à <style=cIsUtility>{0} objets</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Ruée de la Plume déchirée",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Ouvrez un coffre camouflé."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Ouvrez un coffre camouflé.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Surtension</style><style=cIsUtility>Les dégâts et le rayon d'explosion augmentent avec la distance.</style>"
   }
 }

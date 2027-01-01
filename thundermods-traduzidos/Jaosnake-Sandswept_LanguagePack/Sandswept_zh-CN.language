@@ -1,5 +1,6 @@
 {
   "zh-CN": {
+    "Passive": "被动",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "将\"Sandswept\"扩展中的内容添加到游戏 <3.玩得开心<3。",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "琥珀刀",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "最多获得<style=cIsUtility>{0}件物品</style>。",
     "SANDSWEPT_INPUT_FEATHER": "撕裂的羽毛冲刺",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "打开一个伪装箱。"
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "打开一个伪装箱。",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>涌流</style><style=cIsUtility>伤害和爆炸半径随距离增加。</style>"
   }
 }

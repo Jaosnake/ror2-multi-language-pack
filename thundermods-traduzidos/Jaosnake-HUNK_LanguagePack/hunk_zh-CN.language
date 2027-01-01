@@ -1,5 +1,11 @@
 {
   "zh-CN": {
+    "Passive": "被动",
+    "Sidearm": "副武器",
+    "Tool": "工具",
+    "Perk": "特长",
+    "Knife": "刀",
+    "Biomass": "生物质",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-幼体",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "攻击直升机",
     "ROB_HUNK_BODY_NAME": "HUNK",

@@ -49,13 +49,13 @@
     "DOOM_ASPECT_ICE_NAME": "Khía Cạnh Đánh Cắp: Băng Giá",
     "DOOM_ASPECT_ICE_DESC": "Lấy từ một elite Băng Giá bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: đòn đánh làm tê cóng khiến kẻ địch chậm lại, và một vụ nổ băng khi chết.",
     "DOOM_ASPECT_LIGHTNING_NAME": "Khía Cạnh Đánh Cắp: Quá Tải",
-    "DOOM_ASPECT_LIGHTNING_DESC": "Lấy từ một elite Quá Tải bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: đòn đánh giật điện và một lá chắn sét.",
+    "DOOM_ASPECT_LIGHTNING_DESC": "Lấy từ một elite Quá Tải bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: đòn đánh giật điện và một khiên sét.",
     "DOOM_ASPECT_POISON_NAME": "Khía Cạnh Đánh Cắp: Khổng Tước Độc",
     "DOOM_ASPECT_POISON_DESC": "Lấy từ một elite Khổng Tước Độc bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: đòn đánh chặn hồi máu và cầu gai Malachite.",
     "DOOM_ASPECT_HAUNTED_NAME": "Khía Cạnh Đánh Cắp: Thiên Thần",
     "DOOM_ASPECT_HAUNTED_DESC": "Lấy từ một elite Thiên Thần bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: khiến đồng minh gần đó tàng hình.",
     "DOOM_ASPECT_LUNAR_NAME": "Khía Cạnh Đánh Cắp: Hoàn Mỹ",
-    "DOOM_ASPECT_LUNAR_DESC": "Lấy từ một elite Hoàn Mỹ bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: mảnh vỡ mặt trăng và một lá chắn hùng mạnh.",
+    "DOOM_ASPECT_LUNAR_DESC": "Lấy từ một elite Hoàn Mỹ bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: mảnh vỡ mặt trăng và một khiên hùng mạnh.",
     "DOOM_ASPECT_EARTH_NAME": "Khía Cạnh Đánh Cắp: Chữa Lành",
     "DOOM_ASPECT_EARTH_DESC": "Lấy từ một elite Chữa Lành bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: hồi máu cho đồng minh gần đó.",
     "DOOM_ASPECT_VOID_NAME": "Khía Cạnh Đánh Cắp: Hư Không Chạm Tới",
@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Khía Cạnh Đánh Cắp: Kỳ Lạ",
     "DOOM_ASPECT_OTHER_DESC": "Lấy từ một elite Kỳ Lạ bằng Hấp Thụ Sức Mạnh. Bạn mang sức mạnh của nó cho đến hết lượt chơi: sức mạnh của một elite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Thần Hoàng Đế",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Là Doctor Doom, sở hữu mọi khía cạnh của elite cùng lúc trong một lượt chơi."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Là Doctor Doom, đánh bại Mithrix và thoát qua cánh cổng đến đa vũ trụ.",
+    "DOOM_LANCE_NAME": "Thương Hạt",
+    "DOOM_LANCE_DESC": "Tụ lực trong chốc lát, rồi bắn ra một tia mảnh <style=cIsUtility>xuyên qua</style> mọi kẻ địch trên đường đi, gây <style=cIsDamage>300%-900% sát thương</style>. Kẻ địch càng <style=cIsDamage>gần</style>, đòn đánh càng mạnh.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

@@ -1,5 +1,7 @@
 {
   "la": {
+    "Bon Apetit": "Bene Sapiat",
+    "Regen health for each nearby ignited enemy": "Vitam restituit pro quoque hoste ardente propinquo",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Coquus",
     "GNOMECHEF_DESCRIPTION": "CHEF est coquus roboticus qui amplas portiones etiam maximis turbis ministrare valet.<style=cSub>\n\n< ! > Culter etiam rediens emptores ferire potest.\n\n< ! > Utere Linere ut celeriter culinam percurras et occursum emptorum vites.\n\n< ! > Coniunge Linere et Torrere ad magnas portiones apte coquendas.\n\n< ! > Varia peritias cum Secunda Portione ut emptorum gustui placeas.</style>",

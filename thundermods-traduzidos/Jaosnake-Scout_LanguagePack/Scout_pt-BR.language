@@ -1,5 +1,7 @@
 {
   "pt-BR": {
+    "Passive": "Passiva",
+    "Swap": "Alternar",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Força da Natureza",
     "KENKO_SCOUT_DESCRIPTION": "O Scout é um sobrevivente extremamente móvel de dano explosivo capaz de focar e eliminar alvos individuais com facilidade.<color=#CCD3E0>\n\n< ! > Use a repulsão da sua Espingarda Borrifadora para alcançar pontos elevados ou evitar ataques inimigos.\n\n< ! > Combar sua Bola de Beisebol com o Cutelo pode causar dano devastador a longa distância.\n\n< ! > O Taco pode acumular o máximo de carga do Núcleo Atômico contra grandes grupos de inimigos.\n\n< ! > Cargas extras da Explosão Atômica aumentam sua duração, enquanto a redução de recarga acelera o carregamento do Núcleo Atômico.</color>",

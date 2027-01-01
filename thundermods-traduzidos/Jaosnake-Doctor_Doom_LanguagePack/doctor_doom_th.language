@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "แอสเปกต์ที่ถูกขโมย: แปลกประหลาด",
     "DOOM_ASPECT_OTHER_DESC": "ใช้ดูดซับพลังเพื่อชิงมาจากอีลีทแปลกประหลาด คุณพกพาพลังของมันตลอดช่วงที่เหลือของรอบการเล่น: พลังของอีลีท",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: จักรพรรดิเทพ",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "ในฐานะ Doctor Doom ครอบครองแอสเปกต์ของอีลีททุกชนิดพร้อมกันในการเล่นรอบเดียว"
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "ในฐานะ Doctor Doom เอาชนะ Mithrix แล้วหนีผ่านพอร์ทัลสู่พหุภพ",
+    "DOOM_LANCE_NAME": "หอกอนุภาค",
+    "DOOM_LANCE_DESC": "ชาร์จชั่วครู่ แล้วยิงลำแสงบางที่<style=cIsUtility>ทะลุ</style>ศัตรูทุกตัวในแนวยิง สร้าง<style=cIsDamage>ความเสียหาย 300%-900%</style> ยิ่งศัตรูอยู่<style=cIsDamage>ใกล้</style>เท่าไร ก็ยิ่งโดนแรงเท่านั้น",
+    "DOOM_SKIN_2099": "2099"
   }
 }

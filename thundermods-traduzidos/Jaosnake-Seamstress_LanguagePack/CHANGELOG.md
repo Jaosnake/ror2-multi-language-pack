@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10
+
+- Total in this version: about 4 texts changed, in Korean and Vietnamese: "barrier" and "shield" now use the official words of the game.
+- About 46 new texts, in 23 languages: the Expunge skill. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.8
 
 - Total in this version: a few texts corrected, in 4 languages.

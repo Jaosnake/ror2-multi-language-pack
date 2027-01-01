@@ -1,5 +1,7 @@
 {
     "cs": {
+        "Beetle Carapace": "Krunýř brouka",
+        "Beetle Queen material.": "Materiál: Královna brouků.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> je mohutný obr s ohromným mečem, který vyniká ve výměně ran na blízko.<color=#CCD3E0>\n\n< ! > Využijte pohyb schopnosti Lví tlama k tančení kolem nepřátel a vyhýbání se poškození.\n\n< ! > Upřednostňujte předměty s bonusovým zdravím, abyste co nejvíc zvýšili léčení schopnosti Skrytá síla a poškození schopnosti Divoké šlehnutí.\n\n< ! > Použijte Výbušný výpad k zahájení boje na dálku, úniku z nepříjemné situace nebo omráčení nebezpečného nepřítele.\n\n< ! > Lamač měsíce obnoví schopnost Divoké šlehnutí, takže můžete v krátkém čase rozdat spoustu poškození.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Třetiřadý a nemotorný",

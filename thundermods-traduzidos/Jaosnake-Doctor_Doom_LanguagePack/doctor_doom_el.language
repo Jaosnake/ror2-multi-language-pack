@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Κλεμμένη Ιδιότητα: Παράξενου",
     "DOOM_ASPECT_OTHER_DESC": "Λαμβάνεται από έναν Παράξενο ελίτ χρησιμοποιώντας την Απορρόφηση Δύναμης. Κουβαλάς τη δύναμή του για το υπόλοιπο της διαδρομής: τη δύναμη ενός ελίτ.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Θεός Αυτοκράτορας",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Ως Doctor Doom, να έχεις κάθε ιδιότητα ελίτ ταυτόχρονα σε μία μόνο διαδρομή."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Ως Doctor Doom, νίκησε τον Mithrix και δραπέτευσε μέσα από την πύλη προς το Πολυσύμπαν.",
+    "DOOM_LANCE_NAME": "Λόγχη Σωματιδίων",
+    "DOOM_LANCE_DESC": "Φόρτισε για λίγο και μετά ρίξε μια λεπτή ακτίνα που <style=cIsUtility>διαπερνά</style> κάθε εχθρό στην πορεία της, προκαλώντας <style=cIsDamage>300%-900% ζημιά</style>. Όσο πιο <style=cIsDamage>κοντά</style> είναι ο εχθρός, τόσο πιο δυνατά χτυπά.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

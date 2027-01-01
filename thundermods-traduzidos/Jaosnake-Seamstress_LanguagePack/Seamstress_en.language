@@ -1,5 +1,7 @@
 {
     "en": {
+        "Expunge": "Expunge",
+        "Expunge your core.": "Expunge your core.",
         "KENKO_SEAMSTRESS_NAME": "Seamstress",
         "KENKO_SEAMSTRESS_DESCRIPTION": "The Seamstress is a mobile survivor that uses her health for damage. She gains less base damage per level so stack health items to take advantage her health to damage conversion.<color=#CCD3E0>\n\n< ! > Needles are a great source of extra damage. Use them wisely for damage and mobility.\n\n< ! > Make sure to use Clip with as many needles as you can. It can rapidly apply bleed during Insatiable.\n\n< ! > Heal as much as you can during Insatiable. The barrier it provides could be life or death.\n\n< ! > Brutalize is a great way to boost your damage but be wary of your health.\n\n< ! > Use and retrieve your Symbiotic scissors to gain needles outside of Insatiable.</color>",
         "KENKO_SEAMSTRESS_SUBTITLE": "The Tattered Maiden",

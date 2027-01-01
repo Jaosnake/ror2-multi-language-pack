@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 23 new texts, in 23 languages: the title of the Passive row. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.5
 
 - Total in this version: a few texts corrected, in 6 languages.

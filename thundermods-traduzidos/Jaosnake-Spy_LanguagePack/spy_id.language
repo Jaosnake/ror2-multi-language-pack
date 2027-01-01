@@ -1,5 +1,6 @@
 {
   "id": {
+    "Passive": "Pasif",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy adalah pembunuh jarak dekat yang rapuh namun unggul dalam melenyapkan target prioritas tinggi dengan mudah.<color=#CCD3E0>\n\n< ! > Kumpulkan tumpukan Spionase dengan pisau Spy dan lepaskan serangan kritis dengan Diamondback.\n\n< ! > Tikam adalah kemampuan mematikan yang dapat langsung membunuh musuh yang lebih lemah.\n\n< ! > Sabotase adalah alat hebat untuk masuk ke jarak Tusukan Belakang sambil melumpuhkan musuh di sekitar.\n\n< ! > Kamuflase adalah cara hebat untuk menyerang maupun melarikan diri dari musuh, tetapi membutuhkan pengelolaan sumber daya yang tepat.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Master Spionase",

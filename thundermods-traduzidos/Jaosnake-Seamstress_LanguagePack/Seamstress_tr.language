@@ -1,5 +1,7 @@
 {
   "tr": {
+    "Expunge": "Defet",
+    "Expunge your core.": "Çekirdeğini defet.",
     "KENKO_SEAMSTRESS_NAME": "Seamstress",
     "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress, hasar vermek için kendi canını kullanan hareketli bir kurtulandır. Seviye başına daha az taban hasar kazanır, bu yüzden canını hasara dönüştürme özelliğinden yararlanmak için can eşyaları biriktir.<color=#CCD3E0>\n\n< ! > İğneler harika bir ek hasar kaynağıdır. Onları hasar ve hareket için akıllıca kullan.\n\n< ! > Kırp yeteneğini olabildiğince çok iğneyle kullan. Insatiable sırasında hızla kanama uygulayabilir.\n\n< ! > Insatiable sırasında olabildiğince çok iyileş. Sağladığı bariyer ölüm kalım meselesi olabilir.\n\n< ! > Acımasızlaştır hasarını büyük ölçüde artırır, ama canına dikkat et.\n\n< ! > Insatiable dışında iğne kazanmak için Symbiotic makaslarını kullan ve geri al.</color>",
     "KENKO_SEAMSTRESS_SUBTITLE": "Yırtık Pırtık Kız",

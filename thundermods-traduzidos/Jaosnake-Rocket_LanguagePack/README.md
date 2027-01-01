@@ -1,6 +1,6 @@
 # Rocket — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.8-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.10-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/), by EnforcerGang: skills, tips, lore and achievements. Install it and play in your language.
 
@@ -28,7 +28,7 @@ These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), wh
 
 ## Requirements
 
-- [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/) `1.1.6`
+- [Rocket](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/Rocket/) `1.1.7`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Credits

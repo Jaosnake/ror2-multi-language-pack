@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "एक <style=cIsDamage>चैंपियन</style> को मारना आपकी <style=cIsDamage>क्रिटिकल स्ट्राइक चांस</style> को <style=cIsDamage>9.0</style> सेकंड के लिए <style=cIsDamage>100%</style> बढ़ाता है और <style=cIsHealth>स्थायी रूप से</style> आपकी <style=cIsUtility>आर्मर</style> को <style=cIsUtility>5</style> बढ़ाता है और सभी <style=cIsDamage>एबिलिटी कूलडाउन</style> को <style=cIsDamage>-5%</style> कम करता है, <style=cIsUtility>9</style> <style=cStack>(+9 हर अतिरिक्त प्रति पर)</style> बार तक। <style=cIsVoid>सभी ऑब्सीडियन स्कैल्पेल्स को भ्रष्ट कर देता है।</style>",
     "ITEM_GOLDEN_EGG_NAME": "गोल्डन एग",
     "ITEM_GOLDEN_EGG_PICKUP": "कभी-कभी, सपने सच होते हैं...",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "अगले स्टेज की शुरुआत में, एक गोल्डन एग से एक वॉइड आइटम निकलेगा।",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "अगले स्टेज की शुरुआत में, एक गोल्डन एग से एक शून्य वस्तु निकलेगी।",
     "ITEM_BORBODISCOUNT_NAME": "लालची रिंग",
     "ITEM_BORBODISCOUNT_PICKUP": "चेस्ट खोलने के बाद अतिरिक्त पैसे और रीजनरेशन प्राप्त करें।",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "<style=cIsDamage>पैसे</style> खर्च करने के बाद, 20.0 सेकंड के लिए एक <style=cIsDamage>रिबेट</style> प्राप्त करें। जब आपका <style=cIsDamage>रिबेट</style> सक्रिय होता है, तो यह आय को 15% <style=cStack>(+7.5% हर अतिरिक्त प्रति पर)</style> और <style=cIsHealing>बेस हेल्थ रीजनरेशन</style> को <style=cIsHealing>3.0 hp/s</style> <style=cStack>(+3.0 hp/s हर अतिरिक्त प्रति पर)</style> बढ़ाता है।",

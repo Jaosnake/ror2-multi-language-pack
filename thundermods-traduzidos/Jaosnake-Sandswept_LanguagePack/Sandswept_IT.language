@@ -1,5 +1,6 @@
 {
   "IT": {
+    "Passive": "Passiva",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Aggiunge i contenuti dell'espansione \"Sandswept\" al gioco <3. Buon divertimento <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Coltello d'ambra",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Ottieni fino a <style=cIsUtility>{0} articoli</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Dash con piume strappate",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Apri un forziere mimetizzato."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Apri un forziere mimetizzato.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Sovratensione</style><style=cIsUtility>Il danno e il raggio dell'esplosione aumentano con la distanza.</style>"
   }
 }

@@ -1,5 +1,7 @@
 {
     "FR": {
+        "BLOOD RUSH!": "FUREUR DE SANG !",
+        "Blood Well": "Puits de sang",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager est un combattant de mêlée agile qui se soigne grâce aux ennemis vaincus pour rester dans la bataille.<color=#CCD3E0>\r\n\r\n< ! > Charger les sauts muraux est très efficace contre les ennemis volants.\r\n\r\n< ! > Fendre permet d’interrompre les attaques puissantes tout en maintenant vos dégâts.\r\n\r\n< ! > Coaguler est utile si vous ne pouvez pas remplir le Puits de sang ; utilisez-le aussi passivement pour garder votre santé élevée.\r\n\r\n< ! > Brutaliser soigne à la demande : saisissez et consommez un ennemi lorsque votre santé est basse.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Usurpateur insensible",

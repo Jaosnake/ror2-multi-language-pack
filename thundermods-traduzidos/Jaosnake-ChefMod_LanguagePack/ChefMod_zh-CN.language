@@ -1,5 +1,7 @@
 {
   "zh-CN": {
+    "Bon Apetit": "祝你好胃口",
+    "Regen health for each nearby ignited enemy": "附近每有一名燃烧的敌人，便会再生生命值",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "厨师",
     "GNOMECHEF_DESCRIPTION": "CHEF是一台烹饪机器人，即使面对再多的顾客，也能端上分量十足的餐食。<style=cSub>\n\n< ! > 菜刀飞回来时也能击中顾客。\n\n< ! > 使用洒油可以在厨房中快速移动，避免撞到顾客。\n\n< ! > 将洒油与煎烤组合使用，高效地烹制大批食物。\n\n< ! > 用加餐端上不同的技能，迎合顾客的口味。</style>",

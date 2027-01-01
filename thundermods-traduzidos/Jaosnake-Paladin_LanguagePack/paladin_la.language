@@ -1,5 +1,7 @@
 {
   "la": {
+    "smite a motherfucker": "percute matris fututorem",
+    "smite a motherfucker for 10,000,000% damage": "percute matris fututorem pro 10 000 000% damni",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Paladin est versatilis magus ensifer qui magiam extramundanam aut gladiatorium artem exitiosam adhibere potest ut sociis auxilietur et hostes deleat.<color=#CCD3E0>\n\n< ! > Passiva tua magnam partem damni tui conficit, eam quam diutissime activam serva.\n\n< ! > Caesura Gyrans velut potens instrumentum cohibitionis multitudinis aut forma mobilitatis limitatae servire potest.\n\n< ! > Tempus refrigerationis Gradus Celeris quoque ictu minuitur, te in medio pugnae manentem praemians.\n\n< ! > Votum Silentii est modus optimus ad inimicos volantes opprimendos, cum omnes adfectos in terram trahit.</color>\n",
     "PALADIN_SUBTITLE": "Acolythus Providentiae",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Redi in nihilum, devote stulte.",
     "FALSESON_SEE_PALADIN_1": "Familiaris...",
     "FALSESON_SEE_PALADIN_2": "Gladius ille...",
-    "FALSESON_SEE_PALADIN_3": "Echo?"
+    "FALSESON_SEE_PALADIN_3": "Echo?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Vinculum Animae",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Socio te iunge ut <style=cIsHealing>sanationes et obicem acquisitum</style> communices, aut hosti ut <style=cIsHealing>10%</style> damni quod accipit tamquam <style=cIsHealing>vitam et obicem</style> accipias. Cum meta iuncta moritur, <style=cIsUtility>animam eius rapis</style> ut socium perpetuum."
   }
 }

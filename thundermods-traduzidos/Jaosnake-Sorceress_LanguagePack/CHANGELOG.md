@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.10
+
+- Total in this version: about 2 texts changed, in Arabic: "barrier" and "shield" now use the official words of the game.
+
 ## 1.0.8
 
 - Total in this version: a few texts corrected, in 2 languages.

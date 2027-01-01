@@ -1,5 +1,11 @@
 {
   "id": {
+    "Passive": "Pasif",
+    "Sidearm": "Senjata samping",
+    "Tool": "Alat",
+    "Perk": "Keunggulan",
+    "Knife": "Pisau",
+    "Biomass": "Biomassa",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Helikopter Serang",
     "ROB_HUNK_BODY_NAME": "HUNK",

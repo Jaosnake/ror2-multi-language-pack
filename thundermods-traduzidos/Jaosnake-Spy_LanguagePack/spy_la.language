@@ -1,5 +1,6 @@
 {
   "la": {
+    "Passive": "Passiva",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy est sicarius comminus fragilis, qui hostes praecipuos facile interficit.<color=#CCD3E0>\n\n< ! > Cumula strues Speculationis cultro Spy et ictus criticos e Diamondback mitte.\n\n< ! > Confossio est facultas vastans quae hostes debiliores statim interimere potest.\n\n< ! > Sabotagium instrumentum praeclarum esse potest ad spatium Confossionis a tergo petendum dum hostes vicini obstupefiunt.\n\n< ! > Velamen via egregia est ad hostes aggrediendos et effugiendos, sed aptam opum administrationem requirit.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Magister Speculationis",

@@ -1,5 +1,6 @@
 {
   "en": {
+    "There was too much Sand.": "There was too much Sand.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "DarthVader is a juggernaut with high survivability at the cost of mobility.<color=#CCD3E0>\n\n< ! > Attackspeed and Movespeed don't increase.\n\n< ! > Instead, Attackspeed bonuses are converted to Damage and Movespeed bonuses are converted to Armor\n\n< ! > Rage Unleashed uncaps Attackspeed and Movespeed as well as granting the bonuses as well.\n\n< ! > Force affects everything in front of you in a cone shape.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "The Chosen One",

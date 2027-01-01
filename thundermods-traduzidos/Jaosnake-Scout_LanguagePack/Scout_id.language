@@ -1,5 +1,7 @@
 {
   "id": {
+    "Passive": "Pasif",
+    "Swap": "Tukar",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Kekuatan Alam",
     "KENKO_SCOUT_DESCRIPTION": "Scout adalah penyintas dengan mobilitas sangat tinggi dan kerusakan ledakan yang dapat menghabisi musuh tunggal dengan mudah.<color=#CCD3E0>\n\n< ! > Gunakan dorongan balik Splattergun milikmu untuk mencapai tempat tinggi atau menghindari serangan musuh.\n\n< ! > Mengombinasikan Bola Bisbol dan Golok milikmu dapat menghasilkan kerusakan besar dari jarak jauh.\n\n< ! > Pemukul dapat mengumpulkan muatan Inti Atom paling banyak jika ada kelompok musuh yang besar.\n\n< ! > Cadangan tambahan untuk Ledakan Atom meningkatkan durasinya, sedangkan pengurangan cooldown mempercepat pengisian Inti Atom.</color>",

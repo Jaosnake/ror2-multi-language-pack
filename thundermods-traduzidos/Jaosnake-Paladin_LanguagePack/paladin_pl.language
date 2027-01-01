@@ -1,5 +1,7 @@
 {
   "pl": {
+    "smite a motherfucker": "rozwal skurwysyna",
+    "smite a motherfucker for 10,000,000% damage": "rozwala skurwysyna, zadając 10 000 000% obrażeń",
     "PALADIN_NAME": "Paladyn",
     "PALADIN_DESCRIPTION": "Paladyn to wszechstronny szermierz-czarodziej, który może wybrać magię z innego świata lub druzgocącą szermierkę, by pomagać sojusznikom i dziesiątkować wrogów.<color=#CCD3E0>\n\n< ! > Twoja pasywna zdolność odpowiada za sporą część zadawanych obrażeń, więc staraj się utrzymywać ją jak najdłużej.\n\n< ! > Wirujące Cięcie może służyć zarówno jako potężna kontrola tłumu, jak i ograniczona forma mobilności.\n\n< ! > Czas odnowienia Szybkiego Kroku skraca się z każdym trafieniem, nagradzając cię za pozostawanie w centrum walki.\n\n< ! > Ślub Milczenia świetnie radzi sobie z latającymi przeciwnikami, bo ściąga wszystkich dotkniętych na ziemię.</color>\n",
     "PALADIN_SUBTITLE": "Akolita Opatrzności",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Wróć do nicości, głupi wyznawco.",
     "FALSESON_SEE_PALADIN_1": "Znajome...",
     "FALSESON_SEE_PALADIN_2": "Ten miecz...",
-    "FALSESON_SEE_PALADIN_3": "Echo?"
+    "FALSESON_SEE_PALADIN_3": "Echo?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Więź Dusz",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Połącz się z sojusznikiem, aby dzielić <style=cIsHealing>leczenie i zyskiwaną barierę</style>, albo z wrogiem, aby otrzymywać <style=cIsHealing>10%</style> zadanych mu obrażeń jako <style=cIsHealing>zdrowie i barierę</style>. Gdy połączony cel ginie, <style=cIsUtility>kradniesz jego duszę</style>, która staje się stałym sojusznikiem."
   }
 }

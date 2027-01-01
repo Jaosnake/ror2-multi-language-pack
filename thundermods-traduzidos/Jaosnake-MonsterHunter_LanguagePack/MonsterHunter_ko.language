@@ -1,5 +1,7 @@
 {
     "ko": {
+        "Beetle Carapace": "딱정벌레 껍질",
+        "Beetle Queen material.": "여왕 딱정벌레의 재료.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color>는 거대한 검을 든 육중한 돌격수로, 근접전에서 공방을 주고받는 데 뛰어납니다.<color=#CCD3E0>\n\n< ! > 사자의 아가리의 움직임으로 적 주위를 춤추듯 돌며 피해를 피하세요.\n\n< ! > 추가 체력 아이템을 우선해 힘의 해방의 회복량과 야만의 채찍의 피해를 극대화하세요.\n\n< ! > 폭발 돌진을 사용해 멀리서 싸움을 시작하거나, 위험한 상황에서 벗어나거나, 위험한 적을 기절시키세요.\n\n< ! > 달 파쇄는 야만의 채찍을 초기화해 짧은 시간에 엄청난 피해를 퍼부을 수 있게 합니다.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "삼류에 덤벙대는 자",

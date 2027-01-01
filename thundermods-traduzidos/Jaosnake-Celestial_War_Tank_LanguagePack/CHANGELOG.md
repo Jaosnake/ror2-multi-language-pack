@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Total in this version: about 1,900 texts, in 23 languages: the names and stats of the hulls and turrets were showing in English in the loadout.
+- The Beetle Guards in the story now use the official Beetle name in Italian and Simplified Chinese: 2 texts corrected.
+
 ## 1.0.4
 
 - Total in this version: about 300 texts corrected, in 17 languages.

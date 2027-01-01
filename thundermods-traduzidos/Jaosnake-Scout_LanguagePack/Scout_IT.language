@@ -1,5 +1,7 @@
 {
   "IT": {
+    "Passive": "Passiva",
+    "Swap": "Scambia",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Forza della Natura",
     "KENKO_SCOUT_DESCRIPTION": "Lo Scout è un superstite estremamente agile dall'elevato danno a raffica, capace di abbattere singoli nemici con estrema facilità.<color=#CCD3E0>\n\n< ! > Sfrutta il rinculo del tuo Splattergun per raggiungere punti elevati o evitare gli attacchi nemici.\n\n< ! > Combinare la tua Palla da baseball e la Mannaia può infliggere ingenti danni dalla lunga distanza.\n\n< ! > La Mazza può accumulare la maggior carica del Nucleo Atomico se usata contro grandi gruppi di nemici.\n\n< ! > Le cariche extra di Esplosione Atomica ne aumentano la durata, mentre la riduzione del tempo di recupero accelera la carica del Nucleo Atomico.</color>",

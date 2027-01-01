@@ -1,5 +1,7 @@
 {
   "de": {
+    "smite a motherfucker": "einen Wichser zerschmettern",
+    "smite a motherfucker for 10,000,000% damage": "zerschmettert einen Wichser für 10.000.000% Schaden",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Der Paladin ist eine vielseitige Zauberklinge, die sich für jenseitige Magie oder verheerende Schwertkunst entscheiden kann, um Verbündeten zu helfen und Feinde zu dezimieren.<color=#CCD3E0>\n\n< ! > Dein Passiv macht einen guten Teil deines Schadens aus, versuche, es so viel wie möglich aktiv zu halten.\n\n< ! > Wirbelhieb kann entweder als leistungsstarkes Werkzeug zur Massenkontrolle oder als Form eingeschränkter Mobilität dienen.\n\n< ! > Die Abklingzeit von Schnellschritt wird mit jedem Treffer verringert, was dich dafür belohnt, dass du mittendrin bleibst.\n\n< ! > Schweigegelübde ist eine großartige Möglichkeit, mit fliegenden Feinden umzugehen, da es alle Betroffenen zu Boden zieht.</color>\n",
     "PALADIN_SUBTITLE": "Akolyth der Vorsehung",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Kehre ins Nichts zurück, dummer Anhänger.",
     "FALSESON_SEE_PALADIN_1": "Vertraut...",
     "FALSESON_SEE_PALADIN_2": "Dieses Schwert...",
-    "FALSESON_SEE_PALADIN_3": "Ein Echo?"
+    "FALSESON_SEE_PALADIN_3": "Ein Echo?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Seelenbindung",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Verbinde dich mit einem Verbündeten, um <style=cIsHealing>Heilung und Barrierezuwachs</style> zu teilen, oder mit einem Feind, um <style=cIsHealing>10 %</style> des Schadens, den er erleidet, als <style=cIsHealing>Gesundheit und Barriere</style> zu erhalten. Stirbt das verbundene Ziel, <style=cIsUtility>stiehlst du seine Seele</style> als dauerhaften Verbündeten."
   }
 }

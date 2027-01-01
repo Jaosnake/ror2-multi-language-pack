@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "窃取的特质：奇异",
     "DOOM_ASPECT_OTHER_DESC": "使用“吸收力量”从奇异精英身上夺取。在本局剩余时间内你携带它的力量：精英的力量。",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom：神皇",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "作为Doctor Doom，在一局游戏中同时拥有所有精英特质。"
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "作为Doctor Doom，击败米斯历克斯并通过传送门逃往多元宇宙。",
+    "DOOM_LANCE_NAME": "粒子长枪",
+    "DOOM_LANCE_DESC": "短暂蓄力后发射一道细长光束，<style=cIsUtility>穿透</style>路径上的所有敌人，造成<style=cIsDamage>300%-900% 伤害</style>。敌人<style=cIsDamage>越近</style>，威力越强。",
+    "DOOM_SKIN_2099": "2099"
   }
 }

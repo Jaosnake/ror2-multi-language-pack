@@ -1,5 +1,7 @@
 {
   "en": {
+    "Bon Apetit": "Bon Apetit",
+    "Regen health for each nearby ignited enemy": "Regen health for each nearby ignited enemy",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "The Cook",
     "GNOMECHEF_DESCRIPTION": "CHEF is a robot cook who is capable of serving generous helpings to even the largest crowds.<style=cSub>\n\n< ! > Cleavers can hit customers on the way back.\n\n< ! > Use Glaze to get around the kitchen quickly and to avoid bumping into customers.\n\n< ! > Combine Glaze and Sear to efficiently cook large batches.\n\n< ! > Serve different skills with Second Helping to suit your customers' tastes.</style>",

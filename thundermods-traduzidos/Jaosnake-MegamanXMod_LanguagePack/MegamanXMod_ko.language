@@ -39,7 +39,7 @@
         "BLKNeko_X_EXTRA_LOCK_ARMOR_NAME": "잠긴 아머",
         "BLKNeko_X_EXTRA_LOCK_ARMOR_DESCRIPTION": "잠긴 아머",
         "BLKNeko_X_X_PASSIVE_NAME": "X 하트와 리미트리스 포텐셜",
-        "BLKNeko_X_X_PASSIVE_DESCRIPTION": "<style=cIsUtility>X의 진정한 잠재력은 아직 미개방 상태이지만, 치열한 순간에 적응하고 성장하는 능력은 급격히 높아집니다.</style> <style=cIsHealing>X의 체력이 낮아지면 진정한 힘을 해방하여 일시적으로 강해지고 보호막을 생성합니다.</style> <style=cIsDamage>하지만 이 능력을 다시 사용하려면 재충전이 필요합니다. 또한 X는 추가 목숨 1개를 가지고 시작합니다.</style>",
+        "BLKNeko_X_X_PASSIVE_DESCRIPTION": "<style=cIsUtility>X의 진정한 잠재력은 아직 미개방 상태이지만, 치열한 순간에 적응하고 성장하는 능력은 급격히 높아집니다.</style> <style=cIsHealing>X의 체력이 낮아지면 진정한 힘을 해방하여 일시적으로 강해지고 방어막을 생성합니다.</style> <style=cIsDamage>하지만 이 능력을 다시 사용하려면 재충전이 필요합니다. 또한 X는 추가 목숨 1개를 가지고 시작합니다.</style>",
         "BLKNeko_X_PRIMARY_X_BUSTER_NAME": "X 버스터",
         "BLKNeko_X_PRIMARY_X_BUSTER_DESCRIPTION": "X 버스터를 발사하여 <style=cIsDamage>100% 피해</style>를 줍니다.",
         "BLKNeko_X_PRIMARY_LIGHT_BUSTER_NAME": "라이트 버스터",

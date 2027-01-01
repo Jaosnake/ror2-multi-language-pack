@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "盗まれたアスペクト：奇妙な",
     "DOOM_ASPECT_OTHER_DESC": "パワー吸収を使って奇妙なエリートから取得。ランの残りの間、その力を宿す：エリートの力。",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom：神帝",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doomとして、一度のランで全てのエリートのアスペクトを同時に保持する。"
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doomとして、ミスリクスを倒し、マルチバースへのポータルを通って脱出する。",
+    "DOOM_LANCE_NAME": "パーティクルランス",
+    "DOOM_LANCE_DESC": "短くチャージした後、進路上のすべての敵を<style=cIsUtility>貫通</style>する細いビームを放ち、<style=cIsDamage>300%-900%のダメージ</style>を与える。敵が<style=cIsDamage>近い</style>ほど威力が上がる。",
+    "DOOM_SKIN_2099": "2099"
   }
 }

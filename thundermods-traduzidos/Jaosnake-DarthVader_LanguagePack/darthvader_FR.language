@@ -1,5 +1,6 @@
 {
   "FR": {
+    "There was too much Sand.": "Il y avait trop de sable.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader est un colosse doté d'une grande capacité de survie au détriment de sa mobilité.<color=#CCD3E0>\n\n< ! > La vitesse d'attaque et la vitesse de déplacement n'augmentent pas.\n\n< ! > À la place, les bonus de vitesse d'attaque sont convertis en dégâts et les bonus de vitesse de déplacement sont convertis en armure.\n\n< ! > Rage déchaînée supprime la limite de vitesse d'attaque et de vitesse de déplacement, tout en accordant également les bonus.\n\n< ! > La Force affecte tout ce qui se trouve devant vous en forme de cône.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "L'Élu",

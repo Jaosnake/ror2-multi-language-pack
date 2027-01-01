@@ -1,5 +1,7 @@
 {
   "es-ES": {
+    "Passive": "Pasiva",
+    "Swap": "Cambiar",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Fuerza de la Naturaleza",
     "KENKO_SCOUT_DESCRIPTION": "El Scout es un superviviente extremadamente ágil de daño en ráfaga capaz de centrarse en eliminar a enemigos individuales con facilidad.<color=#CCD3E0>\n\n< ! > Usa el retroceso de tu Splattergun para alcanzar cotas elevadas o eludir ataques enemigos.\n\n< ! > Combinar tu Pelota de béisbol y tu Cuchilla inflige un daño colosal a larga distancia.\n\n< ! > El Bate permite acumular la mayor carga de Núcleo Atómico frente a grandes agrupaciones de enemigos.\n\n< ! > Las cargas adicionales de Explosión Atómica aumentan su duración, mientras que la reducción de recarga acelera la carga del Núcleo Atómico.</color>",

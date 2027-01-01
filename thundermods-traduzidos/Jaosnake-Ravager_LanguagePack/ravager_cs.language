@@ -1,5 +1,7 @@
 {
   "cs": {
+    "BLOOD RUSH!": "KRVAVÁ ZUŘIVOST!",
+    "Blood Well": "Krvavá studna",
     "ROB_RAVAGER_BODY_NAME": "Ravager",
     "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager je hbitý útočník na blízko, který se léčí ze zabitých nepřátel, aby vydržel v boji.<color=#CCD3E0>\n\n< ! > Nabíjení skoků od stěny je nejlepší způsob, jak se vypořádat s létajícími nepřáteli.\n\n< ! > Rozseknout se hodí pro zrušení útoků s vysokým poškozením i pro udržení průběžného poškozování.\n\n< ! > Srážení může v nouzi pomoct, pokud si nejste jistí, že dokážete naplnit Krvavou studnu, ale lze ho použít i pasivně k udržení plné krve.\n\n< ! > Zbrutalizovat léčí na povel, takže si nezapomeňte něco vzít a sníst, když jste na tom špatně.",
     "ROB_RAVAGER_BODY_SUBTITLE": "Bezcitný uzurpátor",

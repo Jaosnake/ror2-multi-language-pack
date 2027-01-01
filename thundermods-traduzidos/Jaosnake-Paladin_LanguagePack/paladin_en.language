@@ -1,5 +1,7 @@
 {
   "en": {
+    "smite a motherfucker": "smite a motherfucker",
+    "smite a motherfucker for 10,000,000% damage": "smite a motherfucker for 10,000,000% damage",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "The Paladin is a versatile spellblade that can opt for otherworldly magic or devastating swordsmanship to aid allies and decimate foes.<color=#CCD3E0>\n\n< ! > Your passive makes up a good portion of your damage, try to keep it up as much as possible.\n\n< ! > Spinning Slash can serve as either a powerful crowd control tool or a form of limited mobility.\n\n< ! > Quickstep's cooldown is lowered with each hit, rewarding you for staying in the thick of it.\n\n< ! > Vow of Silence is a great way to deal with flying enemies, as it drags all affected down to the ground.</color>\n",
     "PALADIN_SUBTITLE": "Acolyte of Providence",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Return to nothing, foolish devotee.",
     "FALSESON_SEE_PALADIN_1": "Familiar...",
     "FALSESON_SEE_PALADIN_2": "That sword...",
-    "FALSESON_SEE_PALADIN_3": "An echo?"
+    "FALSESON_SEE_PALADIN_3": "An echo?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Soul Bind",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Link to an ally to share <style=cIsHealing>heals and barrier gain</style>, or link to an enemy to gain <style=cIsHealing>10%</style> of damage they take as <style=cIsHealing>both health and barrier</style>. When the linked target dies, <style=cIsUtility>steal their soul</style> as a permanent ally."
   }
 }

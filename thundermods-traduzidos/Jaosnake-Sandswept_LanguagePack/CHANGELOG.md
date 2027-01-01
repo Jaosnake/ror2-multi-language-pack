@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.16
+
+- Total in this version: about 20 new texts, in 22 languages: the Surging keyword of VOL-T's Direct Current was still in English.
+- About 22 new texts, in 22 languages: the title of Ranger's Passive row. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.14
 
 - Total in this version: a few texts corrected, in 2 languages.

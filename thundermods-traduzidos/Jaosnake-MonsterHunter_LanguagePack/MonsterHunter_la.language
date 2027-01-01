@@ -1,5 +1,7 @@
 {
     "la": {
+        "Beetle Carapace": "Carapax Scarabaei",
+        "Beetle Queen material.": "Materia: Regina Scarabaeorum.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> est moles robusta cum gladio ingenti, qui ictibus comminus commutandis excellit.<color=#CCD3E0>\n\n< ! > Motu Fauces Leonis utere, ut circumsaltes et damnum vites.\n\n< ! > Res valetudinis additae praefer, ut sanationem Vis Latens et damnum Flagellum Saevum augeas.\n\n< ! > Impetu Explosivo utere, ut pugnam e longinquo incipias, periculum effugias aut hostem periculosum obstupefacias.\n\n< ! > Lunifragus Flagellum Saevum tuum renovat, ut brevi tempore plurimum damni inferas.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Tertii ordinis et ineptus",

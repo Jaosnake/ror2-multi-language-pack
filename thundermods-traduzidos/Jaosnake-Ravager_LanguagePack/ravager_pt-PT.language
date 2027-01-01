@@ -1,5 +1,7 @@
 {
   "pt-PT": {
+    "BLOOD RUSH!": "FÚRIA DE SANGUE!",
+    "Blood Well": "Poço de Sangue",
     "ROB_RAVAGER_BODY_NAME": "Ravager",
     "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager é um lutador corpo a corpo ágil que se cura com inimigos abatidos para permanecer na batalha.<color=#CCD3E0>\r\n\r\n< ! > Carregar saltos de parede é a melhor maneira de lidar com inimigos voadores.\r\n\r\n< ! > Dividir ajuda a interromper ataques de alto dano e a manter o seu próprio dano.\r\n\r\n< ! > Coagular ajuda em apuros quando não consegue encher o Poço de Sangue; também pode ser usado passivamente para manter a vida alta.\r\n\r\n< ! > Brutalizar cura quando necessário: agarre e consuma um inimigo se a sua vida estiver baixa.</color>",
     "ROB_RAVAGER_BODY_SUBTITLE": "Usurpador Insensível",

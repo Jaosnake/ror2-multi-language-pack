@@ -8,7 +8,7 @@
 
 Jogue **Risk of Rain 2** e os mods dele no seu idioma. Este projeto tem duas partes:
 
-- **Pacotes de tradução** para 83 mods. [Veja a lista completa](docs/PACKS.md).
+- **Pacotes de tradução** para 86 mods. [Veja a lista completa](docs/PACKS.md).
 - **P.E.L.E.**, um plugin que adiciona 12 idiomas que o jogo não tem, chegando a 24 no total.
 
 ## P.E.L.E.
@@ -117,19 +117,19 @@ Clique em um idioma para ler as instruções nele. A maioria dos pacotes tem os 
 
 ![Multi Language Pack](docs/mega_header.png)
 
-**Todos os pacotes de tradução num só:** 75 mods e o modpack Naruto Collection, em até 24 idiomas. Ele só traduz os mods que você já tem instalados.
+**Todos os pacotes de tradução num só:** 80 pacotes, de 79 mods e do modpack Naruto Collection, em até 24 idiomas. Ele só traduz os mods que você já tem instalados.
 
-**[Pegue no Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/)** ou **[baixe aqui](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.0.zip)** (ZIP, 17 MB) e adicione no gerenciador de mods em **Import local mod**. O nome do pacote é **Multi Language Pack**. [Detalhes](mega-pack/README.md)
+**[Pegue no Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/)** ou **[baixe aqui](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.2.zip)** (versão 1.0.2, ZIP, 18 MB) e adicione no gerenciador de mods em **Import local mod**. O nome do pacote é **Multi Language Pack**. [Detalhes](mega-pack/README.md)
 
-O [pacote do Doctor Doom](mods/VelVoxelRaptor-Doctor_Doom/) é mais novo que a versão 1.0.0 e ainda não está nele: use o ZIP separado.
+A versão daqui é a 1.0.2, que traz também o Classic Items Returns, o Deku e o Passive Agression. No Thunderstore, por enquanto, está a 1.0.1.
 
 ## Pacotes de tradução
 
 <a href="docs/PACKS.md"><img src="docs/banner_mods_pt.png" alt="Pacotes de Tradução"></a>
 
-Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 83, e o instalador encontra sozinho os dos seus mods.
+Cada pacote traduz um mod: personagens, habilidades, itens e descrições. Já são 86, e o instalador encontra sozinho os dos seus mods.
 
-**[Veja os 83 pacotes](docs/PACKS.md)**
+**[Veja os 86 pacotes](docs/PACKS.md)**
 
 ## Ajuda e contribuições
 
@@ -169,7 +169,7 @@ Algumas traduções foram feitas com ajuda de IA e depois revisadas e editadas p
 <details>
 <summary>Autores dos mods e tradutores da comunidade</summary>
 
-**Entre os autores originais dos mods estão** TeamMoonstorm, SandsweptTeam, Bog, EnforcerGang, Frosthex, HasteReapr, JavAngle, nayDPz, Paladin_Alliance, PopcornFactory, public_ParticleSystem, Risky_Lives, rob, SaucySquash, TatertotticusSquad, TeamCloudburst, TeamSillyGuy, The_Bozos, TheTimesweeper, toastyTeam, tsuyoikenko e VelVoxelRaptor.
+**Entre os autores originais dos mods estão** TeamMoonstorm, SandsweptTeam, Bog, EnforcerGang, Frosthex, HasteReapr, JavAngle, nayDPz, Paladin_Alliance, PopcornFactory, public_ParticleSystem, RandomlyAwesome, Risky_Lives, Risky_Sleeps, rob, SaucySquash, TatertotticusSquad, TeaL, TeamCloudburst, TeamSillyGuy, The_Bozos, TheTimesweeper, toastyTeam, tsuyoikenko e VelVoxelRaptor.
 
 **Entre os tradutores da comunidade creditados nos arquivos originais estão** Kauzok, Donitodorito, StyleMyk, Meteorite1014, Lecarde/lecarde, punch, Bagre, WockyTheWolf/JunJun_w, FyreBW/Fyrebw, Damglador, CaffeinePain, Juhnter, Lonerdev, JunJun_W, Hexxedude, tymmey, Dice, Nikto0o, Rody/FallenTroop,锅巴 e PlNK.
 

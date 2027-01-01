@@ -1,5 +1,7 @@
 {
   "en": {
+    "Passive": "Passive",
+    "Swap": "Swap",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Force of Nature",
     "KENKO_SCOUT_DESCRIPTION": "The Scout is an extremely mobile, burst damage survivor that can focus down singular enemies with ease.<color=#CCD3E0>\n\n< ! > Use your Splatterguns knockback to reach high locations or to avoid enemy attacks.\n\n< ! > Comboing your Baseball and Cleaver can deal massive damage from far away.\n\n< ! > Bat can gain the most Atomic Core charge if there are large groups of enemies.\n\n< ! > Extra stocks for Atomic Blast increase its duration while cooldown reduction increases Atomic Core chargeup speed.</color>",

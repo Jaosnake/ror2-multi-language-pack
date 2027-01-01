@@ -1,5 +1,7 @@
 {
     "la": {
+        "BLOOD RUSH!": "FUROR SANGUINIS!",
+        "Blood Well": "Puteus Sanguinis",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager est agilis propugnator qui se sanat ex caesis hostibus ut in proelio maneat.<color=#CCD3E0>\n\n< ! > Muri saltus onerandi est optimus modus ad volantes hostes tractandos.\n\n< ! > Findere utile est ad alti damni impetus cancellandos et damni effusionem sustinendam.\n\n< ! > Coagulare in angustiis utile esse potest si non certus es quod Puteum Sanguinis complere possis, sed etiam passive uti potest ut plene sanus manere continues.\n\n< ! > Saevire iussu sanat itaque certum fac ut prehendas et consumas aliquid si infirmus fias.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Severus Usurpator",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.10
+
+- Updated compatibility for Rocket 1.1.7 (no text changes).
+
 ## 1.0.8
 
 - Total in this version: a few texts corrected, in 5 languages.

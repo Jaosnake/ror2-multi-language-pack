@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Украденный аспект: Странный",
     "DOOM_ASPECT_OTHER_DESC": "Взят у странного элитного врага с помощью «Поглощения силы». Вы сохраняете его силу до конца забега: сила элитного врага.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Бог-Император",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "В роли Doctor Doom одновременно имейте все аспекты элиты за один забег."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "В роли Doctor Doom победите Митрикса и сбегите через портал в Мультивселенную.",
+    "DOOM_LANCE_NAME": "Копьё частиц",
+    "DOOM_LANCE_DESC": "После короткой зарядки выпускает тонкий луч, который <style=cIsUtility>пронзает</style> всех врагов на своём пути и наносит <style=cIsDamage>300%-900% урона</style>. Чем <style=cIsDamage>ближе</style> враг, тем сильнее удар.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

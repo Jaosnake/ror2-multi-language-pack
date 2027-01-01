@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: 5 texts. The Void and its places now use the game's own names in Greek, Hindi, Indonesian, Portuguese (Portugal), Thai.
+
 ## 1.0.6
 
 - README updated: unofficial-translation notice, license, screenshots and installer link. The translations are unchanged.

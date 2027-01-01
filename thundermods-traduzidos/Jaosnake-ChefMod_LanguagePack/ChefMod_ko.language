@@ -1,5 +1,7 @@
 {
   "ko": {
+    "Bon Apetit": "맛있게 드세요",
+    "Regen health for each nearby ignited enemy": "근처에서 불타는 적 하나당 체력을 재생합니다",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "요리사",
     "GNOMECHEF_DESCRIPTION": "CHEF는 가장 거대한 무리에게도 푸짐한 식사를 대접할 수 있는 로봇 요리사입니다.<style=cSub>\n\n< ! > 식칼은 돌아오는 길에도 손님들을 타격할 수 있습니다.\n\n< ! > 졸이기를 사용하여 주방을 빠르게 이동하고 손님들과 부딪히는 것을 피하세요.\n\n< ! > 졸이기와 겉굽기를 조합하여 대량의 재료를 효율적으로 요리하세요.\n\n< ! > 한 그릇 더 스킬을 활용하여 손님의 입맛에 맞게 다양한 스킬을 강화해 대접하세요.</style>",

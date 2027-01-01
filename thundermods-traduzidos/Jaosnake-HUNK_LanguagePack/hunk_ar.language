@@ -1,5 +1,11 @@
 {
   "ar": {
+    "Passive": "سلبية",
+    "Sidearm": "مسدس جانبي",
+    "Tool": "أداة",
+    "Perk": "ميزة",
+    "Knife": "سكين",
+    "Biomass": "كتلة حيوية",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "مروحية هجومية",
     "ROB_HUNK_BODY_NAME": "HUNK",

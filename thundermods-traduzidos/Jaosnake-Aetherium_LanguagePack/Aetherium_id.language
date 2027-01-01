@@ -38,7 +38,7 @@
     "ITEM_SHARK_TEETH_NAME": "Gigi Hiu",
     "ITEM_SHARK_TEETH_PICKUP": "Sebagian kerusakan yang masuk ditunda sebagai kerusakan pendarahan.",
     "ITEM_SHARK_TEETH_DESCRIPTION": "25% dari kerusakan yang diterima (+25% per tumpukan, dengan hasil yang menurun, hingga 75%) diberikan kepada Anda sebagai pendarahan selama 5 detik. Memberikan kerusakan menghapus 10% dari kerusakan pendarahan yang tersimpan.",
-    "ITEM_SHIELDING_CORE_NAME": "Inti Pelindung",
+    "ITEM_SHIELDING_CORE_NAME": "Inti Perisai",
     "ITEM_SHIELDING_CORE_PICKUP": "Dapatkan armor saat perisai Anda aktif.",
     "ITEM_SHIELDING_CORE_DESCRIPTION": "Dapatkan 15 armor (+10 per tumpukan) saat perisai aktif. Pengambilan pertama memberikan perisai sebesar 8% dari nyawa maksimum.",
     "ITEM_FEATHERED_PLUME_NAME": "Jambul Berbulu",

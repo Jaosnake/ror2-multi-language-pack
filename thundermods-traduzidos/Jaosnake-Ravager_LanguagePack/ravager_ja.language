@@ -1,5 +1,7 @@
 {
     "ja": {
+        "BLOOD RUSH!": "ブラッドラッシュ！",
+        "Blood Well": "血の井戸",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravagerは倒した敵から体力を回復しながら戦う、機動力の高い近接戦士だ。<color=#CCD3E0>\r\n\r\n< ! > 壁蹴りをチャージすると飛行する敵に対処しやすい。\r\n\r\n< ! > 薙ぎ払いは強力な攻撃を中断しつつ、ダメージを維持するのに役立つ。\r\n\r\n< ! > 凝固は血の井戸を満たせない緊急時に役立ち、普段の体力維持にも使える。\r\n\r\n< ! > 蹂躙は必要な時に回復できる。体力が減ったら敵を掴んで捕食しよう。</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "無神経な簒奪者",

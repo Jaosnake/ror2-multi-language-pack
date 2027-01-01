@@ -1,5 +1,6 @@
 {
   "IT": {
+    "Passive": "Passiva",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy è un assassino da mischia fragile che eccelle nell'eliminare bersagli ad alta priorità con facilità.<color=#CCD3E0>\n\n< ! > Accumula cariche di Spionaggio con il coltello di Spy e sferra colpi critici con il Diamondback.\n\n< ! > Pugnalare è un'abilità devastante in grado di uccidere istantaneamente i nemici più deboli.\n\n< ! > Sabotare è un ottimo strumento per portarsi a portata di Pugnalata alle spalle stordendo i nemici vicini.\n\n< ! > Occultamento è ideale per ingaggiare o fuggire, ma richiede un'attenta gestione delle risorse.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Maestro dello spionaggio",

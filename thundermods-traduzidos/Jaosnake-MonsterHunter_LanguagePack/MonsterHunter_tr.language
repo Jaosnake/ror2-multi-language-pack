@@ -1,5 +1,7 @@
 {
     "tr": {
+        "Beetle Carapace": "Böcek Kabuğu",
+        "Beetle Queen material.": "Kraliçe Böcek malzemesi.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color>, devasa kılıcıyla yakın dövüşte darbe alışverişinde üstün olan iri yarı bir ağır savaşçıdır.<color=#CCD3E0>\n\n< ! > Etrafta dans edip hasardan kaçınmak için Aslan Ağzı hareketini kullan.\n\n< ! > Gizli Güç iyileştirmesini ve Vahşi Kırbaç hasarını en üst düzeye çıkarmak için ek can veren eşyalara öncelik ver.\n\n< ! > Uzaktan dövüş başlatmak, kötü bir durumdan kaçmak veya tehlikeli bir düşmanı sersemletmek için Patlayıcı Atılım kullan.\n\n< ! > Ay Kıran, Vahşi Kırbaç yeteneğini sıfırlar ve kısa sürede bolca hasar vermeni sağlar.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Üçüncü sınıf ve sakar",

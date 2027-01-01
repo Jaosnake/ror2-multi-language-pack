@@ -1,5 +1,7 @@
 {
     "IT": {
+        "BLOOD RUSH!": "FURIA DI SANGUE!",
+        "Blood Well": "Pozzo di sangue",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager è un combattente agile da mischia che si cura grazie ai nemici abbattuti per restare in battaglia.<color=#CCD3E0>\r\n\r\n< ! > Caricare i salti dalle pareti è un ottimo modo per affrontare i nemici volanti.\r\n\r\n< ! > Falciare aiuta a interrompere gli attacchi molto dannosi e a mantenere alti i tuoi danni.\r\n\r\n< ! > Coagulare è utile se non riesci a riempire il Pozzo di sangue; puoi usarlo anche passivamente per mantenere alta la salute.\r\n\r\n< ! > Brutalizzare cura quando serve: afferra e consuma un nemico se hai poca salute.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Usurpatore insensibile",

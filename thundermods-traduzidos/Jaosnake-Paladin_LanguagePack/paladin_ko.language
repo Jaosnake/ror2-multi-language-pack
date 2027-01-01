@@ -1,5 +1,7 @@
 {
   "ko": {
+    "smite a motherfucker": "개새끼에게 천벌 내리기",
+    "smite a motherfucker for 10,000,000% damage": "개새끼에게 천벌을 내려 10,000,000%의 피해를 줍니다",
     "PALADIN_NAME": "팔라딘",
     "PALADIN_DESCRIPTION": "팔라딘은 초자연적인 마법이나 파괴적인 검술을 선택하여 아군을 돕고 적을 학살할 수 있는 다재다능한 마검사입니다.<color=#CCD3E0>\n\n< ! > 패시브가 데미지의 상당 부분을 차지하므로 최대한 유지하려고 노력하세요.\n\n< ! > 스피닝 슬래시는 강력한 군중 제어 도구 또는 제한된 이동성의 형태로 사용될 수 있습니다.\n\n< ! > 퀵스텝의 재사용 대기시간은 적중할 때마다 감소하여, 전투 한가운데에 머무는 것을 보상합니다.\n\n< ! > 침묵의 맹세는 영향을 받은 모든 적을 땅으로 끌어내리기 때문에 날아다니는 적들을 처리하는 데 좋은 방법입니다.</color>\n",
     "PALADIN_SUBTITLE": "섭리의 수행사제",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "무로 돌아가라, 어리석은 신도여.",
     "FALSESON_SEE_PALADIN_1": "친숙한...",
     "FALSESON_SEE_PALADIN_2": "그 검...",
-    "FALSESON_SEE_PALADIN_3": "에코?"
+    "FALSESON_SEE_PALADIN_3": "에코?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "영혼 결속",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "아군과 연결하여 <style=cIsHealing>치유와 장벽 획득</style>을 공유하거나, 적과 연결하여 적이 받는 피해의 <style=cIsHealing>10%</style>를 <style=cIsHealing>체력과 장벽</style>으로 얻습니다. 연결된 대상이 죽으면 <style=cIsUtility>영혼을 훔쳐</style> 영구적인 아군으로 삼습니다."
   }
 }

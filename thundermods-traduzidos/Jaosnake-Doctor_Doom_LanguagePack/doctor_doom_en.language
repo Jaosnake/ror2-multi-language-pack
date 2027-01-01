@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Stolen Aspect: Strange",
     "DOOM_ASPECT_OTHER_DESC": "Taken from a Strange elite with Absorb Power. You carry its power for the rest of the run: an elite's power.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: God Emperor",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "As Doctor Doom, hold every elite aspect at once in a single run."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "As Doctor Doom, defeat Mithrix and escape through the portal to the multiverse.",
+    "DOOM_LANCE_NAME": "Particle Lance",
+    "DOOM_LANCE_DESC": "Charge briefly, then fire a thin beam that <style=cIsUtility>pierces</style> every enemy in its path for <style=cIsDamage>300%-900% damage</style>. The <style=cIsDamage>closer</style> the enemy, the harder it hits.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

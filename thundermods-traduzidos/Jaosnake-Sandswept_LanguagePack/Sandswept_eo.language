@@ -1,5 +1,6 @@
 {
   "eo": {
+    "Passive": "Pasiva",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Aldonas enhavon de la ekspansio 'Sandswept' al la ludo <3. Amuzigxu <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Sukcena Trancxilo",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Akiru gxis <style=cIsUtility>{0} objektojn</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Dissxirita Plumo Rapidasalto",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Malhela Fulmo",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Malfermu Kamuflitan Keston."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Malfermu Kamuflitan Keston.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Ondego</style><style=cIsUtility>Damagxo kaj eksploda radiuso kreskas laux la distanco.</style>"
   }
 }

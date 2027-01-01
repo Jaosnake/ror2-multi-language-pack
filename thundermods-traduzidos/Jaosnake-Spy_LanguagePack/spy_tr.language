@@ -1,5 +1,6 @@
 {
   "tr": {
+    "Passive": "Pasif",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy, yüksek öncelikli hedefleri kolaylıkla ortadan kaldırmada uzmanlaşmış, kırılgan bir yakın dövüş suikastçısıdır.<color=#CCD3E0>\n\n< ! > Spy'ın bıçağıyla Casusluk yükleri biriktir ve Diamondback ile kritik vuruşlar yap.\n\n< ! > Bıçaklama, daha zayıf düşmanları anında katledebilen yıkıcı bir yetenektir.\n\n< ! > Sabotaj, yakındaki düşmanları sersemletirken Arkadan Bıçaklama menziline girmek için mükemmel bir araçtır.\n\n< ! > Gizlenme, hem çatışmaya girmek hem de kaçmak için harikadır fakat dikkatli kaynak yönetimi gerektirir.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Casusluk Ustası",

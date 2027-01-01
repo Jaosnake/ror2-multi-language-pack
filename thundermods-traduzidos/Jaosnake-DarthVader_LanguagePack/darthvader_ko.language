@@ -1,5 +1,6 @@
 {
   "ko": {
+    "There was too much Sand.": "모래가 너무 많았다.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader는 기동성을 희생하는 대신 높은 생존력을 지닌 거구입니다.<color=#CCD3E0>\n\n< ! > 공격 속도와 이동 속도는 증가하지 않습니다.\n\n< ! > 대신 공격 속도 보너스는 피해로, 이동 속도 보너스는 방어력으로 전환됩니다.\n\n< ! > 해방된 분노는 공격 속도와 이동 속도의 상한을 해제하며, 보너스도 함께 부여합니다.\n\n< ! > 포스는 전방의 원뿔 범위에 있는 모든 대상에게 영향을 줍니다.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "선택받은 자",

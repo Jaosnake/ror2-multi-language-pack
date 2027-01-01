@@ -1,5 +1,7 @@
 {
   "tr": {
+    "Passive": "Pasif",
+    "Swap": "Değiştir",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Doğa Gücü",
     "KENKO_SCOUT_DESCRIPTION": "Scout, tekil hedefleri kolaylıkla alt edebilen son derece çevik ve yüksek anlık hasara sahip bir kazazededir.<color=#CCD3E0>\n\n< ! > Yüksek konumlara ulaşmak veya düşman saldırılarından kaçınmak için Splattergun'ın geri itmesini kullanın.\n\n< ! > Beyzbol Topunuz ile Satırınızı kombolamak uzaktan büyük hasar verebilir.\n\n< ! > Büyük düşman grupları varsa Sopa en fazla Atomic Core yükünü kazandırabilir.\n\n< ! > Atomik Patlama için fazladan stoklar süresini artırırken, bekleme süresi azaltması Atomic Core dolum hızını artırır.</color>",

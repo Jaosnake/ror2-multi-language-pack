@@ -1,5 +1,11 @@
 {
   "cs": {
+    "Passive": "Pasivní",
+    "Sidearm": "Vedlejší zbraň",
+    "Tool": "Nástroj",
+    "Perk": "Výhoda",
+    "Knife": "Nůž",
+    "Biomass": "Biomasa",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Útočný vrtulník",
     "ROB_HUNK_BODY_NAME": "HUNK",

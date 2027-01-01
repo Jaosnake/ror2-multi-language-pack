@@ -1,5 +1,7 @@
 {
   "id": {
+    "Expunge": "Usir",
+    "Expunge your core.": "Usir intimu.",
     "KENKO_SEAMSTRESS_NAME": "Seamstress",
     "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress adalah penyintas lincah yang menggunakan nyawanya untuk menghasilkan kerusakan. Ia memperoleh lebih sedikit kerusakan dasar per level, jadi tumpuk item nyawa untuk memanfaatkan konversi nyawa menjadi kerusakannya.<color=#CCD3E0>\n\n< ! > Jarum adalah sumber kerusakan ekstra yang hebat. Gunakan dengan bijak untuk kerusakan dan mobilitas.\n\n< ! > Pastikan menggunakan Guntingan dengan Jarum sebanyak mungkin. Ini dapat memicu pendarahan dengan cepat selama Tak Terpuaskan.\n\n< ! > Pulihkan nyawa sebanyak mungkin selama Tak Terpuaskan. Penghalang yang diberikan bisa menjadi penentu hidup atau mati.\n\n< ! > Brutalisasi adalah cara hebat untuk meningkatkan kerusakanmu, tetapi perhatikan nyawamu.\n\n< ! > Gunakan dan ambil kembali gunting Simbiotik milikmu untuk mendapatkan jarum di luar Tak Terpuaskan.</color>",
     "KENKO_SEAMSTRESS_SUBTITLE": "Gadis Compang-Camping",

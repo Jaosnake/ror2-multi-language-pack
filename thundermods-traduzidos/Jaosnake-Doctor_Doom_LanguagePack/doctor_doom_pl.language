@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Skradziony Aspekt: Dziwny",
     "DOOM_ASPECT_OTHER_DESC": "Zabrane od Dziwnego elitarnego wroga za pomocą Absorpcji Mocy. Nosisz jego moc do końca rozgrywki: moc elitarnego wroga.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Boski Cesarz",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Jako Doctor Doom, posiadaj jednocześnie każdy aspekt elity w jednej rozgrywce."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Jako Doctor Doom, pokonaj Mithrixa i ucieknij przez portal do multiwersum.",
+    "DOOM_LANCE_NAME": "Lanca Cząsteczkowa",
+    "DOOM_LANCE_DESC": "Ładuj przez chwilę, a potem wystrzel cienki promień, który <style=cIsUtility>przebija</style> każdego wroga na swojej drodze i zadaje <style=cIsDamage>300%-900% obrażeń</style>. Im <style=cIsDamage>bliżej</style> jest wróg, tym mocniejsze trafienie.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

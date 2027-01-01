@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 46 new texts, in 23 languages: the Beetle Carapace item. The mod writes them inside its program, so they were still in English.
+- The Beetle items now use the game's own name for the Beetle in Italian and Simplified Chinese: 4 texts corrected.
+
 ## 1.0.1
 
 - Total in this version: a few texts corrected, in 1 language.

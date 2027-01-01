@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspectus Surreptus: Insolitus",
     "DOOM_ASPECT_OTHER_DESC": "Facultate Vim Absorbere ex hoste electo Insolito sumptus. Eius potestatem per reliquum cursum fers: potestatem hostis electi.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Imperator Deus",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Ut Doctor Doom, omnes aspectus hostium electorum simul in uno cursu tene."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Ut Doctor Doom, Mithrix vince et per portam ad multiversum effuge.",
+    "DOOM_LANCE_NAME": "Hasta Particularum",
+    "DOOM_LANCE_DESC": "Breviter onera, deinde radium tenuem emitte qui omnes hostes in via sua <style=cIsUtility>transfigit</style> et <style=cIsDamage>300%-900% damni</style> infert. Quo <style=cIsDamage>propior</style> hostis, eo gravius ferit.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

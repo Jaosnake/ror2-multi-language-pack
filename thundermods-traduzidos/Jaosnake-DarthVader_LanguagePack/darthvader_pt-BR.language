@@ -1,5 +1,6 @@
 {
   "pt-BR": {
+    "There was too much Sand.": "Tinha areia demais.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader é um colosso com alta capacidade de sobrevivência, ao custo de mobilidade.<color=#CCD3E0>\n\n< ! > A Velocidade de Ataque e a Velocidade de Movimento não aumentam.\n\n< ! > Em vez disso, bônus de Velocidade de Ataque são convertidos em Dano e bônus de Velocidade de Movimento são convertidos em Armadura.\n\n< ! > Fúria Desencadeada remove o limite de Velocidade de Ataque e Velocidade de Movimento, além de conceder os bônus.\n\n< ! > A Força afeta tudo à sua frente em formato de cone.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "O Escolhido",

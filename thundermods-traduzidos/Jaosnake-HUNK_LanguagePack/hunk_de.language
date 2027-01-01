@@ -1,5 +1,11 @@
 {
   "de": {
+    "Passive": "Passiv",
+    "Sidearm": "Seitenwaffe",
+    "Tool": "Werkzeug",
+    "Perk": "Vorteil",
+    "Knife": "Messer",
+    "Biomass": "Biomasse",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Jungtier",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Kampfhubschrauber",
     "ROB_HUNK_BODY_NAME": "HUNK",

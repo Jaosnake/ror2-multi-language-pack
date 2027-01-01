@@ -1,5 +1,11 @@
 {
   "pl": {
+    "Passive": "Pasywna",
+    "Sidearm": "Broń boczna",
+    "Tool": "Narzędzie",
+    "Perk": "Atut",
+    "Knife": "Nóż",
+    "Biomass": "Biomasa",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Śmigłowiec szturmowy",
     "ROB_HUNK_BODY_NAME": "HUNK",

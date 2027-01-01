@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspecto Roubado: Estranho",
     "DOOM_ASPECT_OTHER_DESC": "Obtido de um elite Estranho usando Absorver Poder. Você carrega o poder dele pelo resto da partida: o poder de um elite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Deus Imperador",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Como Doctor Doom, mantenha todos os aspectos de elite ao mesmo tempo em uma única partida."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Como Doctor Doom, derrote Mithrix e escape pelo portal para o multiverso.",
+    "DOOM_LANCE_NAME": "Lança de Partículas",
+    "DOOM_LANCE_DESC": "Carregue brevemente e dispare um feixe fino que <style=cIsUtility>perfura</style> todos os inimigos no caminho, causando <style=cIsDamage>300%-900% de dano</style>. Quanto mais <style=cIsDamage>perto</style> o inimigo, mais forte o golpe.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

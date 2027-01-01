@@ -1,5 +1,7 @@
 {
   "pl": {
+    "Passive": "Pasywna",
+    "Swap": "Zamiana",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Siła natury",
     "KENKO_SCOUT_DESCRIPTION": "Scout to niezwykle mobilny ocalały zadający ogromne obrażenia seryjne, który z łatwością eliminuje pojedynczych wrogów.<color=#CCD3E0>\n\n< ! > Wykorzystaj odrzut swojego Splatterguna, aby dotrzeć w wysoko położone miejsca lub unikać ataków wrogów.\n\n< ! > Łączenie piłki baseballowej i tasaka może zadać potężne obrażenia z dużej odległości.\n\n< ! > Kij ładuje Atomowy rdzeń najszybciej w starciu z dużymi grupami wrogów.\n\n< ! > Dodatkowe ładunki Atomowego wybuchu wydłużają jego czas trwania, a skrócenie czasu odnowienia przyspiesza ładowanie Atomowego rdzenia.</color>",

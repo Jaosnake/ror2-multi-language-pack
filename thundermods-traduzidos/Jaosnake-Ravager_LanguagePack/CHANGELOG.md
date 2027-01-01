@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9
+
+- Total in this version: about 46 new texts, in 23 languages: the Blood Well bar and the Blood Rush pop-up. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.7
 
 - Total in this version: about 150 texts corrected, in 23 languages.

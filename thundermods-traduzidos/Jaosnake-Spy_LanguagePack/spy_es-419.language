@@ -1,5 +1,6 @@
 {
   "es-419": {
+    "Passive": "Pasiva",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "El Spy es un asesino cuerpo a cuerpo frágil que destaca eliminando objetivos de alta prioridad con facilidad.<color=#CCD3E0>\n\n< ! > Acumula cargas de Espionaje con el cuchillo del Spy y desata golpes críticos con Diamondback.\n\n< ! > Apuñalar es una habilidad devastadora capaz de matar instantáneamente a enemigos más débiles.\n\n< ! > Sabotear es una gran herramienta para colocarse a distancia de Puñalada por la espalda mientras aturde a los enemigos cercanos.\n\n< ! > Camuflaje es ideal tanto para iniciar el combate como para escapar, pero requiere una gestión adecuada de recursos.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Maestro del Espionaje",

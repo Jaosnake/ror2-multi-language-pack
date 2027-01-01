@@ -1,5 +1,7 @@
 {
   "es-419": {
+    "Bon Apetit": "Buen Provecho",
+    "Regen health for each nearby ignited enemy": "Regenera salud por cada enemigo en llamas cercano",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "El Cocinero",
     "GNOMECHEF_DESCRIPTION": "CHEF es un robot cocinero capaz de servir raciones generosas incluso a las mayores multitudes.<style=cSub>\n\n< ! > Las cuchillas pueden golpear a los comensales en su regreso.\n\n< ! > Usa Glasear para desplazarte rápidamente por la cocina y evitar chocar con los comensales.\n\n< ! > Combina Glasear y Dorar para cocinar grandes porciones eficientemente.\n\n< ! > Sirve diferentes habilidades con Segunda Ración para adaptarte a los gustos de los comensales.</style>",

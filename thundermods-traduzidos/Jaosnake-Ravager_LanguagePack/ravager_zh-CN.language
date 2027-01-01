@@ -1,5 +1,7 @@
 {
     "zh-CN": {
+        "BLOOD RUSH!": "鲜血狂怒！",
+        "Blood Well": "血池",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager是一名敏捷的近战斗士，能够通过击败敌人恢复生命，持续战斗。<color=#CCD3E0>\r\n\r\n< ! > 蓄力墙跳是对付飞行敌人的有效方法。\r\n\r\n< ! > 劈裂有助于打断高伤害攻击，同时保持伤害输出。\r\n\r\n< ! > 无法蓄满血池时，凝血能应急；平时也可用它维持生命值。\r\n\r\n< ! > 冷血可以按需治疗：生命值较低时，抓住并吞噬敌人。</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "冷酷篡夺者",

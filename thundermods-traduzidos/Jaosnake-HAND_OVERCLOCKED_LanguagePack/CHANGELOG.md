@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.11
+
+- Updated compatibility for HAND_OVERCLOCKED 1.5.10 (no text changes).
+
 ## 1.0.9
 
 - Total in this version: about 80 texts corrected, in 22 languages.

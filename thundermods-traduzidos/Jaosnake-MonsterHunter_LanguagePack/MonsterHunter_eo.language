@@ -1,5 +1,7 @@
 {
     "eo": {
+        "Beetle Carapace": "Skaraba Kiraso",
+        "Beetle Queen material.": "Materialo: Regxino Skarabo.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> estas masiva kolosego kun grandega glavo, kiu brilas en interbatado de batoj de proksime.<color=#CCD3E0>\n\n< ! > Uzu la movon de Leona Fauxko por dancadi cxirkauxe kaj eviti damagxon.\n\n< ! > Prioritatu objektojn kun kroma sano por maksimumigi la resanigon de Kasxita Potenco kaj la damagxon de Sovagxa Vipo.\n\n< ! > Uzu Eksploda Sturmo por komenci batalon de malproksime, eskapi el malbona situacio aux svenigi dangxeran malamikon.\n\n< ! > Lunrompilo restarigas vian Sovagxa Vipo, ebligante kauxzi amason da damagxo en mallonga tempo.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Triaranga kaj mallerta",

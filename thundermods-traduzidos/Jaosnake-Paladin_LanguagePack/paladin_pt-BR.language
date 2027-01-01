@@ -1,5 +1,7 @@
 {
   "pt-BR": {
+    "smite a motherfucker": "fulminar um filho da puta",
+    "smite a motherfucker for 10,000,000% damage": "fulmina um filho da puta com 10.000.000% de dano",
     "PALADIN_NAME": "Paladino",
     "PALADIN_DESCRIPTION": "O Paladino é um versátil espadachim arcano que pode optar por magia de outro mundo ou uma esgrima devastadora para ajudar aliados e dizimar inimigos.<color=#CCD3E0>\n\n< ! > Sua passiva é responsável por boa parte de seu dano, tente mantê-la ativa o máximo de tempo possível.\n\n< ! > Corte Giratório pode servir tanto como um poderoso controle de multidão ou como uma forma limitada de locomover-se.\n\n< ! > O tempo de recarga de Passos Rápidos é diminuído a cada acerto, recompensando você por se manter no meio da luta.\n\n< ! > Voto de Silêncio é uma boa forma de lidar com inimigos voadores, já que derruba todos os inimigos afetados no chão.</color>\n",
     "PALADIN_SUBTITLE": "Acólito de Providência",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Retorne ao nada, devoto tolo.",
     "FALSESON_SEE_PALADIN_1": "Familiar...",
     "FALSESON_SEE_PALADIN_2": "Essa espada...",
-    "FALSESON_SEE_PALADIN_3": "Um eco?"
+    "FALSESON_SEE_PALADIN_3": "Um eco?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Vínculo da Alma",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Vincule-se a um aliado para compartilhar <style=cIsHealing>cura e ganho de barreira</style>, ou a um inimigo para ganhar <style=cIsHealing>10%</style> do dano que ele sofrer como <style=cIsHealing>saúde e barreira</style>. Quando o alvo vinculado morre, <style=cIsUtility>roube a alma dele</style> como aliado permanente."
   }
 }

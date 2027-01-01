@@ -1,5 +1,7 @@
 {
     "de": {
+        "Beetle Carapace": "Käferpanzer",
+        "Beetle Queen material.": "Material: Käferkönigin.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> ist ein wuchtiger Koloss mit einem riesigen Schwert, der im Schlagabtausch auf kurze Distanz glänzt.<color=#CCD3E0>\n\n< ! > Nutze die Bewegung von Löwenrachen, um herumzutänzeln und Schaden zu vermeiden.\n\n< ! > Priorisiere Gegenstände mit Bonusleben, um die Heilung von Latente Kraft und den Schaden von Wilde Geißel zu maximieren.\n\n< ! > Nutze Sprengsturm, um einen Kampf aus der Ferne zu eröffnen, einer üblen Lage zu entkommen oder einen gefährlichen Gegner zu betäuben.\n\n< ! > Mondbrecher setzt Wilde Geißel zurück, sodass du in kurzer Zeit enorm viel Schaden austeilen kannst.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "Drittklassig und tollpatschig",

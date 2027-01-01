@@ -1,5 +1,6 @@
 {
   "es-419": {
+    "Passive": "Pasiva",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Agrega contenido de la expansión 'Sandswept' al juego <3. Diviértete <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Cuchillo ámbar",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Obtén hasta <style=cIsUtility>{0} objetos</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Impulso de pluma rasgada",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Destello oscuro",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Abre un cofre camuflado."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Abre un cofre camuflado.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Sobretensión</style><style=cIsUtility>El daño y el radio de la explosión aumentan con la distancia.</style>"
   }
 }

@@ -1,6 +1,6 @@
 # Doctor Doom — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Doctor Doom](https://thunderstore.io/c/riskofrain2/p/VelVoxelRaptor/Doctor_Doom/), by VelVoxelRaptor: skills, stolen boss powers, elite aspects, skins and achievement. Install it and play in your language.
 
@@ -30,7 +30,7 @@ These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), wh
 
 ## Requirements
 
-- [Doctor_Doom](https://thunderstore.io/c/riskofrain2/p/VelVoxelRaptor/Doctor_Doom/) `1.0.0`
+- [Doctor_Doom](https://thunderstore.io/c/riskofrain2/p/VelVoxelRaptor/Doctor_Doom/) `1.1.0`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Found a mistake?

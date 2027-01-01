@@ -1,5 +1,6 @@
 {
   "ar": {
+    "Passive": "سلبية",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "يضيف محتوى توسعة Sandswept إلى اللعبة <3 استمتع <3",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "سكّين الكهرمان",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "احصل على ما يصل إلى <style=cIsUtility>{0} من العناصر</style>.",
     "SANDSWEPT_INPUT_FEATHER": "اندفاع الريشة الممزّقة",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "وميض مظلم",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "افتح صندوقًا مموّهًا."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "افتح صندوقًا مموّهًا.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>اندفاع</style><style=cIsUtility>يزداد الضرر ونصف قطر الانفجار مع المسافة.</style>"
   }
 }

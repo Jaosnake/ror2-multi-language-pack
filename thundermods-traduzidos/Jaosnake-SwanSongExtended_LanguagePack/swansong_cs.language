@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "Zabití <style=cIsDamage>Šampiona</style> zvýší vaši <style=cIsDamage>šanci na kritický zásah</style> o <style=cIsDamage>100%</style> na <style=cIsDamage>9.0</style> sekund A <style=cIsHealth>trvale</style> zvýší vaši <style=cIsUtility>zbroj</style> o <style=cIsUtility>5</style> a sníží všechny <style=cIsDamage>cooldowny schopností</style> o <style=cIsDamage>-5%</style>, až <style=cIsUtility>9</style> <style=cStack>(+9 za každé navýšení)</style>krát. <style=cIsVoid>Pokazí všechny Obsidiánové skalpely.</style>",
     "ITEM_GOLDEN_EGG_NAME": "Zlaté vejce",
     "ITEM_GOLDEN_EGG_PICKUP": "Někdy se sny plní...",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "Na začátku další etapy se jedno zlaté vejce vylíhne ve voidový předmět.",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "Na začátku další etapy se jedno zlaté vejce vylíhne v předmět Prázdnoty.",
     "ITEM_BORBODISCOUNT_NAME": "Chamtivý prsten",
     "ITEM_BORBODISCOUNT_PICKUP": "Po otevření truhel získáte extra peníze a regeneraci.",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "Po utracení <style=cIsDamage>peněz</style> získáte <style=cIsDamage>Vratku</style> na 20.0 sekund. Dokud je vaše <style=cIsDamage>Vratka</style> aktivní, zvyšuje příjem o 15% <style=cStack>(+7.5% za každé navýšení)</style> a <style=cIsHealing>základní regeneraci zdraví</style> o <style=cIsHealing>3.0 hp/s</style> <style=cStack>(+3.0 hp/s za každé navýšení)</style>.",

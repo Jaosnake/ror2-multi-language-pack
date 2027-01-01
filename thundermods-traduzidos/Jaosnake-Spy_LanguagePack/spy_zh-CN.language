@@ -1,5 +1,6 @@
 {
   "zh-CN": {
+    "Passive": "被动",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy是一名脆弱的近战刺客，擅长轻松击杀高优先级的目标。<color=#CCD3E0>\n\n< ! > 使用Spy的小刀累积“谍报”层数，并使用Diamondback释放暴击。\n\n< ! > “刺击”是一项毁灭性技能，能瞬间击杀脆弱的敌人。\n\n< ! > “工兵破拆”能让你接近到背刺范围，同时击晕附近敌人。\n\n< ! > “隐形”既能用于进攻也能用于脱战，但需要合理规划资源。\n\n</color>",
     "KENKO_SPY_SUBTITLE": "谍报大师",

@@ -1,5 +1,7 @@
 {
   "pt-BR": {
+    "Bon Apetit": "Bom Apetite",
+    "Regen health for each nearby ignited enemy": "Regenera vida para cada inimigo em chamas por perto",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "O Cozinheiro",
     "GNOMECHEF_DESCRIPTION": "CHEF é um robô cozinheiro capaz de servir generosas porções até mesmo para as maiores multidões.<style=cSub>\n\n< ! > Cutelos podem acertar clientes no retorno.\n\n< ! > Use Cristalizar para circular rapidamente pela cozinha e evitar esbarrar em clientes.\n\n< ! > Combine Cristalizar com Chamuscar para cozinhar grandes lotes com eficiência.\n\n< ! > Sirva diferentes habilidades com Segundo Prato para satisfazer o gosto da sua clientela.</style>",

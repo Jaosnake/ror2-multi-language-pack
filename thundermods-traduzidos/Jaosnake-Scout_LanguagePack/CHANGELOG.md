@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 46 new texts, in 23 languages: the titles of two loadout rows. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.5
 
 - Total in this version: about 30 texts corrected, in 12 languages.

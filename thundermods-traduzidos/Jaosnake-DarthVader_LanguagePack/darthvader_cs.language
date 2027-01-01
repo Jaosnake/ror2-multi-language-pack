@@ -1,5 +1,6 @@
 {
   "cs": {
+    "There was too much Sand.": "Bylo tam moc písku.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader je kolos s vysokou odolností na úkor pohyblivosti.<color=#CCD3E0>\n\n< ! > Rychlost útoku a Rychlost pohybu se nezvyšují.\n\n< ! > Místo toho se bonusy k Rychlosti útoku převádějí na Poškození a bonusy k Rychlosti pohybu na Brnění.\n\n< ! > Nespoutaný hněv odstraňuje omezení Rychlosti útoku a Rychlosti pohybu a zároveň poskytuje i samotné bonusy.\n\n< ! > Síla zasahuje vše před tebou v kuželu.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "Vyvolený",

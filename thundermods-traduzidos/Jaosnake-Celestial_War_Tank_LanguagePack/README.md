@@ -1,6 +1,6 @@
 # Celestial War Tank — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.4-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.6-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [Celestial War Tank](https://thunderstore.io/c/riskofrain2/p/CheeseWithHoles/Celestial_War_Tank/), by CheeseWithHoles: skills, hulls, turrets, paint jobs, skins and achievements. Install it and play in your language.
 
@@ -32,6 +32,8 @@ These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), wh
 
 - [Celestial_War_Tank](https://thunderstore.io/c/riskofrain2/p/CheeseWithHoles/Celestial_War_Tank/) `2.3.13`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
+
+**Note:** the titles of six loadout rows (Hull, Turret, Engine, Glow, Color, Paint) stay in English. The mod writes them itself, so a translation pack cannot change them.
 
 ## Credits
 

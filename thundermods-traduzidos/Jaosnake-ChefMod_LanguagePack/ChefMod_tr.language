@@ -1,5 +1,7 @@
 {
   "tr": {
+    "Bon Apetit": "Afiyet Olsun",
+    "Regen health for each nearby ignited enemy": "Yakındaki yanan her düşman için can yeniler",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Aşçı",
     "GNOMECHEF_DESCRIPTION": "CHEF, en kalabalık müşteri gruplarına bile bol porsiyonlar sunabilen robot bir aşçıdır.<style=cSub>\n\n< ! > Satırlar dönüş yolunda da müşterilere çarpabilir.\n\n< ! > Mutfağı hızla dolaşmak ve müşterilere çarpmamak için Sırla yeteneğini kullan.\n\n< ! > Büyük porsiyonları verimli bir şekilde pişirmek için Sırla ve Mühürle yeteneklerini birleştir.\n\n< ! > Müşterilerinin damak tadına uyacak şekilde İkinci Porsiyon ile farklı becerileri servis et.</style>",

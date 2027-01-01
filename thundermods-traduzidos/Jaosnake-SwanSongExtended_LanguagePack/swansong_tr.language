@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "Bir <style=cIsDamage>Şampiyonu</style> öldürmek <style=cIsDamage>9.0</style> saniye boyunca <style=cIsDamage>Kritik Vuruş şansını</style> <style=cIsDamage>%100</style> artırır VE <style=cIsHealth>kalıcı olarak</style> <style=cIsUtility>zırhını</style> <style=cIsUtility>5</style> artırır ve tüm <style=cIsDamage>yetenek bekleme sürelerini</style> <style=cIsDamage>-%5</style> azaltır, en fazla <style=cIsUtility>9</style> <style=cStack>(birikim başına +9)</style> kez. <style=cIsVoid>Tüm Obsidyen Neşterleri bozar.</style>",
     "ITEM_GOLDEN_EGG_NAME": "Altın Yumurta",
     "ITEM_GOLDEN_EGG_PICKUP": "Bazen hayaller gerçek olur...",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "Bir sonraki aşamanın başında, bir altın yumurta çatlayarak bir hiçlik eşyasına dönüşür.",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "Bir sonraki aşamanın başında, bir altın yumurta çatlayarak bir boşluk nesnesine dönüşür.",
     "ITEM_BORBODISCOUNT_NAME": "Açgözlü Yüzük",
     "ITEM_BORBODISCOUNT_PICKUP": "Sandıkları açtıktan sonra ekstra para ve yenilenme kazan.",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "<style=cIsDamage>Para</style> harcadıktan sonra 20.0 saniye boyunca bir <style=cIsDamage>İade</style> kazan. <style=cIsDamage>İaden</style> etkinken gelir %15 <style=cStack>(birikim başına +%7.5)</style> ve <style=cIsHealing>temel can yenilenmesi</style> <style=cIsHealing>3.0 can/sn</style> <style=cStack>(birikim başına +3.0 can/sn)</style> artar.",

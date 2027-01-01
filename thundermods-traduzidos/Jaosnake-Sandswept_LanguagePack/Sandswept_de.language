@@ -1,5 +1,6 @@
 {
   "de": {
+    "Passive": "Passiv",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Fügt dem Spiel Inhalte aus der Erweiterung \"Sandswept\" hinzu <3. Viel Spaß <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Bernsteinmesser",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Erhalten Sie bis zu <style=cIsUtility>{0} Artikel</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Zerrissene-Feder-Spurt",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Öffne eine getarnte Truhe."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Öffne eine getarnte Truhe.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Stromstoß</style><style=cIsUtility>Schaden und Explosionsradius steigen mit der Entfernung.</style>"
   }
 }

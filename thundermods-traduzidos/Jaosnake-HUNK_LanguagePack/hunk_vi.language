@@ -1,5 +1,11 @@
 {
   "vi": {
+    "Passive": "Nội tại",
+    "Sidearm": "Súng ngắn",
+    "Tool": "Dụng cụ",
+    "Perk": "Đặc quyền",
+    "Knife": "Dao",
+    "Biomass": "Sinh khối",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Trực Thăng Chiến Đấu",
     "ROB_HUNK_BODY_NAME": "HUNK",

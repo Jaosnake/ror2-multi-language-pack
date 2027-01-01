@@ -49,13 +49,13 @@
     "DOOM_ASPECT_ICE_NAME": "훔친 특성: 빙하의",
     "DOOM_ASPECT_ICE_DESC": "힘 흡수를 사용해 빙하의 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 둔화시키는 냉기 타격, 그리고 죽을 때 일어나는 얼음 폭발.",
     "DOOM_ASPECT_LIGHTNING_NAME": "훔친 특성: 과전하",
-    "DOOM_ASPECT_LIGHTNING_DESC": "힘 흡수를 사용해 과전하 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 감전시키는 타격과 번개 보호막.",
+    "DOOM_ASPECT_LIGHTNING_DESC": "힘 흡수를 사용해 과전하 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 감전시키는 타격과 번개 방어막.",
     "DOOM_ASPECT_POISON_NAME": "훔친 특성: 공작석",
     "DOOM_ASPECT_POISON_DESC": "힘 흡수를 사용해 공작석 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 치유를 차단하는 타격과 공작석 성게.",
     "DOOM_ASPECT_HAUNTED_NAME": "훔친 특성: 천청석",
     "DOOM_ASPECT_HAUNTED_DESC": "힘 흡수를 사용해 천청석 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 주변 아군을 은신시킵니다.",
     "DOOM_ASPECT_LUNAR_NAME": "훔친 특성: 완성된",
-    "DOOM_ASPECT_LUNAR_DESC": "힘 흡수를 사용해 완성된 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 달의 파편과 강력한 보호막.",
+    "DOOM_ASPECT_LUNAR_DESC": "힘 흡수를 사용해 완성된 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 달의 파편과 강력한 방어막.",
     "DOOM_ASPECT_EARTH_NAME": "훔친 특성: 수리 중인",
     "DOOM_ASPECT_EARTH_DESC": "힘 흡수를 사용해 수리 중인 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 주변 아군 치유.",
     "DOOM_ASPECT_VOID_NAME": "훔친 특성: 공허에 닿은",
@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "훔친 특성: 기이한",
     "DOOM_ASPECT_OTHER_DESC": "힘 흡수를 사용해 기이한 엘리트에게서 얻습니다. 남은 런 동안 그 힘을 지니고 있습니다: 엘리트의 힘.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: 신황제",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom으로, 한 번의 런에서 모든 엘리트 특성을 동시에 보유하십시오."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom으로, 미스릭스를 처치하고 다중우주로 통하는 포탈로 탈출하십시오.",
+    "DOOM_LANCE_NAME": "입자 창",
+    "DOOM_LANCE_DESC": "잠시 충전한 뒤, 경로상의 모든 적을 <style=cIsUtility>관통</style>하는 가느다란 광선을 발사해 <style=cIsDamage>300%-900% 피해</style>를 입힙니다. 적이 <style=cIsDamage>가까울수록</style> 더 강하게 적중합니다.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

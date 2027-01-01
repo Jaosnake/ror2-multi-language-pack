@@ -1,5 +1,11 @@
 {
   "la": {
+    "Passive": "Passiva",
+    "Sidearm": "Arma manualia",
+    "Tool": "Instrumentum",
+    "Perk": "Beneficium",
+    "Knife": "Culter",
+    "Biomass": "Biomassa",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Iuvenis",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Helicopterum Oppugnatorium",
     "ROB_HUNK_BODY_NAME": "HUNK",

@@ -1,5 +1,7 @@
 {
   "vi": {
+    "Bon Apetit": "Chúc Ngon Miệng",
+    "Regen health for each nearby ignited enemy": "Hồi phục máu theo mỗi kẻ địch đang bốc cháy ở gần",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Đầu Bếp",
     "GNOMECHEF_DESCRIPTION": "CHEF là một đầu bếp rô-bốt có khả năng phục vụ những phần ăn hào phóng ngay cả cho những đám đông lớn nhất.<style=cSub>\n\n< ! > Dao phay có thể đánh trúng thực khách trên đường quay về.\n\n< ! > Dùng Phủ Dầu để di chuyển nhanh quanh bếp và tránh va chạm vào thực khách.\n\n< ! > Kết hợp Phủ Dầu và Áp Chảo để nấu các mẻ lớn một cách hiệu quả.\n\n< ! > Phục vụ các kỹ năng khác nhau với Phần Thứ Hai để hợp khẩu vị thực khách của bạn.</style>",

@@ -1,5 +1,11 @@
 {
   "ko": {
+    "Passive": "패시브",
+    "Sidearm": "보조 무기",
+    "Tool": "도구",
+    "Perk": "특전",
+    "Knife": "나이프",
+    "Biomass": "바이오매스",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-유체",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "공격 헬리콥터",
     "ROB_HUNK_BODY_NAME": "HUNK",

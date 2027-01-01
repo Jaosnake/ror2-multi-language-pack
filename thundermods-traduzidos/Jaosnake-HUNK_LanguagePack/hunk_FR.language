@@ -1,5 +1,11 @@
 {
   "FR": {
+    "Passive": "Passif",
+    "Sidearm": "Arme de poing",
+    "Tool": "Outil",
+    "Perk": "Atout",
+    "Knife": "Couteau",
+    "Biomass": "Biomasse",
     "ROB_HUNK_PARASITE_BODY_NAME": "Jeune G",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Hélicoptère d'Attaque",
     "ROB_HUNK_BODY_NAME": "HUNK",

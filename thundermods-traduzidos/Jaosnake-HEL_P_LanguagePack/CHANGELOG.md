@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 50 texts changed in 13 languages, after reading every text again: story, skill names, "shock", and "barrier" now use the official words of the game.
+- New README, with the 24 languages and the screenshots.
+- About 49 new texts, in 23 languages: the two ending lines. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.7
 
 - Added the 11 missing languages (Arabic, Czech, Greek, Esperanto, Hindi, Indonesian, Latin, Polish, Portuguese (Portugal), Thai and Vietnamese): 319 texts.

@@ -1,0 +1,11 @@
+{
+    "author": "Jaosnake",
+    "name": "ClassicItemsReturns_LanguagePack",
+    "description": "Multi-language translation pack for Classic Items Returns by Risky_Sleeps.",
+    "version_number": "1.0.0",
+    "dependencies": [
+        "Risky_Sleeps-ClassicItemsReturns-3.8.1",
+        "RiskofThunder-R2API_Language-1.1.0"
+    ],
+    "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
+}

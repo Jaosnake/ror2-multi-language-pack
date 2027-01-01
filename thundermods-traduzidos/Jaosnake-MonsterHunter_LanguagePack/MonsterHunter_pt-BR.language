@@ -1,5 +1,7 @@
 {
     "pt-BR": {
+        "Beetle Carapace": "Carapaça de Besouro",
+        "Beetle Queen material.": "Material de Besouro Rainha.",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color> é um colosso robusto com uma espada enorme, excelente em trocar golpes corpo a corpo.<color=#CCD3E0>\n\n< ! > Use o movimento de Bocarra do Leão para dançar ao redor e evitar dano.\n\n< ! > Priorize itens de vida bônus para maximizar a cura de Poder Latente e o dano de Açoite Selvagem.\n\n< ! > Use Investida Explosiva para começar uma luta à distância, escapar de uma situação ruim ou atordoar um inimigo perigoso.\n\n< ! > Quebra-Lua reinicia seu Açoite Selvagem, permitindo causar muito dano em pouco tempo.",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "De terceira categoria e desajeitado",

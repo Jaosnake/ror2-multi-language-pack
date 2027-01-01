@@ -1,5 +1,6 @@
 {
   "pl": {
+    "Passive": "Pasywna",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Dodaje do gry zawartość z rozszerzenia 'Sandswept' <3. Miłej zabawy <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Bursztynowy Nóż",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Zdobądź do <style=cIsUtility>{0} przedmiotów</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Zryw Podartego Pióra",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Otwórz Zamaskowaną Skrzynię."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Otwórz Zamaskowaną Skrzynię.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Narastające</style><style=cIsUtility>Obrażenia i promień wybuchu rosną wraz z odległością.</style>"
   }
 }

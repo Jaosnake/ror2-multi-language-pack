@@ -1,5 +1,7 @@
 {
   "pl": {
+    "Bon Apetit": "Smacznego",
+    "Regen health for each nearby ignited enemy": "Regeneruje zdrowie za każdego płonącego przeciwnika w pobliżu",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "Kucharz",
     "GNOMECHEF_DESCRIPTION": "CHEF to robot-kucharz zdolny serwować hojne porcje nawet największym tłumom.<style=cSub>\n\n< ! > Tasaki mogą trafić klientów w drodze powrotnej.\n\n< ! > Używaj Glazurowania, aby szybko poruszać się po kuchni i unikać wpadania na klientów.\n\n< ! > Łącz Glazurowanie i Przypiekanie, aby sprawnie przygotowywać duże partie.\n\n< ! > Serwuj różne umiejętności z Dokładką, aby trafić w gusta swoich klientów.</style>",

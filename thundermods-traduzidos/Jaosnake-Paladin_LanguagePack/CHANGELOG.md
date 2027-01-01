@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.12
+
+- Total in this version: about 50 new texts, in 23 languages: the Soul Bind skill was still in English. In Chinese, "barrier" now uses the official word of the game in 6 texts.
+- About 46 new texts, in 23 languages: one hidden skill. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.10
 
 - Total in this version: a few texts corrected, in 1 language.

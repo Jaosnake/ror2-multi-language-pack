@@ -1,5 +1,7 @@
 {
     "tr": {
+        "BLOOD RUSH!": "KAN ÖFKESİ!",
+        "Blood Well": "Kan Kuyusu",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager, yendiği düşmanlardan can kazanarak dövüşte kalan çevik bir yakın dövüş savaşçısıdır.<color=#CCD3E0>\r\n\r\n< ! > Şarjlı duvar sıçrayışları, uçan düşmanlara karşı etkili bir yoldur.\r\n\r\n< ! > Bölünme, yüksek hasarlı saldırıları keserken hasar vermeye devam etmene yardımcı olur.\r\n\r\n< ! > Kan Kuyusunu dolduramayacağını düşünüyorsan Pıhtılaştır imdadına yetişir; canını yüksek tutmak için pasif olarak da kullanabilirsin.\r\n\r\n< ! > Vahşileştirmek gerektiğinde iyileştirir; canın azaldığında bir düşmanı yakalayıp tüket.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Duygusuz Gaspçı",

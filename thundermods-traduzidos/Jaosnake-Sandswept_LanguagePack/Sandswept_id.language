@@ -1,5 +1,6 @@
 {
   "id": {
+    "Passive": "Pasif",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Menambahkan konten dari ekspansi 'Sandswept' ke dalam game <3. Selamat bersenang-senang <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Pisau Amber",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Dapatkan hingga <style=cIsUtility>{0} item</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Dash Bulu Robek",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Kilatan Gelap",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Buka Peti Tersembunyi."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Buka Peti Tersembunyi.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Melonjak</style><style=cIsUtility>Damage dan radius ledakan meningkat seiring jarak.</style>"
   }
 }

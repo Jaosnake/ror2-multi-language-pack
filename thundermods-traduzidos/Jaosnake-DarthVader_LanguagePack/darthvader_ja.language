@@ -1,5 +1,6 @@
 {
   "ja": {
+    "There was too much Sand.": "砂が多すぎた。",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vaderは機動力を犠牲に高い生存能力を備えたジャガーノートです。<color=#CCD3E0>\n\n< ! > 攻撃速度と移動速度は上昇しません。\n\n< ! > 代わりに、攻撃速度ボーナスはダメージに、移動速度ボーナスはアーマーに変換されます。\n\n< ! > 解き放たれし怒りは攻撃速度と移動速度の上限を解除し、さらにボーナスも付与します。\n\n< ! > フォースは前方の扇状範囲にあるすべてに影響します。\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "選ばれし者",

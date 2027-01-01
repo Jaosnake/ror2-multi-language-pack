@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: about 23 new texts, in 23 languages: the Lemurian's subtitle. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.1
 
 - Checked against Lemurian 8.1.5: no in-game text changed (only a new settings option), so the translations are unchanged; the compatibility version is updated.

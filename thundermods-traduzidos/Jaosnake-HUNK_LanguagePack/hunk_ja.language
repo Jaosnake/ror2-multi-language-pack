@@ -1,5 +1,11 @@
 {
   "ja": {
+    "Passive": "パッシブ",
+    "Sidearm": "サイドアーム",
+    "Tool": "ツール",
+    "Perk": "パーク",
+    "Knife": "ナイフ",
+    "Biomass": "バイオマス",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-ヤング",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "攻撃ヘリコプター",
     "ROB_HUNK_BODY_NAME": "HUNK",

@@ -1,5 +1,11 @@
 {
   "UA": {
+    "Passive": "Пасивна навичка",
+    "Sidearm": "Додаткова зброя",
+    "Tool": "Інструмент",
+    "Perk": "Перк",
+    "Knife": "Ніж",
+    "Biomass": "Біомаса",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Потомство",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Ударний гелікоптер",
     "ROB_HUNK_BODY_NAME": "HUNK",

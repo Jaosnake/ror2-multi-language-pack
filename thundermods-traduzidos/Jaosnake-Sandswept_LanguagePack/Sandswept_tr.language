@@ -1,5 +1,6 @@
 {
   "tr": {
+    "Passive": "Pasif",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "'Sandswept' genişletmesinden oyuna içerik ekler <3. İyi eğlenceler <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Kehribar Bıçağı",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "<style=cIsUtility>{0} öğeye kadar alın</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Yırtık Tüy Atılışı",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Kamufle edilmiş bir sandık aç."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Kamufle edilmiş bir sandık aç.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Dalgalanma</style><style=cIsUtility>Hasar ve patlama yarıçapı mesafeyle artar.</style>"
   }
 }

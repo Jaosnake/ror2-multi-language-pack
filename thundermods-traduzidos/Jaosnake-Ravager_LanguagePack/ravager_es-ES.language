@@ -1,5 +1,7 @@
 {
     "es-ES": {
+        "BLOOD RUSH!": "¡FURIA DE SANGRE!",
+        "Blood Well": "Pozo de sangre",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager es un luchador cuerpo a cuerpo ágil que se cura con enemigos derrotados para seguir en combate.<color=#CCD3E0>\r\n\r\n< ! > Cargar los saltos de pared es una gran forma de enfrentarse a enemigos voladores.\r\n\r\n< ! > Hender sirve para interrumpir ataques muy dañinos y mantener tu daño.\r\n\r\n< ! > Coagular ayuda en apuros si no puedes llenar el Pozo de sangre; también puede mantener tu vida alta de forma pasiva.\r\n\r\n< ! > Brutalizar te cura cuando lo necesitas: agarra y consume a un enemigo si te queda poca vida.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Usurpador insensible",

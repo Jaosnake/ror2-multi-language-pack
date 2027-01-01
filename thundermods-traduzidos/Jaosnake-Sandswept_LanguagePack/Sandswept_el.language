@@ -1,5 +1,6 @@
 {
   "el": {
+    "Passive": "Παθητική",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Προσθέτει περιεχόμενο από την επέκταση «Sandswept» στο παιχνίδι <3. Καλή διασκέδαση <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Κεχριμπαρένιο Μαχαίρι",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Αποκτήστε έως <style=cIsUtility>{0} αντικείμενα</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Εφόρμηση Σκισμένου Φτερού",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Σκοτεινή Λάμψη",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Ανοίξτε ένα Καμουφλαρισμένο Σεντούκι."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Ανοίξτε ένα Καμουφλαρισμένο Σεντούκι.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Κύμα Ρεύματος</style><style=cIsUtility>Η ζημιά και η ακτίνα έκρηξης αυξάνονται με την απόσταση.</style>"
   }
 }

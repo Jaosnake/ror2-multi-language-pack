@@ -1,5 +1,6 @@
 {
   "zh-CN": {
+    "There was too much Sand.": "沙子太多了。",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader 是一名以机动性为代价换取高生存能力的重装战士。<color=#CCD3E0>\n\n< ! > 攻击速度和移动速度不会提升。\n\n< ! > 取而代之的是，攻击速度加成会转化为伤害，移动速度加成会转化为护甲。\n\n< ! > 狂怒释放会解除攻击速度和移动速度的上限，同时依然提供相应的加成。\n\n< ! > 原力会以锥形范围影响你前方的一切。\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "天选之子",

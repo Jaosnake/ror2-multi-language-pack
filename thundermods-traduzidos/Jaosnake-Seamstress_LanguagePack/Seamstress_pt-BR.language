@@ -1,5 +1,7 @@
 {
     "pt-BR": {
+        "Expunge": "Expurgar",
+        "Expunge your core.": "Expurgue o seu núcleo.",
         "KENKO_SEAMSTRESS_NAME": "Seamstress",
         "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress é uma sobrevivente móvel que usa sua vida para causar dano. Ela ganha menos dano base por nível, então acumule itens de vida para aproveitar sua conversão de vida em dano.<color=#CCD3E0>\n\n< ! > As agulhas são uma ótima fonte de dano extra. Use-as com sabedoria para causar dano e se mover.\n\n< ! > Use Corte com o máximo de Agulhas que puder. Durante Insaciável, ele pode aplicar sangramento rapidamente.\n\n< ! > Cure-se o máximo que puder durante Insaciável. A barreira obtida pode ser a diferença entre a vida e a morte.\n\n< ! > Brutalizar aumenta bastante seu dano, mas fique de olho na sua vida.\n\n< ! > Use e recupere suas tesouras Simbióticas para ganhar agulhas fora de Insaciável.</color>",
         "KENKO_SEAMSTRESS_SUBTITLE": "A Donzela Esfarrapada",

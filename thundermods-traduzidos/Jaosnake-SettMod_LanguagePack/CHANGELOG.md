@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Total in this version: about 6 texts changed, in Korean and Vietnamese: "barrier" and "shield" now use the official words of the game.
+
 ## 1.0.5
 
 - Total in this version: about 60 texts corrected, in 20 languages.

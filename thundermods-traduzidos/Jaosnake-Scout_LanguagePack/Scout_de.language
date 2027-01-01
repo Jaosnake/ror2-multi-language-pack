@@ -1,5 +1,7 @@
 {
   "de": {
+    "Passive": "Passiv",
+    "Swap": "Wechseln",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Naturgewalt",
     "KENKO_SCOUT_DESCRIPTION": "Der Scout ist ein extrem mobiler Überlebender mit hohem Berstschaden, der einzelne Gegner mit Leichtigkeit ausschalten kann.<color=#CCD3E0>\n\n< ! > Nutze den Rückstoß deiner Splattergun, um hoch gelegene Orte zu erreichen oder gegnerischen Angriffen auszuweichen.\n\n< ! > Die Kombination aus Baseball und Hackmesser kann aus großer Entfernung massiven Schaden anrichten.\n\n< ! > Der Schläger kann gegen große Gegnergruppen die meiste Atomic-Core-Ladung aufbauen.\n\n< ! > Zusätzliche Ladungen für Atomic Blast verlängern dessen Dauer, während Abklingzeitverringerung das Aufladetempo von Atomic Core erhöht.</color>",

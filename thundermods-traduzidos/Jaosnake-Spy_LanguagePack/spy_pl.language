@@ -1,5 +1,6 @@
 {
   "pl": {
+    "Passive": "Pasywna",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy to kruchy zabójca walczący w zwarciu, który z łatwością eliminuje cele o wysokim priorytecie.<color=#CCD3E0>\n\n< ! > Zbieraj ładunki Szpiegostwa za pomocą noża Spya i zadawaj trafienia krytyczne z Diamondbacka.\n\n< ! > Pchnięcie to niszczycielska umiejętność, która może natychmiast zabić słabszych wrogów.\n\n< ! > Sabotaż to świetne narzędzie do wejścia w zasięg Dźgnięcia w plecy przy jednoczesnym ogłuszeniu pobliskich wrogów.\n\n< ! > Kamuflaż świetnie sprawdza się zarówno przy inicjacji walki, jak i ucieczce przed wrogami, ale wymaga odpowiedniego zarządzania zasobami.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Mistrz szpiegostwa",

@@ -1,8 +1,8 @@
 {
     "ko": {
         "ITEM_BARRIERONCRIT_NAME": "비스무트 귀걸이",
-        "ITEM_BARRIERONCRIT_DESCRIPTION": "<style=cIsDamage>출혈 확률 5%</style>를 얻습니다. 출혈 적용 시 <style=cIsHealing>체력 15</style> <style=cStack>(중첩당 +10)</style>만큼의 <style=cIsHealing>임시 방어막</style>을 얻습니다.",
-        "ITEM_BARRIERONCRIT_PICKUP": "출혈 적용 시 방어막 획득",
+        "ITEM_BARRIERONCRIT_DESCRIPTION": "<style=cIsDamage>출혈 확률 5%</style>를 얻습니다. 출혈 적용 시 <style=cIsHealing>체력 15</style> <style=cStack>(중첩당 +10)</style>만큼의 <style=cIsHealing>임시 장벽</style>을 얻습니다.",
+        "ITEM_BARRIERONCRIT_PICKUP": "출혈 적용 시 장벽 획득",
         "ITEM_BARRIERONCRIT_LORE": "귀걸이가 비스무트인가 뭔가 그렇대요. 잘은 모르겠지만.",
         "ITEM_ENIGMATICKEYCARD_NAME": "수수께끼의 카드키",
         "ITEM_ENIGMATICKEYCARD_PICKUP": "적중 시 일정 확률로 적을 추적하며 피해를 주는 구체를 생성합니다.",
@@ -36,8 +36,8 @@
         "ITEM_LEMDOG_DESCRIPTION": "<style=cIsUtility>27.5%</style> <style=cStack>(중첩당 +2.5%)</style> 확률로 <style=cIsUtility>적용된 디버프가 이로운 버프로 전환</style>됩니다. 또한 <style=cIsUtility>이로운 버프의 지속시간</style>이 <style=cIsUtility>2</style><style=cStack>(중첩당 +1)</style>초 연장됩니다.",
         "ITEM_LEMDOG_LORE": "",
         "ITEM_EXTRACTOR_NAME": "추출기",
-        "ITEM_EXTRACTOR_PICKUP": "보스 처치 시 일정 확률로 보스 아이템을 떨어뜨립니다. 또한 주변 투사체를 파괴하고 파괴된 투사체마다 방어막을 얻습니다.",
-        "ITEM_EXTRACTOR_DESCRIPTION": "보스 처치 시 <style=cIsUtility>20%</style> <style=cStack>(중첩당 +5%)</style> 확률로 <style=cIsUtility>무작위 보스 아이템</style>을 떨어뜨립니다. 보스 주변 <style=cIsUtility>10m</style> 이내의 적 투사체를 파괴하며, 파괴한 투사체마다 <style=cIsHealing>체력 5</style> <style=cStack>(중첩당 +5)</style>만큼의 <style=cIsHealing>임시 방어막</style>을 얻습니다.",
+        "ITEM_EXTRACTOR_PICKUP": "보스 처치 시 일정 확률로 보스 아이템을 떨어뜨립니다. 또한 주변 투사체를 파괴하고 파괴된 투사체마다 장벽을 얻습니다.",
+        "ITEM_EXTRACTOR_DESCRIPTION": "보스 처치 시 <style=cIsUtility>20%</style> <style=cStack>(중첩당 +5%)</style> 확률로 <style=cIsUtility>무작위 보스 아이템</style>을 떨어뜨립니다. 보스 주변 <style=cIsUtility>10m</style> 이내의 적 투사체를 파괴하며, 파괴한 투사체마다 <style=cIsHealing>체력 5</style> <style=cStack>(중첩당 +5)</style>만큼의 <style=cIsHealing>임시 장벽</style>을 얻습니다.",
         "ITEM_EXTRACTOR_LORE": "",
         "EQUIPMENT_LUMPKIN_NAME": "The Lumpkin",
         "EQUIPMENT_LUMPKIN_PICKUP": "그리고 그의 비명은 브라질이었다...",

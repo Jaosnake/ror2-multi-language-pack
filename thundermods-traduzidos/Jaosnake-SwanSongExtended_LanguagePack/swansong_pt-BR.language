@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "Abater um <style=cIsDamage>Campeão</style> aumenta sua <style=cIsDamage>chance de Acerto Crítico</style> em <style=cIsDamage>100%</style> por <style=cIsDamage>9.0</style> segundos E <style=cIsHealth>permanentemente</style> aumenta sua <style=cIsUtility>armadura</style> em <style=cIsUtility>5</style> e reduz todas as <style=cIsDamage>recargas de habilidade</style> em <style=cIsDamage>-5%</style>, até <style=cIsUtility>9</style> <style=cStack>(+9 por acúmulo)</style> vezes. <style=cIsVoid>Corrompe todos os Bisturis de Obsidiana.</style>",
     "ITEM_GOLDEN_EGG_NAME": "Ovo Dourado",
     "ITEM_GOLDEN_EGG_PICKUP": "Às vezes, sonhos se tornam realidade...",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "No início da próxima fase, um ovo dourado chocará em um item do vazio.",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "No início da próxima fase, um ovo dourado chocará em um item nulo.",
     "ITEM_BORBODISCOUNT_NAME": "Anel Ganancioso",
     "ITEM_BORBODISCOUNT_PICKUP": "Ganha dinheiro extra e regeneração após abrir baús.",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "Após gastar <style=cIsDamage>dinheiro</style>, ganha um <style=cIsDamage>Reembolso</style> por 20.0 segundos. Enquanto seu <style=cIsDamage>Reembolso</style> estiver ativo, aumenta a renda em 15% <style=cStack>(+7.5% por acúmulo)</style> e a <style=cIsHealing>regeneração de vida base</style> em <style=cIsHealing>3.0 de vida/s</style> <style=cStack>(+3.0 de vida/s por acúmulo)</style>.",

@@ -1,5 +1,6 @@
 {
   "ja": {
+    "Passive": "パッシブ",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "「Sandswept」拡張のコンテンツをゲームに追加します <3.楽しんでください <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "琥珀のナイフ",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "最大 <style=cIsUtility>{0} アイテム </style> を入手します。",
     "SANDSWEPT_INPUT_FEATHER": "破れた羽根ダッシュ",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "カモフラージュされたチェストを開ける。"
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "カモフラージュされたチェストを開ける。",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>サージ</style><style=cIsUtility>距離に応じてダメージと爆発範囲が増加する。</style>"
   }
 }

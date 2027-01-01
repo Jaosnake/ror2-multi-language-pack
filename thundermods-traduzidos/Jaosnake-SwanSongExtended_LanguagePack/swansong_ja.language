@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "<style=cIsDamage>チャンピオン</style>を倒すと、<style=cIsDamage>9.0</style>秒間<style=cIsDamage>クリティカル率</style>が<style=cIsDamage>100%</style>上昇し、さらに<style=cIsHealth>永続的に</style><style=cIsUtility>アーマー</style>が<style=cIsUtility>5</style>増加し、すべての<style=cIsDamage>アビリティクールダウン</style>が<style=cIsDamage>-5%</style>短縮される（最大<style=cIsUtility>9</style><style=cStack>（スタックごとに+9）</style>回）。<style=cIsVoid>すべての黒曜石のメスが破損する。</style>",
     "ITEM_GOLDEN_EGG_NAME": "金の卵",
     "ITEM_GOLDEN_EGG_PICKUP": "時には、夢が叶うこともある…",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "次のステージ開始時、金の卵が1つ孵化し、ヴォイドアイテムになる。",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "次のステージ開始時、金の卵が1つ孵化し、空虚のアイテムになる。",
     "ITEM_BORBODISCOUNT_NAME": "強欲の指輪",
     "ITEM_BORBODISCOUNT_PICKUP": "チェストを開けた後、追加のゴールドと自動回復を得る。",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "<style=cIsDamage>ゴールド</style>を消費した後、20.0秒間<style=cIsDamage>リベート</style>を獲得する。<style=cIsDamage>リベート</style>が有効な間、収入が15%<style=cStack>（スタックごとに+7.5%）</style>増加し、<style=cIsHealing>基本体力自動回復</style>が<style=cIsHealing>3.0 hp/s</style><style=cStack>（スタックごとに+3.0 hp/s）</style>上昇する。",

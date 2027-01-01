@@ -1,5 +1,7 @@
 {
     "zh-CN": {
+        "Beetle Carapace": "甲壳虫甲壳",
+        "Beetle Queen material.": "甲壳虫女王的素材。",
         "ROB_MONSTERHUNTER_BODY_NAME": "<color=#D52261>Hunter</color>",
         "ROB_MONSTERHUNTER_BODY_DESCRIPTION": "<color=#D52261>Hunter</color>是一名手持巨剑的魁梧重装战士，擅长近距离硬拼。<color=#CCD3E0>\n\n< ! > 利用狮口的移动在敌人周围游走，避免受到伤害。\n\n< ! > 优先拿取增加生命值的物品，最大化力量解放的治疗量和蛮击的伤害。\n\n< ! > 使用爆裂突进从远处发起战斗、脱离险境或击晕危险的敌人。\n\n< ! > 碎月斩会重置蛮击，让你在短时间内倾泻大量伤害。",
         "ROB_MONSTERHUNTER_BODY_SUBTITLE": "三流又笨手笨脚",
@@ -58,9 +60,9 @@
         "ROB_SWAXEHUNTER_BODY_SPECIAL_AXE_NAME": "<color=#F1EBAA>爆裂变形</color>",
         "ROB_SWAXEHUNTER_BODY_SPECIAL_AXE_DESCRIPTION": "突进并大范围横扫，造成<style=cIsDamage>3x400%伤害</style>，并<style=cIsUtility>变形</style>。<line-height=20%>\n</line-height>\n处于<style=cIsUtility>剑模式</style>时，放电造成<style=cIsDamage>5x100%伤害</style>，并爆炸造成<style=cIsDamage>1000%伤害</style>。",
         "KEYWORD_MORPH": "<style=cKeywordName>变形</style><style=cSub>将武器在<style=cIsUtility>斧模式</style>与<style=cIsUtility>剑模式</style>之间<style=cIsUtility>变换</style>，并替换全部技能。",
-        "ROB_BEETLECARAPACE_NAME": "甲虫甲壳",
+        "ROB_BEETLECARAPACE_NAME": "甲壳虫甲壳",
         "ROB_BEETLECARAPACE_DESC": "甲壳虫女王的素材。",
-        "ROB_BEETLEPLATE_NAME": "甲虫厚甲",
+        "ROB_BEETLEPLATE_NAME": "甲壳虫厚甲",
         "ROB_BEETLEPLATE_DESC": "甲壳虫女王的极稀有素材。",
         "ROB_IMPFEELER_NAME": "小恶魔触须",
         "ROB_IMPFEELER_DESC": "小恶魔霸主的素材。",

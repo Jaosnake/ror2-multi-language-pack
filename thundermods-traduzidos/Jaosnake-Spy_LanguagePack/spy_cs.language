@@ -1,5 +1,6 @@
 {
   "cs": {
+    "Passive": "Pasivní",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Spy je křehký zabiják na blízko, který vyniká v rychlém likvidování vysoce prioritních cílů.<color=#CCD3E0>\n\n< ! > Nasbírej vrstvy Špionáže pomocí Spyova nože a rozpoutej kritické zásahy zbraní Diamondback.\n\n< ! > Bodnutí je zničující schopnost, která dokáže okamžitě zabít slabší nepřátele.\n\n< ! > Sabotáž je skvělý nástroj, jak se dostat do dosahu Bodnutí do zad a zároveň omráčit blízké nepřátele.\n\n< ! > Maskování je skvělý způsob, jak zahájit boj i uniknout nepřátelům, ale vyžaduje správné hospodaření se zdroji.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Mistr špionáže",

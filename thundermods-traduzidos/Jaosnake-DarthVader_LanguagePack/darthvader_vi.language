@@ -1,5 +1,6 @@
 {
   "vi": {
+    "There was too much Sand.": "Có quá nhiều cát.",
     "POPCORN_DARTHVADER_BODY_NAME": "Darth Vader",
     "POPCORN_DARTHVADER_BODY_DESCRIPTION": "Darth Vader là một chiến binh hạng nặng với khả năng sinh tồn cao, đánh đổi bằng độ cơ động.<color=#CCD3E0>\n\n< ! > Tốc độ đánh và Tốc độ di chuyển không tăng.\n\n< ! > Thay vào đó, chỉ số cộng thêm Tốc độ đánh được chuyển hóa thành Sát thương và chỉ số cộng thêm Tốc độ di chuyển được chuyển hóa thành Giáp\n\n< ! > Cơn Thịnh Nộ Bùng Nổ gỡ bỏ giới hạn Tốc độ đánh và Tốc độ di chuyển đồng thời vẫn giữ các chỉ số cộng thêm.\n\n< ! > Thần Lực tác động lên mọi thứ phía trước bạn theo hình nón.\n\n</color>",
     "POPCORN_DARTHVADER_BODY_SUBTITLE": "Người Được Chọn",

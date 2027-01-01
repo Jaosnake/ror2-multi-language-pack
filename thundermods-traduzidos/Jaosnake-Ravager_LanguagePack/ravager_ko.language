@@ -1,5 +1,7 @@
 {
     "ko": {
+        "BLOOD RUSH!": "피의 격노!",
+        "Blood Well": "피샘",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager는 처치한 적에게서 체력을 회복하며 전투를 이어 가는 민첩한 근접 전사입니다.<color=#CCD3E0>\r\n\r\n< ! > 벽 점프를 충전하면 비행하는 적을 상대하기 좋습니다.\r\n\r\n< ! > 가르기는 강력한 공격을 끊으면서 피해량을 유지하는 데 유용합니다.\r\n\r\n< ! > 응고는 피샘을 채우기 어려운 위급한 상황에 도움이 되며, 평소 체력 유지에도 사용할 수 있습니다.\r\n\r\n< ! > 잔혹한 제압은 필요할 때 체력을 회복합니다. 체력이 낮으면 적을 붙잡아 포식하세요.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "냉담한 찬탈자",

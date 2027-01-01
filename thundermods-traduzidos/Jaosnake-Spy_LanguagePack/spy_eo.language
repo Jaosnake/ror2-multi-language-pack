@@ -1,5 +1,6 @@
 {
   "eo": {
+    "Passive": "Pasiva",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "La Spy estas fragila proksimbatala insidmurdisto, kiu elstaras je mortigado de altprioritataj celoj facile.<color=#CCD3E0>\n\n< ! > Akumu stakojn de Spionado per la trancxilo de Spy kaj liberigu kritikajn trafojn per Diamondback.\n\n< ! > Pikofrapo estas potenca kapablo, kiu povas tuj mortigi pli malfortajn malamikojn.\n\n< ! > Sabotado helpas vin alproksimigxi por Dorspiko dum gxi senmovigas proksimajn malamikojn.\n\n< ! > Kamuflo povas esti bonega maniero por komenci batalon aux eskapi de malamikoj, sed postulas gxustan resursan mastrumadon.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Majstro de Spionado",

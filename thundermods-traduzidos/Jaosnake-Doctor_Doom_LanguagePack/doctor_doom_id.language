@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspek Curian: Aneh",
     "DOOM_ASPECT_OTHER_DESC": "Diambil dari elite Aneh menggunakan Serap Kekuatan. Kamu membawa kekuatannya selama sisa run: kekuatan elite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Kaisar Dewa",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Sebagai Doctor Doom, pegang setiap aspek elite sekaligus dalam satu run."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Sebagai Doctor Doom, kalahkan Mithrix dan kabur melalui portal menuju multiverse.",
+    "DOOM_LANCE_NAME": "Tombak Partikel",
+    "DOOM_LANCE_DESC": "Isi daya sebentar, lalu tembakkan sinar tipis yang <style=cIsUtility>menembus</style> setiap musuh di jalurnya dan memberikan <style=cIsDamage>300%-900% damage</style>. Semakin <style=cIsDamage>dekat</style> musuhnya, semakin keras hantamannya.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

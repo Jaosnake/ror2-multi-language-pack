@@ -1,8 +1,8 @@
 {
   "ko": {
     "ITEM_CHARGED_URCHIN_NAME": "충전된 성게",
-    "ITEM_CHARGED_URCHIN_PICKUP": "보호막이 있는 동안 피해를 받으면 적에게 감전 피해를 입힙니다.",
-    "ITEM_CHARGED_URCHIN_DESCRIPTION": "최대 체력의 <style=cIsHealth>10%</style>에 해당하는 <style=cIsHealth>보호막</style>을 얻습니다. 보호막이 있는 동안 피해를 받으면 적에게 <style=cIsDamage>감전</style>으로 <style=cIsDamage>80%</style> <style=cStack>(중첩당 +80%)</style>의 피해를 입힙니다.",
+    "ITEM_CHARGED_URCHIN_PICKUP": "방어막이 있는 동안 피해를 받으면 적에게 감전 피해를 입힙니다.",
+    "ITEM_CHARGED_URCHIN_DESCRIPTION": "최대 체력의 <style=cIsHealth>10%</style>에 해당하는 <style=cIsHealth>방어막</style>을 얻습니다. 방어막이 있는 동안 피해를 받으면 적에게 <style=cIsDamage>감전</style>으로 <style=cIsDamage>80%</style> <style=cStack>(중첩당 +80%)</style>의 피해를 입힙니다.",
     "ITEM_CHARGED_URCHIN_LORE": "\"이제 더는 널 해칠 수 없어. 다 사라졌으니까.\"",
     "ITEM_CRACKED_HALO_NAME": "금 간 후광",
     "ITEM_CRACKED_HALO_PICKUP": "공중에 있을 때 이동 속도가 증가합니다.",

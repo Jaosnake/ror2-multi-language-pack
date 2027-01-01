@@ -1,5 +1,6 @@
 {
   "vi": {
+    "The Tower": "Tòa Tháp",
     "JAVANGLE_HOUSE_BODY_NAME": "House",
     "JAVANGLE_HOUSE_BODY_DESCRIPTION": "",
     "JAVANGLE_HOUSE_BODY_SUBTITLE": "Kẻ Cờ Bạc Điên",
@@ -60,7 +61,7 @@
     "JAVANGLE_HOUSE_7DIAMONDS_NAME": "7 Rô",
     "JAVANGLE_HOUSE_7DIAMONDS_DESCRIPTION": "<style=cShrine>Nhận Vàng</style> <style=cSub>(tỷ lệ với chi phí rương)</style>.",
     "JAVANGLE_HOUSE_7HEARTS_NAME": "7 Cơ",
-    "JAVANGLE_HOUSE_7HEARTS_DESCRIPTION": "<style=cIsHealing>Hồi 50% HP tối đa của bạn</style> và <style=cIsUtility>Nhận tối đa 50% Khiên</style> tùy theo HP hiện tại.",
+    "JAVANGLE_HOUSE_7HEARTS_DESCRIPTION": "<style=cIsHealing>Hồi 50% HP tối đa của bạn</style> và <style=cIsUtility>Nhận tối đa 50% Lá Chắn</style> tùy theo HP hiện tại.",
     "JAVANGLE_HOUSE_JACKPOT_NAME": "Độc Đắc",
     "JAVANGLE_HOUSE_JACKPOT_DESCRIPTION": "Ngẫu nhiên kích hoạt hiệu ứng của ''7 Tép'', ''7 Rô'', ''7 Cơ'', hoặc ''7 Bích'' với hiệu ứng gấp đôi, 20% cơ hội <style=cIsUtility>kích hoạt tất cả cùng lúc</style>.",
     "JAVANGLE_HOUSE_52_NAME": "Nhặt 52",

@@ -1,5 +1,7 @@
 {
   "FR": {
+    "Passive": "Passif",
+    "Swap": "Changer",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Force de la Nature",
     "KENKO_SCOUT_DESCRIPTION": "Le Scout est un survivant extrêmement mobile infligeant de lourds dégâts instantanés, capable d'éliminer des cibles isolées avec aisance.<color=#CCD3E0>\n\n< ! > Utilisez le recul de votre Éclabousseur pour atteindre des corniches élevées ou esquiver les attaques ennemies.\n\n< ! > Combiner votre Balle de baseball et votre Couperet peut infliger des dégâts massifs à longue distance.\n\n< ! > La Batte permet d'accumuler le plus de charge de Noyau Atomique face à de larges groupes d'ennemis.\n\n< ! > Les charges supplémentaires pour Déflagration Atomique augmentent sa durée, tandis que la réduction du délai de récupération accélère la vitesse de charge du Noyau Atomique.</color>",

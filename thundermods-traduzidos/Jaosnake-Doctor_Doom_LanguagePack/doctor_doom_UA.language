@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Викрадений аспект: Дивний",
     "DOOM_ASPECT_OTHER_DESC": "Отримано від Дивного елітного ворога за допомогою «Поглинання сили». Ви носите його силу до кінця забігу: силу елітного ворога.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Бог-Імператор",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Як Doctor Doom, утримуйте одночасно всі аспекти елітних ворогів за один забіг."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Як Doctor Doom, здолайте Mithrix і втечіть крізь портал до мультивсесвіту.",
+    "DOOM_LANCE_NAME": "Спис частинок",
+    "DOOM_LANCE_DESC": "Після короткого заряджання випускає тонкий промінь, що <style=cIsUtility>пронизує</style> всіх ворогів на своєму шляху й завдає <style=cIsDamage>300%-900% шкоди</style>. Що <style=cIsDamage>ближче</style> ворог, то сильніший удар.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

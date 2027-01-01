@@ -1,5 +1,11 @@
 {
   "RU": {
+    "Passive": "Пассивный навык",
+    "Sidearm": "Доп. оружие",
+    "Tool": "Инструмент",
+    "Perk": "Перк",
+    "Knife": "Нож",
+    "Biomass": "Биомасса",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Потомство",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Ударный вертолёт",
     "ROB_HUNK_BODY_NAME": "HUNK",

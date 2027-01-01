@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Aspetto rubato: strano",
     "DOOM_ASPECT_OTHER_DESC": "Ottenuto da un nemico d'élite strano usando Assorbi Potere. Porti il suo potere per il resto della partita: il potere di un nemico d'élite.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Dio Imperatore",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Nei panni di Doctor Doom, possiedi ogni aspetto d'élite contemporaneamente in una sola partita."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Nei panni di Doctor Doom, sconfiggi Mithrix e fuggi attraverso il portale verso il multiverso.",
+    "DOOM_LANCE_NAME": "Lancia di particelle",
+    "DOOM_LANCE_DESC": "Carica brevemente, poi spara un raggio sottile che <style=cIsUtility>trapassa</style> tutti i nemici sulla sua traiettoria infliggendo <style=cIsDamage>300%-900% di danno</style>. Più il nemico è <style=cIsDamage>vicino</style>, più forte è il colpo.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

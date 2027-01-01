@@ -1,5 +1,7 @@
 {
   "es-419": {
+    "smite a motherfucker": "fulminar a un hijo de puta",
+    "smite a motherfucker for 10,000,000% damage": "fulmina a un hijo de puta con un 10,000,000% de daño",
     "PALADIN_NAME": "Paladín",
     "PALADIN_DESCRIPTION": "El Paladín es un espadachín versátil que puede optar por magia de otro mundo o devastadoras habilidades con la espada para ayudar a los aliados y diezmar a los enemigos.<color=#CCD3E0>\n\n< ! > Tu pasiva constituye una buena parte de tu daño, trata de mantenerla activa tanto como sea posible.\n\n< ! > Corte Giratorio puede servir como una poderosa herramienta de control de masas o como una forma de movilidad limitada.\n\n< ! > El enfriamiento de Paso Rápido se reduce con cada golpe, recompensándote por permanecer en el centro de la batalla.\n\n< ! > Voto de Silencio es una excelente forma de lidiar con enemigos voladores, ya que arrastra a todos los afectados al suelo.</color>\n",
     "PALADIN_SUBTITLE": "Acólito de Providencia",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Regresa a la nada, ingenuo devoto.",
     "FALSESON_SEE_PALADIN_1": "Familiar...",
     "FALSESON_SEE_PALADIN_2": "Esa espada...",
-    "FALSESON_SEE_PALADIN_3": "¿Un eco?"
+    "FALSESON_SEE_PALADIN_3": "¿Un eco?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Vínculo del Alma",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Vincúlate a un aliado para compartir <style=cIsHealing>las curaciones y la barrera obtenida</style>, o a un enemigo para obtener un <style=cIsHealing>10%</style> del daño que reciba como <style=cIsHealing>salud y barrera</style>. Cuando muere el objetivo vinculado, <style=cIsUtility>robas su alma</style> como aliado permanente."
   }
 }

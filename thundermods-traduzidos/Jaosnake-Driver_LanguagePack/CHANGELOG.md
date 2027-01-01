@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.12
+
+- Total in this version: about 1,650 new texts, in 23 languages: the names and descriptions of the 34 special ammo types, the False Pistol and the Vulkan Shotgun were still in English.
+- About 23 new texts, in 23 languages: the POWER pop-up. The mod writes it inside its program, so it was still in English.
+
 ## 1.0.10
 
 - Total in this version: about 450 texts corrected, in 22 languages.

@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Çalınmış Özellik: Garip",
     "DOOM_ASPECT_OTHER_DESC": "Güç Emme kullanılarak bir Garip elitten alınır. Gücünü koşunun geri kalanı boyunca taşırsın: bir elitin gücü.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Tanrı İmparator",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom olarak tek bir koşuda tüm elit özelliklerini aynı anda bulundur."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Doctor Doom olarak Mithrix'i yen ve çok evrene açılan portaldan kaç.",
+    "DOOM_LANCE_NAME": "Parçacık Mızrağı",
+    "DOOM_LANCE_DESC": "Kısa süre şarj et, ardından yolundaki tüm düşmanları <style=cIsUtility>delip geçen</style> ve <style=cIsDamage>%300-%900 hasar</style> veren ince bir ışın ateşle. Düşman ne kadar <style=cIsDamage>yakınsa</style> vuruş o kadar güçlü olur.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

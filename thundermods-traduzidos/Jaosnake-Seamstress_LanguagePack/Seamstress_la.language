@@ -1,5 +1,7 @@
 {
     "la": {
+        "Expunge": "Expurgare",
+        "Expunge your core.": "Expurga nucleum tuum.",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_DESCRIPTION": "Ut Seamstress, perage ludum vel oblittera in Monsoon.",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_MASTERYACHIEVEMENT_NAME": "Seamstress: Dominatus",
         "ACHIEVEMENT_KENKO_SEAMSTRESS_TYPHOONMASTERYACHIEVEMENT_DESCRIPTION": "Ut Seamstress, perage ludum vel oblittera in Eclipse vel altius.",

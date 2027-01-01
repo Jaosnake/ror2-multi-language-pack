@@ -1,5 +1,7 @@
 {
   "pl": {
+    "BLOOD RUSH!": "SZAŁ KRWI!",
+    "Blood Well": "Krwawa Studnia",
     "ROB_RAVAGER_BODY_NAME": "Ravager",
     "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager to zwinny osiłek walczący wręcz, który leczy się z pokonanych wrogów, aby pozostać w walce.<color=#CCD3E0>\n\n< ! > Ładowanie skoków od ściany to najlepszy sposób na radzenie sobie z latającymi wrogami.\n\n< ! > Rozetnij przydaje się do anulowania ataków o wysokich obrażeniach, a także do utrzymania zadawanych obrażeń.\n\n< ! > Skrzepnij może być pomocne w krytycznej sytuacji, jeśli nie masz pewności, że zdołasz napełnić Krwawą Studnię, ale można go też używać pasywnie, aby utrzymać pełne zdrowie.\n\n< ! > Brutalizuj leczy na żądanie, więc upewnij się, że podniesiesz i spożyjesz coś, gdy twój poziom zdrowia spada.",
     "ROB_RAVAGER_BODY_SUBTITLE": "Bezlitosny Uzurpator",

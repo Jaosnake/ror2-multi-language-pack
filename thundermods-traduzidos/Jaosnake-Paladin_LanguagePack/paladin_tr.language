@@ -1,5 +1,7 @@
 {
   "tr": {
+    "smite a motherfucker": "bir orospu çocuğunu çarp",
+    "smite a motherfucker for 10,000,000% damage": "bir orospu çocuğunu %10.000.000 hasarla çarpar",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Paladin, müttefiklere yardım etmek ve düşmanları yok etmek için uhrevi büyüyü veya yıkıcı kılıç ustalığını tercih edebilen çok yönlü bir büyü kılıcıdır.<color=#CCD3E0>\n\n< ! > Pasifiniz hasarınızın büyük bir kısmını oluşturur, bunu mümkün olduğunca aktif tutmaya çalışın.\n\n< ! > Dönen Kesik, güçlü bir kalabalık kontrol aracı veya sınırlı bir hareket kabiliyeti biçimi olarak hizmet edebilir.\n\n< ! > Hızlı Adım'ın bekleme süresi her vuruşta azalır ve işin ortasında kaldığınız için sizi ödüllendirir.\n\n< ! > Sessizlik Yemini, uçan düşmanlarla başa çıkmanın harika bir yoludur çünkü etkilenen herkesi yere sürükler.</color>\n",
     "PALADIN_SUBTITLE": "Providence Müridi",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Hiçliğe dön, aptal mürit.",
     "FALSESON_SEE_PALADIN_1": "Aşina...",
     "FALSESON_SEE_PALADIN_2": "O kılıç...",
-    "FALSESON_SEE_PALADIN_3": "Bir yankı mı?"
+    "FALSESON_SEE_PALADIN_3": "Bir yankı mı?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Ruh Bağı",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "<style=cIsHealing>İyileştirmeleri ve kazanılan bariyeri</style> paylaşmak için bir müttefike ya da aldığı hasarın <style=cIsHealing>%10</style>'unu <style=cIsHealing>can ve bariyer</style> olarak kazanmak için bir düşmana bağlan. Bağlı hedef öldüğünde <style=cIsUtility>ruhunu çalarsın</style> ve kalıcı bir müttefike dönüşür."
   }
 }

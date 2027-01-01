@@ -1,5 +1,6 @@
 {
   "vi": {
+    "Passive": "Nội tại",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Thêm nội dung từ bản mở rộng 'Sandswept' vào trò chơi <3. Chúc chơi vui vẻ <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Con Dao Hổ Phách",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Thu thập tối đa <style=cIsUtility>{0} vật phẩm</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Lướt Lông Vũ Rách",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Ánh Chớp Bóng Tối",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Mở một Rương Ngụy Trang."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Mở một Rương Ngụy Trang.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Xung Điện</style><style=cIsUtility>Sát thương và bán kính nổ tăng theo khoảng cách.</style>"
   }
 }

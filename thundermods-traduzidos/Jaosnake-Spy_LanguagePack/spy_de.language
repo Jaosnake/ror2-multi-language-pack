@@ -1,5 +1,6 @@
 {
   "de": {
+    "Passive": "Passiv",
     "KENKO_SPY_NAME": "Spy",
     "KENKO_SPY_DESCRIPTION": "Der Spy ist ein zerbrechlicher Nahkampf-Assassine, der sich darauf versteht, hochpriorisierte Ziele mit Leichtigkeit auszuschalten.<color=#CCD3E0>\n\n< ! > Baue mit Spys Messer Stapel von Spionage auf und entfessle kritische Treffer mit Diamondback.\n\n< ! > Erstechen ist eine verheerende Fähigkeit, die schwächere Feinde sofort töten kann.\n\n< ! > Sabotieren ist ein großartiges Werkzeug, um in Rückstich-Reichweite zu gelangen und nahe Feinde zu betäuben.\n\n< ! > Tarnung eignet sich hervorragend zum Angreifen und Entkommen, erfordert jedoch kluges Ressourcenmanagement.\n\n</color>",
     "KENKO_SPY_SUBTITLE": "Meister der Spionage",

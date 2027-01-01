@@ -1,5 +1,7 @@
 {
   "vi": {
+    "smite a motherfucker": "trừng trị một thằng chó đẻ",
+    "smite a motherfucker for 10,000,000% damage": "trừng trị một thằng chó đẻ, gây 10.000.000% sát thương",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Paladin là một kiếm sĩ pháp thuật đa năng, có thể chọn phép thuật dị giới hoặc kiếm thuật tàn khốc để hỗ trợ đồng minh và tiêu diệt kẻ thù.<color=#CCD3E0>\n\n< ! > Nội tại của bạn đóng góp phần lớn sát thương, hãy cố duy trì nó càng lâu càng tốt.\n\n< ! > Chém Xoay có thể là công cụ khống chế đám đông mạnh mẽ hoặc một dạng di chuyển hạn chế.\n\n< ! > Thời gian hồi chiêu của Bước Nhanh giảm sau mỗi lần trúng đòn, thưởng cho việc bạn ở lại giữa trận chiến.\n\n< ! > Lời Thề Im Lặng là cách tuyệt vời để đối phó kẻ địch bay, vì nó kéo mọi mục tiêu bị ảnh hưởng xuống đất.</color>\n",
     "PALADIN_SUBTITLE": "Tu sĩ của Thiên Mệnh",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Trở về hư vô đi, tín đồ ngu ngốc.",
     "FALSESON_SEE_PALADIN_1": "Quen thuộc...",
     "FALSESON_SEE_PALADIN_2": "Thanh kiếm đó...",
-    "FALSESON_SEE_PALADIN_3": "Một tiếng vọng?"
+    "FALSESON_SEE_PALADIN_3": "Một tiếng vọng?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Liên Kết Linh Hồn",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Liên kết với đồng minh để chia sẻ <style=cIsHealing>lượng hồi máu và lá chắn nhận được</style>, hoặc liên kết với kẻ địch để nhận <style=cIsHealing>10%</style> sát thương mà nó gánh chịu thành <style=cIsHealing>máu và lá chắn</style>. Khi mục tiêu liên kết chết, <style=cIsUtility>đánh cắp linh hồn của nó</style> làm đồng minh vĩnh viễn."
   }
 }

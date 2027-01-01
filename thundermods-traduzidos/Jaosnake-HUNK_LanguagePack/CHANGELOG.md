@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.10
+
+- Total in this version: about 140 new texts, in 23 languages: the titles of the loadout rows and the Biomass bar. The mod writes them inside its program, so they were still in English.
+
 ## 1.0.8
 
 - Total in this version: about 200 texts corrected, in 24 languages.

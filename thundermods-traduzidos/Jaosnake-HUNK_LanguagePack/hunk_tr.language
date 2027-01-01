@@ -1,5 +1,11 @@
 {
   "tr": {
+    "Passive": "Pasif",
+    "Sidearm": "Yan silah",
+    "Tool": "Araç",
+    "Perk": "Avantaj",
+    "Knife": "Bıçak",
+    "Biomass": "Biyokütle",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Yavrusu",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Saldırı Helikopteri",
     "ROB_HUNK_BODY_NAME": "HUNK",

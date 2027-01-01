@@ -1,5 +1,6 @@
 {
   "en": {
+    "Passive": "Passive",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Adds content from the 'Sandswept' expansion to the game <3. Have fun <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Amber Knife",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Get up to <style=cIsUtility>{0} items</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Torn Feather Dash",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Dark Flash",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Open a Camouflaged Chest."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Open a Camouflaged Chest.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Surging</style><style=cIsUtility>Damage and blast radius increase with distance.</style>"
   }
 }

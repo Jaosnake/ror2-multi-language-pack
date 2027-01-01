@@ -87,7 +87,7 @@
     "ITEM_GAMMAKNIFE_DESCRIPTION": "การสังหาร <style=cIsDamage>แชมเปี้ยน</style> จะเพิ่ม<style=cIsDamage>โอกาสคริติคอล</style>ของคุณขึ้น <style=cIsDamage>100%</style> เป็นเวลา <style=cIsDamage>9.0</style> วินาที และ <style=cIsHealth>อย่างถาวร</style> จะเพิ่ม<style=cIsUtility>เกราะ</style>ของคุณขึ้น <style=cIsUtility>5</style> และลด<style=cIsDamage>คูลดาวน์ของความสามารถ</style>ทั้งหมดลง <style=cIsDamage>-5%</style> สูงสุด <style=cIsUtility>9</style> <style=cStack>(+9 ต่อชิ้นที่เพิ่ม)</style> ครั้ง <style=cIsVoid>ทำให้ มีดผ่าตัดหินออบซิเดียน ทั้งหมดแปดเปื้อน</style>",
     "ITEM_GOLDEN_EGG_NAME": "ไข่ทองคำ",
     "ITEM_GOLDEN_EGG_PICKUP": "บางครั้งความฝันก็เป็นจริง...",
-    "ITEM_GOLDEN_EGG_DESCRIPTION": "เมื่อเริ่มด่านถัดไป ไข่ทองคำหนึ่งฟองจะฟักออกมาเป็นไอเทมวอยด์",
+    "ITEM_GOLDEN_EGG_DESCRIPTION": "เมื่อเริ่มด่านถัดไป ไข่ทองคำหนึ่งฟองจะฟักออกมาเป็นไอเทมสุญญะ",
     "ITEM_BORBODISCOUNT_NAME": "แหวนโลภ",
     "ITEM_BORBODISCOUNT_PICKUP": "ได้รับเงินเพิ่มเติมและการฟื้นฟูหลังเปิดหีบ",
     "ITEM_BORBODISCOUNT_DESCRIPTION": "หลังจากใช้<style=cIsDamage>เงิน</style> คุณจะได้รับ<style=cIsDamage>เงินคืน</style>เป็นเวลา 20.0 วินาที ขณะที่<style=cIsDamage>เงินคืน</style>ของคุณทำงานอยู่ รายได้จะเพิ่มขึ้น 15% <style=cStack>(+7.5% ต่อชิ้นที่เพิ่ม)</style> และ<style=cIsHealing>การฟื้นฟูพลังชีวิตพื้นฐาน</style>เพิ่มขึ้น<style=cIsHealing>3.0 hp/s</style> <style=cStack>(+3.0 hp/s ต่อชิ้นที่เพิ่ม)</style>",

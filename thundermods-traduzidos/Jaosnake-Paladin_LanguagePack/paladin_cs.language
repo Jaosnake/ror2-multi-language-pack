@@ -1,5 +1,7 @@
 {
   "cs": {
+    "smite a motherfucker": "rozdrtit zkurvysyna",
+    "smite a motherfucker for 10,000,000% damage": "rozdrtí zkurvysyna za 10 000 000% poškození",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Paladin je všestranný kouzelný šermíř, který se může rozhodnout pro nadpozemskou magii, nebo zničující šermířské umění, aby pomáhal spojencům a decimoval nepřátele.<color=#CCD3E0>\n\n< ! > Vaše pasivní schopnost tvoří velkou část vašeho poškození, snažte se ji udržet aktivní co nejdéle.\n\n< ! > Rotující sek může sloužit jako silná kontrola davu i jako omezená forma pohyblivosti.\n\n< ! > Obnovení Rychlého kroku se s každým zásahem zkracuje, což vás odměňuje za setrvání v centru dění.\n\n< ! > Slib mlčení je skvělý způsob, jak se vypořádat s létajícími nepřáteli, protože všechny zasažené stáhne k zemi.</color>\n",
     "PALADIN_SUBTITLE": "Akolyta Prozřetelnosti",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Vrať se do nicoty, pošetilý oddanče.",
     "FALSESON_SEE_PALADIN_1": "Povědomé...",
     "FALSESON_SEE_PALADIN_2": "Ten meč...",
-    "FALSESON_SEE_PALADIN_3": "Ozvěna?"
+    "FALSESON_SEE_PALADIN_3": "Ozvěna?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Pouto duší",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Propoj se se spojencem a sdílejte <style=cIsHealing>léčení i získanou bariéru</style>, nebo s nepřítelem a získej <style=cIsHealing>10 %</style> poškození, které utrpí, jako <style=cIsHealing>zdraví a bariéru</style>. Když propojený cíl zemře, <style=cIsUtility>ukradneš jeho duši</style> a stane se trvalým spojencem."
   }
 }

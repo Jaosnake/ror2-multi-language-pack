@@ -69,6 +69,9 @@
     "DOOM_ASPECT_OTHER_NAME": "Ukradený aspekt: Podivný",
     "DOOM_ASPECT_OTHER_DESC": "Získáno od podivného elitního nepřítele pomocí Absorpce síly. Po zbytek běhu neseš jeho sílu: sílu elitního nepřítele.",
     "ACHIEVEMENT_DOOMEMPEROR_NAME": "Doctor Doom: Božský císař",
-    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Jako Doctor Doom měj v jednom běhu najednou každý aspekt elity."
+    "ACHIEVEMENT_DOOMEMPEROR_DESCRIPTION": "Jako Doctor Doom poraz Mithrixe a unikni portálem do multivesmíru.",
+    "DOOM_LANCE_NAME": "Částicové kopí",
+    "DOOM_LANCE_DESC": "Krátce se nabij a pak vypal tenký paprsek, který <style=cIsUtility>probodne</style> každého nepřítele v dráze a udělí <style=cIsDamage>300%-900% poškození</style>. Čím <style=cIsDamage>blíž</style> je nepřítel, tím silnější je zásah.",
+    "DOOM_SKIN_2099": "2099"
   }
 }

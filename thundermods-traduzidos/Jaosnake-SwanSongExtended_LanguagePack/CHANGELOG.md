@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8
+
+- Total in this version: about 38 texts changed, in Greek, Korean and Vietnamese: "barrier" and "shield" now use the official words of the game.
+- The Void and its places now use the game's own names in Czech, Esperanto, Hindi, Japanese, Latin, Portuguese (Brazil), Thai, Turkish: 11 texts corrected.
+
 ## 1.0.6
 
 - Total in this version: about 1250 texts corrected, in 23 languages.

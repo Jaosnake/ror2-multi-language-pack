@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Total in this version: 3 texts. The Void and its places now use the game's own names in German, Portuguese (Brazil).
+
 ## 1.0.1
 
 - Russian and Polish: the Enhancement Vials now say the item is corrupted, not damaged.

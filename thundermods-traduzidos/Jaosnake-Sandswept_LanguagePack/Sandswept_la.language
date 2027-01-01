@@ -1,5 +1,6 @@
 {
   "la": {
+    "Passive": "Passiva",
     "SS_EXPANSIONDEF_NAME": "Sandswept",
     "SS_EXPANSIONDEF_DESC": "Contentum ex 'Sandswept' ampliatione ludo adiungit <3. Fruere <3.",
     "ITEM_SANDSWEPT_AMBER_KNIFE_NAME": "Culter Sucineus",
@@ -287,6 +288,7 @@
     "SANDSWEPT_OBJECTIVE_GET_UP_TO_X_ITEMS": "Adipiscere usque ad <style=cIsUtility>{0} obiecta</style>.",
     "SANDSWEPT_INPUT_FEATHER": "Impetus Pennae Laceratae",
     "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_NAME": "Fulgur Obscurum",
-    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Aperi Cistam Dissimulatam."
+    "ACHIEVEMENT_ITEM_SANDSWEPT_POCKET_RADAR_DESCRIPTION": "Aperi Cistam Dissimulatam.",
+    "SANDSWEPT_KEYWORD_SURGING": "<style=cKeywordName>Impetus</style><style=cIsUtility>Damnum et radius explosionis cum distantia crescunt.</style>"
   }
 }

@@ -1,5 +1,7 @@
 {
     "eo": {
+        "BLOOD RUSH!": "SANGOFURIOZO!",
+        "Blood Well": "Sangoputo",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager estas agila proksimbatalanto kiu resanigxas de venkitaj malamikoj por resti en la batalo.<color=#CCD3E0>\r\n\r\n< ! > Sxargxataj mursaltoj estas tre utilaj kontraux flugantaj malamikoj.\r\n\r\n< ! > Fendi helpas interrompi fortajn atakojn kaj dauxrigi vian damagxon.\r\n\r\n< ! > Koaguli helpas kiam vi ne certas, cxu vi povas plenigi la Sangoputon; vi ankaux povas uzi gxin pasive por konservi vian sanon.\r\n\r\n< ! > Brutaligi resanigas kiam necesas: kaptu kaj konsumu malamikon se via sano malaltas.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Malkompata Usurpanto",

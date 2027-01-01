@@ -1,5 +1,7 @@
 {
   "cs": {
+    "Expunge": "Vypudit",
+    "Expunge your core.": "Vypuď své jádro.",
     "KENKO_SEAMSTRESS_NAME": "Seamstress",
     "KENKO_SEAMSTRESS_DESCRIPTION": "Seamstress je pohyblivá přeživší, která vyměňuje své zdraví za poškození. S každou úrovní získává méně základního poškození, proto hromaďte předměty přidávající zdraví, abyste využili její přeměnu zdraví na poškození.<color=#CCD3E0>\n\n< ! > Jehly jsou skvělým zdrojem dodatečného poškození. Používejte je chytře k útoku i pohybu.\n\n< ! > Střih používejte s co největším počtem jehel. Během Nenasytnosti dokáže rychle způsobovat krvácení.\n\n< ! > Během Nenasytnosti se léčte co nejvíce. Bariéra, kterou poskytuje, může rozhodnout o životě a smrti.\n\n< ! > Brutalizace je skvělý způsob, jak zvýšit poškození, ale hlídejte si své zdraví.\n\n< ! > Používejte a sbírejte své Symbiotické nůžky, abyste získávali jehly i mimo Nenasytnost.</color>",
     "KENKO_SEAMSTRESS_SUBTITLE": "Rozervaná panna",

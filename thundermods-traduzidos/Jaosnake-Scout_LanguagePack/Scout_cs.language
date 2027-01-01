@@ -1,5 +1,7 @@
 {
   "cs": {
+    "Passive": "Pasivní",
+    "Swap": "Výměna",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Síla přírody",
     "KENKO_SCOUT_DESCRIPTION": "Scout je extrémně pohyblivý přeživší s nárazovým poškozením, který dokáže snadno zlikvidovat jednotlivé nepřátele.<color=#CCD3E0>\n\n< ! > Využij zpětný ráz své zbraně Splattergun k dosažení vyvýšených míst nebo k vyhnutí se nepřátelským útokům.\n\n< ! > Kombinace baseballového míčku a sekáčku dokáže způsobit obrovské poškození z velké dálky.\n\n< ! > Pálka dokáže nabít nejvíce Atomového jádra proti velkým skupinám nepřátel.\n\n< ! > Extra nabití pro Atomový výbuch prodlužují jeho trvání, zatímco zkrácení doby přebíjení zrychluje nabíjení Atomového jádra.</color>",

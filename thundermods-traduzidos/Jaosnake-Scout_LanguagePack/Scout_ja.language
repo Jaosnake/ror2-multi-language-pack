@@ -1,5 +1,7 @@
 {
   "ja": {
+    "Passive": "パッシブ",
+    "Swap": "スワップ",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "大自然の力",
     "KENKO_SCOUT_DESCRIPTION": "Scoutは極めて高い機動力と瞬間火力を誇り、単体の敵を容易に撃破できる生存者です。<color=#CCD3E0>\n\n< ! > Splattergunのノックバックを利用して高所へ移動したり、敵の攻撃を回避しましょう。\n\n< ! > 野球ボールと肉切り包丁のコンボで、遠距離から大ダメージを与えることができます。\n\n< ! > 敵の大群に対してバットを使用すると、最も効率よくAtomic Coreのチャージを獲得できます。\n\n< ! > Atomic Blastのストック数を増やすと効果時間が延長され、クールダウン短縮によりAtomic Coreのチャージ速度が上昇します。</color>",

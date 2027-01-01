@@ -1,5 +1,7 @@
 {
   "ja": {
+    "smite a motherfucker": "クソ野郎に天罰を下す",
+    "smite a motherfucker for 10,000,000% damage": "クソ野郎に天罰を下し、10,000,000%のダメージを与える",
     "PALADIN_NAME": "パラディン",
     "PALADIN_DESCRIPTION": "パラディンは多用途のスペルブレードで、異世界の魔法や破壊的な剣術を選択して味方を助け、敵を壊滅させることができます。<color=#CCD3E0>\n\n< ! > パッシブはダメージのかなりの部分を占めます。できるだけ長く維持するようにしてください。\n\n< ! > スピニングスラッシュは、強力な群集制御ツールまたは制限された移動手段として機能します。\n\n< ! > ヒットするたびにクイックステップのクールダウンが低下し、その真っただ中にいることで報酬が得られます。\n\n< ! > 沈黙の誓いは、影響を受けるすべての敵を地面に引きずり込むため、飛行する敵に対処する優れた方法です。</color>\n",
     "PALADIN_SUBTITLE": "プロビデンスのアコライト",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "無に帰れ、愚かな信者よ。",
     "FALSESON_SEE_PALADIN_1": "見覚えがある...",
     "FALSESON_SEE_PALADIN_2": "その剣は…",
-    "FALSESON_SEE_PALADIN_3": "エコー？"
+    "FALSESON_SEE_PALADIN_3": "エコー？",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "ソウルバインド",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "味方とリンクして<style=cIsHealing>回復とバリア獲得</style>を共有する。または敵とリンクして、その敵が受けたダメージの<style=cIsHealing>10%</style>を<style=cIsHealing>体力とバリア</style>として得る。リンクした対象が死ぬと<style=cIsUtility>その魂を奪い</style>、永続的な味方にする。"
   }
 }

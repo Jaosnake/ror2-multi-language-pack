@@ -1,5 +1,7 @@
 {
   "FR": {
+    "smite a motherfucker": "foudroyer un fils de pute",
+    "smite a motherfucker for 10,000,000% damage": "foudroie un fils de pute pour 10 000 000% de dégâts",
     "PALADIN_NAME": "Paladin",
     "PALADIN_DESCRIPTION": "Le Paladin est un épéiste magique polyvalent qui peut opter pour une magie d'un autre monde ou une épée dévastatrice pour aider ses alliés et décimer ses ennemis.<color=#CCD3E0>\n\n< ! > Votre passif constitue une grande partie de vos dégâts ; essayez de le maintenir autant que possible.\n\n< ! > Lame Tournoyante peut servir soit d'outil puissant de contrôle de foule, soit de forme de mobilité limitée.\n\n< ! > Le temps de recharge de Pas Rapide est réduit à chaque coup, vous récompensant de rester au cœur de l'action.\n\n< ! > Le Vœu de Silence est un excellent moyen de lutter contre les ennemis volants, car il entraîne tous les affectés au sol.</color>\n",
     "PALADIN_SUBTITLE": "Acolyte de la Providence",
@@ -90,6 +92,8 @@
     "BROTHER_KILL_PALADIN_3": "Retourne au néant, disciple insensé.",
     "FALSESON_SEE_PALADIN_1": "Familier...",
     "FALSESON_SEE_PALADIN_2": "Cette épée...",
-    "FALSESON_SEE_PALADIN_3": "Un écho ?"
+    "FALSESON_SEE_PALADIN_3": "Un écho ?",
+    "PALADIN_UTILITY_SOULTETHER_NAME": "Lien d'âme",
+    "PALADIN_UTILITY_SOULTETHER_DESCRIPTION": "Liez-vous à un allié pour partager <style=cIsHealing>les soins et la barrière obtenue</style>, ou à un ennemi pour gagner <style=cIsHealing>10%</style> des dégâts qu'il subit sous forme de <style=cIsHealing>santé et de barrière</style>. Quand la cible liée meurt, <style=cIsUtility>volez son âme</style>, qui devient un allié permanent."
   }
 }

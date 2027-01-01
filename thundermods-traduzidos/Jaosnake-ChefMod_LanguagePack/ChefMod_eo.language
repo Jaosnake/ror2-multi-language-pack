@@ -1,5 +1,7 @@
 {
   "eo": {
+    "Bon Apetit": "Bonan Apetiton",
+    "Regen health for each nearby ignited enemy": "Regenerigas vivon por cxiu proksima brulanta malamiko",
     "GNOMECHEF_NAME": "CHEF",
     "GNOMECHEF_SUBTITLE": "La Kuiristo",
     "GNOMECHEF_DESCRIPTION": "CHEF estas robota kuiristo kapabla servi abundajn porciojn ecx al la plej grandaj aroj.<style=cSub>\n\n< ! > Hakiloj povas trafi klientojn ankaux dum la reveno.\n\n< ! > Uzu Glazuri por rapide movigxi tra la kuirejo kaj eviti kolizion kun klientoj.\n\n< ! > Kombinu Glazuri kaj Rosteti por efike kuiri grandajn kvantojn.\n\n< ! > Servu malsamajn kapablojn per Dua Porcio por kontentigi la gustojn de viaj klientoj.</style>",

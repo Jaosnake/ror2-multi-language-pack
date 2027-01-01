@@ -2,9 +2,9 @@
   "name": "HAND_OVERCLOCKED_LanguagePack",
   "description": "Multi-language translation pack for HAN-D OVERCLOCKED by EnforcerGang.",
   "dependencies": [
-    "EnforcerGang-HAND_OVERCLOCKED-1.5.9",
+    "EnforcerGang-HAND_OVERCLOCKED-1.5.10",
     "RiskofThunder-R2API_Language-1.1.0"
   ],
-  "version_number": "1.0.9",
+  "version_number": "1.0.11",
   "website_url": "https://github.com/Jaosnake/ror2-multi-language-pack"
 }

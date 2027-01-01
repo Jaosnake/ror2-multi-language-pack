@@ -1,5 +1,11 @@
 {
   "th": {
+    "Passive": "ติดตัว",
+    "Sidearm": "อาวุธรอง",
+    "Tool": "อุปกรณ์",
+    "Perk": "เพิร์ก",
+    "Knife": "มีด",
+    "Biomass": "ชีวมวล",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Young",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "เฮลิคอปเตอร์โจมตี",
     "ROB_HUNK_BODY_NAME": "HUNK",

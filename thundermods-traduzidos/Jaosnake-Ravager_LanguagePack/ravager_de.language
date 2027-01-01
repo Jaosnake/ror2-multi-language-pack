@@ -1,5 +1,7 @@
 {
     "de": {
+        "BLOOD RUSH!": "BLUTRAUSCH!",
+        "Blood Well": "Blutbrunnen",
         "ROB_RAVAGER_BODY_NAME": "Ravager",
         "ROB_RAVAGER_BODY_DESCRIPTION": "Ravager ist ein agiler Nahkämpfer, der sich an besiegten Gegnern heilt, um im Kampf zu bleiben.<color=#CCD3E0>\r\n\r\n< ! > Aufgeladene Wandsprünge sind besonders wirksam gegen fliegende Gegner.\r\n\r\n< ! > Spalten unterbricht starke Angriffe und hält deinen Schaden hoch.\r\n\r\n< ! > Gerinnen hilft in der Not, wenn du den Blutbrunnen nicht füllen kannst; es kann auch passiv deine Gesundheit auffüllen.\r\n\r\n< ! > Brutalisieren heilt bei Bedarf: Greife und verzehre einen Gegner, wenn dein Leben knapp wird.</color>",
         "ROB_RAVAGER_BODY_SUBTITLE": "Gefühlloser Usurpator",

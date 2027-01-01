@@ -1,5 +1,7 @@
 {
   "es-419": {
+    "Passive": "Pasiva",
+    "Swap": "Cambiar",
     "KENKO_SCOUT_NAME": "Scout",
     "KENKO_SCOUT_SUBTITLE": "Fuerza de la Naturaleza",
     "KENKO_SCOUT_DESCRIPTION": "Scout es un superviviente extremadamente móvil y de daño explosivo que puede derribar a enemigos individuales con facilidad.<color=#CCD3E0>\n\n< ! > Usa el retroceso de tu Splattergun para alcanzar lugares altos o evitar ataques enemigos.\n\n< ! > Combinar tu Pelota de béisbol y tu Cuchilla puede causar un daño descomunal desde lejos.\n\n< ! > El Bate genera la mayor carga de Núcleo Atómico si hay grandes grupos de enemigos.\n\n< ! > Las reservas adicionales de Explosión Atómica aumentan su duración, mientras que la reducción de enfriamiento acelera la carga del Núcleo Atómico.</color>",

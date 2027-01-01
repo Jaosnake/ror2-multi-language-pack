@@ -1,6 +1,6 @@
 # HAN-D OVERCLOCKED — Translations
 
-![Version](https://img.shields.io/badge/Version-1.0.9-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
+![Version](https://img.shields.io/badge/Version-1.0.11-blue) ![R2API_Language](https://img.shields.io/badge/R2API__Language-required-ff69b4)
 
 Translates [HAN-D OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/), by EnforcerGang: skills, skins, achievements and lore. Install it and play in your language.
 
@@ -30,7 +30,7 @@ These need [P.E.L.E](https://thunderstore.io/c/riskofrain2/p/Jaosnake/PELE/), wh
 
 ## Requirements
 
-- [HAND_OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/) `1.5.9`
+- [HAND_OVERCLOCKED](https://thunderstore.io/c/riskofrain2/p/EnforcerGang/HAND_OVERCLOCKED/) `1.5.10`
 - [R2API_Language](https://thunderstore.io/c/riskofrain2/p/RiskofThunder/R2API_Language/) `1.1.0`
 
 ## Found a mistake?

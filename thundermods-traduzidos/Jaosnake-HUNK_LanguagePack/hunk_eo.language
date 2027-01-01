@@ -1,5 +1,11 @@
 {
   "eo": {
+    "Passive": "Pasiva",
+    "Sidearm": "Flankarmilo",
+    "Tool": "Ilo",
+    "Perk": "Avantagxo",
+    "Knife": "Trancxilo",
+    "Biomass": "Biomaso",
     "ROB_HUNK_PARASITE_BODY_NAME": "G-Ido",
     "ROB_HUNK_HELICOPTER_BODY_NAME": "Atakhelikoptero",
     "ROB_HUNK_BODY_NAME": "HUNK",
