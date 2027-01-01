@@ -8,7 +8,6 @@ Todos os pacotes de tradução num só: 80 ao todo, de 79 mods e do modpack Naru
 
 - Version / Versão: `1.0.2`
 - SHA-256: `f3875b88b072b063158d316fc311d7c8a6dc205a231f9bc826dfa621f458aa8a`
-- Thunderstore has 1.0.1 for now. / No Thunderstore, por enquanto, está a 1.0.1.
 - Requirements / Requisitos: BepInExPack, R2API_Language. [P.E.L.E](../mods/PELE) for the twelve extra languages / para os doze idiomas extras.
 - The full list of mods is in the README inside the ZIP. / A lista completa de mods está no README de dentro do ZIP.
 

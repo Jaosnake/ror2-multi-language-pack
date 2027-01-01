@@ -121,7 +121,7 @@ Clique em um idioma para ler as instruções nele. A maioria dos pacotes tem os 
 
 **[Pegue no Thunderstore](https://thunderstore.io/c/riskofrain2/p/Jaosnake/Multi_LanguagePack/)** ou **[baixe aqui](https://github.com/Jaosnake/ror2-multi-language-pack/raw/main/mega-pack/Jaosnake-Multi_LanguagePack-1.0.2.zip)** (versão 1.0.2, ZIP, 18 MB) e adicione no gerenciador de mods em **Import local mod**. O nome do pacote é **Multi Language Pack**. [Detalhes](mega-pack/README.md)
 
-A versão daqui é a 1.0.2, que traz também o Classic Items Returns, o Deku e o Passive Agression. No Thunderstore, por enquanto, está a 1.0.1.
+A versão 1.0.2 traz também o Classic Items Returns, o Deku e o Passive Agression.
 
 ## Pacotes de tradução
 
